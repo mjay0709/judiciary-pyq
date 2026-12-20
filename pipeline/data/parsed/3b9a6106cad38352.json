@@ -1,0 +1,1297 @@
+[
+ {
+  "qno": 1,
+  "stem": "_________________ was the first computer.",
+  "options": {
+   "a": "Abacus",
+   "b": "Napier’s Bones",
+   "c": "IBM6000",
+   "d": "Param8000"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 2,
+  "stem": "5th generation of computers is called the age of _______________",
+  "options": {
+   "a": "Desktops",
+   "b": "Microsoft",
+   "c": "UNIV AC",
+   "d": "Artificial Intelligence"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 3,
+  "stem": "CTRL+C is used for _____________",
+  "options": {
+   "a": "Creating text",
+   "b": "Copying text",
+   "c": "Editing text",
+   "d": "Pasting text"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 4,
+  "stem": "India bought its first computer in the year ________________",
+  "options": {
+   "a": "1950",
+   "b": "1966",
+   "c": "1956",
+   "d": "1959"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 5,
+  "stem": "There are how many most common classifications of operating systems?",
+  "options": {
+   "a": "4",
+   "b": "6",
+   "c": "5",
+   "d": "9"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 6,
+  "stem": "Which option enables us to see and check a page before printing?",
+  "options": {
+   "a": "Review",
+   "b": "Field",
+   "c": "Print preview",
+   "d": "None of these options"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 7,
+  "stem": "Booting is a ____________ sequence.",
+  "options": {
+   "a": "secondary",
+   "b": "startup",
+   "c": "auxiliary",
+   "d": "ending"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 8,
+  "stem": "U/s. 29 of the Protection of Women from Domestic Violence Act, 2005, there shall lie an appeal to the Court of Session within ______________ days from the date on which the order made by the Magistrate is served on the aggrieved person or the respondent, as the case may be, whichever is later.",
+  "options": {
+   "a": "30",
+   "b": "60",
+   "c": "90",
+   "d": "120"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 9,
+  "stem": "The Court may at any stage of the proceedings, order that the name of any party improperly joined, whether as plaintiff or defendant, be struck out. Where do you find this provision in the C. P. Code, 1908?",
+  "options": {
+   "a": "Order I Rule 8(2)",
+   "b": "Order I Rule 9",
+   "c": "Order I Rule 10(2)",
+   "d": "Order I Rule 12(2)"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 10,
+  "stem": "The Code of Civil Procedure, 1908 is __________________",
+  "options": {
+   "a": "an arbitrary law",
+   "b": "a substantive law",
+   "c": "an adjective law",
+   "d": "None of these options"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 11,
+  "stem": "The Court may at any stage of the proceedings order to be struck out or amended any matter in any pleading ______________",
+  "options": {
+   "a": "which may be vexatitous",
+   "b": "which may tend to delay the fair trial of the suit",
+   "c": "which is otherwise an abuse of the process of the Court",
+   "d": "All of these options"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 12,
+  "stem": "An appeal against an order under rule 1, rule 2 of Order XXXIX of the C. P. Code, 1908 shall lie under which of these Orders of the said Code?",
+  "options": {
+   "a": "Order XLI",
+   "b": "Order XLII",
+   "c": "Order XLIII",
+   "d": "Order XLIV"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 13,
+  "stem": "The provisions of ‘Precepts’ are found in which of these provisions of the Code of Civil Procedure, 1908?",
+  "options": {
+   "a": "Section 34",
+   "b": "Section 36",
+   "c": "Section 46",
+   "d": "Section 150"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 14,
+  "stem": "The provisions regarding ‘Discovery And Inspection’ are found in which of these Orders of the C. P. Code, 1908?",
+  "options": {
+   "a": "Order X",
+   "b": "Order XI",
+   "c": "Order XII",
+   "d": "Order XIII"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 15,
+  "stem": "Where any claim is preferred to, or any objection is made to the attachment of any property attached in execution of a decree on the ground that such property is not liable to such attachment, the Court shall proceed to adjudicate upon the claim or objection in accordance with the provisions contained in ______________",
+  "options": {
+   "a": "Order XXI Rule 54",
+   "b": "Order XXI Rule 55",
+   "c": "Order XXI Rule 58",
+   "d": "Order XXI Rule 59"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 16,
+  "stem": "When the plaintiff appears and the defendant does not appear when the suit is called on for hearing, then, if it is proved that the summons was duly served, the Court",
+  "options": {
+   "a": "shall direct a second summons to be issued and served on the defendant in larger interest of justice",
+   "b": "may make an order that the suit shall be heard ex parte",
+   "c": "shall postpone the hearing of the suit to a future day to be fixed by the Court and shall direct notice of such day to be given to the defendant",
+   "d": "None of these options"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 17,
+  "stem": "For the purposes of the Code of Civil Procedure, 1908, every Court of Small Causes is subordinate to the ____________",
+  "options": {
+   "a": "District Court only",
+   "b": "High Court only",
+   "c": "High Court and District Court",
+   "d": "None of these options"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 18,
+  "stem": "In suits by or against a corporation, any pleading may be signed and verified on behalf of the corporation by ____________who is able to depose to the facts of the case.",
+  "options": {
+   "a": "the secretary",
+   "b": "any director of the company",
+   "c": "other principal officer of the corporation",
+   "d": "Any one of these persons mentioned in corporation options A to C"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 19,
+  "stem": "Secondary evidence may be given of the existence, condition or contents of a document ____________",
+  "options": {
+   "a": "when the original is of such a nature as not to be easily movable",
+   "b": "when the original has been destroyed or lost",
+   "c": "when the original is shown or appears to be in the possession or power of any person legally bound to produce it",
+   "d": "All of these options"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 20,
+  "stem": "‘A man is in possession of stolen goods soon after the theft’ – Choose the correct presumption from the options given which the Court may presume.",
+  "options": {
+   "a": "That he is an innocent person",
+   "b": "That he must be knowing the thief",
+   "c": "That he is either a thief or has received the goods knowing them to be stolen",
+   "d": "None of these options"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 21,
+  "stem": "Under the Indian Evidence Act, 1872, when a person is bound to prove the existence of any fact, it is said that _______",
+  "options": {
+   "a": "the burden of proof lies on that person",
+   "b": "he has to discharge his burden in rebuttal",
+   "c": "Both the options A & B",
+   "d": "None of these options"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 22,
+  "stem": "Under Section 143 of the Indian Evidence Act, 1872, leading questions may be asked in ____________",
+  "options": {
+   "a": "examination in chief",
+   "b": "re-examination",
+   "c": "cross-examination",
+   "d": "None of these options"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 23,
+  "stem": "Law of evidence is ____________",
+  "options": {
+   "a": "lex fori",
+   "b": "lex posterior",
+   "c": "lex specialis degogate legigenerali",
+   "d": "None of these options"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 24,
+  "stem": "Except as otherwise provided by Chapter II of the Specific Relief Act, 1963, the specific performance of a contract may be obtained by _________________",
+  "options": {
+   "a": "a reversioner in possession, where the agreement is a covenant entered into with his predecessor in title and the reversioner is entitled to the benefit of such covenant",
+   "b": "any party thereto",
+   "c": "where the contract is of a settlement on marriage, any person beneficially entitled thereunder",
+   "d": "All of these options"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 25,
+  "stem": "No suit u/s 6(2)(a) of the Specific Relief Act, 1963 shall be brought after the expiry of ___________months from the date of dispossession",
+  "options": {
+   "a": "one",
+   "b": "two",
+   "c": "three",
+   "d": "six"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 26,
+  "stem": "Dispute arising out of which of these agreements given would mean ‘Commercial dispute’?",
+  "options": {
+   "a": "joint venture agreements",
+   "b": "technology development agreements",
+   "c": "distribution and licensing agreements",
+   "d": "All of these options"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 27,
+  "stem": "Chapter IIIA – ‘Pre-institution Mediation And Settlement’ in the Commercial Courts Act, 2015 was inserted in the year _______________",
+  "options": {
+   "a": "2018",
+   "b": "2017",
+   "c": "2016",
+   "d": "2015"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 28,
+  "stem": "An offence punishable under the Indecent Representation of Women (Prohibition) Act, 1986 shall be ___________",
+  "options": {
+   "a": "non-bailable and cognizable",
+   "b": "non-bailable and non-cognizable",
+   "c": "bailable and cognizable",
+   "d": "None of these options"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 29,
+  "stem": "The punishment for causing death by negligence u/s 304A of the Indian Penal Code, 1860 is ____________",
+  "options": {
+   "a": "imprisonment of either description for a term which may extend to five years, or with fine, or with both",
+   "b": "imprisonment of either description for a term which may extend to two years, or with fine, or with both",
+   "c": "imprisonment of either description for a term which may extend to three years, or with fine, or with both",
+   "d": "imprisonment of either description for a term which may extend to seven years, or with fine, or with both"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 30,
+  "stem": "Indian Penal Code was drafted by ____________",
+  "options": {
+   "a": "Lord William Bentik",
+   "b": "Lord Delhousie",
+   "c": "Thomas Babington Macaulay",
+   "d": "Dr. Ambedkar"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 31,
+  "stem": "Whoever wages war against the Government of India, or attempts to wage such war, or abets the waging of such war, shall be punished with ____________",
+  "options": {
+   "a": "imprisonment of either description for a term which may extend to five years, or with fine, or with both",
+   "b": "imprisonment for life and shall also be liable to fine",
+   "c": "death, or imprisonment for life shall also be liable to fine",
+   "d": "imprisonment of either description for a term which may extend to seven years and shall also be liable to fine."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 32,
+  "stem": "____________________ is designated as ‘grievous hurt’ under the Indian Penal Code, 1860.",
+  "options": {
+   "a": "Any hurt which endangers life",
+   "b": "Any hurt which causes the sufferer to be during the space of twenty days in severe bodily pain",
+   "c": "Permanent disfiguration of the head or face",
+   "d": "All of these options"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 33,
+  "stem": "____________ is an offence against the Public Tranquillity.",
+  "options": {
+   "a": "Bribery",
+   "b": "Affray",
+   "c": "Fabricating false evidence",
+   "d": "Obstruction to lawful apprehension"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 34,
+  "stem": "In which of these cases were the Transgender people recognised as a Third gender?",
+  "options": {
+   "a": "Navtej Singh Johar v. Union of India",
+   "b": "Gian Kaur v. State of Punjab",
+   "c": "Sarla Mudgal, President, Kalyani v. Union of India",
+   "d": "National Legal Services Authority v. Union of India"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 35,
+  "stem": "Any person may obtain an extract from the register of births and deaths relating to any birth or death under ______ of the Registration of Births and Deaths Act, 1969?",
+  "options": {
+   "a": "Section 12",
+   "b": "Section 17",
+   "c": "Section 19",
+   "d": "Section 20"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 36,
+  "stem": "Promises which form the consideration or part of the consideration for each other, are called _____________",
+  "options": {
+   "a": "reciprocal promises",
+   "b": "acceptance",
+   "c": "voidable contracts",
+   "d": "None of these options"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 37,
+  "stem": "_________________ means and includes causing, however innocently, a party to an agreement, to make a mistake as to the substance of a thing which is the subject of the agreement",
+  "options": {
+   "a": "fraud",
+   "b": "undue influence",
+   "c": "coercion",
+   "d": "misrepresentation"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 38,
+  "stem": "The bailment of goods as security for payment of a debt or performance of a promise is called ________________",
+  "options": {
+   "a": "hypothecation",
+   "b": "Pledge",
+   "c": "guarantee",
+   "d": "collateral security"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 39,
+  "stem": "25 persons are in a room. 15 of them play hockey, 17 of them play football and 10 of them play both hockey and football. Then the number of persons playing neither hockey nor football is",
+  "options": {
+   "a": "2",
+   "b": "17",
+   "c": "13",
+   "d": "3"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 40,
+  "stem": "Seven machines take 7 minutes to make 7 identical toys. At the same time rate how many minutes would it take for 100 machines to make 100 toys?",
+  "options": {
+   "a": "1",
+   "b": "7",
+   "c": "100",
+   "d": "700"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 41,
+  "stem": "Ten friends planned to share equally the cost of buying a gift for their teacher. When two of them decided not to contribute, each of the other friends had to pay Rs.150 more. The cost of the gift was Rs. _________________",
+  "options": {
+   "a": "666",
+   "b": "3000",
+   "c": "12000",
+   "d": "6000"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 42,
+  "stem": "‘A’ bought a certain quantity of bananas at a total cost of Rs.1500. He sold 1/3 of these bananas at 25% loss. If he earns an overall profit of 10%, at what percentage profit did ‘A’ sell the rest of the bananas?",
+  "options": {
+   "a": "25.00%",
+   "b": "27.00%",
+   "c": "27.50%",
+   "d": "25.75%"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 43,
+  "stem": "Rahul, Murali, Srinivas and Arul are seated around a square table. Rahul is sitting to the left of Murali, and Srinivas is sitting to the right of Arul. Which of the following pairs are seated opposite each other?",
+  "options": {
+   "a": "Rahul and Murali",
+   "b": "Srinivas and Arul",
+   "c": "Srinivas and Murali",
+   "d": "Srinivas and Rahul"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 44,
+  "stem": "Under the Information Technology Act, 2000, whoever commits or conspires to commit cyber terrorism shall be punished with ________________",
+  "options": {
+   "a": "imprisonment, which may extend to imprisonment for ten years",
+   "b": "imprisonment, which may extend to imprisonment for life",
+   "c": "imprisonment, which may extend to imprisonment for seven years",
+   "d": "imprisonment which may extend to imprisonment for five years"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 45,
+  "stem": "____________ means any facility from where access to the internet is offered by any person in the ordinary course of business to the members of the public.",
+  "options": {
+   "a": "Data provider",
+   "b": "Cyber cafe",
+   "c": "Wifi",
+   "d": "Bluetooth"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 46,
+  "stem": "Choose the appropriate word from the options given to complete the following sentence: “One of his biggest ____________ was his ability to forgive.”",
+  "options": {
+   "a": "Vice",
+   "b": "Virtues",
+   "c": "Choices",
+   "d": "Strength"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 47,
+  "stem": "The grammatical categories of ‘Strength, strengthen’ are __________.",
+  "options": {
+   "a": "Noun, Verb",
+   "b": "Verb, Noun",
+   "c": "Adjective, Verb",
+   "d": "Adjective, Noun"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 48,
+  "stem": "A sheaf is of _______________.",
+  "options": {
+   "a": "Train",
+   "b": "Aeroplane",
+   "c": "Buses",
+   "d": "Arrows"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 49,
+  "stem": "The synonym of the word ‘APEX’ is _____________",
+  "options": {
+   "a": "peak",
+   "b": "underground",
+   "c": "qualified",
+   "d": "greedy"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 50,
+  "stem": "The antonym of the word ‘Malign’ is ___________",
+  "options": {
+   "a": "praise",
+   "b": "support",
+   "c": "criticise",
+   "d": "slender"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 51,
+  "stem": "Select the most appropriate word that can replace the highlighted word without changing the meaning of the sentence: ‘Now-a- days, most children have a tendency to belittle the legitimate concern of their parents’.",
+  "options": {
+   "a": "disparage",
+   "b": "begrudge",
+   "c": "reduce",
+   "d": "applaud"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 52,
+  "stem": "Choose the correct idiom, from the options given, for: “loose one’s temper”",
+  "options": {
+   "a": "Flesh and blood",
+   "b": "In cold blood",
+   "c": "Knock out",
+   "d": "Fly off the handle"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 53,
+  "stem": "Choose the correct word for the expression: “a room or the display of works of art.",
+  "options": {
+   "a": "artery",
+   "b": "artillery",
+   "c": "gallery",
+   "d": "library"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 54,
+  "stem": "Which of the options given, best completes the given sentence· ‘She will feel much better if she ___________’\n(A) will get some rest\n(B) gets some rest\n(B) will be getting some rest\n(D) is getting some rest",
+  "options": {},
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 55,
+  "stem": "Any person aggrieved by an order made by the Committee or the Board under the Juvenile Justice (Care and Protection of Children) Act, 2015 may, within 30 days from the date of such order, prefer an appeal to the ____________",
+  "options": {
+   "a": "Wakf Board",
+   "b": "Children’s Court",
+   "c": "Metropolitan Magistrate",
+   "d": "High Court"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 56,
+  "stem": "Under the Juvenile Justice (Care and Protection of Children) Act, 2015, ‘heinous offences’ includes the offences for which the minimum punishment under the Indian Penal Code (45 of 1860) or any other law for the time being in force is _____________________",
+  "options": {
+   "a": "imprisonment for five years or more",
+   "b": "imprisonment for seven years or more",
+   "c": "Capital punishment or imprisonment for life",
+   "d": "imprisonment for ten years or more"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 57,
+  "stem": "The provisions regarding ‘bail to a person who is apparently a child alleged to be in conflict with law’ is found in which of these sections of the Juvenile Justice (Care and Protection of Children) Act, 2015?",
+  "options": {
+   "a": "Section 12",
+   "b": "Section 11",
+   "c": "Section 10",
+   "d": ") Section 9"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 58,
+  "stem": "Which of these Acts define the expression ‘penetrative sexual assault’?",
+  "options": {
+   "a": "Indian Penal Code, 1860",
+   "b": "The Protection of Children from Sexual Offences Act, 2012",
+   "c": "The Immoral Traffic (Prevention) Act, 1956",
+   "d": "The Indecent Representation of Women (Prohibition) Act, 1986"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 59,
+  "stem": "U/ s. 35 of the Protection of Children from Sexual Offences Act, 2012 the Special Court shall complete the trial, as far as possible, within a period of ____________ from the date of taking cognizance of the offence.",
+  "options": {
+   "a": "one year",
+   "b": "two years",
+   "c": "six months",
+   "d": "three years"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 60,
+  "stem": "Under Section 216 of the Code of Criminal Procedure, any court may alter or add to any charge at any time ___________",
+  "options": {
+   "a": "before the witnesses are examined",
+   "b": "before the arguments are concluded",
+   "c": "before the judgment is pronounced",
+   "d": "None of these options"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 61,
+  "stem": "Proceedings u/s. 125 of the Code of Criminal Procedure, 1973 may be taken against any person in any district ________",
+  "options": {
+   "a": "where he or his wife resides",
+   "b": "where he last resided with his wife",
+   "c": "where he is",
+   "d": "All of these options"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 62,
+  "stem": "_____________ is the main legislation on procedure for administration of substantive Criminal law in India.",
+  "options": {
+   "a": "Indian Evidence Act, 1872",
+   "b": "Indian Penal Code, 1860",
+   "c": "The Bombay Police Act, 1951",
+   "d": "The Code of Criminal Procedure, 1973"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 63,
+  "stem": "In which of these cases did the Hon’ble Supreme Court held that ____________________ Section 198(2) Cr.P.C which contains procedure for prosecution under Chapter XX of the Indian Penal Code shall be unconstitutional to the extent that it is applicable to the offence of adultery u/ s. 497 I.P.C.?",
+  "options": {
+   "a": "Baba Saheb Maruti Kamble v. State of Maharashtra",
+   "b": "Joseph Shine v. Union of India",
+   "c": "K. M. Nanavati v. State of Bombay",
+   "d": "Sunil Batra v. Delhi Administration"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 64,
+  "stem": "The provisions regarding ‘Recruitment of persons other than district judges to the judicial service’ is found in which of these Articles of the Constitution of India?",
+  "options": {
+   "a": "Article 233",
+   "b": "Article 233A",
+   "c": "Article 234",
+   "d": "Article 237"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 65,
+  "stem": "Part III of the Constitution of India guarantees ________________.",
+  "options": {
+   "a": "Citizenship",
+   "b": "Directive Principles of State Policy",
+   "c": "Fundamental Rights",
+   "d": "Fundamental Duties"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 66,
+  "stem": "The words ‘unity and integrity of the Nation’ were substituted for the words ‘unity of the Nation’ by the ____________",
+  "options": {
+   "a": "Constitution (Forty-Second Amendment) Act, 1976",
+   "b": "Constitution (Seventh Amendment) Act, 1956",
+   "c": "Constitution (Thirty-fifth Amendment) Act, 1974",
+   "d": "Constitution (Ninety-third Amendment) Act, 2005"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 67,
+  "stem": "In which of these cases has the Hon’ble Supreme Court of India held that ‘Timely delivery of justice is part of human rights. Denial of speedy justice is a threat to public confidence in the administration of justice’?",
+  "options": {
+   "a": "K. S. Puttaswamy (Retd.) v. Union of India",
+   "b": "Hussain v. Union of India",
+   "c": "Dipak Shubashchandra Mehta v. Central Bureau of Investigation",
+   "d": "Ravinder Singh v. State of Himachal Pradesh"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 68,
+  "stem": "What is the proper court-fee to be paid on a Vakalatnama when presented for the conduct of any one case to a District Court or Court of Session?",
+  "options": {
+   "a": "Rs.2/-",
+   "b": "Rs.3/-",
+   "c": "Rs.5/-",
+   "d": "Rs.10/-"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 69,
+  "stem": "Give the meaning of “Nemo Debet Esse Judex In Sua Propria Causa”",
+  "options": {
+   "a": "No man can be judge in his own case",
+   "b": "A man shall not be vexed twice for one and the same cause",
+   "c": "No one can be punished twice for the same crime or offence",
+   "d": "No one is to be punished for the crime or wrong of another"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 70,
+  "stem": "Audi Alteram Partem means _____________",
+  "options": {
+   "a": "alternate parties to the proceedings",
+   "b": "no one shall be condemned unheard",
+   "c": "state of affairs in accordance with law",
+   "d": "None of these options"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 71,
+  "stem": "‘Minor’ under the Immoral Traffic (Prevention) Act, 1956 means ______________",
+  "options": {
+   "a": "a person who has not completed the age of eighteen years",
+   "b": "a person who has completed the age of sixteen years but has not completed the age of eighteen years",
+   "c": "a person who has completed the age of sixteen years",
+   "d": "a person who has completed the age of twelve years but has not completed the age of eighteen years"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 72,
+  "stem": "_________________ means an instrument made in relation to a Will, and explaining, altering or adding to its dispositions, and shall be deemed to form part of the Will.",
+  "options": {
+   "a": "Corrigendum",
+   "b": "Addendum",
+   "c": "Codicil",
+   "d": "Deed of amendment"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 73,
+  "stem": "The Sale of Goods is a ______________ law.",
+  "options": {
+   "a": "Administrative",
+   "b": "Adjective",
+   "c": "Mercantile",
+   "d": "None of these options"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 74,
+  "stem": "Under Section 2(4) of the Sale of Goods Act, 1930, “document of title to goods” includes _______________",
+  "options": {
+   "a": "warehouse keeper’s certificate",
+   "b": "railway receipt",
+   "c": "bill of lading",
+   "d": "All of these options"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 75,
+  "stem": "An application for setting aside arbitral award may not be made after __________ months have elapsed from the date on which the party making that application had received the arbitral award or, if a request had been made u/ s. 33, from the date on which that request had been disposed of by the arbitral tribunal.",
+  "options": {
+   "a": "one",
+   "b": "two",
+   "c": "three",
+   "d": "four"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 76,
+  "stem": "The provisions regarding ‘Interim measures ordered by arbitral tribunal are found in which of these sections of the Arbitration and Conciliation Act, 1996’?",
+  "options": {
+   "a": "Section 16",
+   "b": "Section 17",
+   "c": "Section 18",
+   "d": "Section 34"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 77,
+  "stem": "_____________ was the Political Guru of Gandhiji.",
+  "options": {
+   "a": "Gopal Krishna Gokhale",
+   "b": "Mahadev Desai",
+   "c": "Karam Chand Gandhi",
+   "d": "John Ruskin"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 78,
+  "stem": "_______________ founded the Theosophical Society in India and started the Home Rule League.",
+  "options": {
+   "a": "Bipin Chandra Pal",
+   "b": "Sarojini Naidu",
+   "c": "Annie Besant",
+   "d": "Bal Gangadhar Tilak"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 79,
+  "stem": "Which one of the given options is classified as one of the inner planets?",
+  "options": {
+   "a": "Mars",
+   "b": "Saturn",
+   "c": "Jupiter",
+   "d": "Uranus"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 80,
+  "stem": "The national tree of India is ________________",
+  "options": {
+   "a": "The Mango Tree",
+   "b": "The Palm Tree",
+   "c": "The Banyan Tree",
+   "d": "The Nilgiri Tree"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 81,
+  "stem": "The largest Country of world (area-wise) is ________________",
+  "options": {
+   "a": "China",
+   "b": "Russia",
+   "c": "Canada",
+   "d": "USA"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 82,
+  "stem": "__________________ is the classical dance of Tamil Nadu.",
+  "options": {
+   "a": "Kathakali",
+   "b": "Bharatnatyam",
+   "c": "Kuchipudi",
+   "d": "Mohiniattam"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 83,
+  "stem": "India has _____________ languages which have been given the official language status.",
+  "options": {
+   "a": "22",
+   "b": "23",
+   "c": "24",
+   "d": "25"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 84,
+  "stem": "The sport organization FIDE is associated with the game of __________________",
+  "options": {
+   "a": "Football",
+   "b": "Table Tennis",
+   "c": "Chess",
+   "d": "Badminton"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 85,
+  "stem": "The study of _______________ is called Selenology.",
+  "options": {
+   "a": "Sun",
+   "b": "Neptune",
+   "c": "Mercury",
+   "d": "Moon"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 86,
+  "stem": "The location of the famous tourist spot ‘Laxman Jhula’ is _______________",
+  "options": {
+   "a": "Delhi",
+   "b": "Chhatarpur (Madhya Pradesh)",
+   "c": "Rishikesh (Uttarakhand)",
+   "d": "None of these options"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 87,
+  "stem": "The Richter scale was invented by an American seismologist named Charles Richter to quantify the magnitude or strength of ______________",
+  "options": {
+   "a": "tides",
+   "b": "an earthquake",
+   "c": "volcano",
+   "d": "tornado"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 88,
+  "stem": "The period of limitation for filing a suit to cancel or set aside an instrument or decree or for the rescission of a contract is _______________",
+  "options": {
+   "a": "Three years",
+   "b": "One year",
+   "c": "Twelve years",
+   "d": "Thirty years"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 89,
+  "stem": "The period of limitation for preferring an appeal, under the Code of Civil Procedure, to a High Court from any decree or order is ____________",
+  "options": {
+   "a": "120 days",
+   "b": "90 days",
+   "c": "60 days",
+   "d": "30 days"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 90,
+  "stem": "Under section 2(a) of the Limitation Act, 1963, “applicant” includes _____________",
+  "options": {
+   "a": "any person whose estate is represented by the applicant as executor, administrator or other representative",
+   "b": "any person from or through whom an applicant derives his right to apply",
+   "c": "a petitioner",
+   "d": "All of these options"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 91,
+  "stem": "The period of limitation for preferring an application to record an adjustment or satisfaction of a decree is 30 days. The time from which period begins to run is ___________",
+  "options": {
+   "a": "When the payment or adjustment is made",
+   "b": "When the payment or adjustment is refused",
+   "c": "When an appeal is preferred against the decree",
+   "d": "None of these options"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 92,
+  "stem": "______________ is a transfer of ownership in exchange for a price paid or promised or partpaid and part-promised.",
+  "options": {
+   "a": "Mortgage",
+   "b": "License",
+   "c": "Sale",
+   "d": "Lease"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 93,
+  "stem": "U/s.122 of the Transfer of Property Act, if the donee dies before the acceptance of the gift, such a gift is ___________",
+  "options": {
+   "a": "void",
+   "b": "voidable",
+   "c": "valid",
+   "d": "None of these options"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 94,
+  "stem": "The person committing an offence u/ s. 138 of the Negotiable Instruments Act,1881 shall be punished with ___________",
+  "options": {
+   "a": "imprisonment for two years with fine to twice the amount of cheque",
+   "b": "imprisonment for a term which may extend to two years, or with fine which may extend to twice the amount of the cheque",
+   "c": "imprisonment for a term which may extend to two years, or with fine which may extend to twice the amount of the cheque, or with both",
+   "d": "imprisonment for a term which may extend to two years, and with fine which may extend to twice the amount of the cheque"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 95,
+  "stem": "In which of these cases did the Hon’ble Supreme Court observed thus ‘The consequences scuttling the criminal process at a pre-hi stage can be grave and irreparable. Quashing proceedings at preliminary stages will result in finality without the parties having had opportunity to adduce evidence and the consequence then is that the proper forum i.e. the trial Court is ousted from weighing the material evidence. If this is allowed, the accused be given an un-merited advantage in the criminal process ____________ ‘?",
+  "options": {
+   "a": "Akhilesh Prasad v. Jharkhand Public Service Commission and Others",
+   "b": "Ratish Babu Unnikrishnan v. State (Govt. of NCT of Delhi) and Another",
+   "c": "Shraddha Gupta v. State of Uttar Pradesh and Others",
+   "d": "Ram Chander v. State of Chhattisgarh Pradesh and Others"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 96,
+  "stem": "Court shall take cognizance of any offence punishable u/ s. 138 of N. I. Act, 1881 upon complaint made within _____________ of the date on which the cause of action arises under clause (a) of the proviso to section 138.",
+  "options": {
+   "a": "six months",
+   "b": "three months",
+   "c": "two months",
+   "d": "one month"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 97,
+  "stem": "Every offence under the Pre-conception and Pre-natal Diagnostic Techniques (Prohibition of Sex Selection) Act, 1994 shall be ____________",
+  "options": {
+   "a": "cognizable, non-bailable and non-compoundable",
+   "b": "cognizable, bailable and compoundable",
+   "c": "non-cognizable, non-bailable and compoundable",
+   "d": "non-cognizable, bailable and non-compoundable"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 98,
+  "stem": "The provisions regarding ‘Effect of non-registration’ are found in which of these sections of the Indian Partnership Act, 1932?",
+  "options": {
+   "a": "Section 69",
+   "b": "Section 59",
+   "c": "Section 68",
+   "d": "None of these options"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 99,
+  "stem": "Under the Indian Partnership Act, 1932, “business” includes __________________",
+  "options": {
+   "a": "every trade",
+   "b": "profession",
+   "c": "occupation",
+   "d": "All of these options"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 100,
+  "stem": "Under the Gujarat Prohibition Act, 1949, “liquor” includes ______________",
+  "options": {
+   "a": "spirits",
+   "b": "wine",
+   "c": "toddy",
+   "d": "All of these options"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ }
+]

@@ -1,0 +1,1302 @@
+[
+ {
+  "qno": 1,
+  "stem": "Choose the tense form of the following sentence: I was standing outside the post office.",
+  "options": {
+   "a": "Present continuous tense",
+   "b": "Past continuous tense",
+   "c": "Past simple tense",
+   "d": "Past perfect tense."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 2,
+  "stem": "I am trying to phone here, but I can’t:",
+  "options": {
+   "a": "Get up",
+   "b": "Get through",
+   "c": "Get on",
+   "d": "Get away."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 3,
+  "stem": "Which of the following is the sentence with coordinating conjunction?",
+  "options": {
+   "a": "He had my hand test I should fall",
+   "b": "He is slow but he is honest",
+   "c": "Rama will go if Hari goes",
+   "d": "A book is a book although there is nothing in it."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 4,
+  "stem": "The word which is most similar in meaning to the word ‘Thrashing’ is:",
+  "options": {
+   "a": "Garbage",
+   "b": "Beating",
+   "c": "Shouting",
+   "d": "Warning."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 5,
+  "stem": "The group of words that is most similar in meaning to the word ‘Vanished’ is:",
+  "options": {
+   "a": "Gone missing",
+   "b": "Was found",
+   "c": "Was killed",
+   "d": "Was left behind."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 6,
+  "stem": "From the following words, the misspelt word is:",
+  "options": {
+   "a": "Relinquish",
+   "b": "Illuminant",
+   "c": "Exodes",
+   "d": "Dependency."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 7,
+  "stem": "‘Gynophobia’ stands for:",
+  "options": {
+   "a": "fear of woman",
+   "b": "fear of sex",
+   "c": "fear of chins",
+   "d": "fear of marriage."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 8,
+  "stem": "The word which is most opposite in meaning to the word ‘Random’ is:",
+  "options": {
+   "a": "Accidental",
+   "b": "Haphazard",
+   "c": "Incidental",
+   "d": "Deliberate."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 9,
+  "stem": "Find the odd word out:",
+  "options": {
+   "a": "Peripheral",
+   "b": "Necessary",
+   "c": "Fundamental",
+   "d": "Essential."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 10,
+  "stem": "One who walks in sleep is:",
+  "options": {
+   "a": "Hypocrite",
+   "b": "Imposter",
+   "c": "Somnambulist",
+   "d": "Sarcastic."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 11,
+  "stem": "‘Estoppel’ has been defined under:",
+  "options": {
+   "a": "Section 115",
+   "b": "Section 114",
+   "c": "Section 117",
+   "d": "Section 130."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 12,
+  "stem": "The presumption of legitimacy under Section 112 is:",
+  "options": {
+   "a": "Presumption of law",
+   "b": "Presumption of fact",
+   "c": "Mixed presumption of law and fact",
+   "d": "None of the above."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 13,
+  "stem": "A witness may, while under examination, refresh his memory by referring to any writing made by himself at the time of the transaction or soon afterwards. This provision is provided under:",
+  "options": {
+   "a": "Section 159",
+   "b": "Section 160",
+   "c": "Section 158",
+   "d": "Section 166."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 14,
+  "stem": "Leading question has been defined under the Indian Evidence Act, 1872 under:",
+  "options": {
+   "a": "Section 141",
+   "b": "Section 142",
+   "c": "Section 143",
+   "d": "Section 145."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 15,
+  "stem": "Under which Section of the Indian Evidence Act, 1872, a public servant shall not be compelled to disclose communication made to him in official confidence?",
+  "options": {
+   "a": "Section 123",
+   "b": "Section 124",
+   "c": "Section 125",
+   "d": "Section 126."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 16,
+  "stem": "A is charged with travelling in a railway without a ticket. The burden of proving that he had a ticket, is:",
+  "options": {
+   "a": "On prosecution",
+   "b": "On accused",
+   "c": "Neither on prosecution nor on accused",
+   "d": "None of the above."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 17,
+  "stem": "In respect of a certified copy, thirty years old, which fulfills all the conditions laid under Section 90 of the Indian Evidence Act, the court:",
+  "options": {
+   "a": "shall presume",
+   "b": "may presume",
+   "c": "will not presume",
+   "d": "none of the above."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 18,
+  "stem": "A certified copy of a registered sale deed produced in evidence:",
+  "options": {
+   "a": "will be proof of execution of the original and its registration",
+   "b": "will be proof of execution only",
+   "c": "will be merely proof of the fact that an original document was registered",
+   "d": "will not prove anything in absence of original."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 19,
+  "stem": "Confession of one accused is admissible evidence against co-accused, if they are tried:",
+  "options": {
+   "a": "jointly for the same offence",
+   "b": "jointly for different offences",
+   "c": "for the same offence but not jointly",
+   "d": "for different offences and not jointly."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 20,
+  "stem": "For the purpose of proving a registered ‘Will’ it shall be necessary to call:",
+  "options": {
+   "a": "all the attesting witnesses",
+   "b": "one attesting witness at least",
+   "c": "one attesting witness and the scriber of the Will",
+   "d": "one attesting Witness and the registering officer."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 21,
+  "stem": "In the Evidence Act, the conditions in respect of computer output to be deemed and admissible in evidence as document is contained in:",
+  "options": {
+   "a": "Section 65(B)(4)",
+   "b": "Section 65(B)(1)",
+   "c": "Section 65(B)(2)",
+   "d": "Section 65(B)(5)."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 22,
+  "stem": "Which of the following is correct in respect of determining the date of birth of A?",
+  "options": {
+   "a": "A letter from A’s deceased father to a friend, announcing the birth of A is a relevant fact",
+   "b": "A letter from A’s deceased father to a friend, announcing the birth of A is not a relevant fact",
+   "c": "A letter from A’s deceased father to a friend, announcing the birth of A is not admissible in evidence",
+   "d": "None of the above."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 23,
+  "stem": "Which of the following is required to be proved essentially?",
+  "options": {
+   "a": "Judicial notice",
+   "b": "Admitted fact",
+   "c": "Confession",
+   "d": "Relevant fact."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 24,
+  "stem": "Opinions of experts are not relevant:",
+  "options": {
+   "a": "upon a point of science",
+   "b": "upon a point of art",
+   "c": "upon a point of domestic law",
+   "d": "as to identity of handwriting."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 25,
+  "stem": "Which of the following Sections provides that evidence may be given of facts in issue?",
+  "options": {
+   "a": "Section 3",
+   "b": "Section 4",
+   "c": "Section 5",
+   "d": "Section 6."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 26,
+  "stem": "Which one of the following is not essential for a consideration?",
+  "options": {
+   "a": "It must be given at the desire of the promisor",
+   "b": "Valuable",
+   "c": "Lawful",
+   "d": "Adequate."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 27,
+  "stem": "The provisions relating to contingent contract under the Indian Contract Act, 1872 is laid down under:",
+  "options": {
+   "a": "Sections 31 to 37",
+   "b": "Sections 32 to 37",
+   "c": "Sections 31 to 36",
+   "d": "Sections 30 to 36."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 28,
+  "stem": "The intimation under Section 59 of the Indian Contract Act, 1872:",
+  "options": {
+   "a": "must be implied",
+   "b": "must be expressed",
+   "c": "may be either expressed or implied",
+   "d": "none of the above."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 29,
+  "stem": "A tender in a newspaper is:",
+  "options": {
+   "a": "invitation to offer",
+   "b": "promise",
+   "c": "offer",
+   "d": "invitation for acceptance."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 30,
+  "stem": "Every promise and every set of promises forming the consideration for each other is:",
+  "options": {
+   "a": "an agreement",
+   "b": "an acceptance",
+   "c": "an offer",
+   "d": "a contract."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 31,
+  "stem": "A agrees with B to discover treasure by magic. The agreement is:",
+  "options": {
+   "a": "voidable",
+   "b": "void",
+   "c": "wrongful",
+   "d": "enforceable."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 32,
+  "stem": "Which of the following Sections of the Indian Contract Act, 1872 defines ‘Contract’?",
+  "options": {
+   "a": "Section 2(h)",
+   "b": "Section 2(f)",
+   "c": "Section 2(d)",
+   "d": "Section 2(a)."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 33,
+  "stem": "Which of the following Sections of the Indian Contract Act, 1872 defines ‘Consideration’?",
+  "options": {
+   "a": "Section 2(a)",
+   "b": "Section 2(b)",
+   "c": "Section 2(c)",
+   "d": "Section 2(d)."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 34,
+  "stem": "An agreement without consideration is void. Which Section of the Indian Contract Act, 1872 lays down this provision?",
+  "options": {
+   "a": "Section 23",
+   "b": "Section 2(d)",
+   "c": "Section 10",
+   "d": "Section 25(1)."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 35,
+  "stem": "The nature of an agreement made under the provisions of Section 20 of the Indian Contract Act, 1872 would be:",
+  "options": {
+   "a": "valid",
+   "b": "void",
+   "c": "invalid",
+   "d": "voidable."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 36,
+  "stem": "The liability of the surety is coextensive with that of the principal debtor. It has been provided under:",
+  "options": {
+   "a": "Section 126",
+   "b": "Section 127",
+   "c": "Section 128",
+   "d": "Section 130."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 37,
+  "stem": "‘An agreement to do an act Impossible’ is provided in the Indian contract Act under:",
+  "options": {
+   "a": "Section 39",
+   "b": "Section 50",
+   "c": "Section 56",
+   "d": "Section 55."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 38,
+  "stem": "A ‘contract of pledge’ is a contract of:",
+  "options": {
+   "a": "indemnity",
+   "b": "guarantee",
+   "c": "bailment",
+   "d": "agency."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 39,
+  "stem": "In kidnapping, consent of minor is:",
+  "options": {
+   "a": "wholly immaterial",
+   "b": "partly immaterial",
+   "c": "wholly material",
+   "d": "partly material."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 40,
+  "stem": "A, who deals only in coconut oil, enters into an agreement with B to sell 50 tons of oil. The agreement is:",
+  "options": {
+   "a": "enforceable by law",
+   "b": "void due to uncertainty",
+   "c": "voidable due to uncertainty",
+   "d": "none of the above."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 41,
+  "stem": "B is wife of A. A during lifetime of B and with her consent makes an agreement with C to marry her. The agreement is:",
+  "options": {
+   "a": "void",
+   "b": "voidable",
+   "c": "valid",
+   "d": "none of the above."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 42,
+  "stem": "A finds the key of B’s house door, which B had lost, and commits house trespass by entering B’s house, having opened the door with that key, A has committed the offence of:",
+  "options": {
+   "a": "lurking house trespass",
+   "b": "criminal misappropriation",
+   "c": "attempt to theft",
+   "d": "housebreaking."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 43,
+  "stem": "What punishment may be awarded to the person whose act is covered under general exceptions of Chapter IV of IPC?",
+  "options": {
+   "a": "No punishment",
+   "b": "Half of the punishment prescribed for that offence",
+   "c": "One fourth of the punishment prescribed for that offence",
+   "d": "Depends upon discretion of the court."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 44,
+  "stem": "In which of the following landmark cases, a three-judge bench of the Supreme Court prescribed four-point test relating to Section 300, thirdly, of IPC?",
+  "options": {
+   "a": "Virsa Singh v. State of Punjab, AIR 1958 SC 465",
+   "b": "State of UP v. Ramesh Prasad Mishra, (1996) 10 SCC 360",
+   "c": "K.M. Nanavati v. State of Maharashtra, AIR 1962 SC 605",
+   "d": "Nehru @ Jawahar v. State, AIR 2008 SC 2574."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 45,
+  "stem": "Inducing a person with dishonest intention to part with his property by putting him in fear of physical injury amounts to an offence of:",
+  "options": {
+   "a": "theft",
+   "b": "criminal misappropriation",
+   "c": "extortion",
+   "d": "criminal intimidation."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 46,
+  "stem": "A sees B drowning in the river, but does not save him. B is drowned. A has committed:",
+  "options": {
+   "a": "the offence of murder",
+   "b": "the offence of abetment of suicide",
+   "c": "the offence of culpable homicide not amounting to murder",
+   "d": "no offence."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 47,
+  "stem": "‘Common intention’ signifies:",
+  "options": {
+   "a": "similar intention",
+   "b": "prearranged planning",
+   "c": "presence of common knowledge",
+   "d": "common design for common objects."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 48,
+  "stem": "A, knowing that B has murdered Z, assists B to hide the body with the intention of screening B from punishment. A is liable to:",
+  "options": {
+   "a": "imprisonment of either description for seven years and to fine also",
+   "b": "imprisonment for life",
+   "c": "death sentence",
+   "d": "fine only."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 49,
+  "stem": "A is the paramour of Z’s wife. She gives a valuable property to A, which A knows to belong to Z, and A takes it dishonestly, without any authority of Z to give away. A has committed:",
+  "options": {
+   "a": "the offence of theft",
+   "b": "the offence of cheating",
+   "c": "the offence of extortion",
+   "d": "no offence."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 50,
+  "stem": "Which of the following is not an essential element of theft?",
+  "options": {
+   "a": "Dishonest intention",
+   "b": "Removal from possession",
+   "c": "Immovable property",
+   "d": "Without consent of the person in possession."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 51,
+  "stem": "For the offence of ‘abduction of person’, abducted must be:",
+  "options": {
+   "a": "minor",
+   "b": "major",
+   "c": "minor or major",
+   "d": "none of the above."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 52,
+  "stem": "Which of the following is not an essential element for the offence of kidnapping?",
+  "options": {
+   "a": "Minor",
+   "b": "Intention of the accused",
+   "c": "Without the consent of lawful guardian",
+   "d": "Beyond the control of lawful guardian."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 53,
+  "stem": "Under IPC, attempt to commit dacoity is punished under:",
+  "options": {
+   "a": "Section 393",
+   "b": "Section 394",
+   "c": "Section 395",
+   "d": "Section 396."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 54,
+  "stem": "In which of the following cases, it is settled that death sentence should be awarded only in the ‘rarest of rare’ cases?",
+  "options": {
+   "a": "R v. Govinda",
+   "b": "Hussainara v. State of Bihar",
+   "c": "Bachan Singh v. State of Punjab",
+   "d": "Sunil Batra v. Delhi Administration."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 55,
+  "stem": "In which one of the following circumstances, the right of private defence of the body extends to causing death?",
+  "options": {
+   "a": "Reasonable apprehension to cause simple hurt",
+   "b": "Reasonable apprehension to cause simple theft",
+   "c": "Reasonable apprehension of causing wrongful restraint",
+   "d": "An act of throwing or administering acid or of such an attempt that reasonably causes apprehension of grievous hurt."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 56,
+  "stem": "As per IPC, gang rape is punished under:",
+  "options": {
+   "a": "Section 376A",
+   "b": "Section 376C",
+   "c": "Section 376D",
+   "d": "Section 376E."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 57,
+  "stem": "To which one of the following the word ‘Illegal’ used under Section 43 of IPC is not applicable?",
+  "options": {
+   "a": "Which is an offence",
+   "b": "Which is prohibited by law",
+   "c": "Which furnishes a ground for civil action",
+   "d": "Which is immoral."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 58,
+  "stem": "In which State the first ‘Lokayukta’ was appointed?",
+  "options": {
+   "a": "Rajasthan",
+   "b": "Maharashtra",
+   "c": "Gujarat",
+   "d": "Uttaranchal."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 59,
+  "stem": "International Workers Day is observed on:",
+  "options": {
+   "a": "15th April",
+   "b": "12th December",
+   "c": "1st May",
+   "d": "1st August."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 60,
+  "stem": "The ratio of width of our National Flag to its length is:",
+  "options": {
+   "a": "1:2",
+   "b": "2:3",
+   "c": "3:2",
+   "d": "7:9."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 61,
+  "stem": "‘Law Day’ is celebrated in India on which one of the following dates?",
+  "options": {
+   "a": "15th August",
+   "b": "26th January",
+   "c": "26th December",
+   "d": "26th November."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 62,
+  "stem": "The State of Jharkhand was established on:",
+  "options": {
+   "a": "15th November, 2000",
+   "b": "16th November, 2000",
+   "c": "15th December, 2000",
+   "d": "16th December, 2000."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 63,
+  "stem": "On the basis of area, the largest State in India is:",
+  "options": {
+   "a": "Rajasthan",
+   "b": "Madhya Pradesh",
+   "c": "Uttar Pradesh",
+   "d": "Maharshtra."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 64,
+  "stem": "‘Joule’ is the unit of:",
+  "options": {
+   "a": "temperature",
+   "b": "pressure",
+   "c": "energy",
+   "d": "heat."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 65,
+  "stem": "Antibiotics:",
+  "options": {
+   "a": "prevents pain (analgesic)",
+   "b": "destroys body germs quickly",
+   "c": "does not prevent germs from growing",
+   "d": "both (b) and (c)."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 66,
+  "stem": "Where did Akbar born?",
+  "options": {
+   "a": "Delhi",
+   "b": "Lahore",
+   "c": "Agra",
+   "d": "Amarkot."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 67,
+  "stem": "The Tax Reform Commission was set up by the:",
+  "options": {
+   "a": "Planning Commission",
+   "b": "Prime Minister",
+   "c": "Ministry of Finance",
+   "d": "Interstate Council."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 68,
+  "stem": "During proceeding for execution of a decree, if a question arises as to whether any person is or is not the representative of a party, such question shall be determined by:",
+  "options": {
+   "a": "the court which passed the decree",
+   "b": "the court executing the decree",
+   "c": "the Appellate Court",
+   "d": "a separate suit."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 69,
+  "stem": "In execution of a decree, other than a decree for maintenance, passed against A, what shall be the attachable portion, if his salary is Rs. 10,000 per month?",
+  "options": {
+   "a": "3,333",
+   "b": "5,000",
+   "c": "3,000",
+   "d": "6,666."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 70,
+  "stem": "In an ‘interpleader suit’ there:",
+  "options": {
+   "a": "are several claimants claiming the property adverse to each other",
+   "b": "is only one claimant claiming the property against the other",
+   "c": "are several claimants claiming the property under common interest of all",
+   "d": "none of the above."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 71,
+  "stem": "The Court cannot order execution of a decree as per Section 51 of CPC, in which of the following ways?",
+  "options": {
+   "a": "By delivery of any property specifically decreed",
+   "b": "By attachment and sale of property",
+   "c": "By serving summons on the party",
+   "d": "By appointing a receiver."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 72,
+  "stem": "If the appellant withdraws the appeal preferred against a decree passed ex parte, the application under Order 9, Rule 13 of CPC shall be:",
+  "options": {
+   "a": "rejected",
+   "b": "returned",
+   "c": "maintainable",
+   "d": "referred for opinion of the Appellate Court."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 73,
+  "stem": "Where a suit is abated or dismissed under Order 22 of CPC on the same cause of action?",
+  "options": {
+   "a": "new suit may be instituted with the consent of parties",
+   "b": "fresh suit may be filed with prior permission of the court",
+   "c": "no fresh suit shall be brought",
+   "d": "new suit maybe filed if sufficient cause is shown."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 74,
+  "stem": "Which of the following is not correct regarding the powers of Appellate Court?",
+  "options": {
+   "a": "Appellate Court has power to determine a case finally",
+   "b": "Appellate Court has power to remand the case",
+   "c": "Appellate Court has no power to take additional evidence",
+   "d": "Appellate Court has power to frame issue and refer them for trial."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 75,
+  "stem": "Period of detention in civil imprisonment, as a consequence of disobedience or breach of any injunction, shall not exceed:",
+  "options": {
+   "a": "one month",
+   "b": "three months",
+   "c": "six months",
+   "d": "one year."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 76,
+  "stem": "If a party who has obtained an order to amend the pleadings under CPC, if not amended, after expiration of how many days shall not be permitted to amend the same without the leave of the court?",
+  "options": {
+   "a": "15 days",
+   "b": "90 days",
+   "c": "14 days",
+   "d": "30 days."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 77,
+  "stem": "Where party dies after conclusion of the hearing and before pronouncing of judgment:",
+  "options": {
+   "a": "the suit shall abate",
+   "b": "the suit shall not abate",
+   "c": "the suit shall not abate if cause of action survives",
+   "d": "it will be deemed that judgment has been pronounced before death of the party."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 78,
+  "stem": "An application for revision under CPC is filed under:",
+  "options": {
+   "a": "Section 114",
+   "b": "Section 115",
+   "c": "Section 116",
+   "d": "Section 113."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 79,
+  "stem": "Before filing a suit against government under Section 80 of CPC it requires a notice to be given to the government of:",
+  "options": {
+   "a": "60 days",
+   "b": "30 days",
+   "c": "90 days",
+   "d": "14 days."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 80,
+  "stem": "Exemption from personal appearance in the court is provided under:",
+  "options": {
+   "a": "Section 133 of CPC",
+   "b": "Section 132 of CPC",
+   "c": "Section 143 of CPC",
+   "d": "Section 142 of CPC."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 81,
+  "stem": "A suit in respect of public charities is provided under:",
+  "options": {
+   "a": "Section 92 of CPC",
+   "b": "Section 41 of CPC",
+   "c": "Section 100 of CPC",
+   "d": "Section 105 of CPC."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 82,
+  "stem": "Suit of indigent persons has been provided under:",
+  "options": {
+   "a": "Order 32 of CPC",
+   "b": "Order 33 of CPC",
+   "c": "Order 29 of CPC",
+   "d": "Order 34 of CPC."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 83,
+  "stem": "The provision in respect of ‘summary’ procedure has been laid down under:",
+  "options": {
+   "a": "Order 37 of CPC",
+   "b": "Order 36 of CPC",
+   "c": "Order 38 of CPC",
+   "d": "Order 40 of CPC."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 84,
+  "stem": "Under Section 37 of Code of Criminal Procedure every person is bound to assist a Magistrate or a Police Officer:",
+  "options": {
+   "a": "in the taking or preventing the escape of any other person whom such Magistrate or Police Officer is authorized to arrest",
+   "b": "in the prevention or suppression of a breach of peace",
+   "c": "in the prevention of any injury attempted to be committed to railways",
+   "d": "all of the above."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 85,
+  "stem": "In a cognizable case under Indian Penal Code, the police will have all the powers to investigate:",
+  "options": {
+   "a": "except the power to arrest without warrant",
+   "b": "including the power of arrest without warrant",
+   "c": "and arrest without warrant, only after seeking permission from the Magistrate",
+   "d": "and arrest without warrant, only after informing the Magistrate having jurisdiction to inquire into or try the offence."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 86,
+  "stem": "For the purpose of taking cognizance of an offence what period of limitation is prescribed by the court for an offence carrying punishment not exceeding one year?",
+  "options": {
+   "a": "3 months",
+   "b": "6 months",
+   "c": "1 year",
+   "d": "3 years."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 87,
+  "stem": "What is the maximum period an Executive Magistrate may authorize the detention of an accused in custody?",
+  "options": {
+   "a": "Not exceeding 24 hours",
+   "b": "Not exceeding 3 days",
+   "c": "Not exceeding 7 days",
+   "d": "Not exceeding 15 days."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 88,
+  "stem": "Who is not entitled to any maintenance under Chapter IX of Cr.P.C?",
+  "options": {
+   "a": "Divorced wife",
+   "b": "Judicially separated wife",
+   "c": "Illegitimate child",
+   "d": "Physically and mentally able adult son."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 89,
+  "stem": "How long a warrant of arrest shall remain in force?",
+  "options": {
+   "a": "6 years",
+   "b": "10 years",
+   "c": "12 years",
+   "d": "Until executed or cancelled."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 90,
+  "stem": "What is the time limit prescribed within which claims and objections to attachment to be made under Cr.P.C?",
+  "options": {
+   "a": "6 months",
+   "b": "60 days",
+   "c": "1 year",
+   "d": "3 years."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 91,
+  "stem": "Under what appropriate Section, a Magistrate may issue an order of injunction?",
+  "options": {
+   "a": "Section 133",
+   "b": "Section 142",
+   "c": "Section 144",
+   "d": "Section 145."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 92,
+  "stem": "Under what Section of Cr.P.C a Magistrate may direct local investigation?",
+  "options": {
+   "a": "Section 139",
+   "b": "Section 133",
+   "c": "Section 145",
+   "d": "Section 147."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 93,
+  "stem": "Who among the following may ask for security for keeping peace on conviction?",
+  "options": {
+   "a": "Sub-divisional Magistrate",
+   "b": "District Magistrate",
+   "c": "Executive Magistrate",
+   "d": "First Class judicial Magistrate."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 94,
+  "stem": "What is the maximum period, under Section 110 of Cr.P.C, for furnishing security prescribed for keeping good behaviour?",
+  "options": {
+   "a": "6 months",
+   "b": "1 year",
+   "c": "2 years",
+   "d": "3 years."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 95,
+  "stem": "A confession made under Section 164 of the Criminal Procedure Code of 1973 can be recorded by a Magistrate, during the course of:",
+  "options": {
+   "a": "a trial",
+   "b": "an investigation",
+   "c": "a trial or an investigation",
+   "d": "investigation, but before the commencement of inquiry or trial."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 96,
+  "stem": "Trial commences in warrant cases instituted on police report:",
+  "options": {
+   "a": "with the issuance of process against accused person",
+   "b": "with the submission of police report",
+   "c": "on the framing of formal charge",
+   "d": "on the appearance of the accused in obedience to the process issued by the court."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 97,
+  "stem": "Which of the following statements need not be signed by the maker?",
+  "options": {
+   "a": "Statement under Section 313 of Cr.P.C.",
+   "b": "Statement under Section 164 of Cr.P.C.",
+   "c": "Statement under Section 161 of Cr.P.C.",
+   "d": "Statement (Confession) by accused under Section 164 of Cr.P.C."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 98,
+  "stem": "Under which Section of law, Magistrate has power to issue ‘commission’ for examination of witness in prison?",
+  "options": {
+   "a": "Section 270",
+   "b": "Section 271",
+   "c": "Section 272",
+   "d": "Section 273."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 99,
+  "stem": "Under which Section of Cr.P.C. the court have provision to direct tender of pardon to the accused before pronouncement of judgment?",
+  "options": {
+   "a": "Section 306",
+   "b": "Section 307",
+   "c": "Section 301",
+   "d": "Section 310."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 100,
+  "stem": "If the question asked to witness to any matter relevant to the matter in issue and the answer given by a witness to such question will incriminate him, then:",
+  "options": {
+   "a": "the witness shall be compelled to answer such question",
+   "b": "the witness shall not be compelled to answer such question",
+   "c": "court may presume",
+   "d": "none of the above."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ }
+]

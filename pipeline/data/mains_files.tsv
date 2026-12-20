@@ -1,4 +1,4 @@
-# hash	state	year	paper label (blank = read from the paper's headings)	ocr (1 = scanned, OCR it)
+# hash	state	year	paper label (blank = read from the paper's headings)	ocr (1 = scanned, OCR it)	parser (blank = parse_mains.py, h = parse_html_mains.py)
 3ad54b93e19feb39	UP	2012	Law Paper I - Substantive Law	0
 72e517759c103c7b	UP	2012	Law Paper II - Procedure & Evidence	0
 82e48ab6b320aba7	UP	2012	Law Paper III - Penal, Revenue & Local Laws	0
@@ -31,3 +31,7 @@ faf2fd1b032d27b0	BR	2023	Hindu Law & Muhammadan Law	1
 bd2175d3580dc62b	UP	2018	Law Paper I - Substantive Law	0
 9ecee1ba6f0330a9	UP	2018	Law Paper II - Procedure & Evidence	0
 12c2d040bbb8cbd4	UP	2018	Law Paper III - Penal, Revenue & Local Laws	0
+f5a03ee447f2ecd9	RJ	2015	Law Paper I	1	h
+e3b38c8e95e6bf35	RJ	2016	Law Paper I	1	h
+50565f07a02078e1	RJ	2017	Law Paper I	1	h
+284e5e4819ac7d7c	RJ	2018	Law Paper I	1	h

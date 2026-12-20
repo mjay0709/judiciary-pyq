@@ -600,5 +600,145 @@
   "parsed": 150,
   "kept": 149,
   "excluded": 1
+ },
+ {
+  "ref": "RJS 2011",
+  "file": "b6a7e61366a96a59",
+  "parsed": 120,
+  "kept": 89,
+  "excluded": 31
+ },
+ {
+  "ref": "DJS 2023",
+  "file": "c351ad5a6206bb7b",
+  "parsed": 200,
+  "kept": 187,
+  "excluded": 13
+ },
+ {
+  "ref": "JJS 2014",
+  "file": "79163f1c829386c2",
+  "parsed": 100,
+  "kept": 82,
+  "excluded": 18
+ },
+ {
+  "ref": "OJS 2017",
+  "file": "60db7c8b0e903eaa",
+  "parsed": 100,
+  "kept": 100,
+  "excluded": 0
+ },
+ {
+  "ref": "OJS 2018",
+  "file": "8ce39c5437d4cf21",
+  "parsed": 100,
+  "kept": 100,
+  "excluded": 0
+ },
+ {
+  "ref": "HCS-JB 2010",
+  "file": "77d348350f229b91",
+  "parsed": 125,
+  "kept": 109,
+  "excluded": 16
+ },
+ {
+  "ref": "HCS-JB 2011",
+  "file": "00496fcf34a098fa",
+  "parsed": 125,
+  "kept": 116,
+  "excluded": 9
+ },
+ {
+  "ref": "HCS-JB 2014",
+  "file": "61d173ce1586cd50",
+  "parsed": 125,
+  "kept": 110,
+  "excluded": 15
+ },
+ {
+  "ref": "MHCJ 2012",
+  "file": "e8e3b7a3b9576127",
+  "parsed": 100,
+  "kept": 96,
+  "excluded": 4
+ },
+ {
+  "ref": "MHCJ 2014",
+  "file": "ae457e5b25762194",
+  "parsed": 100,
+  "kept": 95,
+  "excluded": 5
+ },
+ {
+  "ref": "MHCJ 2015",
+  "file": "13c9ecf8c55009df",
+  "parsed": 100,
+  "kept": 95,
+  "excluded": 5
+ },
+ {
+  "ref": "MHCJ 2016",
+  "file": "eaff05cffbc8a740",
+  "parsed": 100,
+  "kept": 94,
+  "excluded": 6
+ },
+ {
+  "ref": "MHCJ 2017",
+  "file": "16ca9dccfd3c1d51",
+  "parsed": 100,
+  "kept": 95,
+  "excluded": 5
+ },
+ {
+  "ref": "AJS 2017",
+  "file": "85404fcf93c92fd3",
+  "parsed": 100,
+  "kept": 45,
+  "excluded": 55
+ },
+ {
+  "ref": "AJS 2018",
+  "file": "6ab80d47b4a0ac0b",
+  "parsed": 100,
+  "kept": 65,
+  "excluded": 35
+ },
+ {
+  "ref": "AJS 2020",
+  "file": "3d4bd9b54dc3671c",
+  "parsed": 100,
+  "kept": 65,
+  "excluded": 35
+ },
+ {
+  "ref": "AJS 2023",
+  "file": "72ca28ec0fd3caa6",
+  "parsed": 99,
+  "kept": 74,
+  "excluded": 25
+ },
+ {
+  "ref": "AJS 2025",
+  "file": "e3110f03e49e89f0",
+  "parsed": 100,
+  "kept": 59,
+  "excluded": 41
+ },
+ {
+  "ref": "GJCJ 2022",
+  "file": "3b9a6106cad38352",
+  "parsed": 100,
+  "kept": 68,
+  "excluded": 32
+ },
+ {
+  "ref": "GJCJ 2025",
+  "file": "e9119de215fc44db",
+  "parsed": 100,
+  "kept": 92,
+  "excluded": 8
  }
 ]

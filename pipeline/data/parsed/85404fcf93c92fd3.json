@@ -1,0 +1,1302 @@
+[
+ {
+  "qno": 1,
+  "stem": "Ubiquitous:",
+  "options": {
+   "a": "epiphany",
+   "b": "awkward",
+   "c": "drama",
+   "d": "being everywhere."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 2,
+  "stem": "Pulchritude:",
+  "options": {
+   "a": "eagerness",
+   "b": "beautiful",
+   "c": "youthful",
+   "d": "frugality."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 3,
+  "stem": "Collusion:",
+  "options": {
+   "a": "conflicting",
+   "b": "secretive",
+   "c": "malicious",
+   "d": "agreement to deceive."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 4,
+  "stem": "Extol:",
+  "options": {
+   "a": "violent",
+   "b": "heaps of praise",
+   "c": "extortion",
+   "d": "critical."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 5,
+  "stem": "Foppish:",
+  "options": {
+   "a": "concerned with outfit",
+   "b": "chiding",
+   "c": "intelligent",
+   "d": "attractive."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 6,
+  "stem": "Grieve:",
+  "options": {
+   "a": "retire",
+   "b": "defeat",
+   "c": "rejoice",
+   "d": "resist."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 7,
+  "stem": "Wane:",
+  "options": {
+   "a": "happy",
+   "b": "wax",
+   "c": "submissive",
+   "d": "combatant."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 8,
+  "stem": "Exasperate:",
+  "options": {
+   "a": "placate",
+   "b": "cheap",
+   "c": "edgy",
+   "d": "expensive."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 9,
+  "stem": "Dainty:",
+  "options": {
+   "a": "dear",
+   "b": "inexpensive",
+   "c": "clumsy",
+   "d": "debit."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 10,
+  "stem": "Approximately:",
+  "options": {
+   "a": "generally",
+   "b": "exactly",
+   "c": "sufficiently",
+   "d": "abundantly."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 11,
+  "stem": "Which state has the largest coastline in India?",
+  "options": {
+   "a": "Gujarat",
+   "b": "Tamil Nadu",
+   "c": "Karnataka",
+   "d": "Andhra Pradesh."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 12,
+  "stem": "The States which have common borders with China are:\n1. Jammu and Kashmir\n2. Sikkim\n3. Arunachal Pradesh\n4. Himachal Pradesh",
+  "options": {
+   "a": "1, 3 and 4",
+   "b": "1 and 3",
+   "c": "1, 2 and 3",
+   "d": "1, 2, 3 and 4."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 13,
+  "stem": "The Ufa city, where annual BRICS Summit-2015 was held is in which country?",
+  "options": {
+   "a": "China",
+   "b": "Russia",
+   "c": "South Africa",
+   "d": "Brazil."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 14,
+  "stem": "Name the Indian who had become the first female Indian gymnast to qualify for the Olympics?",
+  "options": {
+   "a": "Bisweswar Nandi",
+   "b": "Dipa Karmakar",
+   "c": "Anju Bala",
+   "d": "Rupinder Kaur."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 15,
+  "stem": "“Beyond the Lines-An Autobiography” is authored by:",
+  "options": {
+   "a": "Justice Krishna Iyer",
+   "b": "Arun Shourie",
+   "c": "Soli Sorabjee",
+   "d": "Kuldip Nayar."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 16,
+  "stem": "What is the position of T?",
+  "options": {
+   "a": "Between S and R",
+   "b": "Between P and R",
+   "c": "Between P and Q",
+   "d": "In front of R."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 17,
+  "stem": "Who is the tallest?",
+  "options": {
+   "a": "Q",
+   "b": "T",
+   "c": "S",
+   "d": "R."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 18,
+  "stem": "If we start counting from the shortest, which boy is fourth in the line?",
+  "options": {
+   "a": "T",
+   "b": "R",
+   "c": "S",
+   "d": "P."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 19,
+  "stem": "Who is the shortest?",
+  "options": {
+   "a": "Q",
+   "b": "S",
+   "c": "R",
+   "d": "U."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 20,
+  "stem": "Who is just front of R?",
+  "options": {
+   "a": "P",
+   "b": "U",
+   "c": "S",
+   "d": "None of these."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 21,
+  "stem": "Who has written the book “Indomitable Spirit”?",
+  "options": {
+   "a": "Arundhati Roy",
+   "b": "Shri Narendra Modi",
+   "c": "A.P.J. Abdul Kalam",
+   "d": "Justice Krishna Iyer."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 22,
+  "stem": "Which of the following is not an essential ingredient to be considered for granting an order of temporary injunction under Order 39 Rules 1 & 2 of CPC?",
+  "options": {
+   "a": "Balance of Convenience",
+   "b": "Prima Facie Case",
+   "c": "Pecuniary loss",
+   "d": "Public Interest."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 23,
+  "stem": "Offences for which a police officer does not need a warrant to effect arrest is called:",
+  "options": {
+   "a": "non-compoundable offences",
+   "b": "compoundable offences",
+   "c": "non-cognizable offences",
+   "d": "cognizable offences."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 24,
+  "stem": "This right against self-incrimination is guaranteed by the Constitution under:",
+  "options": {
+   "a": "Article 19",
+   "b": "Article 20",
+   "c": "Article 21",
+   "d": "Article 22."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 25,
+  "stem": "Uberrima fides are relationships of:",
+  "options": {
+   "a": "utmost good faith",
+   "b": "fiduciary relationship",
+   "c": "good faith",
+   "d": "gratuitous relationships."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 26,
+  "stem": "The difference between wrongful restraint and wrongful confinement is:\n1. Every case of wrongful confinement is a case of wrongful restraint.\n2. Every case of wrongful restraint is a case of wrongful confinement.\n3. A right of way is hindered in wrongful restraint.\n4. A restriction to defined premises is imposed in wrongful confinement.",
+  "options": {
+   "a": "Only 1 is correct",
+   "b": "Only 1, 3 and 4 are correct",
+   "c": "Only 2 is correct",
+   "d": "Only 1, 2 and 3 are correct."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 27,
+  "stem": "Which of the following is not one of the Alternate Dispute Redressal mechanisms under section 89 of the Code of Civil Procedure:",
+  "options": {
+   "a": "Judicial Settlement",
+   "b": "Conciliation",
+   "c": "Mediation",
+   "d": "Collective Bargaining."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 28,
+  "stem": "Tenth Schedule of the Constitution of India deals with which of the followings:",
+  "options": {
+   "a": "Administration and Control of Scheduled Areas and Schedule Tribes",
+   "b": "Union List, State List and Concurrent Lists",
+   "c": "Provision as to Disqualification on the Ground of Defection",
+   "d": "Allocation of Seats in the Council of States."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 29,
+  "stem": "Section 313 of the Code of Criminal Procedure deals with:",
+  "options": {
+   "a": "Power of the Court to compound offences",
+   "b": "Power to examine the accused",
+   "c": "Power to order local inspection",
+   "d": "Power to issue warrant."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 30,
+  "stem": "Under the Hindu law, a deed of gift of immovable property:",
+  "options": {
+   "a": "Must be effected by a registered instrument",
+   "b": "Can be made orally",
+   "c": "Both (a) & (b)",
+   "d": "None of the above."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 31,
+  "stem": "Let us play _______ chess.",
+  "options": {
+   "a": "no article",
+   "b": "a",
+   "c": "an",
+   "d": "the."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 32,
+  "stem": "She wants to become __________ engineer.",
+  "options": {
+   "a": "a",
+   "b": "an",
+   "c": "the",
+   "d": "no article."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 33,
+  "stem": "He hopes to join ____________ university soon.",
+  "options": {
+   "a": "a",
+   "b": "an",
+   "c": "the",
+   "d": "no article."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 34,
+  "stem": "____________ Oranges are grown in Nagpur.",
+  "options": {
+   "a": "a",
+   "b": "an",
+   "c": "the",
+   "d": "no article."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 35,
+  "stem": "This is _____________ car I bought yesterday.",
+  "options": {
+   "a": "no article",
+   "b": "a",
+   "c": "an",
+   "d": "the."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 36,
+  "stem": "Principle: Whoever, intending to take dishonestly any moveable property out of the possession of any person without that person’s consent, moves that property in order to such taking, is said to have committed theft. Facts: Rajiv was in the habit of flying kites. One day while flying his kite, Pawan, his neighbor, with the intent to capture Rajiv’s kite, used a spiked thread thereby cutting Pawan’s line. When Rajiv’s kite was cut Pawan went and captured it but Rajiv complained to the police.",
+  "options": {
+   "a": "Pawan’s act shall not constitute theft",
+   "b": "Pawan has committed theft",
+   "c": "Pawan’s act shall constitute theft at the point he captured the kite",
+   "d": "Pawan’s act shall constitute theft from the point he cut Rajiv’s lane."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 37,
+  "stem": "Principle: A master is liable for the acts of the servant in the course of employment; a principal is liable for the acts of the agent in the course of agency, but a hirer is not liable for the acts of the independent contractor done in a contract for service. Facts: Rakesh was desperately short of hands in his son’s wedding. Finding no person to collect the flowers he requested Jeevan, who was working as part of the catering contingent of Varun caterers to whom the catering contract was given, to collect the flowers from the florist. While returning from the florist Jeevan had met with an accident and the question arose as to whether Rakesh was liable for the accident?",
+  "options": {
+   "a": "Rakesh would be liable because Jeevan was his servant",
+   "b": "Rakesh would not be liable because Jeevan was an employee of Varun caterer which was an independent contractor",
+   "c": "Rakesh would be liable because Jeevan was an independent contractor",
+   "d": "Rakesh would be liable as Jeevan was acting as his agent."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 38,
+  "stem": "Principle: A person is said to be of sound mind for the purpose of making a contract if, at the time when he makes it, he is capable of understanding it and of forming a rational judgment as to its effect upon his interests. Facts: Yadav, suffering from advanced schizophrenia, a multiple personality disorder, entered into a contract with Hari. Later, when Hari sought to enforce the contract, Yadav took a plea that at the time of entering into the contract he was not in sound mental state and hence, the contract was void. In order to get the contract enforced:",
+  "options": {
+   "a": "Yadav must prove that he was in an unsound mental state",
+   "b": "Hari must prove that Yadav was in a normal state of mind",
+   "c": "Both of the above",
+   "d": "None of the above."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 39,
+  "stem": "Principle: Nothing is an offence which is done by a person who at the time of doing it by reason of unsoundness of mind incapable of knowing the nature of the act, or that he is doing what is either wrong or contrary to law. Facts: Amit, out of frustration, decides to commit suicide. His attempt is thwarted and when asked he says he was too depressed to live and therefore took a well-thought-out decision to commit suicide.",
+  "options": {
+   "a": "Amit is guilty of the offence of attempt to commit suicide",
+   "b": "Amit is not guilty as he failed in his attempt to commit suicide",
+   "c": "Amit cannot be held to be guilty as he was depressed and not in a normal state of mind",
+   "d": "None of the above."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 40,
+  "stem": "Principle: Ignorantia facti excusat, i.e., ignorance of law is no excuse. Facts: David, an Australian national, had visited the Ranthambore National Park located in Northern India and was told by his friend Karan that killing of black buck, an endangered species, is permissible under the Indian laws. Being ignorant about the Indian Laws and believing on the advice of his friend Karan, David killed a black buck. The Police later arrested David on the charge of killing an endangered species. David informed the Police that he had acted on the advice of his friend Karan as he had no knowledge about the Indian Law.",
+  "options": {
+   "a": "David is not guilty as he is not an Indian citizen and was unaware of the local law",
+   "b": "Both David and Karan are equally guilty of killing the black buck",
+   "c": "Only David is guilty and can be punished",
+   "d": "David is guilty but cannot be punished under the Indian Laws as he was citizen of another country."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 41,
+  "stem": "Dog : Rabies :: Mosquito : ?",
+  "options": {
+   "a": "Plague",
+   "b": "Death",
+   "c": "Malaria",
+   "d": "Sting."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 42,
+  "stem": "Man : Biography :: Nation : ?",
+  "options": {
+   "a": "Leader",
+   "b": "People",
+   "c": "Geography",
+   "d": "History."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 43,
+  "stem": "Doctor : Diagnosis :: Judge : ?",
+  "options": {
+   "a": "Court",
+   "b": "Punishment",
+   "c": "Lawyer",
+   "d": "Judgment."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 44,
+  "stem": "Horse : Jockey :: Car : ?",
+  "options": {
+   "a": "Mechanic",
+   "b": "Chauffeur",
+   "c": "Steering",
+   "d": "Brake."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 45,
+  "stem": "Reading : Knowledge :: Work : ?",
+  "options": {
+   "a": "Experience",
+   "b": "Engagement",
+   "c": "Employment",
+   "d": "Experiment."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 46,
+  "stem": "Audi alteram partem:",
+  "options": {
+   "a": "Allow the alternate plea",
+   "b": "Hear the other side",
+   "c": "Go by the written brief",
+   "d": "Believe in God."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 47,
+  "stem": "Ex debito justitiae:",
+  "options": {
+   "a": "As a matter of legal right",
+   "b": "Not borne in law",
+   "c": "An action without a direct cause",
+   "d": "Right claimed on the basis of legal status."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 48,
+  "stem": "Damnum absque injuria:",
+  "options": {
+   "a": "Damages for injury suffered",
+   "b": "Wrongful action not causing damage",
+   "c": "Wrong without injury",
+   "d": "Injury without wrong."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 49,
+  "stem": "Actus curiae neminem gravabit:",
+  "options": {
+   "a": "Actual litigant alone be heard",
+   "b": "An act of the court shall prejudice no man",
+   "c": "Court shall decide an issue based on its gravity",
+   "d": "Court to decide all issues."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 50,
+  "stem": "Ipse dixit:",
+  "options": {
+   "a": "By the very act itself",
+   "b": "To escape notice",
+   "c": "He himself said it",
+   "d": "To become void."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 51,
+  "stem": "The speed of a train is 90 kmph. What is the distance covered by it in 10 minutes?",
+  "options": {
+   "a": "15 kmph",
+   "b": "12 kmph",
+   "c": "10 kmph",
+   "d": "5 kmph."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 52,
+  "stem": "Bail may be given to:",
+  "options": {
+   "a": "an accused",
+   "b": "convict",
+   "c": "both of the above",
+   "d": "none of these."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 53,
+  "stem": "In a computer, D—ROM is a kind of?",
+  "options": {
+   "a": "Optical disk",
+   "b": "Magnetic disk",
+   "c": "Magneto-Optical disk",
+   "d": "None of these."
+  },
+  "ans": null,
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 54,
+  "stem": "For computers, what is the full form of IP?",
+  "options": {
+   "a": "Interface program",
+   "b": "Interface protocol",
+   "c": "Internet program",
+   "d": "Internet protocol."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 55,
+  "stem": "Which section of IPC deals with dowry death?",
+  "options": {
+   "a": "304 (A)",
+   "b": "498 (A)",
+   "c": "489 (A)",
+   "d": "304 (B)."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 56,
+  "stem": "The President’s Rule under Article 356 of Constitution remains valid for:",
+  "options": {
+   "a": "One year",
+   "b": "Six months",
+   "c": "Five months",
+   "d": "Two months."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 57,
+  "stem": "The council of ministers remains in office so long as it enjoys the confidence of:",
+  "options": {
+   "a": "President",
+   "b": "Lok Sabha",
+   "c": "Speaker",
+   "d": "Prime Minister."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 58,
+  "stem": "The Government of India Act, 1935 vested the residuary power in the:",
+  "options": {
+   "a": "Federal Court",
+   "b": "Governors",
+   "c": "British Parliament",
+   "d": "None of these."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 59,
+  "stem": "Article 39-A of the Constitution of India deals with:",
+  "options": {
+   "a": "Free Legal Aid",
+   "b": "Free and compulsory education",
+   "c": "Free housing for the poor",
+   "d": "Free medical aid to the citizen."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 60,
+  "stem": "Provisions as to the administration and control of scheduled areas and scheduled tribes areas are in which schedule of the constitution:",
+  "options": {
+   "a": "Sixth Schedule",
+   "b": "Fourth Schedule",
+   "c": "Fifth Schedule",
+   "d": "Seventh Schedule."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 61,
+  "stem": "The distinctive features of riot and unlawful assembly are an activity which is accompanied by:",
+  "options": {
+   "a": "Causing alarm",
+   "b": "Use of force and violence",
+   "c": "Violence on a common purpose",
+   "d": "All of the above."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 62,
+  "stem": "The constitutional philosophy that there shall be equal pay for equal work for both men and women find mention in:",
+  "options": {
+   "a": "Article 16 of the Constitution of India",
+   "b": "Directive Principle of the State Policy",
+   "c": "Preamble to the Constitution of India",
+   "d": "As a Fundamental Right under Art 21 of the Constitution of India."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 63,
+  "stem": "Fill in the gap with the offence that the accused has committed. Whoever dishonestly uses any movable property to his own advantage has committed the offence of _____________:",
+  "options": {
+   "a": "Wrongful gain",
+   "b": "Breach of trust",
+   "c": "Misappropriation",
+   "d": "None of the above."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 64,
+  "stem": "Islamic Jurisprudence is called:",
+  "options": {
+   "a": "Ulema",
+   "b": "Fiqh",
+   "c": "Wakf",
+   "d": "Mutawalli."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 65,
+  "stem": "In every criminal trial:",
+  "options": {
+   "a": "The accused must prove his innocence",
+   "b": "The accused must cross examine defence witnesses",
+   "c": "The prosecution alone has to prove the charge against the accused",
+   "d": "The prosecution can rely on the lapses of the defence case alone to prove the charges."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 66,
+  "stem": "Who is a ‘Notary Public’?",
+  "options": {
+   "a": "A lawyer",
+   "b": "A person well noted by the public",
+   "c": "An official having authority to certify deeds",
+   "d": "The Civil judge Junior Division."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 67,
+  "stem": "Advisory Jurisdiction is exercised by:",
+  "options": {
+   "a": "High Court",
+   "b": "Supreme Court",
+   "c": "District and Sessions Court",
+   "d": "None of the above."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 68,
+  "stem": "Name the first woman Supreme Court Judge:",
+  "options": {
+   "a": "Mrs. Anna Chandy",
+   "b": "Ms. Fathima Beevi",
+   "c": "Ms. Ruma Pal",
+   "d": "Ms. Ranjana Desai."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 69,
+  "stem": "Which was the last case in India to be heard under the jury system?",
+  "options": {
+   "a": "Alavandar murder case",
+   "b": "Lakshmikanthan murder case",
+   "c": "Indira Gandhi’s election case",
+   "d": "Nanavati’s case."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 70,
+  "stem": "Which was the first country to have a written Constitution?",
+  "options": {
+   "a": "UK",
+   "b": "USA",
+   "c": "France",
+   "d": "Russia."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 71,
+  "stem": "Fact 1: All chickens are birds. Fact 2: Some chickens are hens. Fact 3: Female birds lay eggs.\nI. All birds lay eggs.\nII. Hens are birds.\nIII. Some chickens are not hens",
+  "options": {
+   "a": "II only",
+   "b": "II and III only",
+   "c": "I, II, and III",
+   "d": "None of the statements is a known fact."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 72,
+  "stem": "Fact 1: Pictures can tell a story. Fact 2: All story books have pictures. Fact 3: Some story books have words.\nI. Pictures can tell a story better than words can.\nII. The stories in storybooks are very simple.\nIII. Some storybooks have both words and pictures.",
+  "options": {
+   "a": "I only",
+   "b": "II only",
+   "c": "III only",
+   "d": "None of the statements is a known fact."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 73,
+  "stem": "Fact 1: Robert has four vehicles. Fact 2: Two of the vehicles are red. Fact 3: One of the vehicles is a minivan.\nI. Robert has a red minivan.\nII. Robert has three cars.\nIII. Robert’s favourite color is red.",
+  "options": {
+   "a": "I only",
+   "b": "II only",
+   "c": "II and III only",
+   "d": "None of the statements is a known fact."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 74,
+  "stem": "Fact 1: Islands are surrounded by water. Fact 2: Maui is an island. Fact 3: Maui was formed by a volcano.\nI. Maui is surrounded by water.\nII. All islands are formed by volcanoes.\nIII. All volcanoes are on islands.",
+  "options": {
+   "a": "I only",
+   "b": "III only",
+   "c": "I and II only",
+   "d": "None of the statements is a known fact."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 75,
+  "stem": "Fact 1: All drink mixes are beverages. Fact 2: All beverages are drinkable. Fact 3: Some beverages are red.\nI. Some drink mixes are red.\nII. All beverages are drink mixes.\nIII. All red drink mixes are drinkable.",
+  "options": {
+   "a": "I only",
+   "b": "II only",
+   "c": "I and III",
+   "d": "None of the statements is a known fact."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 76,
+  "stem": "Who wrote ‘Law Versus Justice’?",
+  "options": {
+   "a": "Hidayatullah",
+   "b": "V.R. Krishna Iyer",
+   "c": "Mohan Kumaramangalam",
+   "d": "P.N. Bhagwati."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 77,
+  "stem": "What is meant by ‘unliquidated damage’?",
+  "options": {
+   "a": "Fixed damages",
+   "b": "Heavy damages",
+   "c": "Unfixed damages",
+   "d": "Limited damages."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 78,
+  "stem": "Who drafted Indian Penal Code?",
+  "options": {
+   "a": "Sir James Stephens",
+   "b": "Macaulay",
+   "c": "Justice Coke",
+   "d": "Mountbatten."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 79,
+  "stem": "What is meant by the expression “amicus curiae”?",
+  "options": {
+   "a": "Friend of the law court",
+   "b": "Judges",
+   "c": "Public Prosecutors",
+   "d": "Government Pleaders."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 80,
+  "stem": "Which one is the first Assamese novel?",
+  "options": {
+   "a": "Miri Jiyori",
+   "b": "Podum Kunwar",
+   "c": "Bhanumati",
+   "d": "Sudharmar Upakhayan."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 81,
+  "stem": "What is the other name for Sarada Act?",
+  "options": {
+   "a": "Hindu Marriage Act",
+   "b": "Child Marriage Restraint Act",
+   "c": "Gains of Learning Act",
+   "d": "Dowry Prohibition Act."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 82,
+  "stem": "Which Articles in the Constitution deal with regulation of the subordinate courts?",
+  "options": {
+   "a": "Articles 78 to 101",
+   "b": "Articles 145 to 148",
+   "c": "Articles 233 to 237",
+   "d": "Articles 266 to 253."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 83,
+  "stem": "Section 65B of the Indian Evidence Act, 1872 deals with:",
+  "options": {
+   "a": "Primary Evidence",
+   "b": "Admissibility of electronic record",
+   "c": "Proof of contents of documentary evidence",
+   "d": "Confession by accused."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 84,
+  "stem": "Which of the following would constitute “sale” under the Transfer of Property Act,1882?",
+  "options": {
+   "a": "A transfer of ownership out of love and affection",
+   "b": "A transfer of ownership in exchange for a price paid, promised or part paid and part promised",
+   "c": "A promise to transfer ownership in exchange for a price promised",
+   "d": "A promise to transfer ownership in exchange for price paid."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 85,
+  "stem": "Section 34 of the Indian Penal Code deals with:",
+  "options": {
+   "a": "Wrongful gain",
+   "b": "Grievous hurt",
+   "c": "Act in furtherance of common intention",
+   "d": "Cruelty towards animals."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 86,
+  "stem": "Whoever defames another would be punishable with simple imprisonment for a term which may extend upto two years or with fine or with both under section:",
+  "options": {
+   "a": "490 of the IPC",
+   "b": "499 of the IPC",
+   "c": "500 of the IPC",
+   "d": "505 of the IPC."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 87,
+  "stem": "Which of the following is not a fundamental right guaranteed under Article 19 of the Constitution of India?",
+  "options": {
+   "a": "Freedom of speech and expression",
+   "b": "Freedom to form associations or unions",
+   "c": "Freedom to reside and settle in any part of the territory of India",
+   "d": "Freedom of self-determination."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 88,
+  "stem": "Guidelines for safeguarding the rights of arrested persons has been laid down by the Supreme of India in which of the following cases:",
+  "options": {
+   "a": "Danial Latifi v. Union of India",
+   "b": "Golak Nath v. State of Punjab",
+   "c": "Bachan Singh v. State of Punjab",
+   "d": "D.K.Basu v. State of West Bengal."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 89,
+  "stem": "The Assam Sahitya Sabha was founded in the year:",
+  "options": {
+   "a": "1902",
+   "b": "1912",
+   "c": "1917",
+   "d": "1921."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 90,
+  "stem": "Jadav Payeng, also known as the Forest Man of India, was honoured with the Padma Shri in the year _________.",
+  "options": {
+   "a": "2016",
+   "b": "2015",
+   "c": "2017",
+   "d": "2014."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 91,
+  "stem": "আপোনাকে নাটে ___ ক বাটে .",
+  "options": {
+   "a": "আনক",
+   "b": "“সখিক",
+   "c": "কুর্মাক",
+   "d": "ওপৰৰ এটাও শুদ্ধ নহয়."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 92,
+  "stem": "_____ গাই গৰু বোওৱা .",
+  "options": {
+   "a": "হালত",
+   "b": "উচটাই",
+   "c": "নাকী লগাই",
+   "d": "ওপৰৰ এটাও শুদ্ধ নহয়."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 93,
+  "stem": "তলব শব্দটোৰ শুদ্ধ ৰূপ কোনটো :",
+  "options": {
+   "a": "পুস্কৰিণি",
+   "b": "পুষ্কৰিণী",
+   "c": "পুষ্কৰীণি",
+   "d": "পুষ্কৰীণিএটাও শুদ্ধ নহয়."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 94,
+  "stem": "‘ বেঙেনা গছত হাকুটি লগোৱা ’ – এই খণ্ড বাক্যটোৰ শুদ্ধ অর্থ কোনটো :",
+  "options": {
+   "a": "অলপ কথাতে কৰা হাই",
+   "b": "সৰু কামৰ বাবে বিপুল আয়োজন",
+   "c": "A আৰু B দুয়োটাই শুদ্ধ",
+   "d": "A আৰু B এটাও শুদ্ধ নহয়."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 95,
+  "stem": "‘ বৃহস্পতি ’ – শব্দটোৰ সন্ধি ভাঙিলে তলৰ কোনটো ৰূপ শুদ্ধ হব :",
+  "options": {
+   "a": "বৃহ + পতি",
+   "b": "বৃহৎ + পতি",
+   "c": "বৃহঃ + পতি",
+   "d": "এটাও শুদ্ধ নহয়."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 96,
+  "stem": "‘ শত্রু ’ – শব্দটোৰ শুদ্ধ সমার্থক শব্দ কি ?",
+  "options": {
+   "a": "বৈৰী",
+   "b": "ৰিপু",
+   "c": "অবি",
+   "d": "আটাইকেইটা শুদ্ধ."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 97,
+  "stem": "তলত দিয়া বিপৰীতার্থক শব্দবোৰৰ কোনটো শুদ্ধ :",
+  "options": {
+   "a": "পণ্ডিত – মূর্খ",
+   "b": "সৰল – কুটিল",
+   "c": "অনুগ্রহ – বিগ্রহ",
+   "d": "আধুনিক – পৌৰাণিক."
+  },
+  "ans": null,
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 98,
+  "stem": "যি উপকাৰীৰ অপকাৰ চিন্তে :",
+  "options": {
+   "a": "অপকাৰী",
+   "b": "চকু চৰহা",
+   "c": "কৃতঘ্ন",
+   "d": "অজীর্ণ-পাতকী."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 99,
+  "stem": "২০০৮ চনত অসম চৰকাৰে প্ৰবৰ্তন কৰা ‘ অসম ৰত্ন সন্মান লাভ কৰা প্ৰথম অসমীয়া কোন :",
+  "options": {
+   "a": "মামণি ৰয়ছম গোস্বামী",
+   "b": "হীৰেন ভট্টাচাৰ্য",
+   "c": "ডঃ ভূপেন হাজৰিকা",
+   "d": "হীৰেন গোহাঁই."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 100,
+  "stem": "ইংৰাজী ‘sine die’ শব্দটোৰ অসমীয়া অৰ্থ হব।",
+  "options": {
+   "a": "অনির্দিষ্ট কাললৈ",
+   "b": "অনিশ্চিতৰূপে",
+   "c": "আৰু B এটাও শুদ্ধ নহয়",
+   "d": "A আৰু B দুয়োটাই শুদ্ধ."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ }
+]

@@ -42,6 +42,12 @@ def parse(path, debug=False, start_at=1):
             for l in lines[i + 1:]:
                 for n_, a_ in re.findall(r"\b(\d{1,3})\s*[.):\-–]?\s*\(?\s*([a-dA-D1-4])\s*\)?(?=$|[\s.,;|])", l.replace("\t", " ")):
                     pairs.setdefault(int(n_), norm_ans(a_))
+            if len(pairs) < 10:  # table read column by column: '19', 'D', '39', 'D', ...
+                toks = " ".join(lines[i + 1:]).replace("\t", " ").split()
+                pairs = {}
+                for a_, b_ in zip(toks, toks[1:]):
+                    if re.fullmatch(r"\d{1,3}\.?", a_) and re.fullmatch(r"\(?[a-dA-D]\)?\.?", b_):
+                        pairs.setdefault(int(a_.rstrip(".")), norm_ans(b_.strip("().")))
             if len(pairs) >= 10:
                 keymap, key_from = pairs, i
             break

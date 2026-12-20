@@ -9,14 +9,16 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 M = []
 for l in open(os.path.join(ROOT, "data", "mains_files.tsv")):
     if l.strip() and not l.startswith("#"):
-        h, st, yr, pl, ocr = (l.rstrip("\n").split("\t") + ["", "", "", "", "0"])[:5]
-        M.append((h, st, int(yr), pl or None, int(ocr or 0)))
+        h, st, yr, pl, ocr, parser = (l.rstrip("\n").split("\t") + ["", "", "", "", "0", ""])[:6]
+        M.append((h, st, int(yr), pl or None, int(ocr or 0), parser))
 out = []
-for h, st, yr, plabel, ocr in M:
+for h, st, yr, plabel, ocr, parser in M:
     cache = os.path.join(ROOT, "data", "parsed", f"m_{h}.json")
     if not os.path.exists(cache) or os.path.getsize(cache) < 5:
         html_src = os.path.join(ROOT, "text", "html", h + ".txt")
-        if os.path.exists(html_src):
+        if parser == "h" and not os.path.exists(html_src):  # OCR text read by the web-page parser
+            args = ["python3", os.path.join(ROOT, "scripts", "parse_html_mains.py"), os.path.join(ROOT, "text", "ocr", f"m_{h}.txt"), "--ocr"] + (["--paper", plabel] if plabel else [])
+        elif os.path.exists(html_src):
             args = ["python3", os.path.join(ROOT, "scripts", "parse_html_mains.py"), html_src] + (["--paper", plabel] if plabel else [])
         else:
             args = ["python3", os.path.join(ROOT, "scripts", "parse_mains.py"), os.path.join(ROOT, "sources", "raw", h + ".pdf")] + (["--ocr"] if ocr else [])

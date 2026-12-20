@@ -67,10 +67,19 @@ def fetch(url):
         js = js[0] if isinstance(js, list) else js
         title = html.unescape(js["title"]["rendered"])
         return title, js["content"]["rendered"]
+    if "legalbites.in" in url:
+        # legacy slugs answer without the trailing slash; category paths can loop between '/' and '//'
+        url = url.rstrip("/")
     r = requests.get(url, headers=UA, timeout=60)
     r.raise_for_status()
     t = r.text
     title = re.search(r"(?is)<title>(.*?)</title>", t)
+    if "legalbites.in" in url:
+        i = t.find('<div class="story_content')
+        if i >= 0:  # article body only (drop navigation, related posts, comments)
+            j = t.find('<div class="entry-main-content', i)
+            end = min([k for k in (t.find('class="tags', j), t.find('<footer', j), t.find('id="comments', j), t.find('class="related', j)) if k > 0] or [len(t)])
+            t = t[j if j > 0 else i:end]
     return html.unescape(title.group(1).strip()) if title else "", t
 
 

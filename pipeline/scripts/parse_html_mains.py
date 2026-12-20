@@ -6,24 +6,69 @@ Question headings understood: 'Question 1:', 'Question No. 1', 'Q.1', 'Q1.', 'Q.
 Sub-parts: '(a)', '(b)', '(i)', 'a.', 'A.'; 'OR' switches to the alternative ('a-or', ...).
 Marks: '[20 Marks]', '(10 marks)', trailing '10'.
 
-Usage: parse_html_mains.py file.txt [--paper LABEL] [--debug] -> JSON list of {qno, part, text, marks, paper}
+Usage: parse_html_mains.py file.txt [--paper LABEL] [--ocr] [--debug] -> JSON list of {qno, part, text, marks, paper}
+  --ocr: the text is English-only OCR of a bilingual paper (text/ocr/m_<hash>.txt); Hindi lines come out as
+         Latin gibberish, so lines are kept only if most of their words are English (wordfreq).
 """
-import sys, re, json
+import sys, re, json, os
 
 NONLATIN = re.compile(r"[\u0900-\u097F\u0980-\u09FF\u0A00-\u0A7F\u0A80-\u0AFF\u0B00-\u0B7F\u0B80-\u0BFF\u0C00-\u0C7F\u0C80-\u0CFF\u0D00-\u0D7F]")
 QHEAD = re.compile(r"^\s*(?:Question\s*(?:No\.?)?|Q\s*\.?\s*(?:No\.?)?|Ques\.?)\s*(\d{1,2})\s*[.:)\-–—]?\s*(.*)$", re.I)
 QNUM = re.compile(r"^\s*(\d{1,2})\s*[.)]\s*(\S.*)?$")
+QCOMBO = re.compile(r"^\s*(?:Q\.?\s*(?:No\.?)?\s*)?([0-9Il]{1,2})\s*[.]?\s*\(\s*([a-hA-H]|i{1,3}|iv|vi{0,3})\s*\)\s*(.*)$")
 PART = re.compile(r"^\s*(?:\(\s*([a-hA-H]|i{1,3}|iv|v|vi{0,3}|ix|x)\s*\)|([a-hA-H])\s*[.)]\s+|(i{1,3}|iv|vi{0,3}|ix|x)\s*[.)]\s+)\s*(.*)$")
 LI = re.compile(r"^\s*<li:(\d+):([1aAiIu])>\s*(.*)$")
 MARKS = re.compile(r"\s*[\[(]\s*(\d{1,2}(?:\.\d)?)\s*(?:marks?|m)\s*[\])]\s*$|\s*[\[(]\s*marks?\s*[:\-]?\s*(\d{1,2})\s*[\])]\s*$|\s+(\d{1,2})\s*$", re.I)
 OR = re.compile(r"^\s*(OR|Or|अथवा)\s*$")
-SKIP = re.compile(r"^\s*(time\s*(allowed)?\s*:|maximum\s+marks|max\.?\s*marks|full marks|total marks|note\s*[:\-]|attempt\b|answer\s+(any|all)\b|all questions|candidates?\b|marks carried|the figures|figures in the|instructions?\b|section\s*[-–—]?\s*[a-d]?\s*$|part\s*[-–—]?\s*[a-d1-4i]*\s*$|paper\s*[-–—]?\s*[ivx\d]*\s*$|title:|source:|click here|download|read more|important links|also read|practice\b|find the|candidates preparing|only practising|here[’']?s\b|join\b|subscribe|share\b|last updated|roll no|no\. of (printed )?pages|\(?\s*english version|in case of any|shall prevail|ii?nd language|time\s*:|marks\s*:)", re.I)
+SKIP = re.compile(r"^\s*(time\s*(allowed)?\s*:|maximum\s+marks|max\.?\s*marks|full marks|total marks|note\s*[:\-]|attempt\b|answer\s+(any|all)\b|all questions|candidates?\b|marks carried|the figures|figures in the|instructions?\b|section\s*[-–—]?\s*[a-d]?\s*$|part\s*[-–—]?\s*[a-d1-4i]*\s*$|paper\s*[-–—]?\s*[ivx\d]*\s*$|title:|source:|click here|download|read more|important links|also read|practice\b|find the|candidates preparing|only practising|here[’']?s\b|join\b|subscribe|share\b|last updated|roll no|no\. of (printed )?pages|\(?\s*english version|in case of any|shall prevail|ii?nd language|time\s*:|marks\s*:|.{0,30}page \d+ of \d+|[A-Z]{2,}[-/ ]?(?:[A-Z]{1,3}[-/ ]?)?\d[-\d/ ]*\s*(page.*)?$|total (no\.? of )?pages)", re.I)
+
+
+TWO = set("of to in is it be by on or as at an if no so do he we my me up us am".split())
+
+
+def _good(t):
+    from wordfreq import zipf_frequency
+    w = t.lower().strip("'’-.,;:()[]“”\"")
+    if len(w) == 2:
+        return w in TWO
+    if len(w) < 2 or not w.replace("'", "").replace("’", "").isalpha():
+        return False
+    return zipf_frequency(w, "en") >= (3.2 if len(w) == 3 else 2.6)
+
+
+OCR_MODE = False
 
 
 def is_english(s):
     if NONLATIN.search(s):
         return False
+    if OCR_MODE:
+        toks = re.findall(r"[A-Za-z][A-Za-z'’]*", s)
+        toks = [t for t in toks if len(t) >= 2]
+        if not toks:
+            return False
+        good = sum(1 for t in toks if _good(t))
+        junk = len(re.findall(r"[^\x00-\x7f“”‘’–—]", s)) + len(re.findall(r"[#@|{}~^]", s))
+        sc = good / (len(toks) + junk * 0.5)
+        return (sc >= 0.7 and good >= 3) or (sc >= 0.99 and good >= 1 and len(toks) <= 3 and re.match(r"^\s*\(?[A-Ha-h]\)", s) is not None)
     return len(re.findall(r"[A-Za-z]{2,}", s)) >= 2
+
+
+def trim_tail(s):
+    """OCR of bilingual papers sometimes puts the Hindi version on the same line: cut a gibberish tail."""
+    toks = s.split()
+    if len(toks) < 5:
+        return s
+    for k in range(len(toks) - 3, 0, -1):  # earliest cut whose tail is mostly gibberish
+        pass
+    best = len(toks)
+    for k in range(2, len(toks) - 2):
+        tail = [t for t in toks[k:] if re.search(r"[A-Za-z]{3,}", t)]
+        head = [t for t in toks[:k] if re.search(r"[A-Za-z]{3,}", t)]
+        if len(tail) >= 3 and head and sum(map(_good, tail)) / len(tail) <= 0.3 and sum(map(_good, head)) / len(head) >= 0.7:
+            best = k
+            break
+    return " ".join(toks[:best])
 
 
 def parse(path, paper="", debug=False):
@@ -31,14 +76,22 @@ def parse(path, paper="", debug=False):
     # start at the first question heading
     start = next((i for i, l in enumerate(lines) if QHEAD.match(l) and int(QHEAD.match(l).group(1)) == 1), None)
     qstyle = "head"
+    combo = [i for i, l in enumerate(lines) if QCOMBO.match(l)]
+    if len(combo) >= 3 and (start is None or combo[0] < start):
+        # '1(a) text' style (MP mains): question number and part on one line
+        start, qstyle = next(i for i in combo if QCOMBO.match(lines[i]).group(1) in ("1", "I", "l")), "combo"
     if start is None:
         start = next((i for i, l in enumerate(lines) if QNUM.match(l) and int(QNUM.match(l).group(1)) == 1 and is_english(l)), len(lines))
         qstyle = "num"
     items, cur_q, cur_p, buf, marks, alt = [], None, "", [], None, False
+    last_en = False
 
     def flush():
         nonlocal buf, marks
         t = re.sub(r"\s+", " ", " ".join(buf)).strip()
+        if OCR_MODE:  # stray instruction fragments merged into the text
+            t = re.sub(r"(?:\S{1,6}\s+){0,3}(?:question\s+no\.?\s*\d+\s*(?:to\s*\d+)?\s*)?(?:each\s+)?carr(?:y|ies)\s+\d+\s*marks?\.?", "", t, flags=re.I)
+            t = re.sub(r"\s*\[?\s*question\s+no\.?\s*\d+\s*\]", "", t, flags=re.I).strip()
         if cur_q is not None and len(t) > 12:
             items.append({"qno": cur_q, "part": cur_p, "text": t, "marks": marks, "paper": paper})
         buf, marks = [], None
@@ -51,13 +104,39 @@ def parse(path, paper="", debug=False):
         if lm:  # list item: treat as a sub-part label
             n, ty, rest = int(lm.group(1)), lm.group(2), lm.group(3)
             s = (f"({'abcdefgh'[n - 1]}) " if ty in "aA1" and n <= 8 else f"({['i','ii','iii','iv','v','vi','vii','viii'][n - 1]}) " if n <= 8 else "") + rest
-        m = QHEAD.match(s) if qstyle == "head" else QNUM.match(s)
+        if qstyle == "combo":
+            mc = QCOMBO.match(s)
+            if mc and not NONLATIN.search(s[:20]):
+                n = int(mc.group(1).replace("I", "1").replace("l", "1"))
+                if cur_q is None or cur_q <= n <= cur_q + 2:
+                    flush()
+                    if n != cur_q:
+                        alt = False
+                    cur_q, cur_p = n, mc.group(2).lower() + ("-or" if alt else "")
+                    s = mc.group(3).strip()
+                    last_en = True
+                    mk = MARKS.search(s)
+                    if mk and (mk.group(1) or mk.group(2) or mk.group(3)):
+                        v = mk.group(1) or mk.group(2) or mk.group(3)
+                        if v and int(float(v)) in (2, 3, 4, 5, 6, 8, 10, 12, 15, 16, 20, 25, 30, 40, 50):
+                            marks = int(float(v)); s = s[: mk.start()]
+                    if s:
+                        buf.append(s)
+                    continue
+        m = (QHEAD.match(s) if qstyle == "head" else QNUM.match(s)) if qstyle != "combo" else None
         if m and not NONLATIN.search(s[:20]):
             n = int(m.group(1))
+            rest0 = re.sub(r"^[\]).;:,|\s]+", "", (m.group(2) or "").strip())
+            if (qstyle == "head" and cur_q is not None and not (cur_q < n <= cur_q + 2)
+                    and re.match(r"^\s*(?:Question|Q\.)", s, re.I) and (not rest0 or re.match(r"^[\[(]?\s*\d{1,2}\s*marks?\s*[\])]?\s*$", rest0, re.I))):
+                n = cur_q + 1  # garbled number in a bare 'Question No. x' heading (OCR): it is the next question
             if cur_q is None or cur_q < n <= cur_q + 2:
                 flush()
                 cur_q, cur_p, alt = n, "", False
                 s = (m.group(2) or "").strip()
+                mk0 = re.match(r"^[\[(]?\s*(\d{1,2})\s*marks?\s*[\])]?\s*$", s, re.I)
+                if mk0:
+                    marks = int(mk0.group(1)); s = ""
                 if not s:
                     continue
         if OR.match(s):
@@ -66,7 +145,14 @@ def parse(path, paper="", debug=False):
                 cur_p = "or"
             continue
         if not is_english(s):
-            continue
+            # OCR: a short all-English line right after English text is a continuation ('national emergency.')
+            toks = [t for t in re.findall(r"[A-Za-z][A-Za-z'’]*", s) if len(t) >= 2]
+            if not (OCR_MODE and last_en and toks and len(toks) <= 4 and all(_good(t) for t in toks) and not NONLATIN.search(s)):
+                last_en = False
+                continue
+        last_en = True
+        if OCR_MODE:
+            s = trim_tail(s)
         if SKIP.match(s) and len(s) < 160:
             continue
         pm = PART.match(s)
@@ -129,5 +215,6 @@ def parse(path, paper="", debug=False):
 
 
 if __name__ == "__main__":
+    OCR_MODE = "--ocr" in sys.argv
     paper = sys.argv[sys.argv.index("--paper") + 1] if "--paper" in sys.argv else ""
     json.dump(parse(sys.argv[1], paper, "--debug" in sys.argv), sys.stdout, ensure_ascii=False, indent=1)

@@ -1,0 +1,1302 @@
+[
+ {
+  "qno": 1,
+  "stem": "Summons of Court can be served by:",
+  "options": {
+   "a": "Only a police officer",
+   "b": "An officer of the Court",
+   "c": "Public servant",
+   "d": "Any of them."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 2,
+  "stem": "Under code of criminal procedure substituted service of summons can be made:",
+  "options": {
+   "a": "By a Registered Post",
+   "b": "By Courier",
+   "c": "By affixing summons on the house",
+   "d": "None of the above."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 3,
+  "stem": "Under S. 97 of the code of criminal procedure search warrant to find out a person can be issued if:",
+  "options": {
+   "a": "The person is absconding",
+   "b": "The person is unlawfully confined",
+   "c": "The person is missing",
+   "d": "Where-abouts of such a person are not known."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 4,
+  "stem": "U/S 107 of the code of criminal procedure, Executive Magistrate can obtain bond from a person if:",
+  "options": {
+   "a": "The person is habitual offender",
+   "b": "The person is likely to abscond",
+   "c": "The person is likely to commit a breach of peace",
+   "d": "The person frequently quarrels with his neighbour."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 5,
+  "stem": "A divorced wife is entitled to maintenance from her husband:",
+  "options": {
+   "a": "Till she re-marries",
+   "b": "Till her son becomes major",
+   "c": "Till she is employed",
+   "d": "Till her death."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 6,
+  "stem": "Executive Magistrate can put a party in possession of immovable property:",
+  "options": {
+   "a": "Upon the police report that a dispute in respect of such property is likely to disturb public peace",
+   "b": "If that party is dispossessed unlawfully",
+   "c": "If the rival party denies to deliver possession of a property though such party is owner of it",
+   "d": "None of the above."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 7,
+  "stem": "In a Private Complaint case process can be issued against an accused after:",
+  "options": {
+   "a": "Complaint in writing is presented to the Court",
+   "b": "Complainant’s statement on oath is recorded",
+   "c": "The Magistrate is of the opinion that there is sufficient ground to proceed with the case",
+   "d": "Police upon investigation submit a report that there is sufficient ground to proceed with the case."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 8,
+  "stem": "Any defect in charge:",
+  "options": {
+   "a": "Can be cured by amending it in any case",
+   "b": "Cannot be cured if such amendment is likely to cause serious prejudice to the accused",
+   "c": "Can be cured by amending it though it causes prejudice to the accused",
+   "d": "Can be cured by amending it with a direction to retrial if such amendment is causing prejudice to the accused."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 9,
+  "stem": "Statement of an accused is recorded:",
+  "options": {
+   "a": "To give him opportunity to state his defence",
+   "b": "To enable him to explain circumstances appearing in the evidence against him",
+   "c": "To extract the truth from his mouth",
+   "d": "To verify whether he can be released on probation."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 10,
+  "stem": "The Court on application for plea bargaining by the accused, to satisfy itself that it is made voluntarily:",
+  "options": {
+   "a": "Examines him in open Court",
+   "b": "Examines him in Camera",
+   "c": "Records his evidence on Oath",
+   "d": "Seeks his affidavit."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 11,
+  "stem": "“Decree” means:",
+  "options": {
+   "a": "Extract of the judgment",
+   "b": "Bill of costs",
+   "c": "Reasons for which the suit is decreed or dismissed",
+   "d": "Formal expression of the Court of an adjudication determining the rights of parties."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 12,
+  "stem": "“Judgment” means:",
+  "options": {
+   "a": "Part of the decree",
+   "b": "Statement of the Judges on the grounds of decree or order",
+   "c": "Adjudication of right",
+   "d": "None of the above."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 13,
+  "stem": "If objection to the jurisdiction of the Court is taken at the hearing of any application for interim relief-the Court shall proceed to:",
+  "options": {
+   "a": "The trial of the suit immediately",
+   "b": "Frame the issues",
+   "c": "Decide interim application before framing preliminary issue of jurisdiction",
+   "d": "To determine issue as to the jurisdiction."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 14,
+  "stem": "Res-judicata means:",
+  "options": {
+   "a": "Staying the suit during pendency of the previous suit between the same parties involving similar issues",
+   "b": "Not trying the suit if suit involving similar issues between similar parties is decided",
+   "c": "Bar to further suit",
+   "d": "Expediting trial of the suit."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 15,
+  "stem": "Objection to the territorial jurisdiction of a Court can be allowed if it is raised:",
+  "options": {
+   "a": "At any stage of the trial",
+   "b": "At anytime before the plaintiff leads his evidence",
+   "c": "At the earliest possible opportunity and before issues are settled",
+   "d": "Even at the stage of appeal."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 16,
+  "stem": "In case of a decree for the payment of money, the Court can order interest at the rate of:",
+  "options": {
+   "a": "6% per annum",
+   "b": "12% per annum",
+   "c": "9% per annum",
+   "d": "15% per annum."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 17,
+  "stem": "Under the inherent powers of the Civil Court, it can pass orders:",
+  "options": {
+   "a": "To refer the matter to Mediator",
+   "b": "Necessary for the ends of justice or to prevent abuse of the process of the Court",
+   "c": "For compelling the parties to settle their case",
+   "d": "For compelling a plaintiff to withdraw his suit."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 18,
+  "stem": "Defendant can claim temporary injunction in a suit filed by the plaintiff:",
+  "options": {
+   "a": "To prevent the suit property being alienated or damaged",
+   "b": "To prevent the plaintiff from dispossessing defendant from the suit property",
+   "c": "To prevent the plaintiff from causing any legal injury to the plaintiff",
+   "d": "All of the above."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 19,
+  "stem": "The defendant shall present his written statement within__________days from the service of summons upon him.",
+  "options": {
+   "a": "90",
+   "b": "120",
+   "c": "30",
+   "d": "60."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 20,
+  "stem": "Where any period is fixed or granted by the Court for doing an act prescribed by the Code of Civil Procedure, the Court may enlarge such period:",
+  "options": {
+   "a": "Not exceeding 90 days in total",
+   "b": "Not exceeding 30 days in total",
+   "c": "Not exceeding 60 days in total",
+   "d": "Not exceeding 120 days in total."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 21,
+  "stem": "Where a thirty years old document is produced before the Court, it may presume:",
+  "options": {
+   "a": "That the facts stated in the document are proved",
+   "b": "That the document is duly executed",
+   "c": "That the content of it are proved",
+   "d": "All of the above."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 22,
+  "stem": "A document can be proved:",
+  "options": {
+   "a": "By producing it before the Court",
+   "b": "By examining the party who has produced it",
+   "c": "By examining the person in whose hand writing the document is written or signed",
+   "d": "By examining the person in whose favour the document is executed."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 23,
+  "stem": "A confessional statement made before police:",
+  "options": {
+   "a": "is admissible",
+   "b": "is not admissible",
+   "c": "is admissible only if it relates to a fact discovered in consequence of it",
+   "d": "is admissible if it is made on oath in writing."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 24,
+  "stem": "Admission is:",
+  "options": {
+   "a": "a conclusive proof of the fact stated therein",
+   "b": "not a conclusive proof but operates only as estoppel",
+   "c": "a weak piece of evidence",
+   "d": "an evidence on which the Court can act."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 25,
+  "stem": "Admission means:",
+  "options": {
+   "a": "statement made before Court",
+   "b": "statement made in a document",
+   "c": "statement suggesting inference as to any fact in issue",
+   "d": "None of the above."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 26,
+  "stem": "A fact is relevant:",
+  "options": {
+   "a": "if it is mentioned in the pleadings",
+   "b": "if it is mentioned in the document relied by any of the parties",
+   "c": "if it is connected with a fact in issue so as to form part of the same transaction",
+   "d": "all of the above."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 27,
+  "stem": "A fact is said to be proved:",
+  "options": {
+   "a": "if it is admitted",
+   "b": "if it is incorporated in a document",
+   "c": "if it is not denied",
+   "d": "if its existence is so probable that a prudent man would accept it as existing."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 28,
+  "stem": "Evidence means and includes:",
+  "options": {
+   "a": "statements before police",
+   "b": "statements in pleadings",
+   "c": "statements of witnesses required to be made before the Court",
+   "d": "all of the above."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 29,
+  "stem": "Primary evidence of a document means:",
+  "options": {
+   "a": "It’s certified copy",
+   "b": "It’s xerox copy",
+   "c": "Document itself",
+   "d": "Authenticated copy."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 30,
+  "stem": "A child born out of valid marriage can be proved to be legitimate child of the husband if it is born within ________of its dissolution .",
+  "options": {
+   "a": "280 days",
+   "b": "One year",
+   "c": "Nine months",
+   "d": "None of the above."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 31,
+  "stem": "Which of these cannot be lawfully transferred as per Transfer of Property Act, 1882?",
+  "options": {
+   "a": "Salary of public officer",
+   "b": "Machinery attached to land",
+   "c": "Property yielding income",
+   "d": "Paddy field."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 32,
+  "stem": "As per Sec. 6 of Transfer of Property Act, 1882, an easement___________be transferred apart from the dominant heritage.",
+  "options": {
+   "a": "Can",
+   "b": "Cannot",
+   "c": "May",
+   "d": "Must."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 33,
+  "stem": "Which of these is immovable property as per the provisions of Transfer of Property Act, 1882?",
+  "options": {
+   "a": "Standing timber",
+   "b": "Grass",
+   "c": "Fruit trees",
+   "d": "Growing crops."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 34,
+  "stem": "The term “transfer” under the Transfer of Property Act, 1882, refers to:",
+  "options": {
+   "a": "Partly or whole transfer",
+   "b": "Absolute or conditional transfer",
+   "c": "Contingent transfer",
+   "d": "Both (1) and (2) are correct."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 35,
+  "stem": "As per Sec. 9 of Transfer of Property Act, 1882, oral transfers are:",
+  "options": {
+   "a": "Valid",
+   "b": "Voidable",
+   "c": "Conditionally valid",
+   "d": "Illegal."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 36,
+  "stem": "Under the provision of Transfer of Property Act, the unborn child acquires vested interest:",
+  "options": {
+   "a": "Upon his birth",
+   "b": "7 days after his birth",
+   "c": "18 years after his birth",
+   "d": "No acquisition of vested interest."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 37,
+  "stem": "The Mortgage, in which without delivering possession of mortgaged property, the mortgagor binds himself personally to pay the mortgage money is known as:",
+  "options": {
+   "a": "English mortgage",
+   "b": "Mortgage by deposit of title deeds",
+   "c": "Simple mortgage",
+   "d": "Anomalous mortgage."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 38,
+  "stem": "The gift of future property is:",
+  "options": {
+   "a": "void",
+   "b": "voidable",
+   "c": "valid",
+   "d": "void ab initio."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 39,
+  "stem": "The rule of lis Pendens applies when the suit in which right to immovable property:",
+  "options": {
+   "a": "Is fraudulent",
+   "b": "In-directly in question",
+   "c": "Is pending between two persons and one of them sells property",
+   "d": "Is pending in a Court which does not have jurisdiction."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 40,
+  "stem": "Rule against perpetuity prescribes that:",
+  "options": {
+   "a": "Every transfer of immovable property must be by registered document",
+   "b": "Every transfer of immovable property must be in writing",
+   "c": "No transfer of property can operate to create an interest which is to take effect after the lifetime of one or more persons living on the date of such transfer",
+   "d": "None of the above."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 41,
+  "stem": "If a contract comprises an agreement to do an act and also not to do certain acts:",
+  "options": {
+   "a": "No injunction can be granted to prevent performance of the negative agreement",
+   "b": "Injunction can be granted to prevent performance of negative agreement only if affirmative agreement is enforceable",
+   "c": "Injunction can be granted to compel performance of both or any of them",
+   "d": "Injunction can be granted to compel performance of either of them only."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 42,
+  "stem": "A suit for recovery of possession based on the previous possession of a person can be filed by such a person even against real owner of that property who has dispossessed him:",
+  "options": {
+   "a": "within one year of his dispossession",
+   "b": "within three years of his dispossession",
+   "c": "within six months of his dispossession",
+   "d": "is not maintainable."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 43,
+  "stem": "A suit for specific performance of contract for its enforcement can be decreed when:",
+  "options": {
+   "a": "there exists no standard for ascertaining the actual damage caused by the non-performance of it",
+   "b": "the compensation in money would afford adequate relief",
+   "c": "a contract which is in its nature determinable",
+   "d": "performance of it required a Court to continuously supervise it."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 44,
+  "stem": "A Court may not exercise its discretion to decree specific performance of a contract when:",
+  "options": {
+   "a": "the contract gives the plaintiff an unfair advantage over the defendant",
+   "b": "when there exists no measure for ascertaining actual damage from breach of such contract",
+   "c": "the contract is voidable at the option of plaintiff",
+   "d": "it involves some hardship to the defendant which he could foresee."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 45,
+  "stem": "A suit for rescission of contract by any person having interest in it, can be decreed in his favour:",
+  "options": {
+   "a": "Where the contract is terminable by defendant",
+   "b": "Where the contract is voidable at the option of plaintiff",
+   "c": "Where the contract is contingent",
+   "d": "None of the above."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 46,
+  "stem": "No Court shall declare that the plaintiff is entitled to a right:",
+  "options": {
+   "a": "If he is minor",
+   "b": "If he is able to seek further relief than mere declaration but omits to do so",
+   "c": "If he is insane",
+   "d": "If his right is based on a contingent contract."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 47,
+  "stem": "A perpetual injunction is granted to the plaintiff:",
+  "options": {
+   "a": "to restore possession of his property to him",
+   "b": "to protect him physically",
+   "c": "to prevent the breach of an obligation existing in his favour",
+   "d": "none of the above."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 48,
+  "stem": "In a suit for perpetual or mandatory injunction:",
+  "options": {
+   "a": "Plaintiff can not be granted damages",
+   "b": "Plaintiff can be granted damages if claimed specifically by him",
+   "c": "Plaintiff can be granted damages even if not specifically claimed by him",
+   "d": "None of the above."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 49,
+  "stem": "In a suit for specific performance of a contract where earnest money is paid by the plaintiff:",
+  "options": {
+   "a": "It can not be refunded if the specific performance is refused",
+   "b": "It can be refunded even if it is not specifically prayed",
+   "c": "It can be refunded only if it is specifically claimed",
+   "d": "It is to be forfeited."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 50,
+  "stem": "To claim specific performance of a contract, it is:",
+  "options": {
+   "a": "necessary to plead and prove that the plaintiff is ready and willing to perform his part of contract",
+   "b": "necessary to plead and prove that the plaintiff has always been ready and willing to perform his part of contract",
+   "c": "necessary to prove that the plaintiff was ready and willing to perform his part of contract",
+   "d": "even if not pleaded and proved accordingly the Court can draw such inference from the circumstances."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 51,
+  "stem": "Person in occupation of premises is tenant if:",
+  "options": {
+   "a": "he is only permitted to use that property",
+   "b": "he is put in exclusive possession of it and pays rent",
+   "c": "such person had lived for few days with the deceased original tenant as his friend",
+   "d": "all of the above."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 52,
+  "stem": "A landlord shall not be entitled to recovery of possession so long as the tenant:",
+  "options": {
+   "a": "does not get other premises",
+   "b": "keeps the premises good",
+   "c": "is ready and willing to pay rent",
+   "d": "pays rent and permits increases and observes the terms and conditions of tenancy."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 53,
+  "stem": "A tenant can not be evicted even if he erects a permanent structure:",
+  "options": {
+   "a": "If landlord does not raise any objection",
+   "b": "If tenant obtains permission of Corporation",
+   "c": "If such construction was necessary for safety of the building",
+   "d": "If landlord consents to it in writing."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 54,
+  "stem": "Premises let to banks or public sector undertakings having paid up share capital of Rs._____are exempted from protection of Maharashtra Rent Control Act, 1999.",
+  "options": {
+   "a": "2 crores",
+   "b": "1 crore",
+   "c": "3 crores",
+   "d": "5 crores."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 55,
+  "stem": "No decree can be passed against a tenant for the requirement of premises for landlord unless:",
+  "options": {
+   "a": "the tenant has acquired possession of other premises",
+   "b": "the tenant has capacity to purchase other premises",
+   "c": "the tenant admits the plaintiff’s claim in the suit",
+   "d": "landlord bonafide claims it and is likely to suffer greater hardship."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 56,
+  "stem": "A landlord can get possession of premises for its demolition and construction of new building only if:",
+  "options": {
+   "a": "landlord has sufficient funds with him for it",
+   "b": "he has approved plan and estimates",
+   "c": "landlord undertakes to provide new premises equal in carpet area of the existing one",
+   "d": "all of the above."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 57,
+  "stem": "A proceeding to recover possession of premises from a licensee is to be filed in:",
+  "options": {
+   "a": "Court of small causes in Brihan Mumbai and elsewhere the Civil Court (J.D.)",
+   "b": "City Civil Court or elsewhere the Civil Court (S.D.)",
+   "c": "The Court of competent authority appointed by the State Govt. under the MRC Act",
+   "d": "None of the above."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 58,
+  "stem": "If a landlord withholds any essential supply or service to the tenanted premises the tenant can seek remedy by way of:",
+  "options": {
+   "a": "Suit in Small Causes/Civil Court",
+   "b": "Application to the Competent Authority appointed by the Govt.",
+   "c": "Application for restoration in the Small Cause/Civil Court",
+   "d": "Writ petition in the Hon’ble High Court."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 59,
+  "stem": "Whether appeal against the decision in appeal of appellate bench of Small Causes Court/ District Court would lie before:",
+  "options": {
+   "a": "Hon’ble High Court",
+   "b": "Competent Authority appointed by the State",
+   "c": "No appeal lies",
+   "d": "Supreme Court."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 60,
+  "stem": "If the landlord fails to keep the premises in good and tenantable repairs the proper remedy for tenant is:",
+  "options": {
+   "a": "to file a suit",
+   "b": "to make an application to the Court",
+   "c": "to make such repairs himself after 15 days notice to the landlord",
+   "d": "to file a writ petition."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 61,
+  "stem": "If sufficient cause is made out the time for filing proceedings in the Court can be extended if:",
+  "options": {
+   "a": "the delay is for presenting the appeal or application under C.P.C.",
+   "b": "the delay is for filing suit",
+   "c": "the delay is for filing any original proceeding",
+   "d": "all of the above."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 62,
+  "stem": "If a cause of action for the suit arises when the plaintiff is minor he may institute the suit:",
+  "options": {
+   "a": "within the period prescribed by limitation for such suit after he attains majority",
+   "b": "within one year of his attaining majority",
+   "c": "within the time prescribed by limitation from the date of cause of action",
+   "d": "none of the above."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 63,
+  "stem": "In computing the period of limitation for any suit, appeal or application the day from which such period is to be reckoned:",
+  "options": {
+   "a": "shall be excluded",
+   "b": "shall be included",
+   "c": "may be excluded by the Court in an appropriate case",
+   "d": "none of the above."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 64,
+  "stem": "While computing period of limitation of a suit time spent in another similar proceeding in the Court having no jurisdiction can be excluded if:",
+  "options": {
+   "a": "the plaintiff had acted in good faith with due diligence",
+   "b": "the plaintiff was misled by a wrong advice",
+   "c": "the plaintiff bonafide found the place where he filed such proceeding more suitable to him",
+   "d": "none of the above."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 65,
+  "stem": "A suit can be said to be in limitation even after period prescribed:",
+  "options": {
+   "a": "If the parties to the suit by agreement had agreed to waive it",
+   "b": "If the defendant admits the whole claim of the plaintiff in notice reply",
+   "c": "If the defendant acknowledges liability of the plaintiff’s right before expiration of the period of limitation",
+   "d": "If the defendant does not raise any objection to the plaintiff’s claim on the ground of limitation."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 66,
+  "stem": "When a new defendant is added in the suit, the suit shall be deemed to have been instituted against him from:",
+  "options": {
+   "a": "the date of his addition",
+   "b": "the date of institution of the suit",
+   "c": "the date on which issues are framed",
+   "d": "the date on which summons is served on him."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 67,
+  "stem": "In case of an easement by prescription the period of twenty years must be ending within ____________from the date of institution of the suit.",
+  "options": {
+   "a": "three years",
+   "b": "two years",
+   "c": "twelve years",
+   "d": "one year."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 68,
+  "stem": "Suit on a bill of exchange or promissory note payable at a fixed time should be filed within three years from:",
+  "options": {
+   "a": "the date of execution",
+   "b": "the date on which time expires",
+   "c": "the date of demand",
+   "d": "the date of denial to pay."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 69,
+  "stem": "A suit for possession of immovable property based on title can be brought within 12 years from:",
+  "options": {
+   "a": "the date of dispossession",
+   "b": "the date of demand of possession",
+   "c": "the date on which the defendant refuses to deliver possession",
+   "d": "the date on which possession of defendant becomes adverse."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 70,
+  "stem": "Where no period of limitation is prescribed for an application it can be filed within:",
+  "options": {
+   "a": "one year",
+   "b": "two years",
+   "c": "three years",
+   "d": "twelve years."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 71,
+  "stem": "An ordinance can be issued by the President at any time when:",
+  "options": {
+   "a": "The Parliament is in session",
+   "b": "Lok Sabha is not in session",
+   "c": "Rajya Sabha is not in session",
+   "d": "Both the houses of Parliament are not in session."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 72,
+  "stem": "The proposal to prefer charge against the President of India should be moved by at least ____________of the total number of members of the house.",
+  "options": {
+   "a": "1/10 th",
+   "b": "1/5 th",
+   "c": "2/3 rd",
+   "d": "1/4 th."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 73,
+  "stem": "Article 14 of Indian Constitution does not prohibit:",
+  "options": {
+   "a": "class legislation",
+   "b": "special treatment to an individual",
+   "c": "treating unequal at an equal footing",
+   "d": "reasonable classification."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 74,
+  "stem": "Under Art. 356 a proclamation to remain operative must be approved within 2 months by:",
+  "options": {
+   "a": "Lok Sabha only",
+   "b": "Rajya Sabha only",
+   "c": "Both the houses of Parliament",
+   "d": "Either (1) or (2)."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 75,
+  "stem": "Who presides over the meetings of Lok Sabha in the absence of the Speaker?",
+  "options": {
+   "a": "The President",
+   "b": "The Vice-President",
+   "c": "Deputy Speaker",
+   "d": "Prime Minister."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 76,
+  "stem": "Which of the following fundamental rights is available to both the citizens and non-citizens?",
+  "options": {
+   "a": "The right to six freedoms",
+   "b": "The right to equality before law",
+   "c": "Cultural and educational rights",
+   "d": "The right to equality of opportunity in public employment."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 77,
+  "stem": "Who appoints Attorney General of India?",
+  "options": {
+   "a": "Parliament",
+   "b": "Chief Justice of India",
+   "c": "Prime-Minister",
+   "d": "President."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 78,
+  "stem": "Who can issue a writ for the enforcement of legal right?",
+  "options": {
+   "a": "High Court",
+   "b": "Supreme Court",
+   "c": "Both (1) and (2)",
+   "d": "No writ is there for legal right."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 79,
+  "stem": "Judges of the Supreme Court, other than the Chief Justice of Supreme Court, are appointed by:",
+  "options": {
+   "a": "The Prime Minister in consultation with the cabinet",
+   "b": "The President in consultation with the Chief Justice of India",
+   "c": "Union Service Public Commission",
+   "d": "Attorney General of India."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 80,
+  "stem": "In case there is a conflict between the Preamble and other provisions of the Constitution, which will prevail over the other:",
+  "options": {
+   "a": "Preamble will prevail",
+   "b": "Other provision will prevail",
+   "c": "Both will go side by side",
+   "d": "Interpretation of the Supreme Court will prevail."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 81,
+  "stem": "Essential ingredients of the offence of mischief is:",
+  "options": {
+   "a": "Intention to cause destruction of a property",
+   "b": "Intention to change nature of a property",
+   "c": "Intentionally causing wrongful loss or damage to the property of another by destroying or diminishing its value",
+   "d": "None of the above."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 82,
+  "stem": "If a person entrusted with a property dishonestly converts it to his own use, he commits:",
+  "options": {
+   "a": "Fraud",
+   "b": "Cheating",
+   "c": "Criminal misappropriation",
+   "d": "Criminal breach of trust."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 83,
+  "stem": "When by putting any person in fear of injury he is dishonestly induced by another to deliver property it is :",
+  "options": {
+   "a": "Theft",
+   "b": "Dacoity",
+   "c": "Robbery",
+   "d": "Extortion."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 84,
+  "stem": "Theft is committed when:",
+  "options": {
+   "a": "a movable property is taken away secretly without consent of its owner",
+   "b": "a movable property is removed from the custody of its owner",
+   "c": "a movable property is snatched from the hands of its owner",
+   "d": "none of the above."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 85,
+  "stem": "Grievous hurt means:",
+  "options": {
+   "a": "Hurt caused by deadly weapon",
+   "b": "Hurt caused with the intention of committing murder",
+   "c": "Any hurt which endangers life",
+   "d": "Bruises and lacerated wounds."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 86,
+  "stem": "Unlawful assembly means:",
+  "options": {
+   "a": "An assembly of five or more persons having designed a common object",
+   "b": "An assembly of five or more persons having common object to commit offence",
+   "c": "An assembly of three or more persons having common object to commit mischief",
+   "d": "None of the above."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 87,
+  "stem": "Criminal conspiracy means:",
+  "options": {
+   "a": "Agreement between two persons for doing an illegal act",
+   "b": "Plan or design of committing acts to oppose wrong traditions in the society",
+   "c": "Plan or design of forming association to compel Govt. to do an act",
+   "d": "Agreement between two persons for doing an immoral act."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 88,
+  "stem": "If a person instigates, intentionally aids or engages another person to do a thing he is said to have:",
+  "options": {
+   "a": "Abetted such another person",
+   "b": "Conspired with that person",
+   "c": "Becomes member of unlawful assembly",
+   "d": "Designed commission of offence."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 89,
+  "stem": "When a person gains something by unlawful means to which he is not legally entitled it is:",
+  "options": {
+   "a": "Cheating",
+   "b": "Wrongful gain",
+   "c": "Fraud",
+   "d": "Mischief."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 90,
+  "stem": "Culpable homicide means:",
+  "options": {
+   "a": "Attempt to cause death",
+   "b": "Causing death intentionally",
+   "c": "Causing grievous injury",
+   "d": "Causing injury which is likely to cause death."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 91,
+  "stem": "A suit involving unregistered partnership arising from a right from a contract of such partnership is maintainable:",
+  "options": {
+   "a": "If it is filed by such firm against a third party",
+   "b": "If it is between the partners",
+   "c": "If it is filed against the firm by third party claiming to be a partner",
+   "d": "If it is filed by the legal heirs of deceased partner for accounts of such firm."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 92,
+  "stem": "Partnership firm:",
+  "options": {
+   "a": "is a legal entity",
+   "b": "is not a legal entity",
+   "c": "is a company",
+   "d": "is a corporate body."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 93,
+  "stem": "“Partnership” means:",
+  "options": {
+   "a": "Joint venture",
+   "b": "Agreement between the persons to share the profit of a business carried on between them",
+   "c": "Agreement between the persons to do some work",
+   "d": "None of the above."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 94,
+  "stem": "An agreement is void if:",
+  "options": {
+   "a": "One of the party to it is minor",
+   "b": "If consent of one of the party is obtained by misrepresenting it",
+   "c": "If it’s object is unlawful",
+   "d": "None of the above."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 95,
+  "stem": "Agreement to do impossible act is:",
+  "options": {
+   "a": "Voidable",
+   "b": "Void",
+   "c": "Unlawful",
+   "d": "Fraud."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 96,
+  "stem": "Communication of a proposal is complete as against the proposer when:",
+  "options": {
+   "a": "he decides to propose",
+   "b": "when he starts the process of communicating the proposal",
+   "c": "when the proposal reaches the acceptor",
+   "d": "when it is put in a course of transmission to him so as to be out of the power of acceptor."
+  },
+  "ans": null,
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 97,
+  "stem": "A contract between an insurance company and vehicle owner to save the later from consequences of a vehicular accident is a contract of:",
+  "options": {
+   "a": "Guarantee",
+   "b": "Surety",
+   "c": "Bailment",
+   "d": "Indemnity."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 98,
+  "stem": "Delivery of goods is deemed to have been accepted by the buyer when:",
+  "options": {
+   "a": "Price of the goods is paid",
+   "b": "The goods are in transit",
+   "c": "The goods are tendered to him",
+   "d": "Intimation of their acceptance is sent by him."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 99,
+  "stem": "A contract of sale of goods is a contract whereby:",
+  "options": {
+   "a": "The price of the goods is stipulated",
+   "b": "Seller delivers the goods to the buyer",
+   "c": "Seller transfers or agrees to transfer the property in goods to the buyer for a price",
+   "d": "None of the above."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 100,
+  "stem": "Unpaid seller means:",
+  "options": {
+   "a": "A seller who has not agreed to deliver a specific property",
+   "b": "A seller who has not delivered property sold",
+   "c": "A seller who is ready to receive a part of agreed price",
+   "d": "A seller who is not paid or tendered whole of the price agreed."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ }
+]

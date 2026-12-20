@@ -1,0 +1,1279 @@
+[
+ {
+  "qno": 1,
+  "stem": "Police remand under CrPC can be given for a maximum period of:",
+  "options": {
+   "a": "10 days",
+   "b": "15 days",
+   "c": "14 days",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 2,
+  "stem": "For an offence punishable upto 10 years imprisonment, the right to default bail U/S 167 CrPC ripens on the:",
+  "options": {
+   "a": "60th day",
+   "b": "90th day",
+   "c": "61st day",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 3,
+  "stem": "Statutory period U/S 167 CrPC is calculated from:",
+  "options": {
+   "a": "date of first remand",
+   "b": "date of arrest",
+   "c": "date of jail custody",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 4,
+  "stem": "The case Priyanka Srivastava v. State of UP pertains to:",
+  "options": {
+   "a": "Power of Magistrate in directing police investigation",
+   "b": "Sentence hearing",
+   "c": "Examination U/S 313 CrPC",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 5,
+  "stem": "In a case requiring prosecution sanction U/S 197 CrPC, cognizance can be taken:",
+  "options": {
+   "a": "Without the sanction",
+   "b": "Only with the sanction",
+   "c": "Optional at the stage of cognizance",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 6,
+  "stem": "Under Section 30 CrPC, imprisonment in default of fine can be upto:",
+  "options": {
+   "a": "One third of the prescribed sentence",
+   "b": "One-half of the prescribed sentence",
+   "c": "One fourth of the prescribed sentence",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 7,
+  "stem": "Section 235(2) CrPC pertains to:",
+  "options": {
+   "a": "Sentence hearing",
+   "b": "Set off",
+   "c": "Evidence in summons cases",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 8,
+  "stem": "Enquiry or investigation U/S 202 CrPC before issuing process where accused resides beyond the Magistrate’s territorial jurisdiction is:",
+  "options": {
+   "a": "Mandatory",
+   "b": "Discretionary",
+   "c": "Mandatory in case of certain offences only",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 9,
+  "stem": "U/S 215 CrPC, Court has the power to add or alter charge:",
+  "options": {
+   "a": "Only prior to examination U/S 313 CrPC",
+   "b": "Only prior to conclusion of arguments",
+   "c": "Before pronouncement of Judgment",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 10,
+  "stem": "In a summons case, the Magistrate –",
+  "options": {
+   "a": "is empowered to discharge the accused",
+   "b": "is not empowered to discharge the accused",
+   "c": "is empowered only upon an application by accused",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 11,
+  "stem": "Section 34 IPC is a:",
+  "options": {
+   "a": "Substantive offence",
+   "b": "Procedure",
+   "c": "Rule of evidence",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 12,
+  "stem": "Which of the following penal provisions do not pertain to criminal vicarious liability:",
+  "options": {
+   "a": "Section 120B IPC",
+   "b": "Section 34 IPC",
+   "c": "Section 149 IPC",
+   "d": "Section 511 IPC"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 13,
+  "stem": "A sentence for imprisonment for life is treated as:",
+  "options": {
+   "a": "Rigorous imprisonment",
+   "b": "Simple imprisonment",
+   "c": "Partly rigorous partly simple imprisonment",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 14,
+  "stem": "Imprisonment in default of payment of fine is in the nature of:",
+  "options": {
+   "a": "Sentence",
+   "b": "Penalty",
+   "c": "Both sentence and penalty",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 15,
+  "stem": "The entire law relating to private defence is codified:",
+  "options": {
+   "a": "Sections 90–95 IPC",
+   "b": "Sections 110–116 IPC",
+   "c": "Sections 96–105 IPC",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 16,
+  "stem": "A person can commit abetment of an offence by:",
+  "options": {
+   "a": "Instigation",
+   "b": "Conspiracy",
+   "c": "Aid",
+   "d": "All the above"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 17,
+  "stem": "Find the odd man out:",
+  "options": {
+   "a": "Section 302 IPC",
+   "b": "Section 304 Part I IPC",
+   "c": "Section 304 Part II IPC",
+   "d": "Section 304A IPC"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 18,
+  "stem": "Which of the following are essential ingredients of the offence of theft:",
+  "options": {
+   "a": "Dishonest intention",
+   "b": "Moving the property",
+   "c": "Both (A) and (B)",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 19,
+  "stem": "The intention to cause death to constitute homicide can be discernible from:",
+  "options": {
+   "a": "Nature of weapon",
+   "b": "Manner of assault",
+   "c": "Number of injuries",
+   "d": "All the above"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 20,
+  "stem": "Preparation of offence is also punishable under IPC in case of:",
+  "options": {
+   "a": "Theft",
+   "b": "Dacoity",
+   "c": "Murder",
+   "d": "Rape"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 21,
+  "stem": "Under Section 118 Evidence Act, who amongst the following is/are a competent witness:",
+  "options": {
+   "a": "Accused",
+   "b": "Child",
+   "c": "Lunatic",
+   "d": "All the above"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 22,
+  "stem": "Which of the following can be aspects of circumstantial evidence:",
+  "options": {
+   "a": "Motive",
+   "b": "Last seen together",
+   "c": "Alibi",
+   "d": "All the above"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 23,
+  "stem": "‘A’ is charged with travelling without a ticket. Burden of proof:",
+  "options": {
+   "a": "A himself",
+   "b": "Railway",
+   "c": "Both (A) and (B)",
+   "d": "None"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 24,
+  "stem": "For conviction in murder case, recovery of dead body is:",
+  "options": {
+   "a": "Essential",
+   "b": "Not essential",
+   "c": "Information not adequate",
+   "d": "Conditional"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 25,
+  "stem": "Conviction can be based on the testimony of a single witness also. This principle is incorporated in the following provision of the Indian Evidence Act, 1872",
+  "options": {
+   "a": "Section 133",
+   "b": "Section 134",
+   "c": "Section 119",
+   "d": "None"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 26,
+  "stem": "Punishment in criminal cases is:",
+  "options": {
+   "a": "Punitive",
+   "b": "Reformative",
+   "c": "Both Punitive and reformative",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 27,
+  "stem": "What is the evidentiary value of a hostile witness",
+  "options": {
+   "a": "Cannot be relied upon",
+   "b": "Can be relied upon",
+   "c": "Can be relied upon to the extent it supports prosecution case",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 28,
+  "stem": "Which of the following statement is correct:",
+  "options": {
+   "a": "Admission is conclusive proof of matter admitted",
+   "b": "Admission is not conclusive proof of matter admitted",
+   "c": "Admission is not conclusive proof of matter admitted though it may sometimes operate as estoppel in circumstances",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 29,
+  "stem": "The essential ingredients of Section 27 Evidence Act are:",
+  "options": {
+   "a": "Person accused of an offence",
+   "b": "Person in custody of a police officer",
+   "c": "Fact discovered pursuant to information given by such person",
+   "d": "All of the above"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 30,
+  "stem": "Tahsildar Singh v. State of U.P. is a leading case on:",
+  "options": {
+   "a": "Hostile witness",
+   "b": "Accomplice evidence",
+   "c": "Proving contradictions under Section 145 Evidence Act",
+   "d": "Confession"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 31,
+  "stem": "Article 21 of the Constitution encompasses:",
+  "options": {
+   "a": "Right to Life",
+   "b": "Right to fair trial",
+   "c": "Right to fair investigation",
+   "d": "All of the above"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 32,
+  "stem": "Number of years of Judicial Service necessary to be eligible for appointment as High Court Judge:",
+  "options": {
+   "a": "25 years",
+   "b": "20 years",
+   "c": "15 years",
+   "d": "10 years"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 33,
+  "stem": "“Arbitrariness is the antithesis of equality.” This principle is incorporated in the following article of the Constitution of India",
+  "options": {
+   "a": "Article 14",
+   "b": "Article 21",
+   "c": "Article 13",
+   "d": "Article 22"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 34,
+  "stem": "Judicial Review powers can be exercised under:",
+  "options": {
+   "a": "Article 32",
+   "b": "Article 226",
+   "c": "Both (A) and (B)",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 35,
+  "stem": "The term ‘Fraternity’ in the Preamble means:",
+  "options": {
+   "a": "Friendliness",
+   "b": "Statehood",
+   "c": "Brotherhood",
+   "d": "Love and Affection"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 36,
+  "stem": "The doctrine of double jeopardy under the Constitution means:",
+  "options": {
+   "a": "No one can be tried and punished more than once for the same offence",
+   "b": "One can be tried more than once but punished only once",
+   "c": "One can be tried and punished more than once",
+   "d": "One cannot be punished for an offence which did not exist at the time of the act"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 37,
+  "stem": "Under the Transfer of Property Act:",
+  "options": {
+   "a": "The salary of a public officer can be transferred",
+   "b": "The salary of a public officer cannot be transferred",
+   "c": "No such provision is found in the Act",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 38,
+  "stem": "Section 53-A of Transfer of Property Act deals with:",
+  "options": {
+   "a": "Lis pendens",
+   "b": "Part performance",
+   "c": "Mesne profit",
+   "d": "Actionable claim"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 39,
+  "stem": "Under the Transfer of Property Act, Rule against perpetuity has been codified in:",
+  "options": {
+   "a": "Section 17",
+   "b": "Section 16",
+   "c": "Section 15",
+   "d": "Section 14"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 40,
+  "stem": "Section 123 of Transfer of Property Act not applicable to:",
+  "options": {
+   "a": "Christians",
+   "b": "Buddhists",
+   "c": "Jains",
+   "d": "Muslims"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 41,
+  "stem": "Which of the following can be transferred under the provisions of the Transfer of Property Act?",
+  "options": {
+   "a": "The Right to mesne profits",
+   "b": "A Decree for mesne profits",
+   "c": "A transfer of Property to a concubine for future cohabitation",
+   "d": "A Sublease of a farm for the retail sale of opium"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 42,
+  "stem": "Charge under the Transfer of Property Act created by:",
+  "options": {
+   "a": "Act of parties",
+   "b": "Operation of law",
+   "c": "Both (A) and (B)",
+   "d": "Neither (A) nor (B)"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 43,
+  "stem": "Under the provisions of Section 60 A of the Transfer of Property Act, where a mortgagor is entitled to redemption, he may require the mortgagee, instead of re-transferring the property, to assign the mortgage debt and transfer the mortgaged property to such third person as the mortgagor may direct, then the mortgagor—",
+  "options": {
+   "a": "Is not bound to assign and transfer accordingly",
+   "b": "Is bound to assign and transfer accordingly.",
+   "c": "Is bound if the mortgagor assents",
+   "d": "None of the above."
+  },
+  "ans": null,
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 44,
+  "stem": "A gift of immovable property effected by a deed of gift but brought about by undue influence of the donee, though the donor acted voluntarily in making it:",
+  "options": {
+   "a": "Is void",
+   "b": "Is valid and binding",
+   "c": "Is voidable at the donee’s option",
+   "d": "Is voidable at the option of donor"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 45,
+  "stem": "The Transfer of Property Act was enacted in the Year:",
+  "options": {
+   "a": "1880",
+   "b": "1881",
+   "c": "1882",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 46,
+  "stem": "According to the Transfer of Property Act—",
+  "options": {
+   "a": "Instrument means a non-testamentary instrument",
+   "b": "Testamentary instrument",
+   "c": "Both testamentary and non-testamentary instrument.",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 47,
+  "stem": "The word ‘resides’ used in section 19 of the Code of Civil Procedure, 1908 is used for:",
+  "options": {
+   "a": "Natural persons",
+   "b": "Companies",
+   "c": "Tort",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 48,
+  "stem": "Bar to further suit is dealt with under the following provision of the Code of Civil Procedure, 1908:",
+  "options": {
+   "a": "Section 11",
+   "b": "Section 12",
+   "c": "Section 13",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 49,
+  "stem": "In execution of a decree for maintenance, salary of a person can be affected to the extent of:",
+  "options": {
+   "a": "One-fourth",
+   "b": "One-third",
+   "c": "Two-third",
+   "d": "One-half"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 50,
+  "stem": "In every plaint under Section 26 CPC, facts be proved by:",
+  "options": {
+   "a": "Oral evidence",
+   "b": "Affidavit",
+   "c": "Document",
+   "d": "Oral evidence and document"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 51,
+  "stem": "No suit against the Government or Public Officer shall be instituted until expiration of …………….. period next after notice in writing has been delivered—",
+  "options": {
+   "a": "One month",
+   "b": "Two months",
+   "c": "15 days",
+   "d": "90 days"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 52,
+  "stem": "An executing Court can—",
+  "options": {
+   "a": "Modify terms of the decree",
+   "b": "Vary the terms of the decree",
+   "c": "Modify and vary the terms of the decree",
+   "d": "Neither modify nor vary the terms of the decree"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 53,
+  "stem": "Garnishee is:",
+  "options": {
+   "a": "Judgment debtor",
+   "b": "Judgment debtor’s debtor",
+   "c": "Judgment debtor’s creditor",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 54,
+  "stem": "Section 21 of CPC cures:",
+  "options": {
+   "a": "Want of Subject Matter Jurisdiction",
+   "b": "Want of Pecuniary Jurisdiction",
+   "c": "Want of Territorial Jurisdiction",
+   "d": "Both (B) & (C)"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 55,
+  "stem": "The following provision of Code of Civil Procedure, 1908 deals with the consequences of disobedience of an injunction granted by the Court—",
+  "options": {
+   "a": "Order 39, Rule 1",
+   "b": "Order 39, Rule 2-A",
+   "c": "Order 39, Rule 2",
+   "d": "Order 39, Rule 3"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 56,
+  "stem": "Jurisdiction of a Court refers to the power or the extent of the authority of the Court to administer justice with reference to—",
+  "options": {
+   "a": "Local limits",
+   "b": "Subject matter of litigation",
+   "c": "Pecuniary value",
+   "d": "All of the above"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 57,
+  "stem": "‘C’ rents out a music hall to ‘X’ for a series of music concerts for certain days. The hall gets completely destroyed by fire before the scheduled date of concerts. In this cases—",
+  "options": {
+   "a": "‘C’ cannot be discharged from performance of Contract",
+   "b": "Contract becomes voidable at the option of X",
+   "c": "The contract is discharged by impossibility of performance",
+   "d": "The contract is void ab initio."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 58,
+  "stem": "A counter offer is—",
+  "options": {
+   "a": "An invitation to an offer",
+   "b": "An acceptance of the offer",
+   "c": "A rejection of original offer",
+   "d": "Bargain"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 59,
+  "stem": "An agreement not to pursue legal remedy but to refer the dispute to arbitrator U/S 28 of Indian Contract Act, 1872—",
+  "options": {
+   "a": "Void",
+   "b": "Voidable",
+   "c": "Valid",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 60,
+  "stem": "The rules laid down in case of MC Mehta V. Union of India, AIR 1987 SC 965 (Oleum Gas leak case) is—",
+  "options": {
+   "a": "Identical with the Rule of Strict Liability in Rylands v. Fletcher",
+   "b": "More liberal than rules in Rylands v. Fletcher",
+   "c": "More stringent than rules in Rylands v. Fletcher",
+   "d": "Totally unconnected with the rules in Rylands v. Fletcher"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 61,
+  "stem": "Who amongst the following persons was not a former Chief Justice of Gauhati High Court—",
+  "options": {
+   "a": "Justice Sudhanshu Dhulia",
+   "b": "Justice RM Chhaya",
+   "c": "Justice Muralidhar",
+   "d": "Justice Ajit Singh"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 62,
+  "stem": "Which Bollywood movie was made on the theme of ‘grave and sudden provocation’.",
+  "options": {
+   "a": "Badla",
+   "b": "Rustom",
+   "c": "Talaash",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 63,
+  "stem": "Jacob Mathew v. State of Punjab is a leading case of Supreme Court on the subject of—",
+  "options": {
+   "a": "Police Encounter",
+   "b": "Public Service",
+   "c": "Medical Negligence",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 64,
+  "stem": "In the case of Mahender Chawla v. Union of India, the Supreme Court issued important directions on the subject of—",
+  "options": {
+   "a": "Witness Protection",
+   "b": "Arrest",
+   "c": "Registration of FIR",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 65,
+  "stem": "The famous judge who was associated with the Habeas Corpus case:",
+  "options": {
+   "a": "Justice Dalveer Bhandari",
+   "b": "Justice RM Lodha",
+   "c": "Justice Hans Raj Khanna",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 66,
+  "stem": "The book “Before Memory Fades” has been written by:",
+  "options": {
+   "a": "Harish Salve",
+   "b": "Soli Sorabjee",
+   "c": "Shanti Bhushan",
+   "d": "Fali S Nariman"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 67,
+  "stem": "The National Investigation Agency (NIA) was established by Govt. of India to investigate:",
+  "options": {
+   "a": "Terrorism related crimes",
+   "b": "Corruption cases",
+   "c": "Drugs related cases",
+   "d": "All of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 68,
+  "stem": "The object of the following writ is to prevent a person to hold a public office which he is not legally entitled to hold",
+  "options": {
+   "a": "Mandamus",
+   "b": "Certiorari",
+   "c": "Quo warranto",
+   "d": "Prohibition"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 69,
+  "stem": "Election Commission is a:",
+  "options": {
+   "a": "Constitutional body",
+   "b": "Political body",
+   "c": "Quasi-judicial and quasi-political body",
+   "d": "Judicial body"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 70,
+  "stem": "World Consumer Rights Day is on:",
+  "options": {
+   "a": "5th June",
+   "b": "15th March",
+   "c": "10th April",
+   "d": "15th September"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 71,
+  "stem": "Doctor is related to diagnosis in the same way as Judge is related to—",
+  "options": {
+   "a": "Court",
+   "b": "Punishment",
+   "c": "Lawyer",
+   "d": "Judgment"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 72,
+  "stem": "Constitution is to amendment as book is to—",
+  "options": {
+   "a": "Errata",
+   "b": "Contents",
+   "c": "Preface",
+   "d": "Acknowledgement"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 73,
+  "stem": "An ‘encumbrance’ in legal parlance is a—",
+  "options": {
+   "a": "Grant of property",
+   "b": "Gift of property",
+   "c": "Restriction on property",
+   "d": "Liability on property"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 74,
+  "stem": "In a certain language MADRAS is coded as NBESBT, than how is BOMBAY coded in that language—",
+  "options": {
+   "a": "CPNCBX",
+   "b": "CPNCBZ",
+   "c": "CPOCBZ",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 75,
+  "stem": "Doli Incapax implies—",
+  "options": {
+   "a": "Incapable of crime",
+   "b": "New decision",
+   "c": "Immatured Act",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 76,
+  "stem": "Judges of the High court are appointed by—",
+  "options": {
+   "a": "Chief Justice of India",
+   "b": "Chief Justice of the High Court",
+   "c": "President of India",
+   "d": "Prime Minister"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 77,
+  "stem": "Arun said “this girl is the wife of the son of the only child of my mother”. Who is Arun to the girl?",
+  "options": {
+   "a": "Father",
+   "b": "Grandfather",
+   "c": "Husband",
+   "d": "Father-in-law"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 78,
+  "stem": "Your conduct smacks ……………… recklessness.",
+  "options": {
+   "a": "Of",
+   "b": "with",
+   "c": "from",
+   "d": "in"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 79,
+  "stem": "Choose the correctly spelt word—",
+  "options": {
+   "a": "Exagerate",
+   "b": "Exedgerate",
+   "c": "Exaggerate",
+   "d": "Exeggerate"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 80,
+  "stem": "Choose the wrongly spelt word—",
+  "options": {
+   "a": "Illegal",
+   "b": "Illitrate",
+   "c": "Illegitimate",
+   "d": "Illegible"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 81,
+  "stem": "“Subpoena” means—",
+  "options": {
+   "a": "Under judicial consideration.",
+   "b": "To maintain present state of affairs.",
+   "c": "An order of a Court to a person to appear and give evidence before it.",
+   "d": "Minimum of persons necessary for conduct of Parliament proceedings."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 82,
+  "stem": "The Judge disposed……………… the matter within a short period",
+  "options": {
+   "a": "Off",
+   "b": "Of",
+   "c": "With",
+   "d": "Nil"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 83,
+  "stem": "Which of the following is always found in ‘Bravery’?",
+  "options": {
+   "a": "Courage",
+   "b": "Experience",
+   "c": "Power",
+   "d": "Knowledge"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 84,
+  "stem": "Statement- All terrorists are guilty. All terrorists are criminals. Therefore, conclusion is—",
+  "options": {
+   "a": "Either all criminals are guilty or all guilty are criminals.",
+   "b": "Some guilty persons are criminals.",
+   "c": "Generally criminals are guilty.",
+   "d": "Crime and guilt go together."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 85,
+  "stem": "Statement- Some bottles are drinks. All drinks are cups. Therefore, conclusion is\n(A) Some bottles are cups\n(B) Some cups are drinks\n(C) All drinks are bottles\n(D) Both (A) and (B)\n85. If misdemeanor: Felony, then",
+  "options": {
+   "a": "Mishap: Catastrope",
+   "b": "Crime: Degree",
+   "c": "Thief: Burglar",
+   "d": "Police: Prison"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 87,
+  "stem": "If Lawyer: Litigation, then",
+  "options": {
+   "a": "Lexicographer: Copy",
+   "b": "Marauder: Pillage",
+   "c": "Harbinger: Mask",
+   "d": "Director: Board"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 88,
+  "stem": "If Preamble: Constitution, then\n(A) Word: Dictionary\n(8) Contents: Magazine\n(C) Explanation: Poetry\n(D) Preface: Book",
+  "options": {},
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 89,
+  "stem": "{Majlis: Diet:Knessat}. What do these have in common?",
+  "options": {
+   "a": "These are foreign languages",
+   "b": "These are the Parliaments of Countries",
+   "c": "These are names of foods eaten in different countries",
+   "d": "These are old names of certain Countries"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 90,
+  "stem": "The President of USA has the following term limits-\n(A) Two 5 year tems\n(8) Two 4 year tems\n(C) Single 4 year term\n(D) No term limit",
+  "options": {},
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 91,
+  "stem": "শিলবৰ বাজ-বজত আদি গীত লোকক কোৱা হয়—",
+  "options": {
+   "a": "সোণাৰী",
+   "b": "মূলে",
+   "c": "ঠেঙাৰী",
+   "d": "মৰ্মীয়া"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 92,
+  "stem": "কোন কবিয়ে ভাগৱত অসমীয়ালৈ অনুবাদ কৰিছিল?",
+  "options": {
+   "a": "শংকৰদেৱ",
+   "b": "মাধৱদেৱ",
+   "c": "হেমচন্দ্ৰ বৰুৱা",
+   "d": "মধুৰাম নাথ"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 93,
+  "stem": "কোনজন অসমীয়া কবি অসমৰ ‘ৱৰ্ডছৱৰ্থ’ (Wordsworth) ৰূপে পৰিচিত?",
+  "options": {
+   "a": "হীৰেণ ভট্টাচাৰ্য",
+   "b": "মহেন্দ্ৰ বৰঠাকুৰ",
+   "c": "নৱকান্ত বৰুৱা",
+   "d": "জ্যোতি প্ৰসাদ আগৰৱালা"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 94,
+  "stem": "‘দঁতাল’ শব্দৰ অৰ্থ কি?",
+  "options": {
+   "a": "দাঁতলি",
+   "b": "দঁতালি",
+   "c": "মাধুৰী",
+   "d": "ঠাই"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 95,
+  "stem": "শব্দৰ বিপৰীত অৰ্থ কি?",
+  "options": {
+   "a": "নিকৃষ্ট",
+   "b": "সংকীৰ্ণ",
+   "c": "বিশাল",
+   "d": "বিস্তাৰ"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 96,
+  "stem": "তলৰ কোনটো শব্দ ‘আকাশ’ শব্দৰ সমাৰ্থক শব্দ নহয়—",
+  "options": {
+   "a": "গগন",
+   "b": "ব্যোম",
+   "c": "গহন",
+   "d": "বতনী"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 97,
+  "stem": "‘নমস্কাৰ’ শব্দৰ সন্ধি ভাঙিলে তলৰ কোনটো শুদ্ধ হ’ব—",
+  "options": {
+   "a": "নমঃ + কাৰ",
+   "b": "ন + মস্কাৰ",
+   "c": "নমঃ + স্কাৰ",
+   "d": "নম + স্কাৰ"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 98,
+  "stem": "‘Advocate’ শব্দটোৰ অসমীয়া কি?",
+  "options": {
+   "a": "অধিবক্তা",
+   "b": "বিশেষজ্ঞ",
+   "c": "অধিকাৰী",
+   "d": "প্ৰাধিকাৰী"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 99,
+  "stem": "‘আলসৰ ল’ৰা’ মানে কি?",
+  "options": {
+   "a": "স্থিতাপি নোহোৱা",
+   "b": "অতি মৰমৰ",
+   "c": "অলস লোক",
+   "d": "ধুনীয়া"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 100,
+  "stem": "‘ধৰনী’ শব্দৰ সমাৰ্থক শব্দ হ’ল—",
+  "options": {
+   "a": "অৱিৰাম",
+   "b": "নিনি",
+   "c": "কুসুম",
+   "d": "মেদিনী"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ }
+]

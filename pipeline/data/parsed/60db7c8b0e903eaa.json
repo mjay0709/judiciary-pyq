@@ -1,0 +1,1302 @@
+[
+ {
+  "qno": 1,
+  "stem": "Indian Constitution is:",
+  "options": {
+   "a": "Unitary",
+   "b": "Federal",
+   "c": "Quasi-federal",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 2,
+  "stem": "The words ‘socialist’ and ‘secular’ were added in the Preamble of the Indian Constitution by the _________ Constitutional Amendment:",
+  "options": {
+   "a": "42nd",
+   "b": "32nd",
+   "c": "25th",
+   "d": "9th"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 3,
+  "stem": "“Equality of opportunity in matters of public employment” is provided under Article __________.",
+  "options": {
+   "a": "14",
+   "b": "15",
+   "c": "16",
+   "d": "17"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 4,
+  "stem": "The President can make laws, when the Parliament is not in session by issuing ___________.",
+  "options": {
+   "a": "Orders",
+   "b": "Bills",
+   "c": "Ordinance",
+   "d": "Notification"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 5,
+  "stem": "In which of the following cases, the Supreme Court held that the Union Government cannot dismiss a duly elected State Government on the sole ground that the ruling party in the state suffered an overwhelming defeat in the election of the Lok Sabha?",
+  "options": {
+   "a": "S. R. Bommai v. Union of India",
+   "b": "Karlijnanidhi v. Union of India",
+   "c": "Jayalalitha v. State",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 6,
+  "stem": "The power of the Supreme Court of India to decide disputes between the Centre and the States falls under its ____________.",
+  "options": {
+   "a": "Advisory jurisdiction",
+   "b": "Appellate jurisdiction",
+   "c": "Original jurisdiction",
+   "d": "Constitutional jurisdiction"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 7,
+  "stem": "In which of the following cases, the Supreme Court used its power of Judicial review?",
+  "options": {
+   "a": "Golaknath Case",
+   "b": "Bank Nationalization Case",
+   "c": "Minerva Mills Case",
+   "d": "All of the above"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 8,
+  "stem": "The Supreme Court considered the scope of Freedom of speech and expression under Article 19(1)(a) for the first time in _________",
+  "options": {
+   "a": "Cross Roads Case",
+   "b": "K. A. Abbas Case",
+   "c": "Bandit Queen Case",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 9,
+  "stem": "In which of the following cases, the Supreme Court held that the right to legal aid is a Fundamental Right?",
+  "options": {
+   "a": "Sunil Batra Case",
+   "b": "M. H. Hoskot Case",
+   "c": "Prem Shanker Shukla Case",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 10,
+  "stem": "Reservation of seats for the Scheduled Castes and Scheduled Tribes in every Panchayat is provided under Article ___________ of Constitution of India.",
+  "options": {
+   "a": "2430",
+   "b": "2740",
+   "c": "2750",
+   "d": "2720"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 11,
+  "stem": "In which of the following provisions ‘mesne profit’ has been defined in the Code of Civil Procedure?",
+  "options": {
+   "a": "Section 2(4)",
+   "b": "Section 2(8)",
+   "c": "Section 2(12)",
+   "d": "Section 2(14)"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 12,
+  "stem": "Pecuniary jurisdiction of the court is contained in _____________ of Code of Civil Procedure.",
+  "options": {
+   "a": "Section 6",
+   "b": "Section 7",
+   "c": "Section 8",
+   "d": "Section 9"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 13,
+  "stem": "Principle of res judicata applies to",
+  "options": {
+   "a": "Suits only",
+   "b": "Execution proceedings only",
+   "c": "Arbitration proceedings only",
+   "d": "Suits as well as execution proceedings"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 14,
+  "stem": "Which of the following Section of the Code of Civil Procedure, 1908 deals with stay of suits?",
+  "options": {
+   "a": "Section 9",
+   "b": "Section 10",
+   "c": "Section 11",
+   "d": "Section 12"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 15,
+  "stem": "A suit for the partition of immovable property, shall be instituted in the court within the local limits of whose jurisdiction the",
+  "options": {
+   "a": "Property is situated",
+   "b": "Plaintiff resided",
+   "c": "Defendant resided",
+   "d": "Any of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 16,
+  "stem": "Which of the following provisions under the Code of Civil Procedure, 1908 deals with rejection of plaint?",
+  "options": {
+   "a": "Order 7, Rule 7",
+   "b": "Order 7, Rule 8",
+   "c": "Order 7, Rule 10",
+   "d": "Order 7. Rule 11"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 17,
+  "stem": "Which of the following order deals with issue and service of summons?",
+  "options": {
+   "a": "Order V",
+   "b": "Order VI",
+   "c": "Order VII",
+   "d": "Order IV"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 18,
+  "stem": "Defendant failed to file a written statement even after the stipulated time. The court pronounced the judgement. It is:",
+  "options": {
+   "a": "Legal",
+   "b": "Illegal",
+   "c": "Justifiable",
+   "d": "Irregular"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 19,
+  "stem": "An application to set aside an ex parte decree shall be filed before",
+  "options": {
+   "a": "The High Court",
+   "b": "The court which passed the decree",
+   "c": "The court to which an appeal lies from the decree",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 20,
+  "stem": "In a suit by A against B, C and D, ex parte decree was passed. C and D were not served with summons while B was served. In such a situation :",
+  "options": {
+   "a": "Decree against all of them can be set aside",
+   "b": "Decree against B cannot be set aside",
+   "c": "Decree against all of them can- not be set aside",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 21,
+  "stem": "An accused arrested can be kept in custody without producing him before the magistrate, after his arrest for a period of",
+  "options": {
+   "a": "12 hours",
+   "b": "24 hours",
+   "c": "48 hours",
+   "d": "90 days"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 22,
+  "stem": "Section 41A, 41B, 41C and 41D were incorporated in the Code of Criminal Procedure, 1973 by :",
+  "options": {
+   "a": "The Code of Criminal Procedure (Amendment) Act, 2005",
+   "b": "The Code of Criminal Procedure (Amendment) Act, 2006",
+   "c": "The Code of Criminal Procedure (Amendment) Act, 2008",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 23,
+  "stem": "In which of the following cases, the Supreme Court held that ‘no arrest can be made because it is Iawful for the police officer to do so. The existence of the power to arrest is one thing and the justification for the exercise of it is quite another. The police officer must be able to justify the arrest apart from his power to do so’?",
+  "options": {
+   "a": "State of Gujarat v. Lal Singh",
+   "b": "Joginder Kumar v. State of UP",
+   "c": "Nandini Satpathy v. P. L. Dani",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 24,
+  "stem": "When a police officer files a report under Section 195(1)(a) of CrPC, it is known as a ________",
+  "options": {
+   "a": "Complaint",
+   "b": "Refer Report",
+   "c": "Police Report",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 25,
+  "stem": "Offence for which, a police officer, has no authority to arrest without warrant is called a _________.",
+  "options": {
+   "a": "Bailable offence",
+   "b": "Non-cognizable offence",
+   "c": "Non-compoundable offence",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 26,
+  "stem": "The accused filed an application before the magistrate to allow him to appear through his power of attorney holder. The magistrate allowed the petition. The order is ___________.",
+  "options": {
+   "a": "Legal",
+   "b": "Illegal",
+   "c": "Improper",
+   "d": "Irregular"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 27,
+  "stem": "Executive Magistrates are appointed under _____________ of the Code of Criminal Procedure, 1973.",
+  "options": {
+   "a": "Section 20",
+   "b": "Section 18",
+   "c": "Section 14",
+   "d": "Section 15"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 28,
+  "stem": "Which of the following Sections of the Code of Criminal Procedure, 1973 deals with conditional order for removal of nuisance?",
+  "options": {
+   "a": "Section 133",
+   "b": "Section 134",
+   "c": "Section 135",
+   "d": "Section 136"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 29,
+  "stem": "Chapter XI of the Code of Criminal Procedure, 1973 deals with :",
+  "options": {
+   "a": "Maintenance to wives, children and parents",
+   "b": "Maintenance of public order and tranquility",
+   "c": "Preventive action of police",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 30,
+  "stem": "A new proviso was added to Section 157(1) of the Code of Criminal Procedure, 1973 by the Code of Criminal Procedure (Amendment) Act, 2008 in relation to an offence of:",
+  "options": {
+   "a": "Murder",
+   "b": "Rape",
+   "c": "Terrorist Acts",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 31,
+  "stem": "Which of the following Sections of the Indian Evidence Act deals with the relevancy of admissions and confessions?",
+  "options": {
+   "a": "Sections 6 — 16",
+   "b": "Sections 17 — 31",
+   "c": "Sections 32 — 33",
+   "d": "Sectiôns 34 — 39"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 32,
+  "stem": "Motive is insignificant when _____.",
+  "options": {
+   "a": "Direct evidence is available",
+   "b": "Direct evidence is not available",
+   "c": "Only circumstantial evidence is available",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 33,
+  "stem": "An admission may be ___________ in nature.",
+  "options": {
+   "a": "Oral",
+   "b": "Documentary",
+   "c": "Oral and Documentary",
+   "d": "Oral or documentary or contained in electronic form"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 34,
+  "stem": "In order to make the confession admissible, the person",
+  "options": {
+   "a": "May not be an accused at the time of making confession",
+   "b": "Must be an accused at the time of making the confession",
+   "c": "Must be a suspect at the time of making the confession",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 35,
+  "stem": "In which of the following cases did the Supreme Court held that a retracted confession can be used against the accused and it is not against Article 20(3) of the Constitution of India?",
+  "options": {
+   "a": "Mubarak Ali v. State",
+   "b": "Palwinder Kaur v. State of Punjab",
+   "c": "Kalawati and another v. State of HP",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 36,
+  "stem": "A and B are jointly tried for the murder of C. It is proved that A said, ‘B and I murdered C’. The court may consider the effect of this confession as against __________.",
+  "options": {
+   "a": "A only",
+   "b": "Bonly",
+   "c": "Both A and B",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 37,
+  "stem": "Section 114A was introduced by the Criminal Law Amendment Act, 1983, following the widespread protest against the judgement in the ___________",
+  "options": {
+   "a": "Mathura Case",
+   "b": "Vishakha Case",
+   "c": "Nanavati Case",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 38,
+  "stem": "The examination of a witness by the party who calls him shall be called ________.",
+  "options": {
+   "a": "Re-examination",
+   "b": "Cross examination",
+   "c": "Examination-in-chief",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 39,
+  "stem": "Previous judgments are relevant to support the plea of __________ in civil cases.",
+  "options": {
+   "a": "Res judicata",
+   "b": "Res-subjudice",
+   "c": "Limitation",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 40,
+  "stem": "The contents of a document can be proved by",
+  "options": {
+   "a": "Primary evidence only",
+   "b": "Direct evidence only",
+   "c": "Primary or secondary evidence",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 41,
+  "stem": "A, who knows swimming, failed to save the life of a drowning child and the child died as a result of A’s omission.",
+  "options": {
+   "a": "A is liable for not saving the drowning child",
+   "b": "A is not liable for not saving the drowning child",
+   "c": "Act is protected by general exceptions of the Indian Penal Code",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 42,
+  "stem": "A person who consents, suffer no injury is known as :",
+  "options": {
+   "a": "De minimis non curat lex",
+   "b": "Actus non facit reum nisi mens sit rea",
+   "c": "Volenti non-fit injuria",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 43,
+  "stem": "Which of the following Sections of the Indian Penal Code deals with right of private defence of the body and of the property?",
+  "options": {
+   "a": "Section 98",
+   "b": "Section 96",
+   "c": "Section 97",
+   "d": "Section 99"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 44,
+  "stem": "A instigates B to murder D. B in pursuance of the instigation stabs D. D recovers from the wound.",
+  "options": {
+   "a": "A is guilty of instigating B to commit murder",
+   "b": "A is guilty of attempt to murder",
+   "c": "A is not guilty since intended act did not happen",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 45,
+  "stem": "Obstructing public servant in discharge of public functions is an offence punishable under _______ of the Indian Penal Code.",
+  "options": {
+   "a": "Section 186",
+   "b": "Section 187",
+   "c": "Section 188",
+   "d": "Section 189"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 46,
+  "stem": "A, knowing that B has murdered Z, assists B to hire the body with the intention of screening B from punishment. Under which of the following Sections of the Indian Penal Code can A be punished?",
+  "options": {
+   "a": "Section 200",
+   "b": "Section 201",
+   "c": "Section 202",
+   "d": "Section 203"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 47,
+  "stem": "A doctor registered as a medical practitioner and entitled to practice in Homoeopathy only, prescribed an allopathic medicine to the patient. The patient died. The doctor is guilty of:",
+  "options": {
+   "a": "Death by rash and negligent act",
+   "b": "Murder",
+   "c": "Culpable homicide not amounting to murder",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 48,
+  "stem": "Criminal Breach of Trust is defined under _________ of the Indian Penal Code.",
+  "options": {
+   "a": "Section 403",
+   "b": "Section 404",
+   "c": "Section 405",
+   "d": "Section 406"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 49,
+  "stem": "In which of the following cases, the Supreme Court held that legal and valid marriage is not a necessary ingredient to attract Section 498A of the Indian Penal Code?",
+  "options": {
+   "a": "Reema Agarwal v. Anupam and others",
+   "b": "Sushil Kumar Sharma v. Union of India and others",
+   "c": "Arun Vyas v. Anita Vyas",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 50,
+  "stem": "A makes an attempt to pick the pocket of by thrusting his hand into Z’s pocket. A fails in the attempt in consequence of Z’s having nothing in his pocket.",
+  "options": {
+   "a": "A is guilty under Section 511 of the Indian Penal Code",
+   "b": "Ais not guilty under Section 511 of the Indian Penal Code",
+   "c": "A is guilty of no offence",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 51,
+  "stem": "Which of the following Sections of the Limitation Act, 1963 deals with expiry of prescribed period when court is closed?",
+  "options": {
+   "a": "2",
+   "b": "3",
+   "c": "4",
+   "d": "5"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 52,
+  "stem": "An order made on an application filed beyond the period of limitation is _______.",
+  "options": {
+   "a": "legal",
+   "b": "Without jurisdiction",
+   "c": "Irregular",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 53,
+  "stem": "In a suit for recovery of possession of a house from a deemed trustee of wakf property __________.",
+  "options": {
+   "a": "No limitation applies",
+   "b": "Limitation is applicable",
+   "c": "Depends",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 54,
+  "stem": "The period of limitation for filing an application for the execution of any decree (other than a decree granting a mandatory injunction) or order of any civil court is :",
+  "options": {
+   "a": "1 year",
+   "b": "2 years",
+   "c": "3 years",
+   "d": "12 years"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 55,
+  "stem": "Exclusion of time under Section 14 is :",
+  "options": {
+   "a": "Mandatory",
+   "b": "Discretionary",
+   "c": "Directory",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 56,
+  "stem": "Which of the following Sections of the Limitation Act, 1963 deals with the ‘Effect of substituting or adding new plaintiff or defendant’",
+  "options": {
+   "a": "21",
+   "b": "22",
+   "c": "23",
+   "d": "24"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 57,
+  "stem": "In case of a suit for compensation for an act which does not give rise to a cause of action unless some specific injury actually results there from, the period of limitation shall be computed from the time :",
+  "options": {
+   "a": "When the injury results",
+   "b": "When the act occurred",
+   "c": "Depends",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 58,
+  "stem": "The jurisdiction to great exemption under Section 14 of Limitation Act, 1963 is given exclusively to :",
+  "options": {
+   "a": "Civil Court",
+   "b": "High Court",
+   "c": "Supreme Court",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 59,
+  "stem": "The period of limitation for a suit for compensation for infringing copyright or any other exclusive privilege is __________.",
+  "options": {
+   "a": "1 year",
+   "b": "2 years",
+   "c": "3 years",
+   "d": "12 years"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 60,
+  "stem": "The period of limitation for filing an application to set aside a decree passed ex parte to rehear an appeal heard ex parte, is :",
+  "options": {
+   "a": "10 days",
+   "b": "30 days",
+   "c": "90 days",
+   "d": "1 year"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 61,
+  "stem": "A vested interest created in favour of an unborn person comes under __________.",
+  "options": {
+   "a": "Section 20",
+   "b": "Section 24",
+   "c": "Section 19",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 62,
+  "stem": "Actionable claim means claim to any:",
+  "options": {
+   "a": "Debt or beneficial interest",
+   "b": "Debt alone",
+   "c": "Beneficial interest, other than debt",
+   "d": "All of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 63,
+  "stem": "Doctrine of Election in the Transfer of Property Act, 1882 is provided under __________.",
+  "options": {
+   "a": "Section 35",
+   "b": "Section 38",
+   "c": "Section 34",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 64,
+  "stem": "The term ‘Transfer of Property’ is defined in the Transfer of Property Act, 1882 in :",
+  "options": {
+   "a": "Section 3",
+   "b": "Section 5",
+   "c": "Section 2(a)",
+   "d": "Not defined in the Act"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 65,
+  "stem": "The registration of mortgage is not required where the mortgage is: ___________.",
+  "options": {
+   "a": "Simple mortgage",
+   "b": "Anomalous mortgage",
+   "c": "English mortgage",
+   "d": "Mortgage by deposit of title deeds"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 66,
+  "stem": "Any provisions made as a clog on redemption is __________.",
+  "options": {
+   "a": "Void",
+   "b": "Voidable",
+   "c": "Valid",
+   "d": "Enforceable"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 67,
+  "stem": "The lease of immovable property is terminable by either party by a notice of ___________.",
+  "options": {
+   "a": "15 days",
+   "b": "3 months",
+   "c": "1month",
+   "d": "6 months"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 68,
+  "stem": "Puisne mortgagee is the :",
+  "options": {
+   "a": "Assignee of the equity of redemption",
+   "b": "Co-mortgagee",
+   "c": "Subsequent mortgagee",
+   "d": "All of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 69,
+  "stem": "In a lease of immovable property what is transferred, is the ___________.",
+  "options": {
+   "a": "Interest in the property",
+   "b": "Right to enjoy the property",
+   "c": "Mesne profit",
+   "d": "Possession alone"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 70,
+  "stem": "Transfer of immovable property made with intent to defeat or delay the creditors of the transferor is known as _________.",
+  "options": {
+   "a": "Feeding the grant",
+   "b": "Transfer lis pendens",
+   "c": "Fraudulent transfer",
+   "d": "Transfer by ostensible owner"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 71,
+  "stem": "The rule in Pinnel’s Case relates to :",
+  "options": {
+   "a": "Part performance",
+   "b": "Minor’s contract",
+   "c": "Fraud",
+   "d": "Undue influence"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 72,
+  "stem": "When an offer is addressed to the public at large, the offer is called :",
+  "options": {
+   "a": "Advertisement",
+   "b": "Specific offer",
+   "c": "General offer",
+   "d": "Auction"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 73,
+  "stem": "X makes a proposal to Y, which Y accepts. But before the acceptance comes to the knowledge of X, Y revokes his acceptance by telegram. When is the revocation complete?",
+  "options": {
+   "a": "When the telegram is dispatched",
+   "b": "When the telegram is received by X",
+   "c": "When the contents of the telegram come to the knowledge of X",
+   "d": "When X accepts the revocation"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 74,
+  "stem": "‘A’ threatened to commit suicide his wife and son if refused to execute a deed in his favour. They executed the deed. The deed is said to have been obtained by ________.",
+  "options": {
+   "a": "Fraud",
+   "b": "Undue influence",
+   "c": "Coercion",
+   "d": "Misrepresentation"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 75,
+  "stem": "Wagering agreements are void but collateral transactions will be __________.",
+  "options": {
+   "a": "Void",
+   "b": "Voidable",
+   "c": "Valid",
+   "d": "Valid, at the discretion of court"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 76,
+  "stem": "Owner of a cinema-hall contracts to exhibit a film in the month of October. In the month of September, the hall collapsed during an earthquake. The contract ____________.",
+  "options": {
+   "a": "Is valid and binds the owner of the cinema-hall to exhibit the film",
+   "b": "Is not frustrated",
+   "c": "Has become impossible to perform",
+   "d": "Has to be honoured and so the owner should reconstruct the hall to exhibit the film"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 77,
+  "stem": "If a person accepts a lesser sum of money than what was contracted for a discharge of the whole debt, it is known as _____________.",
+  "options": {
+   "a": "Remission",
+   "b": "Alteration",
+   "c": "Rescission",
+   "d": "Waiver"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 78,
+  "stem": "Under English law a contract of insurance other than life insurance is _________.",
+  "options": {
+   "a": "Contract of agency",
+   "b": "Contingent contract",
+   "c": "Contract of guarantee",
+   "d": "Contract of indemnity"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 79,
+  "stem": "The leading case Carlill v. Carbolic Smoke Ball Co. relates to :",
+  "options": {
+   "a": "Capacity of parties",
+   "b": "Minor’s agreement",
+   "c": "General offer",
+   "d": "Tender"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 80,
+  "stem": "‘Consensus ad idem’ means :",
+  "options": {
+   "a": "Consent of the parties obtained illegally",
+   "b": "Parties identified the same thing in the same sense",
+   "c": "Contract between the same parties",
+   "d": "Contract without consent"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 81,
+  "stem": "Distribution of property among heirs in Class II of the Schedule under Section 11 shall be divided between them ____.",
+  "options": {
+   "a": "One share",
+   "b": "Equally",
+   "c": "1/3rd share",
+   "d": "1/4th share"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 82,
+  "stem": "Who among the following is a Class — I heir?",
+  "options": {
+   "a": "Brother’s son",
+   "b": "Sister’s son",
+   "c": "Brother’s daughter",
+   "d": "None of the above"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 83,
+  "stem": "Coparcenary is ___________.",
+  "options": {
+   "a": "A creature of Hindu law",
+   "b": "Created by agreement between parties",
+   "c": "Created by act of parties",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 84,
+  "stem": "A person who dies without making testamentary disposition in respect of his property under Section 3(g) is ________.",
+  "options": {
+   "a": "Coparcener",
+   "b": "Intestate",
+   "c": "Testator",
+   "d": "Legatee"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 85,
+  "stem": "General rules of succession in the case of the succession of the female Hindus are dealt with under ____________.",
+  "options": {
+   "a": "Section 16",
+   "b": "Section 20",
+   "c": "Section 21",
+   "d": "Section 15"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 86,
+  "stem": "A widow inherits property of her husband on his death. Whether a subsequent re-marriage would divest her of property in view of Section 24 and Section 14 of the Hindu Succession Act, 1956?",
+  "options": {
+   "a": "Yes",
+   "b": "No",
+   "c": "Depends",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 87,
+  "stem": "One who shares (equally) with others in inheritance in the estate of a common ancestor is called a",
+  "options": {
+   "a": "Cognate",
+   "b": "Coparcener",
+   "c": "Agnate",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 88,
+  "stem": "As per Section 14 of the Hindu Succession Act, 1956 any property possessed by a female Hindu, whether acquired before or after the commencement of the Act shall be held by her as",
+  "options": {
+   "a": "A full owner",
+   "b": "A limited owner",
+   "c": "Joint owner",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 89,
+  "stem": "Which Section of the Indian Succession Act, 1925 defines codicil ‘?",
+  "options": {
+   "a": "Section 2(f)",
+   "b": "Section 2(a)",
+   "c": "Section 2(b)",
+   "d": "Section 2(h )"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 90,
+  "stem": "A will or any part of a will, the making of which has been caused by fraud or coercion or by such importunity is :",
+  "options": {
+   "a": "Valid",
+   "b": "Void",
+   "c": "Voidable",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 91,
+  "stem": "The specific performance of any contract specified in Section 10 of the Specific Relief Act may be enforced _________.",
+  "options": {
+   "a": "As of right",
+   "b": "As per discretion of court",
+   "c": "Mandatorily",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 92,
+  "stem": "What is the period of limitation fixed for filing a suit for specific performance of a contract ?",
+  "options": {
+   "a": "2 years",
+   "b": "3 years",
+   "c": "7 years",
+   "d": "14 years"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 93,
+  "stem": "Which of the following Sections of the Specific Relief Act deals with specific performance of part of contract?",
+  "options": {
+   "a": "Section 12",
+   "b": "Section 13",
+   "c": "Section 14",
+   "d": "Section 15"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 94,
+  "stem": "In which of the following cases has the Supreme Court held that when granting of damages is an adequate relief, the specific performance would be refused?",
+  "options": {
+   "a": "Prakash Chandra v. Angadlal",
+   "b": "Maria v. Bilkees",
+   "c": "Chand Rani v. Kamal Rani",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 95,
+  "stem": "A party who has rescinded a contract",
+  "options": {
+   "a": "Can recover damages",
+   "b": "Cannot recover damages",
+   "c": "Depends",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 96,
+  "stem": "In a suit for specific performance of a contract, the plaintiff may also claim compensation for its breach",
+  "options": {
+   "a": "In addition to such performance",
+   "b": "In substitution of such performance",
+   "c": "Either in addition to or in substitution of such performance",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 97,
+  "stem": "A declaration made under Section 34 is binding on",
+  "options": {
+   "a": "The parties of the suit",
+   "b": "Persons claiming through them respectively",
+   "c": "Where any of the parties are trustees, on the persons for whom, if in existence at the date of the declaration, such parties would be trustees",
+   "d": "All of the above"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 98,
+  "stem": "Perpetual injunction is defined in Section ____________ of the Specific Relief Act.",
+  "options": {
+   "a": "Section 36",
+   "b": "Section 37",
+   "c": "Section 38",
+   "d": "Section 39"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 99,
+  "stem": "A party can file a suit for rectification _________.",
+  "options": {
+   "a": "At any time when fraud is discovered",
+   "b": "At any time a mistake has come to light",
+   "c": "Within three years of execution of instrument",
+   "d": "Either (A) or (B)"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 100,
+  "stem": "Which of the following contracts cannot be specifically enforced?",
+  "options": {
+   "a": "A contract for the non-performance of which compensation in money is an adequate relief",
+   "b": "A contract which runs into such minute or numerous details",
+   "c": "A contract which is in its nature determinable",
+   "d": "All of the above"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ }
+]

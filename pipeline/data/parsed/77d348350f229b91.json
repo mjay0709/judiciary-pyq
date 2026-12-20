@@ -1,0 +1,1627 @@
+[
+ {
+  "qno": 1,
+  "stem": "The meaning of “Audi alteram Partem” is:",
+  "options": {
+   "a": "Rights are associated with the duties",
+   "b": "Everybody has a right to defend himself",
+   "c": "Everybody should be given a reasonable opportunity to defend himself",
+   "d": "None of the above."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 2,
+  "stem": "In law, a man is presumed to be dead if he is not heard of as alive for:",
+  "options": {
+   "a": "4 years",
+   "b": "7 years",
+   "c": "10 years",
+   "d": "15 years."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 3,
+  "stem": "A sentence of death by a lower court:",
+  "options": {
+   "a": "must be confirmed by High Court",
+   "b": "must be confirmed by Supreme Court",
+   "c": "must be confirmed by President",
+   "d": "is operational if no appeal is made to High Courts."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 4,
+  "stem": "Conspiracy needs, at least persons:",
+  "options": {
+   "a": "Three",
+   "b": "Two",
+   "c": "Five",
+   "d": "One."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 5,
+  "stem": "The act of unlawfully entering into another’s property is known as:",
+  "options": {
+   "a": "breach of property",
+   "b": "trespass",
+   "c": "easement",
+   "d": "escheat."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 6,
+  "stem": "Sexual intercourse with the consent of a girl amounts to rape if she is under:",
+  "options": {
+   "a": "15 years",
+   "b": "16 years",
+   "c": "17 years",
+   "d": "18 years."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 7,
+  "stem": "Which of the functionaries can be invited to give his opinion to the Parliament?",
+  "options": {
+   "a": "Chief Justice of India",
+   "b": "Chief Election Commission of India",
+   "c": "Comptroller & Auditor General of India",
+   "d": "Attorney General of India."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 8,
+  "stem": "First Indian President of International Court of Justice was:",
+  "options": {
+   "a": "Justice Nagendra Singh",
+   "b": "Justice P.N. Bhagwati",
+   "c": "Justice M. Hidayatullah",
+   "d": "Justice S.M. Sikri."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 9,
+  "stem": "Which of the following is a human rights organization?",
+  "options": {
+   "a": "I.L.O",
+   "b": "Amnesty International",
+   "c": "I.C.J",
+   "d": "Human agency organizations."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 10,
+  "stem": "Which of the following countries is not a member of SAARC?",
+  "options": {
+   "a": "Bhutan",
+   "b": "Myanmar",
+   "c": "Nepal",
+   "d": "Pakistan."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 11,
+  "stem": "Fourth Estate refers to:",
+  "options": {
+   "a": "Press",
+   "b": "Parliament",
+   "c": "Executive",
+   "d": "None of the above."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 12,
+  "stem": "Who is the present Secretary General of United Nations Organization?",
+  "options": {
+   "a": "Ban-ki-Moon",
+   "b": "George Bush",
+   "c": "Robert Blackwell",
+   "d": "None of the above."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 13,
+  "stem": "‘West Bank’ is a disputed territory between:",
+  "options": {
+   "a": "Syria and Israel",
+   "b": "Palestine and Israel",
+   "c": "Jordan and Israel",
+   "d": "None of the above."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 14,
+  "stem": "Which is the world’s highest battle ground?",
+  "options": {
+   "a": "Kargil",
+   "b": "Jojila",
+   "c": "Siachen",
+   "d": "None of the above."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 15,
+  "stem": "Who was the first Indian to go in space?",
+  "options": {
+   "a": "Kalpana Chawla",
+   "b": "Kiran Bedi",
+   "c": "Rakesh Sharma",
+   "d": "Sunita Williams."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 16,
+  "stem": "The Rowlatt Act was passed in:",
+  "options": {
+   "a": "1921",
+   "b": "1917",
+   "c": "1919",
+   "d": "None of the above."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 17,
+  "stem": "Who was the first Indian law Governor-General of Independent India?",
+  "options": {
+   "a": "Rajagopalachari",
+   "b": "Rajendra Prasad",
+   "c": "Lord Mountbatten",
+   "d": "Lord Canning."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 18,
+  "stem": "The first woman to become a Governor of a State in India:",
+  "options": {
+   "a": "Vijayalakshmi Pandit",
+   "b": "Sarojini Naidu",
+   "c": "Fateema Biwi",
+   "d": "Sucheta Kriplani."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 19,
+  "stem": "Bhagat Singh, Rajguru and Sukhdev were hanged for their role in:",
+  "options": {
+   "a": "Kakori case",
+   "b": "Lahore Conspiracy case",
+   "c": "Meerut Conspiracy case",
+   "d": "All of the above."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 20,
+  "stem": "The executive authority of the Union is vested by the Constitution in the:",
+  "options": {
+   "a": "Prime Minister",
+   "b": "President",
+   "c": "Cabinet",
+   "d": "Union Legislature."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 21,
+  "stem": "Right to seek advisory opinion of the Supreme Court on any question of law belongs to:",
+  "options": {
+   "a": "President",
+   "b": "Governor",
+   "c": "Prime Minister",
+   "d": "President and Governor."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 22,
+  "stem": "Which one of the following Chief Justice of India has acted as President of India?",
+  "options": {
+   "a": "Hidayatullah",
+   "b": "P.B. Gajendragadkar",
+   "c": "P.N. Bhagwati",
+   "d": "All of the above."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 23,
+  "stem": "An ordinance promulgated by the President:",
+  "options": {
+   "a": "has an indefinite life",
+   "b": "one year",
+   "c": "must be laid before Parliament when it re-assembles",
+   "d": "None of the above."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 24,
+  "stem": "To contest the election of Rajya Sabha a person shall not be less than:",
+  "options": {
+   "a": "25 years",
+   "b": "30 years",
+   "c": "35 years",
+   "d": "40 years."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 25,
+  "stem": "Area of a Lok Sabha constituency for the purpose of general elections is determined by:",
+  "options": {
+   "a": "Delimitation Commission",
+   "b": "Election Commission of India",
+   "c": "Census Commission",
+   "d": "President."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 26,
+  "stem": "On which date did India become a Sovereign Democratic Republic?",
+  "options": {
+   "a": "15th August, 1947",
+   "b": "26th January, 1950",
+   "c": "30th January, 1952",
+   "d": "26th January, 1947."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 27,
+  "stem": "The Constitution is declared to have been adopted & enacted by the:",
+  "options": {
+   "a": "Constituent assembly",
+   "b": "People of India",
+   "c": "Indian President",
+   "d": "Indian Parliament."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 28,
+  "stem": "Which of the following Article of the Constitution of India is related to liberty of press?",
+  "options": {
+   "a": "Article 19",
+   "b": "Article 20",
+   "c": "Article 21",
+   "d": "Article 22."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 29,
+  "stem": "Who can impose reasonable restrictions on the Fundamental Rights?",
+  "options": {
+   "a": "Supreme Court",
+   "b": "Parliament",
+   "c": "President",
+   "d": "None of the above."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 30,
+  "stem": "The right to Constitutional remedies in India is available to:",
+  "options": {
+   "a": "Citizens of India only",
+   "b": "All persons, in case of infringement of any Fundamental Right",
+   "c": "All people, for enforcing any of the Fundamental Rights, conferred on them",
+   "d": "An aggrieved individual alone."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 31,
+  "stem": "“A command asking a public authority to perform its public duty is called the writ of:",
+  "options": {
+   "a": "Habeas corpus",
+   "b": "Quo warranto",
+   "c": "Mandamus",
+   "d": "Prohibition."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 32,
+  "stem": "An another name of mercy killing is :",
+  "options": {
+   "a": "Final exist",
+   "b": "Euthanasia",
+   "c": "Murphy’s death",
+   "d": "None of the above."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 33,
+  "stem": "Every person who is arrested or detained is required to be produced before the nearest Magistrate within a period of:",
+  "options": {
+   "a": "24 hours",
+   "b": "48 hours",
+   "c": "72 hours",
+   "d": "None of the above."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 34,
+  "stem": "Ownership and possession are:",
+  "options": {
+   "a": "same",
+   "b": "similar",
+   "c": "different",
+   "d": "identical."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 35,
+  "stem": "When a child is born alive which one is true about him?",
+  "options": {
+   "a": "He is considered to be a person in the eye of law",
+   "b": "He is considered even in womb to be in existence",
+   "c": "He is considered to be capable of owning personal rights",
+   "d": "All of the above."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 36,
+  "stem": "“Locus Standi” means:",
+  "options": {
+   "a": "one’s personal interest",
+   "b": "right to sue",
+   "c": "right to be heard",
+   "d": "right to intervene."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 37,
+  "stem": "A contract is:",
+  "options": {
+   "a": "An agreement enforceable by law",
+   "b": "A set of promise",
+   "c": "An agreement not enforceable by law",
+   "d": "A promise to do something or abstain from doing something."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 38,
+  "stem": "Illegality renders a contract:",
+  "options": {
+   "a": "Punishable",
+   "b": "Void",
+   "c": "Illegal",
+   "d": "All of the above."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 39,
+  "stem": "Total No. of seats in Lok Sabha for Haryana is:",
+  "options": {
+   "a": "13",
+   "b": "15",
+   "c": "20",
+   "d": "None of the above."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 40,
+  "stem": "First Chief Minister of Haryana State was:",
+  "options": {
+   "a": "B.D. Sharma",
+   "b": "Bansi Lal",
+   "c": "Rao Birender Singh",
+   "d": "Devi Lal."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 41,
+  "stem": "Which of the following statements is/are correct:\n1. A claim for damages arising out of breach of conduct is not debt.\n2. A person who enters into a contract with Government does not necessarily thereby undertake any public duty.",
+  "options": {
+   "a": "1 only",
+   "b": "2 only",
+   "c": "both 1 and 2",
+   "d": "Neither 1 nor 2."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 42,
+  "stem": "Which of the following agreement(s) is/are void?\n1. Agreement without consideration\n2. Agreement is restraint of legal proceedings\n3. Agreement effected by fraud",
+  "options": {
+   "a": "3 only",
+   "b": "2 only",
+   "c": "1, 2 and 3",
+   "d": "1 and 2."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 43,
+  "stem": "‘A’ obtained a sum of Rs. 10,000/- from ‘B’ by putting ‘B’ in fear of death. Which one of the following was committed by ‘A’?",
+  "options": {
+   "a": "Cheating",
+   "b": "Robbery",
+   "c": "Mischief",
+   "d": "Extortion."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 44,
+  "stem": "Use of violence by a member of an assembly of five or more persons in furtherance of common object will constitute:",
+  "options": {
+   "a": "affray",
+   "b": "assault",
+   "c": "rioting",
+   "d": "unlawful assembly."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 45,
+  "stem": "‘A’ sees ‘B’ drowning, but does not save him. ‘B’ is drowned. ‘A’ has committed:",
+  "options": {
+   "a": "the offence of murder",
+   "b": "the offence of abetment of suicide",
+   "c": "the offence of culpable homicide not amounting to murder",
+   "d": "no offence."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 46,
+  "stem": "‘A’ has knocked down two teeth of ‘B’. ‘A’ has committed the offence of:",
+  "options": {
+   "a": "grievous hurt",
+   "b": "simple hurt",
+   "c": "culpable homicide",
+   "d": "attempt to hurt."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 47,
+  "stem": "Which one of the following statements correctly define the term ‘murder’?",
+  "options": {
+   "a": "Act by which the death is caused must have been done with the intention of causing such bodily injury as is likely to cause death",
+   "b": "Death is caused with the knowledge that he is likely to cause death by his act",
+   "c": "Death is caused with the intention of causing such bodily injury as the offender knows to be likely to cause death of the person to whom the injury is caused",
+   "d": "Death is caused under grave and sudden provocation."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 48,
+  "stem": "A servant collected money from the debtor of his master as authorized by him. The servant retained the money in his hands because it was due to him as wages. He commits:",
+  "options": {
+   "a": "criminal breach of trust",
+   "b": "theft",
+   "c": "no offence",
+   "d": "criminal misappropriation."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 49,
+  "stem": "‘A’ finds a watch on the floor of a State Transport bus while he was leaving it as the last passenger. He picked it up and put it in his pocket instead of returning it to the State Transport authorities. Next day he sold it. ‘A’ is liable for:",
+  "options": {
+   "a": "theft",
+   "b": "extortion",
+   "c": "criminal misappropriation",
+   "d": "criminal breach of trust."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 50,
+  "stem": "Under which of the following situations the Indian Courts would have jurisdiction?\n1. Crime committed by an Indian in a foreign country\n2. Crime committed by a foreigner in India\n3. Crime committed by a person on an Indian ship",
+  "options": {
+   "a": "1 and 2",
+   "b": "1 and 3",
+   "c": "2 alone",
+   "d": "1, 2 and 3."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 51,
+  "stem": "Which one of the following is an essential ingredient of sedition?",
+  "options": {
+   "a": "Dishonest intention",
+   "b": "Mala fide intention",
+   "c": "Words spoken must cause public disorder by acts of violence",
+   "d": "Words spoken must be capable of exciting disaffection towards the Government."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 52,
+  "stem": "Nothing is an offence which is done by a person who is:",
+  "options": {
+   "a": "100-years-old man",
+   "b": "6-years-old boy",
+   "c": "12-years-old girl",
+   "d": "18-years old girl."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 53,
+  "stem": "Acceptance sent through post:",
+  "options": {
+   "a": "can be revoked at any time",
+   "b": "cannot be revoked at all",
+   "c": "can be revoked before it comes to the knowledge of the offeror",
+   "d": "can be revoked only if it does not reach the offeror."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 54,
+  "stem": "Who won the women’s single title at Wimbledon in 2010?",
+  "options": {
+   "a": "Venus Williams",
+   "b": "Serena Williams",
+   "c": "Martina Sharapova",
+   "d": "Vera Zvonareva."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 55,
+  "stem": "Who is the current top ranked Woman Badminton player in India?",
+  "options": {
+   "a": "Sania Mirza",
+   "b": "Saina Nehwal",
+   "c": "Shiny Wilson",
+   "d": "None of the above."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 56,
+  "stem": "Which of the following Sections defines the doctrine of holding out, creating the liability of a ‘Non-partner’ under Indian Partnership Act?",
+  "options": {
+   "a": "Section 28",
+   "b": "Section 29",
+   "c": "Section 30",
+   "d": "Section 31."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 57,
+  "stem": "A dissolution of a firm can be claimed under Section 44(e) of the Indian Partnership Act, where a partner has transferred his interest in the partnership firm to:",
+  "options": {
+   "a": "a partner",
+   "b": "a third party",
+   "c": "all the partners",
+   "d": "none of the above."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 58,
+  "stem": "A firm is liable to be compulsorily dissolved under Section 41 of the Indian Partnership Act on the adjudication of:",
+  "options": {
+   "a": "all the partners as insolvents",
+   "b": "all but one of the partners as insolvents",
+   "c": "either (A) or (B)",
+   "d": "neither (A) nor (B)."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 59,
+  "stem": "A minor, who has been admitted to the benefits of the partnership, under Section 30(5) of the Indian Partnership Act on attaining majority has to exercise an option, to stay or to leave the firm, within:",
+  "options": {
+   "a": "one month of attaining majority",
+   "b": "six months of attaining majority",
+   "c": "90 days of attaining majority",
+   "d": "none of the above."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 60,
+  "stem": "A partnership firm is:",
+  "options": {
+   "a": "a distinct legal entity from its partners",
+   "b": "not a distinct legal entity from its partners",
+   "c": "a juristic person",
+   "d": "none of the above."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 61,
+  "stem": "An illegal partnership:",
+  "options": {
+   "a": "can sue",
+   "b": "can be sued",
+   "c": "cannot be sued",
+   "d": "both (a) & (b)."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 62,
+  "stem": "“Consider the following statements about the Queen’s Baton Relay and indicate the correct ones:\n1. The helix shape of the Baton for the 2010 Commonwealth Games, created out of aluminium, is coated with a graded and layered soil pattern in black, yellow and red to represent the diversity of Commonwealth nations\n2. This relay traditionally begins with a commencement ceremony at Buckingham Palace, London, during which, the Queen entrusts the Baton containing her message to the athletes to the first honorary relay runner\n3. The relay for the 1998 Games in Kuala Lumpur, Malaysia was the first to travel to other nations of the Commonwealth",
+  "options": {
+   "a": "1, 2 and 3",
+   "b": "2 and 3 only",
+   "c": "2 only",
+   "d": "1 and 3 only."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 63,
+  "stem": "Which of the following committees was constituted as per the directions of the Supreme Court of India to frame guidelines on students’ union elections in Colleges/Universities?",
+  "options": {
+   "a": "Moily Committee",
+   "b": "Lyngdoh Committee",
+   "c": "Sachar Committee",
+   "d": "Ganguly Committee."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 64,
+  "stem": "If the Prime Minister is a member of the Rajya Sabha?",
+  "options": {
+   "a": "He/she has to get elected to the Lok Sabha within six months",
+   "b": "He/she can declare the government’s policies only in the Rajya Sabha",
+   "c": "He/she cannot vote in a no confidence motion",
+   "d": "He/she cannot take part in the budget deliberations in the Lok Sabha."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 65,
+  "stem": "Confederation’s cup has been bagged by:",
+  "options": {
+   "a": "Argentina",
+   "b": "Chile",
+   "c": "Brazil",
+   "d": "Paraguay."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 66,
+  "stem": "Which of the following countries is not the party to the ‘Peace Pipeline Agreement’?",
+  "options": {
+   "a": "Afghanistan",
+   "b": "India",
+   "c": "Pakistan",
+   "d": "Iran."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 67,
+  "stem": "The country which recently came into news for attacks on Indian students is:",
+  "options": {
+   "a": "Canada",
+   "b": "England",
+   "c": "Australia",
+   "d": "Germany."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 68,
+  "stem": "Which of the following countries is not a part of G-5 developing nations grouping?",
+  "options": {
+   "a": "Mexico",
+   "b": "Indonesia",
+   "c": "India",
+   "d": "Brazil."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 69,
+  "stem": "Who among the following was elected as first woman Speaker of Lok Sabha?",
+  "options": {
+   "a": "Dayavi Verma",
+   "b": "Saumya Thangam",
+   "c": "Meera Kumar",
+   "d": "Jyoti Amuba."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 70,
+  "stem": "Whose record did Roger Federer level by winning his 14th Grand Slam title in 2009?",
+  "options": {
+   "a": "Bjorn Borg",
+   "b": "Andre Agassi",
+   "c": "John McEnroe",
+   "d": "Pete Sampras."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 71,
+  "stem": "On November 25, 2009 Indian President Pratibha Patil became the first woman head of State to fly in a fighter jet. The jet she flew in was:",
+  "options": {
+   "a": "MIG",
+   "b": "Vajra",
+   "c": "Falcon",
+   "d": "Sukhoi."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 72,
+  "stem": "Which of the following has been brought within the ambit of the Right to Information by the recent Verdict of Delhi High Court?",
+  "options": {
+   "a": "President of India",
+   "b": "Prime Minister of India",
+   "c": "Chief Justice of the Supreme Court",
+   "d": "None of the above."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 73,
+  "stem": "V.K. Singh is the new Chief of:",
+  "options": {
+   "a": "Army",
+   "b": "Navy",
+   "c": "Air Force",
+   "d": "B.S.F."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 74,
+  "stem": "Under which Section of the Civil Procedure Code a second appeal can be filed?",
+  "options": {
+   "a": "Section 99",
+   "b": "Section 99A",
+   "c": "Section 100",
+   "d": "Section 100A."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 75,
+  "stem": "A decree can be:",
+  "options": {
+   "a": "preliminary",
+   "b": "final",
+   "c": "either preliminary or final",
+   "d": "none of the above."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 76,
+  "stem": "A judgment passed by a court can be reviewed:",
+  "options": {
+   "a": "by the court passing the judgment",
+   "b": "by the court of District Judge",
+   "c": "by the High Court",
+   "d": "All of the above."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 77,
+  "stem": "A necessary party is one in whose:",
+  "options": {
+   "a": "absence no order can be made effectively",
+   "b": "absence an order can be made but whose presence is necessary for the complete decision of the case",
+   "c": "only (b) is correct",
+   "d": "none of the above."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 78,
+  "stem": "A suit through ‘next friend’ can be filed by:",
+  "options": {
+   "a": "minor",
+   "b": "a lunatic",
+   "c": "both (a) & (b)",
+   "d": "none of the above."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 79,
+  "stem": "A temporary injunction can be granted to a party establishing:",
+  "options": {
+   "a": "a prima facie case in his favour",
+   "b": "balance of convenience in his favour",
+   "c": "irreparable injury to him in the event of non-grant of injunction",
+   "d": "all of the above."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 80,
+  "stem": "Abatement means:",
+  "options": {
+   "a": "suspension or termination of proceedings in an action for want of proper parties",
+   "b": "the process of bringing on record legal representatives of the deceased party",
+   "c": "both (a) and (b)",
+   "d": "none of the above."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 81,
+  "stem": "An executing court:",
+  "options": {
+   "a": "can modify the terms of the decree",
+   "b": "can vary the term of the decree",
+   "c": "can modify and vary the terms of the decree",
+   "d": "can neither modify nor vary the terms of the decree."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 82,
+  "stem": "Civil Procedure Code provides for:",
+  "options": {
+   "a": "temporary injunction",
+   "b": "permanent injunction",
+   "c": "mandatory injunction",
+   "d": "none of the above."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 83,
+  "stem": "In case the suit has been instituted in a court having no jurisdiction, territorial or pecuniary, the plaint is liable to be:",
+  "options": {
+   "a": "returned",
+   "b": "rejected",
+   "c": "either (a) or (b)",
+   "d": "none of the above."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 84,
+  "stem": "In which of the following cases res-judicata is not applicable:",
+  "options": {
+   "a": "consent/compromise decree",
+   "b": "dismissal in default",
+   "c": "both (a) & (b)",
+   "d": "none of the above."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 85,
+  "stem": "Pleading can be amended:",
+  "options": {
+   "a": "before the trial court",
+   "b": "before the first appellate court",
+   "c": "before the second appellate court",
+   "d": "all of the above."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 86,
+  "stem": "A confessional statement recorded in accordance with the special procedure under Section 164 of Cr.P.C.:",
+  "options": {
+   "a": "can be used as substantive evidence without being formally proved",
+   "b": "cannot be used as substantive evidence at all",
+   "c": "cannot be used as substantive evidence without being formally proved",
+   "d": "either (b) or (c)."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 87,
+  "stem": "A proclamation under Section 82 of Cr.P.C. can be issued against a person against whom a warrant has been issued. Thus a proclamation can be issued against:",
+  "options": {
+   "a": "accused offender",
+   "b": "a surety",
+   "c": "a witness",
+   "d": "all of the above."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 88,
+  "stem": "A Public Prosecutor for the High Court is appointed under Section 24 of the Code of Criminal Procedure, 1973 by the:",
+  "options": {
+   "a": "Central Government without consultation with the High Court",
+   "b": "State Government without consultation with the High Court",
+   "c": "State Government after consultation with the Central Government",
+   "d": "State Government or Central Government after consultation with the High Court."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 89,
+  "stem": "Cognizable offence has been defined:",
+  "options": {
+   "a": "under Section 2(a)",
+   "b": "under Section 2(c)",
+   "c": "under Section 2(i)",
+   "d": "under Section 2(k)."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 90,
+  "stem": "Compounding of offence under Section 320 of Cr.P.C. results in:",
+  "options": {
+   "a": "acquittal of the accused under all circumstances",
+   "b": "acquittal of the accused only where the charges has already been framed",
+   "c": "discharge of the accused where the charge has not yet been framed",
+   "d": "either (b) or (c)."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 91,
+  "stem": "FIR can be filed under which Section of Cr.P.C.?",
+  "options": {
+   "a": "Section 151",
+   "b": "Section 154",
+   "c": "Section 155",
+   "d": "Section 54."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 92,
+  "stem": "FIR is not a piece of substantive evidence, it can be used during trial:",
+  "options": {
+   "a": "to corroborate the informant",
+   "b": "to contradict the informant",
+   "c": "both (a) & (b)",
+   "d": "neither (a) nor (b)."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 93,
+  "stem": "Hearing on sentence by a Magistrate is required, on conviction:",
+  "options": {
+   "a": "in a summons trial case under Section 255(2) of Cr.P.C.",
+   "b": "in a warrant trial case under Section 248(2) of Cr.P.C.",
+   "c": "both (a) & (b)",
+   "d": "neither (a) nor (b)."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 94,
+  "stem": "Power under Section 311 of Cr.P.C. can be exercised by the Court:",
+  "options": {
+   "a": "to recall any witness(es) already examined",
+   "b": "to summon any witness who has been cited as a witness but not produced or examined before the evidence is closed",
+   "c": "to summon any witness who has not been cited as a witness",
+   "d": "all of the above."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 95,
+  "stem": "A communication made to the spouse during marriage, under Section 122 of Evidence Act:",
+  "options": {
+   "a": "remains privileged communication after the dissolution of marriage by divorce or death",
+   "b": "does not remain privileged after the dissolution of marriage by divorce or death",
+   "c": "does not remain privileged after the dissolution of marriage by divorce, but remains privileged even after death",
+   "d": "remains privileged after the dissolution of marriage by divorce but not so on after death."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 96,
+  "stem": "A confession made in police custody is admissible under Section 26 of Evidence Act:",
+  "options": {
+   "a": "if made in the presence of a doctor",
+   "b": "if made in the presence of a captain of a vessel",
+   "c": "if made in the presence of a Magistrate",
+   "d": "none of the above."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 97,
+  "stem": "A dumb person is a competent witness as provided under:",
+  "options": {
+   "a": "Section 118 of the Evidence Act",
+   "b": "Section 119 of the Evidence Act",
+   "c": "Section 120 of the Evidence Act",
+   "d": "Section 121 of the Evidence Act."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 98,
+  "stem": "A dying declaration is admissible:",
+  "options": {
+   "a": "only in criminal proceedings",
+   "b": "only in civil proceedings",
+   "c": "both in civil as well as criminal proceedings",
+   "d": "in criminal proceedings alone and not in civil proceedings."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 99,
+  "stem": "Admissibility of electronic record has been prescribed under:",
+  "options": {
+   "a": "Section 64 of Evidence Act",
+   "b": "Section 65 of Evidence Act",
+   "c": "Section 65B of Evidence Act",
+   "d": "Section 65A of Evidence Act."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 100,
+  "stem": "An accomplice is a person:",
+  "options": {
+   "a": "who participates in the commission of crime with the charged accused",
+   "b": "who is a pretended confederate",
+   "c": "who is an informer",
+   "d": "all of the above."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 101,
+  "stem": "Court question under Section 165 of Evidence Act can be put to:",
+  "options": {
+   "a": "any witness",
+   "b": "any party",
+   "c": "both (a) & (b)",
+   "d": "neither (a) nor (b)."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 102,
+  "stem": "Define who in the following case is not competent to testify:\n1. A lunatic who is prevented by his lunacy from understanding the questions put to him\n2. A child above 7 years but below 12 years able to exhibit maturity and understanding\n3. A dumb person capable of putting things in writing\n4. A witness who is related to the deceased",
+  "options": {
+   "a": "1 alone",
+   "b": "2 alone",
+   "c": "1 and 2",
+   "d": "All."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 103,
+  "stem": "In criminal proceedings, the burden of proof is:",
+  "options": {
+   "a": "on the prosecution to prove the guilt of the accused",
+   "b": "on the accused to prove his innocence",
+   "c": "on both the parties",
+   "d": "court decides on whom the burden of proof lies."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 104,
+  "stem": "Opinion of an expert under Section 45 of Evidence Act:",
+  "options": {
+   "a": "is a conclusive proof",
+   "b": "is not a conclusive proof",
+   "c": "is supportive & corroborative in nature",
+   "d": "is not admissible."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 105,
+  "stem": "Oral account of the contents of a document is admissible:",
+  "options": {
+   "a": "when given by a person who has seen & read the document",
+   "b": "when given by a person who has seen but not read the document",
+   "c": "when given by a person to whom the document was read over",
+   "d": "is not admissible in either of the above cases."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 106,
+  "stem": "Under Section 32 of Evidence Act, a statement of a person who is dead, to be admissible:",
+  "options": {
+   "a": "must relate to the cause of his own death",
+   "b": "may relate to the cause of someone else’s death",
+   "c": "may relate to the cause of his own death or someone else’s death",
+   "d": "both (b) & (c) are correct."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 107,
+  "stem": "When the Court obtains a sample of handwriting or signature of a person under Section 73 of the Indian Evidence Act, 1872, the Court:",
+  "options": {
+   "a": "itself may compare the same",
+   "b": "itself may compare the same or may refer it to an expert under Section 45",
+   "c": "cannot refer it to an expert under Section 45",
+   "d": "must refer the same to an expert under Section 45."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 108,
+  "stem": "A bigamous marriage contracted before the commencement of the Hindu Marriage Act, 1955:",
+  "options": {
+   "a": "ipso facto becomes void",
+   "b": "becomes voidable",
+   "c": "remains valid",
+   "d": "neither of them."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 109,
+  "stem": "A Hindu ceases to be a Hindu by:",
+  "options": {
+   "a": "renunciation",
+   "b": "abandonment",
+   "c": "conversion",
+   "d": "neither of these."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 110,
+  "stem": "Sapinda relationship includes relationship by:",
+  "options": {
+   "a": "half or uterine blood",
+   "b": "full blood",
+   "c": "adoption",
+   "d": "all of the above."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 111,
+  "stem": "Venereal disease to be a ground for divorce under Section 13(1)(v) of Hindu Marriage Act, 1955:",
+  "options": {
+   "a": "must be in communicable form",
+   "b": "must be in non-communicable form",
+   "c": "must be in either (a) or (b)",
+   "d": "form is not relevant."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 112,
+  "stem": "When two persons are the descendants of a common ancestor but by different wives, they are said to be related to each other by:",
+  "options": {
+   "a": "half blood",
+   "b": "full blood",
+   "c": "uterine blood",
+   "d": "either (b) or (c)."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 113,
+  "stem": "Which school of law does not recognise the talaq pronounced under compulsion or undue influence?",
+  "options": {
+   "a": "Shia",
+   "b": "Malikis",
+   "c": "Shafis",
+   "d": "All of the above."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 114,
+  "stem": "For divorced women not subject to menstruation “Iddat period” means ………………………. lunar months after her divorce.",
+  "options": {
+   "a": "two",
+   "b": "three",
+   "c": "four",
+   "d": "nine."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 115,
+  "stem": "Set-off can be:",
+  "options": {
+   "a": "legal set-off",
+   "b": "equitable set-off",
+   "c": "both (a) and (b)",
+   "d": "none of the above."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 116,
+  "stem": "Several persons can be joined as plaintiffs, in cases:",
+  "options": {
+   "a": "where right arises out of the same act, in favour of such person",
+   "b": "where any common question of law is involved",
+   "c": "both (a) and (b)",
+   "d": "none of the above."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 117,
+  "stem": "The court under Section 89(1) of CPC can refer the dispute for:",
+  "options": {
+   "a": "arbitration or conciliation",
+   "b": "conciliation or mediation",
+   "c": "mediation or Lok Adalat",
+   "d": "arbitration or conciliation or Lok Adalat or mediation."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 118,
+  "stem": "A time barred debt can be claimed:",
+  "options": {
+   "a": "as a set-off",
+   "b": "as a counter claim",
+   "c": "as a fresh suit",
+   "d": "none of the above."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 119,
+  "stem": "Condonation of delay under Section 5 of Limitation Act:",
+  "options": {
+   "a": "can be claimed as a matter of right",
+   "b": "is a matter of discretion of the court",
+   "c": "sufficient causes for the delay have to be shown",
+   "d": "none of the above."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 120,
+  "stem": "On acknowledgement, fresh period of limitation starts:",
+  "options": {
+   "a": "from the date of signing of acknowledgement",
+   "b": "from the date of promise of acknowledgement",
+   "c": "from the date of expiry of extended period of limitation",
+   "d": "none of the above."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 121,
+  "stem": "Period of limitation for setting aside an ex parte decree is:",
+  "options": {
+   "a": "60 days",
+   "b": "30 days",
+   "c": "90 days",
+   "d": "10 days."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 122,
+  "stem": "Period of limitation for suits relating to account is:",
+  "options": {
+   "a": "3 years",
+   "b": "7 years",
+   "c": "1 year",
+   "d": "5 years."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 123,
+  "stem": "The Supreme Court laid down certain requirements to be followed in all cases of arrest or detention in:",
+  "options": {
+   "a": "Vishakha’s case",
+   "b": "D.K. Basu’s case",
+   "c": "Antulay’s case",
+   "d": "Kesavananda Bharti’s case."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 124,
+  "stem": "The expression ‘goods’ under Section 2(7) of the Sale of Goods Act, 1930 includes:",
+  "options": {
+   "a": "both movable and immovable property",
+   "b": "every kind of immovable property including actionable claims and money",
+   "c": "every kind of movable property other than actionable claims and money",
+   "d": "all movable property including money."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ },
+ {
+  "qno": 125,
+  "stem": "The second Commission on Centre-State Relations is headed by:",
+  "options": {
+   "a": "Vijay Kelkar",
+   "b": "R.S. Sarkaria",
+   "c": "M.M. Punchhi",
+   "d": "None of the above."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 0
+ }
+]
