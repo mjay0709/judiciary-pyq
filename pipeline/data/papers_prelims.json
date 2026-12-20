@@ -185,8 +185,8 @@
   "ref": "HPJS 2018",
   "file": "4f197acdcfd392b5",
   "parsed": 146,
-  "kept": 130,
-  "excluded": 16
+  "kept": 131,
+  "excluded": 15
  },
  {
   "ref": "HPJS 2019",
@@ -234,8 +234,8 @@
   "ref": "HCS-JB 2018",
   "file": "473033218e052e33",
   "parsed": 126,
-  "kept": 119,
-  "excluded": 7
+  "kept": 120,
+  "excluded": 6
  },
  {
   "ref": "HCS-JB 2021",
@@ -500,8 +500,8 @@
   "ref": "UJS 2014",
   "file": "683879d9ff69502c",
   "parsed": 200,
-  "kept": 191,
-  "excluded": 9
+  "kept": 192,
+  "excluded": 8
  },
  {
   "ref": "UJS 2018",
@@ -682,8 +682,8 @@
   "ref": "MHCJ 2017",
   "file": "16ca9dccfd3c1d51",
   "parsed": 100,
-  "kept": 95,
-  "excluded": 5
+  "kept": 96,
+  "excluded": 4
  },
  {
   "ref": "AJS 2017",
