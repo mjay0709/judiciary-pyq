@@ -7,3 +7,9 @@ RJ-2013-P-	438f8c239867f2cf	rhcseries	B	Rajasthan HC final key
 RJ-2015-P-	fe75ddec5535438d	rhctable	A	Rajasthan HC final key
 RJ-2021-P-	6aa78d81724e0b65	rhcmap	A	Rajasthan HC final key
 RJ-2025-P-	5bb11e3b1a414988	rhc	A	Rajasthan HC final key
+DL-2014-P-	0d4b8db7280c4c2c	dhc	C	Delhi HC model key
+DL-2018-P-	f31c02e8018e4f7b	dhc	A	Delhi HC model key
+DL-2019-P-	0fbaf0c494894692	dhc	A	Delhi HC model key
+DL-2022-P-	58f98bc4227bbe59	dhc	A	Delhi HC model key
+DL-2023-P-	506d4c33c011c033	dhc	D	Delhi HC model key
+^BR-2013-P-\d	3b01207ff667e72b	bpsc	A	BPSC final key

@@ -1,7 +1,7 @@
 # One row per prelims paper. hash = content hash of the PDF (see downloads.tsv for its URL).
-# hash	state	year	variant	paper	parser(text|ocr)	status(blank|skip)
+# hash	state	year	variant	paper	parser(text|ocr|html)	status(blank|skip)	id year (only when a paper was relabelled after publishing)
 bc766ae71aeddd8e	BR	2009			text	
-0e0b8d900ef02cff	BR	2013			text	
+0e0b8d900ef02cff	BR	2018			text		2013
 1df5633d0bb30150	BR	2016			text	
 9c4ab2ef8175c9cc	BR	2020			text	
 20d0500da9f5afe4	BR	2023			ocr	
@@ -42,7 +42,7 @@ a0e5b869398412f0	JH	2008			text
 180c16306eed4e72	JH	2016			text	
 3b0460c71c383054	JH	2018			text	
 907234ea097c6668	JH	2023			text	
-de620125061539d7	MH	2013			ocr	
+de620125061539d7	MH	2013			ocr	skip	
 687397318e7824d9	MH	2019			text	
 18e811be6d19c1df	MH	2020			text	
 29be3e6caa284834	MH	2021			ocr	
@@ -109,3 +109,4 @@ e3110f03e49e89f0	AS	2025			html
 e9119de215fc44db	GJ	2025			html	
 d671e4e1a8dbd6e1	RJ	2013			html	
 105f969e70a9a5a7	RJ	2025			ocr	
+c4fda9d68bbf6e39	BR	2013		Law	html	

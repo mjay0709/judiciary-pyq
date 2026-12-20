@@ -21,8 +21,13 @@ def upkey(h):
         keys[blk[0]] = {int(n): a.lower() for n, a in re.findall(r"(\d{1,3})\s+([A-D])\b", blk)}
     return keys
 
+def match(prefix, qid):
+    """question-id prefix, or a regular expression when it starts with '^'"""
+    return re.match(prefix, qid) if prefix.startswith("^") else qid.startswith(prefix)
+
+
 def apply(prefix, key, label):
-    ids = [q for q in qs if q["id"].startswith(prefix)]
+    ids = [q for q in qs if match(prefix, q["id"])]
     agree = dis = 0
     for q in ids:
         k = key.get(q["qno"])
@@ -120,14 +125,36 @@ def rhc_map_key(h):
     return keys
 
 
-FORMATS = {"rhcmap": rhc_map_key, "uppsc": upkey, "rhc": rjs_key, "bpsc": bpsc_key, "rhcseries": rhc_series_key, "rhctable": rhc_table_key}
+def dhc_key(h):
+    """Delhi HC model keys: "... SERIES 'A'" headings, then rows of 'Q ans' pairs (answers 1-4; others skipped)."""
+    t = keytext(h)
+    keys = {}
+    parts = re.split(r"(?i)series\s*[,'‘’`I|]\s*([A-H])\s*[,'‘’`I|]", t)
+    for i in range(1, len(parts), 2):
+        k = keys.setdefault(parts[i], {})
+        for line in parts[i + 1].splitlines():
+            toks = line.split()
+            j = 0
+            while j + 1 < len(toks):
+                if re.fullmatch(r"\d{1,3}", toks[j]):
+                    a = toks[j + 1]
+                    m = re.fullmatch(r"\(?([1-4])\)?[^0-9A-Za-z]*", a)
+                    if m and (a[0] == "(" or len(a) == 1):
+                        k.setdefault(int(toks[j]), "abcd"[int(m.group(1)) - 1])
+                    j += 2
+                else:
+                    j += 1
+    return keys
+
+
+FORMATS = {"dhc": dhc_key, "rhcmap": rhc_map_key, "uppsc": upkey, "rhc": rjs_key, "bpsc": bpsc_key, "rhcseries": rhc_series_key, "rhctable": rhc_table_key}
 for l in open(f"{ROOT}/data/official_keys.tsv"):
     if not l.strip() or l.startswith("#"):
         continue
     prefix, h, fmt, series, label = l.rstrip("\n").split("\t")[:5]
     k = FORMATS[fmt](h)
     if series == "auto":
-        ids = [q for q in qs if q["id"].startswith(prefix)]
+        ids = [q for q in qs if match(prefix, q["id"])]
         series = max(k, key=lambda s_: sum(1 for q in ids if ap.get(q["id"], {}).get("ans") == k[s_].get(q["qno"])))
         print(prefix, "compiled copy matches series", series)
     apply(prefix, k[series], label)

@@ -6,7 +6,7 @@ Previous-year questions from Indian state judicial service (Civil Judge) exams, 
 
 ## What's in it
 
-- **14,949 questions** from 166 papers across 17 states, 2003–2025: 11,418 prelims MCQs and 3,531 mains (descriptive) questions.
+- **15,045 questions** from 166 papers across 17 states, 2003–2025: 11,514 prelims MCQs and 3,531 mains (descriptive) questions.
 - **23 law subjects.** GK, English/Hindi language and other states' local-law questions are left out. UP local laws are kept.
 - **Answer key kept apart from the questions** (`docs/answers.json`; at the back of each PDF). Each answer is labelled:
   - **official key**: the commission's or High Court's published key.
@@ -19,7 +19,7 @@ Previous-year questions from Indian state judicial service (Civil Judge) exams, 
 |---|---|---|
 | UP PCS-J (Uttar Pradesh) | 2013, 2015, 2016, 2018, 2022 | 2012, 2013, 2015, 2016, 2018, 2022 |
 | RJS (Rajasthan) | 2011, 2013, 2015–2018, 2021, 2024, 2025 | 2013, 2015–2018, 2021, 2024, 2025 |
-| BJS (Bihar) | 2009, 2013, 2016, 2020, 2023 | 2018, 2021, 2023 |
+| BJS (Bihar) | 2009, 2013, 2016, 2018, 2020, 2023 | 2018, 2021, 2023 |
 | DJS (Delhi) | 2010, 2011, 2014, 2015, 2017–2019, 2022, 2023 | 2017–2019, 2023 |
 | MPCJ (Madhya Pradesh) | 2011–2019, 2022 | 2013–2015, 2017–2019, 2021 |
 | HCS-JB (Haryana) | 2010, 2011, 2013, 2014, 2017, 2018, 2021, 2024 | 2013, 2015, 2019, 2022, 2024 |
@@ -28,7 +28,7 @@ Previous-year questions from Indian state judicial service (Civil Judge) exams, 
 | CGCJ (Chhattisgarh) | 2003, 2004, 2008, 2014–2017, 2019, 2020 | 2016, 2019, 2020, 2023, 2024 |
 | JJS (Jharkhand) | 2008, 2014–2016, 2018, 2023 | 2014, 2015, 2019 |
 | HPJS (Himachal Pradesh) | 2014–2019, 2023 | 2019, 2023 |
-| MHCJ (Maharashtra) | 2012–2017, 2019–2023 | 2022 |
+| MHCJ (Maharashtra) | 2012, 2014–2017, 2019–2023 | 2022 |
 | OJS (Odisha) | 2017–2019, 2021, 2023 | 2018, 2019, 2022, 2023 |
 | WBJS (West Bengal) | 2018–2022 | – |
 | GJCJ (Gujarat) | 2022, 2025 | – |

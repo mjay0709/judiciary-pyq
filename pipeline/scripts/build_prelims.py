@@ -8,12 +8,14 @@ from classify import classify_paper
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 dl = load_downloads()
 # registry: data/prelims_files.tsv (one row per paper)
-files, manual, papername, SKIPF = [], {}, {}, set()
+files, manual, papername, SKIPF, idyears = [], {}, {}, set(), {}
 for l in open(os.path.join(ROOT, "data", "prelims_files.tsv")):
     if not l.strip() or l.startswith("#"):
         continue
-    h, st, yr, var, paper, kind, status = (l.rstrip("\n").split("\t") + [""] * 7)[:7]
+    h, st, yr, var, paper, kind, status, idyear = (l.rstrip("\n").split("\t") + [""] * 8)[:8]
     files.append(h); manual[h] = (st, int(yr), "Prelims", var); papername[h] = paper
+    if idyear:
+        idyears[h] = int(idyear)  # paper relabelled after publishing: keep the year its question ids were made with
     if status == "skip":
         SKIPF.add(h)
 qs_out, ans_out, papers = [], {}, []
@@ -36,7 +38,7 @@ for h in files:
         n = r["qno"]
         seen[n] = seen.get(n, 0) + 1
         pc = re.sub(r"[^A-Za-z0-9]", "", papername.get(h, ""))[:10]
-        qid = f"{st}-{yr}{var}-P-{pc + '-' if pc else ''}{n:03d}" + (f"-{seen[n]}" if seen[n] > 1 else "")
+        qid = f"{st}-{idyears.get(h, yr)}{var}-P-{pc + '-' if pc else ''}{n:03d}" + (f"-{seen[n]}" if seen[n] > 1 else "")
         stem = r["stem"]
         mh = re.search(r"(PRELIMS|PAPER|EXAMINATION)[^\n]{0,40}\n\s*\d{1,3}\s*[.)]\s*", stem)
         if mh and mh.start() < 120:

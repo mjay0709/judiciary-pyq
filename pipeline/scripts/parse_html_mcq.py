@@ -32,8 +32,13 @@ def letter(c):
     return "abcde"[int(c) - 1] if c.isdigit() else c
 
 
-def parse(path, debug=False, start_at=1):
+def parse(path, debug=False, start_at=1, after=None):
     lines = [l.rstrip() for l in open(path, encoding="utf-8")]
+    if after:  # only the part of the page after this heading (e.g. 'Paper 2: Law')
+        k = next((i for i, l in enumerate(lines) if l.strip().lower().startswith(after.lower())), None)
+        if k is None:
+            sys.exit(f"heading not found: {after}")
+        lines = lines[k + 1:]
     # find the answer-key section at the end (only if it looks like a list of 'n. x' pairs)
     keymap, key_from = {}, len(lines)
     for i in range(len(lines) - 1, -1, -1):
@@ -202,4 +207,5 @@ def roman(n):
 
 if __name__ == "__main__":
     st = int(sys.argv[sys.argv.index("--from") + 1]) if "--from" in sys.argv else 1
-    json.dump(parse(sys.argv[1], "--debug" in sys.argv, st), sys.stdout, ensure_ascii=False, indent=1)
+    af = sys.argv[sys.argv.index("--after") + 1] if "--after" in sys.argv else None
+    json.dump(parse(sys.argv[1], "--debug" in sys.argv, st, af), sys.stdout, ensure_ascii=False, indent=1)

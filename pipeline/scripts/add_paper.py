@@ -27,6 +27,7 @@ ap.add_argument("--paper", default="", help="paper name, e.g. 'Civil Law-I' (pre
 ap.add_argument("--variant", default="", help="e.g. I / II when a state held two exams in one year")
 ap.add_argument("--parser", default="auto", choices=["auto", "text", "ocr"])
 ap.add_argument("--from", dest="start", type=int, default=1, help="html prelims: first question number")
+ap.add_argument("--after", default="", help="html prelims: parse only after this heading line (e.g. 'Paper 2: Law')")
 a = ap.parse_args()
 
 if a.html:
@@ -43,7 +44,7 @@ if a.html:
             f.write(f"HTML-{a.state}\t{a.html}\t{h}\tok\n")
     print(f"{h}: web page '{title}'")
     if a.stage == "prelims":
-        out = subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "parse_html_mcq.py"), tp, "--from", str(a.start)], capture_output=True, text=True).stdout
+        out = subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "parse_html_mcq.py"), tp, "--from", str(a.start)] + (["--after", a.after] if a.after else []), capture_output=True, text=True).stdout
         open(os.path.join(ROOT, "data", "parsed", h + ".json"), "w").write(out)
         recs = json.loads(out or "[]")
         ok = [x for x in recs if x["stem"] and len(x["options"]) >= 4]
