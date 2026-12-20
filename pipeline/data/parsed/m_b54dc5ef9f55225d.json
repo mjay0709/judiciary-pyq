@@ -1,0 +1,230 @@
+[
+ {
+  "qno": 1,
+  "part": "a",
+  "text": "Define court which passed a decree and explain the provisions for transfer of decree for execution.",
+  "marks": 10,
+  "paper": "Law Paper I"
+ },
+ {
+  "qno": 1,
+  "part": "b",
+  "text": "What is doctrine of Res Judicata? Under this doctrine when trial of the suit can be stayed by a Court?",
+  "marks": 10,
+  "paper": "Law Paper I"
+ },
+ {
+  "qno": 2,
+  "part": "a",
+  "text": "Where a necessary person is not made a party to the suit?",
+  "marks": null,
+  "paper": "Law Paper I",
+  "lead": "While narrating the suitable provisions of the law, discuss the effect of the following: [5*4=20]"
+ },
+ {
+  "qno": 2,
+  "part": "b",
+  "text": "Where plaint is not presented in a proper court?",
+  "marks": null,
+  "paper": "Law Paper I",
+  "lead": "While narrating the suitable provisions of the law, discuss the effect of the following: [5*4=20]"
+ },
+ {
+  "qno": 2,
+  "part": "c",
+  "text": "Where on the date of hearing, the defendant only appears before the court?",
+  "marks": null,
+  "paper": "Law Paper I",
+  "lead": "While narrating the suitable provisions of the law, discuss the effect of the following: [5*4=20]"
+ },
+ {
+  "qno": 2,
+  "part": "d",
+  "text": "Where all the reliefs have not been claimed in one suit?",
+  "marks": null,
+  "paper": "Law Paper I",
+  "lead": "While narrating the suitable provisions of the law, discuss the effect of the following: [5*4=20]"
+ },
+ {
+  "qno": 3,
+  "part": "a",
+  "text": "“For every distinct offence of which any person is accused, there shall be a separate charge and every such charge shall be tried separately.” Explain and illustrate this rule.",
+  "marks": 10,
+  "paper": "Law Paper I"
+ },
+ {
+  "qno": 3,
+  "part": "b",
+  "text": "“Is a defective charge necessarily fatal to conviction?” Discuss.",
+  "marks": 5,
+  "paper": "Law Paper I"
+ },
+ {
+  "qno": 3,
+  "part": "c",
+  "text": "‘A’ states on oath before the Magistrate that he saw ‘B’ hit ‘C’ with a club. Before the Session Court ‘A’ states on oath that ‘B’ never hit ‘C’. May ‘A’ be charged and convicted accordingly for intentionally giving false evidence? Decide and refer to relevant provisions of the Code.",
+  "marks": 5,
+  "paper": "Law Paper I"
+ },
+ {
+  "qno": 4,
+  "part": "a",
+  "text": "What are the conditions when a Magistrate may take cognizance of any offence? State also the cases where no court shall take cognizance unless some conditions are fulfilled.",
+  "marks": 15,
+  "paper": "Law Paper I"
+ },
+ {
+  "qno": 4,
+  "part": "b",
+  "text": "“No appeal would lie unless provided by law.” Discuss the statement and refer to relevant provisions of the Code of Criminal Procedure, 1973.",
+  "marks": 5,
+  "paper": "Law Paper I"
+ },
+ {
+  "qno": 5,
+  "part": "a",
+  "text": "‘Mens-rea is an essential element in every crime. Explain this rule and state to what extent it is applicable to the offences under the Indian Penal Code, 1860.",
+  "marks": 10,
+  "paper": "Law Paper I"
+ },
+ {
+  "qno": 5,
+  "part": "b",
+  "text": "A’ and ‘B’ are brothers who were found quarrelling and abusing each other on a public road in a town and a large crowd gathered and the traffic was temporarily suspended. Discuss the criminal liability of A’ and ‘B’ and support your answer with provisions of I.P.C.",
+  "marks": 5,
+  "paper": "Law Paper I"
+ },
+ {
+  "qno": 5,
+  "part": "c",
+  "text": "‘A’ puts jewels into box belonging to Z. with intention that they may be found in the box and that this circumstance may cause ‘Z’ to be convicted of theft. Has ‘A’ committed any offence? If so, discuss the criminal liability of A.",
+  "marks": 5,
+  "paper": "Law Paper I"
+ },
+ {
+  "qno": 6,
+  "part": "a",
+  "text": "Critically examine the impact of the offences amended and inserted into the Indian Penal Code, 1860 by the Criminal Law (Amendment) Act, 2013 to protect women against: Sexual Harassment and",
+  "marks": 10,
+  "paper": "Law Paper I"
+ },
+ {
+  "qno": 6,
+  "part": "b",
+  "text": "‘All murders are culpable homicide but all culpable homicides are not murder. Explain and illustrate. Refer to decided case law.",
+  "marks": 10,
+  "paper": "Law Paper I"
+ },
+ {
+  "qno": 7,
+  "part": "a",
+  "text": "“Oral evidence is excluded by documentary evidence.” Explain this rule and state the exceptions, if any, to this rule.",
+  "marks": 10,
+  "paper": "Law Paper I"
+ },
+ {
+  "qno": 7,
+  "part": "b",
+  "text": "Can evidence be given to contradict a witness in the following cases? [5 + 5 Marks]",
+  "marks": null,
+  "paper": "Law Paper I"
+ },
+ {
+  "qno": 7,
+  "part": "b.i",
+  "text": "A witness is asked whether he was dismissed for dishonesty from service? He denies.",
+  "marks": null,
+  "paper": "Law Paper I"
+ },
+ {
+  "qno": 7,
+  "part": "b.ii",
+  "text": "A witness is asked whether his family had blood-feud with the family of ‘B’ against whom he was giving evidence? He denies",
+  "marks": null,
+  "paper": "Law Paper I"
+ },
+ {
+  "qno": 8,
+  "part": "a",
+  "text": "“When a witness is asked and answers any question which is relevant only to shake his credit, then as a general rule no evidence can be given to contradict him”. Comment and describe, the exceptions, if any, to this general rule.",
+  "marks": 10,
+  "paper": "Law Paper I"
+ },
+ {
+  "qno": 8,
+  "part": "b",
+  "text": "Which of the following statements are relevant as ‘Admission’? [5 + 5 Marks]",
+  "marks": null,
+  "paper": "Law Paper I"
+ },
+ {
+  "qno": 8,
+  "part": "b.i",
+  "text": "‘A’ undertakes to collect rents for ‘B’. ‘B’ sues ‘A’ for not collecting rent due from ‘C’ to ‘B’. ‘A’ denies that rent was due from ‘C’ to ‘B’.",
+  "marks": null,
+  "paper": "Law Paper I"
+ },
+ {
+  "qno": 8,
+  "part": "b.ii",
+  "text": "‘A’ sells a horse to ‘B’. ‘B’ asks-whether horse is sound? ‘A’ says to ‘B- “Go and ask “C’, ‘C’ knows all about it”. ‘C’ tells about soundness about horse.",
+  "marks": null,
+  "paper": "Law Paper I"
+ },
+ {
+  "qno": 9,
+  "part": "a",
+  "text": "What are the circumstances under which certain period of time is excluded while computing the limitation period? Explain.",
+  "marks": 10,
+  "paper": "Law Paper I"
+ },
+ {
+  "qno": 9,
+  "part": "b",
+  "text": "Advice ‘A’ in the following cases: [5 + 5 Marks]",
+  "marks": null,
+  "paper": "Law Paper I"
+ },
+ {
+  "qno": 9,
+  "part": "b.i",
+  "text": "‘B’ the debtor of ‘A’, promises to pay his debt in writing and signed by him on the last day of limitation period.",
+  "marks": null,
+  "paper": "Law Paper I"
+ },
+ {
+  "qno": 9,
+  "part": "b.ii",
+  "text": "‘B’, the judgement debtor of ‘A’ prevents ‘A’ by fraud or force from executing the decree within the limitation period.",
+  "marks": null,
+  "paper": "Law Paper I"
+ },
+ {
+  "qno": 10,
+  "part": "a",
+  "text": "“Limitation bars the remedy, but does not destroy the right.” Discuss the statement.",
+  "marks": 10,
+  "paper": "Law Paper I"
+ },
+ {
+  "qno": 10,
+  "part": "b",
+  "text": "Advice ‘A’ in the following cases: [5 + 5 Marks]",
+  "marks": null,
+  "paper": "Law Paper I"
+ },
+ {
+  "qno": 10,
+  "part": "b.i",
+  "text": "‘A’s limitation period expires on a day on which the court is closed.",
+  "marks": null,
+  "paper": "Law Paper I"
+ },
+ {
+  "qno": 10,
+  "part": "b.ii",
+  "text": "‘A’ fails to file the appeal within the period of limitation due to illness.",
+  "marks": null,
+  "paper": "Law Paper I"
+ }
+]

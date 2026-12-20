@@ -13,13 +13,14 @@ Usage: parse_html_mains.py file.txt [--paper LABEL] [--ocr] [--debug] -> JSON li
 import sys, re, json, os
 
 NONLATIN = re.compile(r"[\u0900-\u097F\u0980-\u09FF\u0A00-\u0A7F\u0A80-\u0AFF\u0B00-\u0B7F\u0B80-\u0BFF\u0C00-\u0C7F\u0C80-\u0CFF\u0D00-\u0D7F]")
-QHEAD = re.compile(r"^\s*(?:Question\s*(?:No\.?)?|Q\s*\.?\s*(?:No\.?)?|Ques\.?)\s*(\d{1,2})\s*[.:)\-–—]?\s*(.*)$", re.I)
+QHEAD = re.compile(r"^\s*(?:Question\s*(?:No[.,]?)?|Q\s*\.?\s*(?:No[.,]?)?|Ques\.?)\s*[-–:]?\s*((?:\d|(?<=No\.)[!lI|]|(?<=No\. )[!lI|])\d?)\s*[.:)\-–—]?\s*(.*)$", re.I)
 QNUM = re.compile(r"^\s*(\d{1,2})\s*[.)]\s*(\S.*)?$")
 QCOMBO = re.compile(r"^\s*(?:Q\.?\s*(?:No\.?)?\s*)?([0-9Il]{1,2})\s*[.]?\s*\(\s*([a-hA-H]|i{1,3}|iv|vi{0,3})\s*\)\s*(.*)$")
 PART = re.compile(r"^\s*(?:\(\s*([a-hA-H]|i{1,3}|iv|v|vi{0,3}|ix|x)\s*\)|([a-hA-H])\s*[.)]\s+|(i{1,3}|iv|vi{0,3}|ix|x)\s*[.)]\s+)\s*(.*)$")
 LI = re.compile(r"^\s*<li:(\d+):([1aAiIu])>\s*(.*)$")
 MARKS = re.compile(r"\s*[\[(]\s*(\d{1,2}(?:\.\d)?)\s*(?:marks?|m)\s*[\])]\s*$|\s*[\[(]\s*marks?\s*[:\-]?\s*(\d{1,2})\s*[\])]\s*$|\s+(\d{1,2})\s*$", re.I)
 OR = re.compile(r"^\s*(OR|Or|अथवा)\s*$")
+STOP = re.compile(r"^\s*(important links|law library\b|legal bites academy|law aspirants\s*[:–-]|spread the love|read more\s*$|related (posts|articles)|also read\s*:)", re.I)
 SKIP = re.compile(r"^\s*(time\s*(allowed)?\s*:|maximum\s+marks|max\.?\s*marks|full marks|total marks|note\s*[:\-]|attempt\b|answer\s+(any|all)\b|all questions|candidates?\b|marks carried|the figures|figures in the|instructions?\b|section\s*[-–—]?\s*[a-d]?\s*$|part\s*[-–—]?\s*[a-d1-4i]*\s*$|paper\s*[-–—]?\s*[ivx\d]*\s*$|title:|source:|click here|download|read more|important links|also read|practice\b|find the|candidates preparing|only practising|here[’']?s\b|join\b|subscribe|share\b|last updated|roll no|no\. of (printed )?pages|\(?\s*english version|in case of any|shall prevail|ii?nd language|time\s*:|marks\s*:|.{0,30}page \d+ of \d+|[A-Z]{2,}[-/ ]?(?:[A-Z]{1,3}[-/ ]?)?\d[-\d/ ]*\s*(page.*)?$|total (no\.? of )?pages)", re.I)
 
 
@@ -37,6 +38,10 @@ def _good(t):
 
 
 OCR_MODE = False
+
+
+def qn(x):
+    return int(re.sub(r"[!lI|]", "1", x))
 
 
 def is_english(s):
@@ -74,7 +79,7 @@ def trim_tail(s):
 def parse(path, paper="", debug=False):
     lines = [l.rstrip() for l in open(path, encoding="utf-8")]
     # start at the first question heading
-    start = next((i for i, l in enumerate(lines) if QHEAD.match(l) and int(QHEAD.match(l).group(1)) == 1), None)
+    start = next((i for i, l in enumerate(lines) if QHEAD.match(l) and qn(QHEAD.match(l).group(1)) == 1), None)
     qstyle = "head"
     combo = [i for i, l in enumerate(lines) if QCOMBO.match(l)]
     if len(combo) >= 3 and (start is None or combo[0] < start):
@@ -85,6 +90,7 @@ def parse(path, paper="", debug=False):
         qstyle = "num"
     items, cur_q, cur_p, buf, marks, alt = [], None, "", [], None, False
     last_en = False
+    prev_bare, skip_block = False, False
 
     def flush():
         nonlocal buf, marks
@@ -92,6 +98,7 @@ def parse(path, paper="", debug=False):
         if OCR_MODE:  # stray instruction fragments merged into the text
             t = re.sub(r"(?:\S{1,6}\s+){0,3}(?:question\s+no\.?\s*\d+\s*(?:to\s*\d+)?\s*)?(?:each\s+)?carr(?:y|ies)\s+\d+\s*marks?\.?", "", t, flags=re.I)
             t = re.sub(r"\s*\[?\s*question\s+no\.?\s*\d+\s*\]", "", t, flags=re.I).strip()
+        t = re.sub(r"^[.\-–—:)\]]+\s*", "", t)
         if cur_q is not None and len(t) > 12:
             items.append({"qno": cur_q, "part": cur_p, "text": t, "marks": marks, "paper": paper})
         buf, marks = [], None
@@ -100,6 +107,8 @@ def parse(path, paper="", debug=False):
         s = l.strip()
         if not s:
             continue
+        if STOP.match(re.sub(r"^<li:\d+:[1aAiIu]>\s*", "", s)):
+            break
         lm = LI.match(s)
         if lm:  # list item: treat as a sub-part label
             n, ty, rest = int(lm.group(1)), lm.group(2), lm.group(3)
@@ -125,13 +134,18 @@ def parse(path, paper="", debug=False):
                     continue
         m = (QHEAD.match(s) if qstyle == "head" else QNUM.match(s)) if qstyle != "combo" else None
         if m and not NONLATIN.search(s[:20]):
-            n = int(m.group(1))
+            n = qn(m.group(1))
             rest0 = re.sub(r"^[\]).;:,|\s]+", "", (m.group(2) or "").strip())
             if (qstyle == "head" and cur_q is not None and not (cur_q < n <= cur_q + 2)
                     and re.match(r"^\s*(?:Question|Q\.)", s, re.I) and (not rest0 or re.match(r"^[\[(]?\s*\d{1,2}\s*marks?\s*[\])]?\s*$", rest0, re.I))):
                 n = cur_q + 1  # garbled number in a bare 'Question No. x' heading (OCR): it is the next question
-            if cur_q is None or cur_q < n <= cur_q + 2:
+            if cur_q is None or cur_q < n <= cur_q + 2 or (skip_block and rest0 and n > cur_q):
                 flush()
+                bare = not rest0
+                # OCR put the numbers of several questions in a column of their own ('Q.1', 'Q.2', ... then all the
+                # texts): the texts cannot be matched to numbers, so skip them until a heading with its own text
+                skip_block = bool(OCR_MODE and bare and prev_bare)
+                prev_bare = bare
                 cur_q, cur_p, alt = n, "", False
                 s = (m.group(2) or "").strip()
                 mk0 = re.match(r"^[\[(]?\s*(\d{1,2})\s*marks?\s*[\])]?\s*$", s, re.I)
@@ -139,6 +153,12 @@ def parse(path, paper="", debug=False):
                     marks = int(mk0.group(1)); s = ""
                 if not s:
                     continue
+        else:
+            if m is None and s and not NONLATIN.search(s) and re.search(r"[A-Za-z]{3}", s):
+                prev_bare = False if not skip_block else prev_bare
+        if skip_block:
+            if skip_block and m is None:
+                continue
         if OR.match(s):
             if cur_q is not None:
                 flush(); alt = True
@@ -198,9 +218,24 @@ def parse(path, paper="", debug=False):
         rec = dict(it)
         if it["part"] and it["qno"] in stems:
             st = " ".join(stems[it["qno"]])
-            if len(st) < 400:
+            if len(st) < 3000:  # fact patterns shared by sub-questions are needed to answer them
                 rec["lead"] = st
         out.append(rec)
+    # judgment/order-writing questions: the 'parts' are drafting instructions around one fact pattern -> one question
+    DRAFT = re.compile(r"(?i)\b(draft|write|prepare|deliver)\b.{0,25}\b(judg(e)?ment|order|charge|plaint|written statement)")
+    merged = []
+    for q_ in sorted({r["qno"] for r in out}, key=lambda x: [r["qno"] for r in out].index(x)):
+        grp = [r for r in out if r["qno"] == q_]
+        lead = grp[0].get("lead", "")
+        if len(grp) > 1 and lead and DRAFT.search(lead) and sum(len(r["text"]) < 160 for r in grp) >= len(grp) - 1:
+            rec = dict(grp[0]); rec.pop("lead", None)
+            rec["part"] = ""
+            rec["text"] = lead + " " + " ".join(f"({r['part']}) {r['text']}" for r in grp)
+            rec["marks"] = next((r["marks"] for r in grp if r["marks"]), None)
+            merged.append(rec)
+        else:
+            merged.extend(grp)
+    out = merged
     # merge duplicate (qno, part) records
     seen, final = {}, []
     for r in out:

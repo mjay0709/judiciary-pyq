@@ -1,0 +1,230 @@
+[
+ {
+  "qno": 1,
+  "part": "i",
+  "text": "Res sub judice",
+  "marks": null,
+  "paper": "Law of Evidence & Procedure",
+  "lead": "⁠(a) Explain the meaning of the following:"
+ },
+ {
+  "qno": 1,
+  "part": "ii",
+  "text": "Interlocutory order",
+  "marks": null,
+  "paper": "Law of Evidence & Procedure",
+  "lead": "⁠(a) Explain the meaning of the following:"
+ },
+ {
+  "qno": 1,
+  "part": "b",
+  "text": "What is res judicata? In what circumstances the principle may be applied?",
+  "marks": 15,
+  "paper": "Law of Evidence & Procedure",
+  "lead": "⁠(a) Explain the meaning of the following:"
+ },
+ {
+  "qno": 2,
+  "part": "a",
+  "text": "Explain the essential conditions relating to jurisdiction of civil courts.",
+  "marks": 15,
+  "paper": "Law of Evidence & Procedure"
+ },
+ {
+  "qno": 2,
+  "part": "b",
+  "text": "A, residing in Delhi, publishes in Calcutta statements defamatory of B. In which place B can file a suit? Explain with relevant provisions.",
+  "marks": 15,
+  "paper": "Law of Evidence & Procedure"
+ },
+ {
+  "qno": 3,
+  "part": "a",
+  "text": "Explain the essential elements of a decree and also examine the classes (types) of decree with illustrations.",
+  "marks": 15,
+  "paper": "Law of Evidence & Procedure"
+ },
+ {
+  "qno": 3,
+  "part": "b",
+  "text": "Write notes on the following:",
+  "marks": 10,
+  "paper": "Law of Evidence & Procedure"
+ },
+ {
+  "qno": 3,
+  "part": "b.i",
+  "text": "Plaint and written statement",
+  "marks": null,
+  "paper": "Law of Evidence & Procedure"
+ },
+ {
+  "qno": 3,
+  "part": "b.ii",
+  "text": "Frame of suit",
+  "marks": null,
+  "paper": "Law of Evidence & Procedure"
+ },
+ {
+  "qno": 4,
+  "part": "a",
+  "text": "Comparatively examine the doctrine of res gestae with provisions of Indian Evidence Act.",
+  "marks": 15,
+  "paper": "Law of Evidence & Procedure"
+ },
+ {
+  "qno": 4,
+  "part": "b",
+  "text": "Write notes on the following:",
+  "marks": 10,
+  "paper": "Law of Evidence & Procedure"
+ },
+ {
+  "qno": 4,
+  "part": "b.i",
+  "text": "Plea of alibi",
+  "marks": null,
+  "paper": "Law of Evidence & Procedure"
+ },
+ {
+  "qno": 4,
+  "part": "b.ii",
+  "text": "Fact in issue",
+  "marks": null,
+  "paper": "Law of Evidence & Procedure"
+ },
+ {
+  "qno": 5,
+  "part": "b",
+  "text": "Explain the circumstances under which previous judgements are relevant.",
+  "marks": 10,
+  "paper": "Law of Evidence & Procedure",
+  "lead": "⁠(a) Explain confession. How much of information received from accused may be proved? Discuss."
+ },
+ {
+  "qno": 6,
+  "part": "a",
+  "text": "Write notes on the following:",
+  "marks": 15,
+  "paper": "Law of Evidence & Procedure"
+ },
+ {
+  "qno": 6,
+  "part": "a.i",
+  "text": "When is opinion of third person relevant",
+  "marks": null,
+  "paper": "Law of Evidence & Procedure"
+ },
+ {
+  "qno": 6,
+  "part": "a.ii",
+  "text": "Primary and secondary evidence",
+  "marks": null,
+  "paper": "Law of Evidence & Procedure"
+ },
+ {
+  "qno": 6,
+  "part": "b",
+  "text": "Explain the meaning of burden of proof. On whom burden of proof lies? Comment.",
+  "marks": 10,
+  "paper": "Law of Evidence & Procedure"
+ },
+ {
+  "qno": 7,
+  "part": "a",
+  "text": "Write notes on the following:",
+  "marks": 10,
+  "paper": "Law of Evidence & Procedure"
+ },
+ {
+  "qno": 7,
+  "part": "a.i",
+  "text": "Arbitration Agreement",
+  "marks": null,
+  "paper": "Law of Evidence & Procedure"
+ },
+ {
+  "qno": 7,
+  "part": "a.ii",
+  "text": "Settlement Agreement",
+  "marks": null,
+  "paper": "Law of Evidence & Procedure"
+ },
+ {
+  "qno": 7,
+  "part": "b",
+  "text": "Explain the procedures relating to appointment of arbitrators.",
+  "marks": 10,
+  "paper": "Law of Evidence & Procedure"
+ },
+ {
+  "qno": 8,
+  "part": "a",
+  "text": "Explain the provisions for setting aside arbitral award.",
+  "marks": 10,
+  "paper": "Law of Evidence & Procedure"
+ },
+ {
+  "qno": 8,
+  "part": "b",
+  "text": "Write notes on the following:",
+  "marks": 10,
+  "paper": "Law of Evidence & Procedure"
+ },
+ {
+  "qno": 8,
+  "part": "b.i",
+  "text": "Role of conciliator",
+  "marks": null,
+  "paper": "Law of Evidence & Procedure"
+ },
+ {
+  "qno": 8,
+  "part": "b.ii",
+  "text": "Application of Limitation Act, 1963 on arbitration.",
+  "marks": null,
+  "paper": "Law of Evidence & Procedure"
+ },
+ {
+  "qno": 9,
+  "part": "a",
+  "text": "Under what circumstances police may arrest any person without warrant? Explain.",
+  "marks": 10,
+  "paper": "Law of Evidence & Procedure"
+ },
+ {
+  "qno": 9,
+  "part": "b",
+  "text": "Examine the procedure of arrest and the duties of officer making arrest.",
+  "marks": 10,
+  "paper": "Law of Evidence & Procedure"
+ },
+ {
+  "qno": 10,
+  "part": "a",
+  "text": "“For every distinct offence, of which any person is accused, there shall be separate charge, and every such charge shall be tried separately.” Explain. Are there any exceptions to this rule? Discuss.",
+  "marks": 10,
+  "paper": "Law of Evidence & Procedure"
+ },
+ {
+  "qno": 10,
+  "part": "b",
+  "text": "Write notes on the following:",
+  "marks": 10,
+  "paper": "Law of Evidence & Procedure"
+ },
+ {
+  "qno": 10,
+  "part": "b.i",
+  "text": "When bail may be taken in case of non-bailable offence",
+  "marks": null,
+  "paper": "Law of Evidence & Procedure"
+ },
+ {
+  "qno": 10,
+  "part": "b.ii",
+  "text": "Inherent Powers of High Court",
+  "marks": null,
+  "paper": "Law of Evidence & Procedure"
+ }
+]

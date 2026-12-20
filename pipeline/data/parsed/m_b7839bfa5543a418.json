@@ -1,0 +1,365 @@
+[
+ {
+  "qno": 1,
+  "part": "a",
+  "text": "Difference between Preparation and Attempt to commit an offence.",
+  "marks": null,
+  "paper": "Law Paper II",
+  "lead": "Write short notes on any 2 (two) of the following: (2.5×2=5 marks)"
+ },
+ {
+  "qno": 1,
+  "part": "b",
+  "text": "Right of private defence of body and property",
+  "marks": null,
+  "paper": "Law Paper II",
+  "lead": "Write short notes on any 2 (two) of the following: (2.5×2=5 marks)"
+ },
+ {
+  "qno": 1,
+  "part": "c",
+  "text": "Principle of Vicarious liability in IPC, 1860",
+  "marks": null,
+  "paper": "Law Paper II",
+  "lead": "Write short notes on any 2 (two) of the following: (2.5×2=5 marks)"
+ },
+ {
+  "qno": 1,
+  "part": "d",
+  "text": "Unsoundness of mind as a defence under Section 84 IPC.",
+  "marks": null,
+  "paper": "Law Paper II",
+  "lead": "Write short notes on any 2 (two) of the following: (2.5×2=5 marks)"
+ },
+ {
+  "qno": 2,
+  "part": "",
+  "text": "Explain the essential ingredients of theft under Section 378 IPC. How does it differ from extortion and robbery?",
+  "marks": 4,
+  "paper": "Law Paper II"
+ },
+ {
+  "qno": 3,
+  "part": "",
+  "text": "Discuss the concept of common intention under Section 34 IPC. How does it differ from Common Object under Section 149 IPC?",
+  "marks": 4,
+  "paper": "Law Paper II"
+ },
+ {
+  "qno": 4,
+  "part": "",
+  "text": "Discuss briefly, with illustrations, the ingredients of the offence of cheating under Section 415 IPC. What is the punishment prescribed for an offence of cheating?",
+  "marks": 4,
+  "paper": "Law Paper II"
+ },
+ {
+  "qno": 5,
+  "part": "",
+  "text": "Explain the essentials and punishment for the offence of Rioting under the IPC, 1860. Part-B: Bharatiya Nyaya Sanhita, 2023",
+  "marks": 3,
+  "paper": "Law Paper II"
+ },
+ {
+  "qno": 6,
+  "part": "a",
+  "text": "State the definition and essential ingredients of the offence of criminal conspiracy under Section 61 of BNS, 2023.",
+  "marks": null,
+  "paper": "Law Paper II",
+  "lead": "Write short notes on any 3 (three) of the following: (2*3=6 marks)"
+ },
+ {
+  "qno": 6,
+  "part": "b",
+  "text": "Discuss the concept of consent in offences against women under the BNS, 2023. How has it evolved through judicial decisions?",
+  "marks": null,
+  "paper": "Law Paper II",
+  "lead": "Write short notes on any 3 (three) of the following: (2*3=6 marks)"
+ },
+ {
+  "qno": 6,
+  "part": "c",
+  "text": "Elaborate the offence of wrongful confinement under Section 127 BNS, 2023 with examples. How does it differ from wrongful restraint?",
+  "marks": null,
+  "paper": "Law Paper II",
+  "lead": "Write short notes on any 3 (three) of the following: (2*3=6 marks)"
+ },
+ {
+  "qno": 6,
+  "part": "d",
+  "text": "Define “dishonest misappropriation of property” under Section 314 BNS, 2023. What are the essential ingredients to constitute the offence of dishonest misappropriation of property?",
+  "marks": null,
+  "paper": "Law Paper II",
+  "lead": "Write short notes on any 3 (three) of the following: (2*3=6 marks)"
+ },
+ {
+  "qno": 7,
+  "part": "",
+  "text": "A causes B’s death, while intending to only cause bodily injury likely to result in death. Examine A’s liability with reference to relevant provisions of BNS, 2023 and relevant decisions.",
+  "marks": 4,
+  "paper": "Law Paper II"
+ },
+ {
+  "qno": 8,
+  "part": "or",
+  "text": "Explain the principle of “mens rea” as reflected in the structure and scheme of BNS, 2023. Part-C: Criminal Procedure Code",
+  "marks": 5,
+  "paper": "Law Paper II",
+  "lead": "Discuss the essential ingredients of abetment as defined under BNS, 2023. How does BNS address the scope and punishment for abetment compared to IPC?"
+ },
+ {
+  "qno": 9,
+  "part": "a",
+  "text": "Define cognizable offence and non-cognizable offence under Cr.PC, 1973. Explain their significance in investigation and arrest procedure.",
+  "marks": null,
+  "paper": "Law Paper II",
+  "lead": "Write short notes on any 2 (two) of the following: (3*2=6)"
+ },
+ {
+  "qno": 9,
+  "part": "b",
+  "text": "Powers and duties of Magistrate under Chapter-XVI of the Cr.PC, 1973 when the offence is triable exclusively by the Court of Sessions.",
+  "marks": null,
+  "paper": "Law Paper II",
+  "lead": "Write short notes on any 2 (two) of the following: (3*2=6)"
+ },
+ {
+  "qno": 9,
+  "part": "c",
+  "text": "Compounding of offences under Section 320 Cr.PC, 1973",
+  "marks": null,
+  "paper": "Law Paper II",
+  "lead": "Write short notes on any 2 (two) of the following: (3*2=6)"
+ },
+ {
+  "qno": 9,
+  "part": "d",
+  "text": "Procedure for recording of confessions and statements under Section 164 Cr.PC, 1973",
+  "marks": null,
+  "paper": "Law Paper II",
+  "lead": "Write short notes on any 2 (two) of the following: (3*2=6)"
+ },
+ {
+  "qno": 10,
+  "part": "",
+  "text": "Explain the concept of anticipatory bail under Section 438 Cr.PC, 1973. What conditions must be met for anticipatory bail to be granted? Discuss with reference to case laws.",
+  "marks": 4,
+  "paper": "Law Paper II"
+ },
+ {
+  "qno": 11,
+  "part": "or",
+  "text": "Define Maintenance. Briefly discuss the provisions for maintenance of wife under the provisions of Cr.PC. Part-D: Bharatiya Nagarik Suraksha Sanhita, 2023",
+  "marks": 5,
+  "paper": "Law Paper II",
+  "lead": "Discuss the powers of the High Court under Section 482 Cr.PC, 1973. What is the scope of these inherent powers for prevention of miscarriage of justice?"
+ },
+ {
+  "qno": 12,
+  "part": "a",
+  "text": "Explain the rights of an arrested person.",
+  "marks": null,
+  "paper": "Law Paper II",
+  "lead": "Write notes on any 2 (two) of the following: (2.5*2=5 marks)"
+ },
+ {
+  "qno": 12,
+  "part": "b",
+  "text": "What is a complaint? Explain the procedure to be followed by a Magistrate on receiving a complaint under BNSS, 2023.",
+  "marks": null,
+  "paper": "Law Paper II",
+  "lead": "Write notes on any 2 (two) of the following: (2.5*2=5 marks)"
+ },
+ {
+  "qno": 12,
+  "part": "c",
+  "text": "What are the circumstances in which a person can be released on bond instead of being arrested?",
+  "marks": null,
+  "paper": "Law Paper II",
+  "lead": "Write notes on any 2 (two) of the following: (2.5*2=5 marks)"
+ },
+ {
+  "qno": 12,
+  "part": "d",
+  "text": "Briefly state the provisions relating to service of summons under BNSS, 2023",
+  "marks": null,
+  "paper": "Law Paper II",
+  "lead": "Write notes on any 2 (two) of the following: (2.5*2=5 marks)"
+ },
+ {
+  "qno": 13,
+  "part": "",
+  "text": "Explain the procedure of trial of warrant cases instituted on a police report under BNSS, 2023. Illustrate the stages of such proceeding.",
+  "marks": 5,
+  "paper": "Law Paper II"
+ },
+ {
+  "qno": 14,
+  "part": "or",
+  "text": "Discuss the provisions under BNSS, 2023 relating to security for keeping good behavior. Part-E: Indian Evidence Act, 1872",
+  "marks": 5,
+  "paper": "Law Paper II",
+  "lead": "Explain the provisions relating to Judgment, Sentence and Compensation to victims under BNSS, 2023."
+ },
+ {
+  "qno": 15,
+  "part": "a",
+  "text": "What are “facts in issue” and “relevant facts”? Explain their interrelation with reference to the provisions of the Indian Evidence Act, 1872.",
+  "marks": null,
+  "paper": "Law Paper II",
+  "lead": "Write short notes on any 3 (three) of the following: (2*3=6 marks)"
+ },
+ {
+  "qno": 15,
+  "part": "b",
+  "text": "Discuss the Rule of hearsay evidence and the exceptions under the Indian Evidence Act, 1872.",
+  "marks": null,
+  "paper": "Law Paper II",
+  "lead": "Write short notes on any 3 (three) of the following: (2*3=6 marks)"
+ },
+ {
+  "qno": 15,
+  "part": "c",
+  "text": "Discuss the admissibility and evidentiary value of dying declaration under Section 32(1) of the Indian Evidence Act, 1872.",
+  "marks": null,
+  "paper": "Law Paper II",
+  "lead": "Write short notes on any 3 (three) of the following: (2*3=6 marks)"
+ },
+ {
+  "qno": 15,
+  "part": "d",
+  "text": "Define “Evidence” under the Indian Evidence Act, 1872. Distinguish between oral and documentary evidence.",
+  "marks": null,
+  "paper": "Law Paper II",
+  "lead": "Write short notes on any 3 (three) of the following: (2*3=6 marks)"
+ },
+ {
+  "qno": 16,
+  "part": "",
+  "text": "Explain the provisions relating to Burden of proof and Onus of proof under the Indian Evidence Act. How are these provisions applied in Criminal Proceedings?",
+  "marks": 5,
+  "paper": "Law Paper II"
+ },
+ {
+  "qno": 17,
+  "part": "",
+  "text": "Under what circumstances can secondary evidence be given relating to documents. What is the Best Evidence Rule? Part-F: Bharatiya Sakshya Adhiniyam",
+  "marks": 4,
+  "paper": "Law Paper II"
+ },
+ {
+  "qno": 18,
+  "part": "a",
+  "text": "Explain the principle of estoppel under BSA, 2023. How does it operate as a rule of evidence and not of substantive law?",
+  "marks": null,
+  "paper": "Law Paper II",
+  "lead": "Write short notes on any 4 (four) of the following: (2.5*4=10)"
+ },
+ {
+  "qno": 18,
+  "part": "b",
+  "text": "What is the doctrine of res gestae under BSA, 2023?",
+  "marks": null,
+  "paper": "Law Paper II",
+  "lead": "Write short notes on any 4 (four) of the following: (2.5*4=10)"
+ },
+ {
+  "qno": 18,
+  "part": "c",
+  "text": "Discuss admissibility of expert opinion.",
+  "marks": null,
+  "paper": "Law Paper II",
+  "lead": "Write short notes on any 4 (four) of the following: (2.5*4=10)"
+ },
+ {
+  "qno": 18,
+  "part": "d",
+  "text": "Explain the concept of “compulsion to testify” under Section 132 BSA, 2023.",
+  "marks": null,
+  "paper": "Law Paper II",
+  "lead": "Write short notes on any 4 (four) of the following: (2.5*4=10)"
+ },
+ {
+  "qno": 18,
+  "part": "e",
+  "text": "What is cross examination and what are its limits?",
+  "marks": null,
+  "paper": "Law Paper II",
+  "lead": "Write short notes on any 4 (four) of the following: (2.5*4=10)"
+ },
+ {
+  "qno": 18,
+  "part": "f",
+  "text": "Explain the term “competency of a witness”.",
+  "marks": null,
+  "paper": "Law Paper II",
+  "lead": "Write short notes on any 4 (four) of the following: (2.5*4=10)"
+ },
+ {
+  "qno": 18,
+  "part": "g",
+  "text": "Discuss the relevancy of confessions to Police and consequential recoveries. Part-G: Law of Torts",
+  "marks": null,
+  "paper": "Law Paper II",
+  "lead": "Write short notes on any 4 (four) of the following: (2.5*4=10)"
+ },
+ {
+  "qno": 19,
+  "part": "a",
+  "text": "Explain the law relating to negligence. What are the essentials that must be proved by a plaintiff in an action for negligence?",
+  "marks": null,
+  "paper": "Law Paper II",
+  "lead": "Write short notes on any 2 (two) of the following: (2.5*2=5 marks)"
+ },
+ {
+  "qno": 19,
+  "part": "b",
+  "text": "Discuss the principles of vicarious liability of the State for the wrongful acts of its servants.",
+  "marks": null,
+  "paper": "Law Paper II",
+  "lead": "Write short notes on any 2 (two) of the following: (2.5*2=5 marks)"
+ },
+ {
+  "qno": 19,
+  "part": "c",
+  "text": "Discuss the defences available for an action for tort. Illustrate with examples and case laws.",
+  "marks": null,
+  "paper": "Law Paper II",
+  "lead": "Write short notes on any 2 (two) of the following: (2.5*2=5 marks)"
+ },
+ {
+  "qno": 19,
+  "part": "d",
+  "text": "Discuss the limitation to the application of the maxim volenti non fit injuria.",
+  "marks": null,
+  "paper": "Law Paper II",
+  "lead": "Write short notes on any 2 (two) of the following: (2.5*2=5 marks)"
+ },
+ {
+  "qno": 20,
+  "part": "a",
+  "text": "Distinguish between libel and slander.",
+  "marks": null,
+  "paper": "Law Paper II"
+ },
+ {
+  "qno": 20,
+  "part": "b",
+  "text": "Distinguish between strict liability and absolute liability.",
+  "marks": null,
+  "paper": "Law Paper II"
+ },
+ {
+  "qno": 20,
+  "part": "c",
+  "text": "Distinguish between Malfeasance, Misfeasance and Nonfeasance.",
+  "marks": null,
+  "paper": "Law Paper II"
+ },
+ {
+  "qno": 20,
+  "part": "d",
+  "text": "Distinguish between liquidated and unliquidated damages.",
+  "marks": null,
+  "paper": "Law Paper II"
+ }
+]

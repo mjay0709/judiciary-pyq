@@ -39,14 +39,19 @@ Owner's goal: one large, accurate question bank of state judicial service (Civil
    - Use `--parser ocr` for scans. OCR needs tesseract with `eng+hin`.
    - For a paper transcribed on a web page use `--html <url>` instead of `--url`. legal60.com mirrors LegalBites' transcriptions of many prelims and mains papers (list them with the WordPress API: `https://legal60.com/wp-json/wp/v2/posts?search=...`). Check the year against the paper: LegalBites names papers by the year the exam was held, while the bank uses the recruitment year printed on the paper (UP 2022 mains were held in 2023). Run `dupcheck.py` to make sure it is not a paper already in the bank.
 3. Check the printed counts: questions parsed and complete, numbering gaps. Fix the parser if a paper is badly off. Run `python3 scripts/check.py <hash>` for missing numbers, bad options and missing answers.
-4. If an official key exists, save its text as `data/keys/<hash>.txt` (`pdftotext -layout`) and add a row to `data/official_keys.tsv`. The format is `uppsc`, `rhc` or `bpsc`, or add a new parser in `official_keys.py`. Use series `auto` to match the copy against the compiled answers.
+4. If an official key exists, save its text as `data/keys/<hash>.txt` (`pdftotext -layout`) and add a row to `data/official_keys.tsv`. The format is `uppsc`, `rhc` (Rajasthan HC: Q + answers per series), `rhcseries` (one table per series), `rhcmap` (question numbers in A/B/C/D + answer), `rhctable` (cell OCR of ruled tables, from `scripts/ocr_keytable.py`) or `bpsc`, or add a new parser in `official_keys.py`. Use series `auto` to match the copy against the compiled answers. A key whose label contains "final" overrides compiled answers that disagree; other (model/provisional) keys only fill gaps and confirm.
+   - Scanned keys: `scripts/ocr_keytable.py <hash>` OCRs ruled tables cell by cell (deskews first). Faint or broken ruling can still defeat it; then only part of the key is read. Never type a key in by hand.
+   - The Rajasthan HC publishes every Civil Judge Cadre paper (prelims and mains Law Papers I and II) at `https://hcraj.nic.in/hcraj/papercjcadre.php` and final keys on the recruitment pages (`recruitment.php`).
 5. Run `./build.sh` and confirm the totals moved as expected. Spot-check a few new questions in `docs/questions.json` against the PDF. Commit `pipeline/` and `docs/` together.
 
 ## Known gaps (next sessions)
 
 - UP PCS-J prelims **law** paper 2012: only the GK paper has been found so far.
-- RJS before 2015; DJS 2012, 2013, 2016 and 2023; BJS 2011–2015, 2018 and 2022; MP, RJS and DJS mains.
-- `pipeline/data/downloads.tsv` lists about 40 scanned files from PW state pages that are not OCR'd yet, mostly MP mains 2013–2019, UK mains and Jharkhand mains.
-- States not covered yet: Gujarat, Karnataka, Kerala, Tamil Nadu, Telangana, Andhra Pradesh, Assam and others.
-- West Bengal, UJS 2014, RJS 2021, DJS 2017 and HPJS 2023 have no answer key yet.
+- RJS: no RJS exam papers before 2011 found; RJS 2016, 2017 final keys are scans whose tables `ocr_keytable.py` could not read (2016 deskew fails, 2017 is a series map); RJS 2025 key only partly read (15 answers).
+- DJS 2012, 2013, 2016 prelims; DJS 2014 mains (LegalBites copy is paywalled).
+- BJS 2011–2015 and 2018 (30th) prelims law papers. LegalBites' "BJS 2018 prelims" is not usable: its law part repeats BJS 2013 Q32–80. BJS 2022 (31st was 2020, 32nd 2023).
+- MP mains 2013–2015 (OCR'd scans in `text/ocr/m_*.txt`, format `1(a)` mostly parsed but not added), UK mains 2014, 2015, 2019, 2022 (OCR'd, not yet parsed/added), CG mains 2014 (OCR'd).
+- Mains OCR texts for PW scans are in `text/ocr/m_<hash>.txt` (labels: `/home/claude/qb/HANDOFF.md` lists each file's PW label; check the year printed on the paper).
+- States not covered yet: Karnataka, Kerala, Tamil Nadu, Telangana, Andhra Pradesh, Meghalaya, Tripura, Manipur, Sikkim, Mizoram, J&K. (Assam, Gujarat and Goa were added from LegalBites transcriptions; Gujarat 2019/2022/2023 official PDFs are on PW's Gujarat page.)
+- West Bengal, UJS 2014, DJS 2017, HPJS 2023, OJS 2018 (LegalBites copy) and AJS 2023/2025 partly have no answer key yet.
 - Practice progress is stored per browser (localStorage). Syncing across devices is planned for a later version.
