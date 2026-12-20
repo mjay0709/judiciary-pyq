@@ -1,0 +1,1302 @@
+[
+ {
+  "qno": 1,
+  "stem": "Under Indian constitution, in performance of his duties, attorney general for India, shall have right of audience-",
+  "options": {
+   "a": "Only in supreme court",
+   "b": "Only in all the high courts",
+   "c": "In all courts of India",
+   "d": "Only in supreme court and tribunals established by central government"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 2,
+  "stem": "Under Indian constitution, fundamental duties enshrined under article 51a does not includes the duty-",
+  "options": {
+   "a": "To uphold and protect sovereignty of India",
+   "b": "To defend the country when called upon to do, so",
+   "c": "To value and preserve rich heritage of our composite culture",
+   "d": "To protect monuments, places and objects of national importance"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 3,
+  "stem": "Which article of Indian constitution provides for reservation in matters of promotion in services under the state in favor of scheduled castes and scheduled tribes",
+  "options": {
+   "a": "Article 16 (4-a)",
+   "b": "Article 16 (4-b)",
+   "c": "Article 16 (4)",
+   "d": "Article 15 (4)"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 4,
+  "stem": "Under Indian constitution, the supreme court may make rules for regulating the practice and procedure of the court with the approval of-",
+  "options": {
+   "a": "Parliament",
+   "b": "President",
+   "c": "Government of India",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 5,
+  "stem": "\"Indian national anthem is a reflection of the real India as a country- a confluence of many religious, races, communities and geographical entities. It is a message of unity in diversity.\" The above phrase of the supreme court was taken from which of the following judgment",
+  "options": {
+   "a": "Sanjeev Bhatnagar v. Union of India",
+   "b": "Union of India v. Naveen Jindal",
+   "c": "Sushanta Tagore v. Union of India",
+   "d": "Aruna Roy v. Union of India"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 6,
+  "stem": "Right to vote is a-",
+  "options": {
+   "a": "Statutory right",
+   "b": "Constitutional right",
+   "c": "Fundamental right",
+   "d": "Customary right"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 7,
+  "stem": "Section 41 of the TP act, 1882 is the statutory application of the law of",
+  "options": {
+   "a": "Waiver",
+   "b": "Estoppels",
+   "c": "Res judicata",
+   "d": "Res subjudice"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 8,
+  "stem": "Under transfer of property act, in the absence of a contract or local law, monthly lease is terminable........",
+  "options": {
+   "a": "By 15 days notice expiring with the end of a month of the tenancy",
+   "b": "By one month's notice",
+   "c": "By three month's notice to the opposite party",
+   "d": "By sixty days notice"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 9,
+  "stem": "Under transfer of property act, which of the following is not transferable-",
+  "options": {
+   "a": "Salary of a public officer after it has become payable",
+   "b": "Right to receive offerings",
+   "c": "Right to receive verified compensation amount",
+   "d": "Right to repurchase"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 10,
+  "stem": "Under transfer of property act, in which of the following matter, the doctrine of lis pendens does not apply",
+  "options": {
+   "a": "Court sales",
+   "b": "Property included in the plaint by an amendment subsequent to sale",
+   "c": "Property belonging to a minor",
+   "d": "All the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 11,
+  "stem": "According to sec. 54 of transfer of property act, a contract for the sale of immovable property",
+  "options": {
+   "a": "Create any interest in the property",
+   "b": "Create charge on the property",
+   "c": "Confer title on the property",
+   "d": "A contract that a sale of such property shall take place on terms settled between the parties"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 12,
+  "stem": "Under section-151 of civil procedure code, inherent powers can be exercised by the",
+  "options": {
+   "a": "Supreme court",
+   "b": "High court",
+   "c": "District court",
+   "d": "Any court"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 13,
+  "stem": "Under CPC 1908, on death of either parties to the suit after conclusion of hearing and pronouncement of judgment, the suit",
+  "options": {
+   "a": "Shall abate",
+   "b": "Shall not abate",
+   "c": "May abate with the permission of court",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 14,
+  "stem": "Under CPC 1908, if the court finds at any stage that it has no pecuniary jurisdiction with respect to the subject matter of the suit, it will-",
+  "options": {
+   "a": "Dismiss the suit",
+   "b": "Proceed with the suit",
+   "c": "Amend the suit",
+   "d": "Return the suit"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 15,
+  "stem": "Under CP code, which of following is not a decree?",
+  "options": {
+   "a": "Dismissal of suit in default",
+   "b": "Rejection of a plaint",
+   "c": "Dismissal of suit in default & rejection of a plaint both",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 16,
+  "stem": "According to order 20 rule 7 of civil procedure code the decree shall bear the date of-",
+  "options": {
+   "a": "The day on which the judgment was pronounced",
+   "b": "The day on which the decree was made",
+   "c": "The day on which plaint was filed",
+   "d": "The day on which final argument was heard"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 17,
+  "stem": "In a summary suit presented under order 37 civil procedure code it is necessary for the defendant to appear before the court within how many days of the service of the summon of appearance",
+  "options": {
+   "a": "10 days",
+   "b": "15 days",
+   "c": "30 days",
+   "d": "Two month"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 18,
+  "stem": "Under CPC, which of the following is not a suit of a civil nature?",
+  "options": {
+   "a": "Suit for correcting the date of birth in the service record",
+   "b": "Suit for declaration of the right to worship",
+   "c": "Suit for vindication of a mere dignity connected with an office",
+   "d": "Suit for a religious office."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 19,
+  "stem": "Under CPC, a plaint can be rejected; where the suit is instituted in a court having-",
+  "options": {
+   "a": "No inherent jurisdiction",
+   "b": "No pecuniary jurisdiction",
+   "c": "No territorial jurisdiction",
+   "d": "All of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 20,
+  "stem": "Under Indian contract act, when does an agreement becomes a contract",
+  "options": {
+   "a": "It is enforceable by law",
+   "b": "It is between parties competent to contract",
+   "c": "It is by the free consent of parties",
+   "d": "All of the above"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 21,
+  "stem": "'a' agree with 'b' to discover treasure by magic. Under Indian contract act, the agreement is-",
+  "options": {
+   "a": "Void",
+   "b": "Illegal",
+   "c": "Legal",
+   "d": "Valid agreement"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 22,
+  "stem": "A sent his servant b to trace his lost nephew. When the servant had left 'a' announced a reward of rs. 501/- to anyone who traces the boy. B found the boy and brought him home. Then he came to know about the reward. Under Indian contract act, can he claim the reward",
+  "options": {
+   "a": "Yes, because offer is open for all",
+   "b": "Yes, after knowing the offer he could accept it",
+   "c": "No, because he did not know about the offer when he found the missing boy",
+   "d": "No, because he is the servant of a"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 23,
+  "stem": "A hire a carriage of B. The carriage is unsafe, though B is not aware of it, and a is injured. Under Indian contract act, B is-",
+  "options": {
+   "a": "Responsible to a for the injury.",
+   "b": "Not responsible to a for the injury",
+   "c": "Not responsible for A's injury because the injury was not caused by B",
+   "d": "Not responsible for a's injury because a should have been alert himself"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 24,
+  "stem": "Under specific relief act, 1963, specific relief may be granted",
+  "options": {
+   "a": "For enforcing individual civil rights a",
+   "b": "For enforcing a penal law",
+   "c": "For enforcing both civil law and a penal law",
+   "d": "For enforcing public rights."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 25,
+  "stem": "The declaration given u/s 34 of the specific relief act is binding on whom?",
+  "options": {
+   "a": "Only on the parties to the suit",
+   "b": "On the persons claiming through parties to the suit.",
+   "c": "Trustee of the trust which is party to the suit.",
+   "d": "All of the above."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 26,
+  "stem": "Which of the following contract cannot be specifically enforced as per the provisions of section 14 of the specific relief act",
+  "options": {
+   "a": "A contracts to marry B",
+   "b": "A contracts with B, that, in consideration of Rs. 1000 to be paid to him by B, he will paint a picture for B",
+   "c": "A, an author, contracts with B, a publisher, to complete a literary work.",
+   "d": "All of the above"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 27,
+  "stem": "An order or decree passed in a suit presented u/s 6 of the specific relief act is-",
+  "options": {
+   "a": "Appealable",
+   "b": "Re-viewable",
+   "c": "Neither appealable nor re- viewable",
+   "d": "Appealable & re-viewable both"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 28,
+  "stem": "Under limitation act 1963, in computing the period of limitation for any suit, the day from which such period is to be reckoned-",
+  "options": {
+   "a": "Shall be excluded",
+   "b": "Shall be included",
+   "c": "May not be excluded",
+   "d": "May be included"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 29,
+  "stem": "As per section 5 of limitation act 1963, prescribed period of limitation may not be extended in case of-",
+  "options": {
+   "a": "Any appeal",
+   "b": "Any application",
+   "c": "An application under order 21 of the code of civil procedure",
+   "d": "None of the above."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 30,
+  "stem": "Under limitation act 1963, the prescribed period of limitation for suit for compensation for a malicious prosecution is-",
+  "options": {
+   "a": "One year",
+   "b": "Two years",
+   "c": "Three years",
+   "d": "Five years"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 31,
+  "stem": "Law of limitation ordinarily bars a remedy, but does not extinguish a right. Which of the following section of the limitation act, 1963, provides for exception to the said rule?",
+  "options": {
+   "a": "Section 5",
+   "b": "Section 9",
+   "c": "Section 25",
+   "d": "Section 27"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 32,
+  "stem": "Under M. P. Accommodation Control Act, 1961 , when the defense against eviction of the tenant can be struck out?",
+  "options": {
+   "a": "On nonpayment of amount as per section 13",
+   "b": "When tenant is not personally present in the court",
+   "c": "When tenant has not filed his written submission within prescribed time",
+   "d": "On furnishing false information in the application."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 33,
+  "stem": "Under which provision of MP accommodation control act, 1961, penalties can be imposed on a landlord and tenant?",
+  "options": {
+   "a": "Section 42",
+   "b": "Section 43",
+   "c": "Section 44",
+   "d": "Section 45"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 34,
+  "stem": "The provisions of M. P. accommodation control act applies to-",
+  "options": {
+   "a": "Only municipal corporation area",
+   "b": "Only municipal corporation and Nagar Palika area",
+   "c": "Only those areas as specified in the first schedule",
+   "d": "Whole of Madhya Pradesh"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 35,
+  "stem": "Under MP accommodation control act, 1961, what is the maximum period for which standard rent shall be fixed for a tenancy?",
+  "options": {
+   "a": "Six months",
+   "b": "One year",
+   "c": "Two years",
+   "d": "Three years"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 36,
+  "stem": "Which of the following is not a \"member of the family\" for the purpose of MP accommodation control act, 1961",
+  "options": {
+   "a": "Married daughter",
+   "b": "Major unmarried sister",
+   "c": "Brother's major unmarried daughter",
+   "d": "All of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 37,
+  "stem": "Under MP accommodation control act, 1961, where a landlord has acquired any accommodation by transfer, no suit for the eviction of tenant shall be maintainable on the ground of bonafide need for residence, unless a period of has elapsed from the date of the acquisition-",
+  "options": {
+   "a": "Six months",
+   "b": "One year",
+   "c": "Two years",
+   "d": "Three years"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 38,
+  "stem": "Under MP accommodation control act, 1961, in a suit for eviction, the tenant shall deposit in the court or pay to the landlord the arrears of rent within which period from the service of writ of summons",
+  "options": {
+   "a": "Fifteen days",
+   "b": "One month",
+   "c": "Two months",
+   "d": "Six months"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 39,
+  "stem": "Under MP accommodation control act, 1961, where shall the tenant file a complaint when the \"landlord withholds the essential supply?",
+  "options": {
+   "a": "Sub divisional officer",
+   "b": "Collector",
+   "c": "Rent controlling authority",
+   "d": "Civil court"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 40,
+  "stem": "Under MP L.R.C., 1959, on all lands on which the assessment has not been made, the assessment of land revenue shall be made by-",
+  "options": {
+   "a": "Tahsildar",
+   "b": "Sub divisional officer",
+   "c": "Collector",
+   "d": "State government"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 41,
+  "stem": "Under MP L.R.C., 1959, within how many days can the non-tribal Bhumiswami may apply for restoration of possession of his land from where he has been illegally dispossessed?",
+  "options": {
+   "a": "2 years",
+   "b": "1 year",
+   "c": "6 months",
+   "d": "3 months"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 42,
+  "stem": "Any dispute between the state government and any person in respect of any right under sec. 57(1)' of the MP land revenue code shall be decided by the-",
+  "options": {
+   "a": "Sub divisional officer",
+   "b": "Collector",
+   "c": "Commissioner",
+   "d": "State government"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 43,
+  "stem": "The offence under section 250-b of the MP land revenue code, is-",
+  "options": {
+   "a": "Non-cognizable and bailable offence",
+   "b": "Cognizable and non-bailable offence",
+   "c": "Cognizable and bailable offence",
+   "d": "Non-cognizable and non-bailable offence"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 44,
+  "stem": "Under MP L.R.C., 1959, which of the following revenue officer is empowered, after the closure of the revenue surveys and during the term of settlement, to correct any errors in the area of any holding due to mistake of arithmetical miscalculation?",
+  "options": {
+   "a": "Sub-divisional officer",
+   "b": "Collector",
+   "c": "Settlement commissioner",
+   "d": "Commissioner"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 45,
+  "stem": "A person who, at the time of coming into force of the MP land revenue code, 1959, held a land as a pattedar tenant in the Vindhya Pradesh region, shall be called-",
+  "options": {
+   "a": "Bhumiswami",
+   "b": "Government lessee",
+   "c": "Occupancy tenant",
+   "d": "Bonafide agriculturist"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 46,
+  "stem": "Under MP L.R.C., 1959, which of the following matter is not in exclusive jurisdiction of revenue authorities?",
+  "options": {
+   "a": "Any claim to modify a decision determining a badi made by a settlement officer or collector",
+   "b": "The amount of land revenue assessed or reassessed under this code or any other enactment for the time being in force",
+   "c": "Any claim against the state government to have any entry made in any land records or to have any such entry omitted or amended",
+   "d": "Any dispute to which the state government is not a party relating to any right which is recorded in the record of rights"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 47,
+  "stem": "Under which section of MP L.R.C. occupancy tenants defined",
+  "options": {
+   "a": "Section 158",
+   "b": "Section 181",
+   "c": "Section 183",
+   "d": "Section 185"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 48,
+  "stem": "Any right lawfully acquired by a person in any land shall be reported by the person u/s 109 of the MP land revenue code to-",
+  "options": {
+   "a": "Patwari",
+   "b": "Tahsildar",
+   "c": "Sub divisional officer",
+   "d": "Settlement officer"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 49,
+  "stem": "Under Indian evidence act, the evidence given by dog squad is",
+  "options": {
+   "a": "Not admissible",
+   "b": "Not admissible because dependent on the canine inference",
+   "c": "Dogs cannot give evidence on oath",
+   "d": "Admissible"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 50,
+  "stem": "If an accused voluntarily consents for brain mapping and narco-analysis, then such information is relevant under which section of evidence act",
+  "options": {
+   "a": "Sec 7",
+   "b": "Sec 17",
+   "c": "Sec 27",
+   "d": "Sec 30"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 51,
+  "stem": "An, accused of murder, alleges that, by grave and sudden provocation, he was deprived of the power of self-control. Under Indian evidence act, the burden of proof is on-",
+  "options": {
+   "a": "Prosecution",
+   "b": "Accused",
+   "c": "Victim",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 52,
+  "stem": "A prosecutes b for adultery with c, a's wife. B denies that c is a's wife, but the court convicts b of adultery. Afterwards, c is prosecuted for bigamy in marrying b during a's lifetime. C says that she never was a's wife. Under Indian evidence act, the judgment against b is",
+  "options": {
+   "a": "Irrelevant",
+   "b": "Relevant",
+   "c": "Conclusive proof",
+   "d": "Taking effect of estoppels"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 53,
+  "stem": "A agrees in writing, to sell a horse to b for \"Rs. 1,000 or Rs. 1,500 to show which price was to be given, under Indian evidence act-",
+  "options": {
+   "a": "Evidence can be given",
+   "b": "Evidence ca not be given",
+   "c": "Evidence can be given by the court's permission",
+   "d": "Can be proved as secondary evidence"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 54,
+  "stem": "A sues b for Rs. 1000 and shows entries is his account-books showing b to be indebted to him to this amount. Under Indian evidence act-",
+  "options": {
+   "a": "The entries are relevant but are not sufficient, without other evidence, to prove the debt.",
+   "b": "The entries are sufficient without other evidence, to prove the debt.",
+   "c": "The entries are not relevant but are sufficient, without other evidence, to prove the debt.",
+   "d": "The entries are neither relevant nor sufficient, to prove the debt."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 55,
+  "stem": "The term \"court\", as defined in the Indian evidence act, 1872, does not include-",
+  "options": {
+   "a": "Presiding officer of a labor court",
+   "b": "Tahsildar",
+   "c": "Arbitrator",
+   "d": "Commissioner appointed by a civil court"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 56,
+  "stem": "Which section of IPC is based on the maxim \"de minimis non caratiex\" (the law takes no account of trifles)",
+  "options": {
+   "a": "Section 91",
+   "b": "Section 92",
+   "c": "Section 94",
+   "d": "Section 95"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 57,
+  "stem": "Under which provision of the IPC appropriate government may commute the punishment of imprisonment for life?",
+  "options": {
+   "a": "Section 52",
+   "b": "Section 53",
+   "c": "Section 54",
+   "d": "Section 55"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 58,
+  "stem": "According to Indian penal code, taking property dishonestly from the dead body-",
+  "options": {
+   "a": "Does not amount any offence",
+   "b": "Amount to the offence of theft",
+   "c": "Amount to the offence of criminal misappropriation",
+   "d": "Amount to the offence of criminal breach of trust"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 59,
+  "stem": "According to Indian penal code, any man who monitors the use by a woman of the internet, email or any other form of electronic communication commits the offence of-",
+  "options": {
+   "a": "Voyeurism",
+   "b": "Stalking",
+   "c": "Watching",
+   "d": "Searching"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 60,
+  "stem": "Under Indian penal code, the imprisonment, which the court imposes in default of payment of fine, may be of the following description-",
+  "options": {
+   "a": "Only simple",
+   "b": "Rigorous",
+   "c": "Of either description",
+   "d": "Depends on the quantum of fine"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 61,
+  "stem": "A holds b down and fraudulently takes b's cell phone from b's trouser without his consent. Under Indian penal code, a commit the offence of",
+  "options": {
+   "a": "Robbery",
+   "b": "Extortion",
+   "c": "Dacoity",
+   "d": "Criminal misappropriation"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 62,
+  "stem": "A obtains a decree against b for a sum not due. It may be an offence under IPC if 'a' has done so",
+  "options": {
+   "a": "Negligently",
+   "b": "Fraudulently",
+   "c": "In good faith",
+   "d": "None of the above."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 63,
+  "stem": "Under IPC, sexual intercourse by a man with a woman who is not his wife with her consent is a rape, if she is below the age of",
+  "options": {
+   "a": "16 years",
+   "b": "17 years",
+   "c": "18 years",
+   "d": "19 years"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 64,
+  "stem": "Under criminal procedure code, 1973, who empowers the judicial magistrate first class for summary trials",
+  "options": {
+   "a": "The state government",
+   "b": "The high court",
+   "c": "The sessions court",
+   "d": "Chief judicial magistrate"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 65,
+  "stem": "Under criminal procedure code, 1973, who shall record the, information of rape being given by a rape victim?",
+  "options": {
+   "a": "Officer in-charge of the police station",
+   "b": "Deputy superintendent of police",
+   "c": "Officer not below the rank of a sub inspector",
+   "d": "Woman police officer or any woman officer"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 66,
+  "stem": "Who can record statement and confession uis 164 of the CrPC?",
+  "options": {
+   "a": "Police officers",
+   "b": "Judicial magistrate",
+   "c": "Executive magistrate",
+   "d": "Investigating officer"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 67,
+  "stem": "Under criminal procedure code, 1973, a magistrate can commit a case to court of session which is not exclusively triable by the court of session if it appears to him that the case is such' that-",
+  "options": {
+   "a": "Which could not be adequately punished by him",
+   "b": "Some question of law of unusual difficulty is likely to arise.",
+   "c": "He has no jurisdiction to try the case.",
+   "d": "The case is one which ought to be tried by the Court of Session."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 68,
+  "stem": "Under criminal procedure code, when the inquiry or trial relates to an offence u/s 376 to 376d of the Indian penal code within which period the inquiry or trial shall as far as possible be completed from the date of filing of the charge sheet",
+  "options": {
+   "a": "One month",
+   "b": "Two month",
+   "c": "Three month",
+   "d": "Sixth month"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 69,
+  "stem": "Under CrPC, a magistrate first class may order to make a monthly allowance for the maintenance at the monthly rate of",
+  "options": {
+   "a": "Five hundred rupees",
+   "b": "Three thousand rupees",
+   "c": "Five thousand rupees",
+   "d": "As magistrate thinks fit"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 70,
+  "stem": "Inherent power under section 482 of the code of criminal procedure, 1973 can be exercised by",
+  "options": {
+   "a": "Sessions court",
+   "b": "High court",
+   "c": "Chief judicial magistrate",
+   "d": "Any judicial magistrate"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 71,
+  "stem": "When may an accomplice be tendered pardon under section 306 of criminal procedure code",
+  "options": {
+   "a": "Only at the stage of investigation",
+   "b": "Only at the stage of enquiry",
+   "c": "Only at the stage of trial",
+   "d": "At any stage of enquiry or investigation or the trial"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 72,
+  "stem": "To constitute an offence under section 138, negotiable instrument act, within how many days the cheque should be presented to the bank from the date on which it is drawn?",
+  "options": {
+   "a": "No limit",
+   "b": "1 month",
+   "c": "3 months",
+   "d": "6 months or within the period of its validity"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 73,
+  "stem": "Under section 118 of negotiable instrument act, 1881, what presumption shall not be made",
+  "options": {
+   "a": "The holder of a cheque received the cheque for the discharge of any debt or other liability",
+   "b": "Consideration",
+   "c": "Time of acceptance",
+   "d": "Order of endorsements"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 74,
+  "stem": "The maximum amount of fine which can be imposed u/s 138 of negotiable instrument act is -",
+  "options": {
+   "a": "Ten thousand rupees",
+   "b": "One lakh Rupees",
+   "c": "Equal to the cheque's amount",
+   "d": "Twice of the cheque's amount"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 75,
+  "stem": "Under negotiable instrument act, 1881, how many times, a holder of a cheque can present it before a bank during the period of its validity",
+  "options": {
+   "a": "Only once",
+   "b": "Twice",
+   "c": "Thrice",
+   "d": "Any number of times"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 76,
+  "stem": "Un security council by a resolution, decided to destroy the chemical weapons of which country",
+  "options": {
+   "a": "Libya",
+   "b": "Egypt",
+   "c": "Syria",
+   "d": "Somalia"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 77,
+  "stem": "First woman chairperson of the state bank of India is-",
+  "options": {
+   "a": "Chanda Kochhar",
+   "b": "Arundhati Bhattacharya",
+   "c": "Kiran mazumdar Shaw",
+   "d": "Arundhati Roy"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 78,
+  "stem": "Name of scientists who discovered 'god particle' and were awarded nobe price for this in 2013 are-",
+  "options": {
+   "a": "Alice Munro",
+   "b": "Martin Karplus, Michael Levitt and Arieh Warshel",
+   "c": "Serge Haroche and David J. Wineland",
+   "d": "Peter Higgs and Francois Englert"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 79,
+  "stem": "Khajuraho festival is a culturally enriched show of-",
+  "options": {
+   "a": "Folk dance",
+   "b": "Classical dance",
+   "c": "Classical music",
+   "d": "Indian classical vocal music"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 80,
+  "stem": "Bhimbetka is known for-",
+  "options": {
+   "a": "Buddha statue",
+   "b": "Archaeological treasure",
+   "c": "Rich diversity of bird life",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 81,
+  "stem": "Name of India's first defense satellite, launched on 30 Aug. 2013is",
+  "options": {
+   "a": "GSLV-DS",
+   "b": "GSAT-7",
+   "c": "IRNSS-1A",
+   "d": "INSAT-3D"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 82,
+  "stem": "Daman and Div comes under the jurisdiction of which of the following high court",
+  "options": {
+   "a": "Gujarat",
+   "b": "Bombay",
+   "c": "Goa",
+   "d": "Rajasthan"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 83,
+  "stem": "The Kudankulam nuclear power plant is established in",
+  "options": {
+   "a": "Kerala",
+   "b": "Andhra Pradesh",
+   "c": "Tamil Nadu",
+   "d": "Arunachal Pradesh"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 84,
+  "stem": "Who is the chairperson of Unique Identification Authority of India?",
+  "options": {
+   "a": "Dr. M. S. Swaminathan",
+   "b": "Nandan Nilekani",
+   "c": "E. Shreedharan",
+   "d": "M. N. Buch"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 85,
+  "stem": "Kshipra is the tributary of which river",
+  "options": {
+   "a": "Narmada",
+   "b": "Sindh",
+   "c": "Chambal",
+   "d": "Betwa"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 86,
+  "stem": "\"chand ka muh teda hai\" - is the work of",
+  "options": {
+   "a": "Gajanan Madhav Muktibodh",
+   "b": "Mohan Rakesh",
+   "c": "Balkrishna Shanna Naveen",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 87,
+  "stem": "Mid-day-meal scheme presently covers students up to class?",
+  "options": {
+   "a": "5",
+   "b": "8",
+   "c": "10th",
+   "d": "12th"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 88,
+  "stem": "In addition to India, Nepal and Pakistan, following countries are also included in Indian sub-continent",
+  "options": {
+   "a": "Bhutan & Bangladesh",
+   "b": "China & Afghanistan",
+   "c": "Sri Lanka & Afghanistan",
+   "d": "Bhutan & Afghanistan"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 89,
+  "stem": "The gas which traps the heat of the sun and prevents it from going back into space is",
+  "options": {
+   "a": "Oxygen",
+   "b": "Nitrogen",
+   "c": "Helium",
+   "d": "Carbon dioxide"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 90,
+  "stem": "In which district 'of Madhya Pradesh 'bori wild life sanctuary' is situated?",
+  "options": {
+   "a": "Umariya",
+   "b": "Hoshangabad",
+   "c": "Panna",
+   "d": "Sheopur"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 91,
+  "stem": "A storage system for small amount of data is?",
+  "options": {
+   "a": "Magnetic tape",
+   "b": "Magnetic card",
+   "c": "Punched card",
+   "d": "Optical mark reader"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 92,
+  "stem": "A stand-alone system which produces one page of print out at a time is?",
+  "options": {
+   "a": "Page printer",
+   "b": "Line printer",
+   "c": "Laser printer",
+   "d": "Dot matrix printer"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 93,
+  "stem": "Which of the following is not a type of touch screen technology?",
+  "options": {
+   "a": "Capacitive",
+   "b": "Resistive",
+   "c": "Raw",
+   "d": "Strain gauge"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 94,
+  "stem": "What is true about ubuntu?",
+  "options": {
+   "a": "It is developed by Google",
+   "b": "It is developed by apple",
+   "c": "It is an open-source software",
+   "d": "It is developed by Microsoft"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 95,
+  "stem": "'www' stands for",
+  "options": {
+   "a": "World word web",
+   "b": "World wide web",
+   "c": "World white web",
+   "d": "World work web"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 96,
+  "stem": "Antonym for \"marvellous\" is",
+  "options": {
+   "a": "Awful",
+   "b": "Contentious",
+   "c": "Fictitious",
+   "d": "Malacious"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 97,
+  "stem": "Synonym of \"blemish\" is-",
+  "options": {
+   "a": "Evil",
+   "b": "Attraction",
+   "c": "Blot",
+   "d": "Virtue"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 98,
+  "stem": "Choose the word which best expresses the meaning of 'veracity'",
+  "options": {
+   "a": "Truth",
+   "b": "Freedom",
+   "c": "Wisdom",
+   "d": "Loyalty"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 99,
+  "stem": "Monkey are able to move quickly they are very (which is most appropriate word to complete the sentence)",
+  "options": {
+   "a": "Hasty",
+   "b": "Agile",
+   "c": "Prompt",
+   "d": "Rapidx"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 100,
+  "stem": "(select the appropriate word to complete the sentence) ....................most important event in India's history was the revolution of 1857",
+  "options": {
+   "a": "The",
+   "b": "It was the",
+   "c": "That the",
+   "d": "There was a"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 10
+ }
+]

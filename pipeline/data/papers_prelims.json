@@ -1,0 +1,597 @@
+[
+ {
+  "ref": "BJS 2009",
+  "file": "bc766ae71aeddd8e",
+  "parsed": 127,
+  "kept": 127,
+  "excluded": 0
+ },
+ {
+  "ref": "BJS 2013",
+  "file": "0e0b8d900ef02cff",
+  "parsed": 150,
+  "kept": 146,
+  "excluded": 4
+ },
+ {
+  "ref": "BJS 2016",
+  "file": "1df5633d0bb30150",
+  "parsed": 148,
+  "kept": 141,
+  "excluded": 7
+ },
+ {
+  "ref": "BJS 2020",
+  "file": "9c4ab2ef8175c9cc",
+  "parsed": 151,
+  "kept": 144,
+  "excluded": 7
+ },
+ {
+  "ref": "BJS 2023",
+  "file": "20d0500da9f5afe4",
+  "parsed": 81,
+  "kept": 80,
+  "excluded": 1
+ },
+ {
+  "ref": "CGCJ 2003",
+  "file": "16483cbffdf15c9c",
+  "parsed": 100,
+  "kept": 86,
+  "excluded": 14
+ },
+ {
+  "ref": "CGCJ 2004",
+  "file": "24150c6c4eff92f3",
+  "parsed": 100,
+  "kept": 94,
+  "excluded": 6
+ },
+ {
+  "ref": "CGCJ 2008",
+  "file": "882b641ab1ece1d8",
+  "parsed": 97,
+  "kept": 84,
+  "excluded": 13
+ },
+ {
+  "ref": "CGCJ 2014",
+  "file": "b97b33ea2718dbc2",
+  "parsed": 100,
+  "kept": 91,
+  "excluded": 9
+ },
+ {
+  "ref": "CGCJ 2015",
+  "file": "6f019f0f2468b5bf",
+  "parsed": 100,
+  "kept": 91,
+  "excluded": 9
+ },
+ {
+  "ref": "CGCJ 2016",
+  "file": "3111a28c2a9da996",
+  "parsed": 77,
+  "kept": 77,
+  "excluded": 0
+ },
+ {
+  "ref": "CGCJ 2017",
+  "file": "c5e5938fa37372af",
+  "parsed": 99,
+  "kept": 90,
+  "excluded": 9
+ },
+ {
+  "ref": "CGCJ 2019",
+  "file": "96fb6490c7490a5d",
+  "parsed": 100,
+  "kept": 84,
+  "excluded": 16
+ },
+ {
+  "ref": "CGCJ 2020",
+  "file": "cd1f04110e8f4b42",
+  "parsed": 100,
+  "kept": 90,
+  "excluded": 10
+ },
+ {
+  "ref": "DJS 2010",
+  "file": "1903f866bbb46ea5",
+  "parsed": 200,
+  "kept": 163,
+  "excluded": 37
+ },
+ {
+  "ref": "DJS 2011",
+  "file": "c8c51f1c33e449af",
+  "parsed": 200,
+  "kept": 138,
+  "excluded": 62
+ },
+ {
+  "ref": "DJS 2014",
+  "file": "a70509e757844352",
+  "parsed": 200,
+  "kept": 152,
+  "excluded": 48
+ },
+ {
+  "ref": "DJS 2015",
+  "file": "ad1a3c01af411bd6",
+  "parsed": 200,
+  "kept": 155,
+  "excluded": 45
+ },
+ {
+  "ref": "DJS 2017",
+  "file": "f44601c660d81b7e",
+  "parsed": 200,
+  "kept": 160,
+  "excluded": 40
+ },
+ {
+  "ref": "DJS 2018",
+  "file": "71be904284d42ef1",
+  "parsed": 200,
+  "kept": 162,
+  "excluded": 38
+ },
+ {
+  "ref": "DJS 2019",
+  "file": "656d8e3a1319a157",
+  "parsed": 200,
+  "kept": 165,
+  "excluded": 35
+ },
+ {
+  "ref": "DJS 2022",
+  "file": "8ed33739df4c2ee5",
+  "parsed": 200,
+  "kept": 184,
+  "excluded": 16
+ },
+ {
+  "ref": "HPJS 2014",
+  "file": "35a2ec8e5e2c2eac",
+  "parsed": 148,
+  "kept": 133,
+  "excluded": 15
+ },
+ {
+  "ref": "HPJS 2015",
+  "file": "9fa1dc228660da37",
+  "parsed": 149,
+  "kept": 127,
+  "excluded": 22
+ },
+ {
+  "ref": "HPJS 2016",
+  "file": "454a0afb1d76efc2",
+  "parsed": 146,
+  "kept": 136,
+  "excluded": 10
+ },
+ {
+  "ref": "HPJS 2017",
+  "file": "f7feb567c87efaaf",
+  "parsed": 105,
+  "kept": 94,
+  "excluded": 11
+ },
+ {
+  "ref": "HPJS 2018",
+  "file": "4f197acdcfd392b5",
+  "parsed": 146,
+  "kept": 131,
+  "excluded": 15
+ },
+ {
+  "ref": "HPJS 2019",
+  "file": "bdcd67c1201e1a90",
+  "parsed": 146,
+  "kept": 122,
+  "excluded": 24
+ },
+ {
+  "ref": "HPJS 2023",
+  "file": "b752764eed7f55d8",
+  "parsed": 50,
+  "kept": 47,
+  "excluded": 3
+ },
+ {
+  "ref": "HPJS 2023",
+  "file": "ff12bab1f6017665",
+  "parsed": 49,
+  "kept": 43,
+  "excluded": 6
+ },
+ {
+  "ref": "HPJS 2023",
+  "file": "069b3065546b7c40",
+  "parsed": 50,
+  "kept": 45,
+  "excluded": 5
+ },
+ {
+  "ref": "HCS-JB 2013",
+  "file": "070f22b68913d8fc",
+  "parsed": 125,
+  "kept": 111,
+  "excluded": 14
+ },
+ {
+  "ref": "HCS-JB 2017",
+  "file": "9ba51d6c1cec4d83",
+  "parsed": 123,
+  "kept": 116,
+  "excluded": 7
+ },
+ {
+  "ref": "HCS-JB 2018",
+  "file": "473033218e052e33",
+  "parsed": 126,
+  "kept": 119,
+  "excluded": 7
+ },
+ {
+  "ref": "HCS-JB 2021",
+  "file": "e53211242dfe9d10",
+  "parsed": 125,
+  "kept": 113,
+  "excluded": 12
+ },
+ {
+  "ref": "HCS-JB 2024",
+  "file": "4c7c525a55652431",
+  "parsed": 125,
+  "kept": 116,
+  "excluded": 9
+ },
+ {
+  "ref": "JJS 2008",
+  "file": "a0e5b869398412f0",
+  "parsed": 100,
+  "kept": 81,
+  "excluded": 19
+ },
+ {
+  "ref": "JJS 2015",
+  "file": "333d0d0f4b4a9bb8",
+  "parsed": 100,
+  "kept": 83,
+  "excluded": 17
+ },
+ {
+  "ref": "JJS 2016",
+  "file": "180c16306eed4e72",
+  "parsed": 101,
+  "kept": 84,
+  "excluded": 17
+ },
+ {
+  "ref": "JJS 2018",
+  "file": "3b0460c71c383054",
+  "parsed": 100,
+  "kept": 83,
+  "excluded": 17
+ },
+ {
+  "ref": "JJS 2023",
+  "file": "907234ea097c6668",
+  "parsed": 100,
+  "kept": 83,
+  "excluded": 17
+ },
+ {
+  "ref": "MHCJ 2013",
+  "file": "de620125061539d7",
+  "parsed": 52,
+  "kept": 44,
+  "excluded": 8
+ },
+ {
+  "ref": "MHCJ 2019",
+  "file": "687397318e7824d9",
+  "parsed": 100,
+  "kept": 89,
+  "excluded": 11
+ },
+ {
+  "ref": "MHCJ 2020",
+  "file": "18e811be6d19c1df",
+  "parsed": 100,
+  "kept": 94,
+  "excluded": 6
+ },
+ {
+  "ref": "MHCJ 2021",
+  "file": "29be3e6caa284834",
+  "parsed": 31,
+  "kept": 24,
+  "excluded": 7
+ },
+ {
+  "ref": "MHCJ 2022",
+  "file": "aec815d6a14010df",
+  "parsed": 100,
+  "kept": 92,
+  "excluded": 8
+ },
+ {
+  "ref": "MHCJ 2023",
+  "file": "0b3729701fb6e6ab",
+  "parsed": 102,
+  "kept": 101,
+  "excluded": 1
+ },
+ {
+  "ref": "MPCJ 2011",
+  "file": "7131678d2b024e7e",
+  "parsed": 100,
+  "kept": 71,
+  "excluded": 29
+ },
+ {
+  "ref": "MPCJ 2012",
+  "file": "7567533a04660a39",
+  "parsed": 100,
+  "kept": 79,
+  "excluded": 21
+ },
+ {
+  "ref": "MPCJ 2013 (I)",
+  "file": "62f3064f8a99c5de",
+  "parsed": 100,
+  "kept": 71,
+  "excluded": 29
+ },
+ {
+  "ref": "MPCJ 2013 (II)",
+  "file": "bd01f9072006560f",
+  "parsed": 100,
+  "kept": 70,
+  "excluded": 30
+ },
+ {
+  "ref": "MPCJ 2014",
+  "file": "5b829dbe34a760d7",
+  "parsed": 100,
+  "kept": 74,
+  "excluded": 26
+ },
+ {
+  "ref": "MPCJ 2015",
+  "file": "a7d0e39e6f22c6ea",
+  "parsed": 100,
+  "kept": 71,
+  "excluded": 29
+ },
+ {
+  "ref": "MPCJ 2016",
+  "file": "518852d8fc845e4d",
+  "parsed": 100,
+  "kept": 73,
+  "excluded": 27
+ },
+ {
+  "ref": "MPCJ 2017",
+  "file": "3c06e1e1a6b8444a",
+  "parsed": 150,
+  "kept": 109,
+  "excluded": 41
+ },
+ {
+  "ref": "MPCJ 2018 (I)",
+  "file": "3d2a92dbce07ccd4",
+  "parsed": 150,
+  "kept": 113,
+  "excluded": 37
+ },
+ {
+  "ref": "MPCJ 2019 (I)",
+  "file": "4447ec16c1bf01ff",
+  "parsed": 150,
+  "kept": 111,
+  "excluded": 39
+ },
+ {
+  "ref": "MPCJ 2022",
+  "file": "e17e917bee738bcb",
+  "parsed": 150,
+  "kept": 111,
+  "excluded": 39
+ },
+ {
+  "ref": "OJS 2019",
+  "file": "eeb48ea1b2d366f6",
+  "parsed": 100,
+  "kept": 97,
+  "excluded": 3
+ },
+ {
+  "ref": "OJS 2021",
+  "file": "7bea48dc74a58189",
+  "parsed": 100,
+  "kept": 99,
+  "excluded": 1
+ },
+ {
+  "ref": "OJS 2023",
+  "file": "549d0b5ab0329b10",
+  "parsed": 100,
+  "kept": 100,
+  "excluded": 0
+ },
+ {
+  "ref": "PCS-JB 2013",
+  "file": "85bd3ad14bdd6643",
+  "parsed": 125,
+  "kept": 117,
+  "excluded": 8
+ },
+ {
+  "ref": "PCS-JB 2015",
+  "file": "51c9915d2080afc2",
+  "parsed": 125,
+  "kept": 122,
+  "excluded": 3
+ },
+ {
+  "ref": "PCS-JB 2017",
+  "file": "99e6d4727165f1b3",
+  "parsed": 125,
+  "kept": 121,
+  "excluded": 4
+ },
+ {
+  "ref": "PCS-JB 2019",
+  "file": "570d66a4de5063e5",
+  "parsed": 125,
+  "kept": 116,
+  "excluded": 9
+ },
+ {
+  "ref": "PCS-JB 2023",
+  "file": "3de3c3fc626f1176",
+  "parsed": 125,
+  "kept": 120,
+  "excluded": 5
+ },
+ {
+  "ref": "RJS 2015",
+  "file": "beed575ea8443b68",
+  "parsed": 100,
+  "kept": 66,
+  "excluded": 34
+ },
+ {
+  "ref": "RJS 2016",
+  "file": "0b79e4121ca415fb",
+  "parsed": 77,
+  "kept": 59,
+  "excluded": 18
+ },
+ {
+  "ref": "RJS 2017",
+  "file": "09d8702feb4f92d5",
+  "parsed": 100,
+  "kept": 64,
+  "excluded": 36
+ },
+ {
+  "ref": "RJS 2018",
+  "file": "0972224cf9e3c89f",
+  "parsed": 100,
+  "kept": 69,
+  "excluded": 31
+ },
+ {
+  "ref": "RJS 2021",
+  "file": "db416db2b7eb5f6c",
+  "parsed": 100,
+  "kept": 69,
+  "excluded": 31
+ },
+ {
+  "ref": "RJS 2024",
+  "file": "9a862b89cb27619b",
+  "parsed": 52,
+  "kept": 50,
+  "excluded": 2
+ },
+ {
+  "ref": "UJS 2014",
+  "file": "683879d9ff69502c",
+  "parsed": 200,
+  "kept": 192,
+  "excluded": 8
+ },
+ {
+  "ref": "UJS 2018",
+  "file": "d85853f86ec8fd26",
+  "parsed": 200,
+  "kept": 183,
+  "excluded": 17
+ },
+ {
+  "ref": "UJS 2019",
+  "file": "04c45dc6f32dca58",
+  "parsed": 200,
+  "kept": 193,
+  "excluded": 7
+ },
+ {
+  "ref": "UJS 2022",
+  "file": "7d1ceea351c6cfc9",
+  "parsed": 200,
+  "kept": 194,
+  "excluded": 6
+ },
+ {
+  "ref": "UP PCS-J 2013",
+  "file": "5ff1997769c95516",
+  "parsed": 151,
+  "kept": 151,
+  "excluded": 0
+ },
+ {
+  "ref": "UP PCS-J 2015",
+  "file": "bf8f5fb0e7597c52",
+  "parsed": 151,
+  "kept": 151,
+  "excluded": 0
+ },
+ {
+  "ref": "UP PCS-J 2016",
+  "file": "cb9183710f9fe7a5",
+  "parsed": 200,
+  "kept": 200,
+  "excluded": 0
+ },
+ {
+  "ref": "UP PCS-J 2022",
+  "file": "1aab59fb118e3811",
+  "parsed": 150,
+  "kept": 149,
+  "excluded": 1
+ },
+ {
+  "ref": "WBJS 2018",
+  "file": "7ac9d3e6625f8e98",
+  "parsed": 200,
+  "kept": 152,
+  "excluded": 48
+ },
+ {
+  "ref": "WBJS 2019",
+  "file": "5fa54942c929844d",
+  "parsed": 200,
+  "kept": 143,
+  "excluded": 57
+ },
+ {
+  "ref": "WBJS 2020",
+  "file": "1378c28328435dda",
+  "parsed": 200,
+  "kept": 139,
+  "excluded": 61
+ },
+ {
+  "ref": "WBJS 2021",
+  "file": "f1130b1131d3c622",
+  "parsed": 200,
+  "kept": 133,
+  "excluded": 67
+ },
+ {
+  "ref": "WBJS 2022",
+  "file": "bf7e7ce68b96ccf8",
+  "parsed": 200,
+  "kept": 142,
+  "excluded": 58
+ }
+]

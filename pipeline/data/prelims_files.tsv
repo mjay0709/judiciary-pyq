@@ -1,0 +1,88 @@
+# One row per prelims paper. hash = content hash of the PDF (see downloads.tsv for its URL).
+# hash	state	year	variant	paper	parser(text|ocr)	status(blank|skip)
+bc766ae71aeddd8e	BR	2009			text	
+0e0b8d900ef02cff	BR	2013			text	
+1df5633d0bb30150	BR	2016			text	
+9c4ab2ef8175c9cc	BR	2020			text	
+20d0500da9f5afe4	BR	2023			ocr	
+16483cbffdf15c9c	CG	2003			text	
+24150c6c4eff92f3	CG	2004			text	
+882b641ab1ece1d8	CG	2008			text	
+b97b33ea2718dbc2	CG	2014			text	
+6f019f0f2468b5bf	CG	2015			text	
+3111a28c2a9da996	CG	2016			text	
+c5e5938fa37372af	CG	2017			text	
+96fb6490c7490a5d	CG	2019			text	
+cd1f04110e8f4b42	CG	2020			text	
+1903f866bbb46ea5	DL	2010			text	
+c8c51f1c33e449af	DL	2011			text	
+a70509e757844352	DL	2014			text	
+ad1a3c01af411bd6	DL	2015			text	
+f44601c660d81b7e	DL	2017			text	
+71be904284d42ef1	DL	2018			text	
+656d8e3a1319a157	DL	2019			text	
+8ed33739df4c2ee5	DL	2022			text	
+35a2ec8e5e2c2eac	HP	2014			text	
+9fa1dc228660da37	HP	2015			text	
+454a0afb1d76efc2	HP	2016			text	
+f7feb567c87efaaf	HP	2017			text	
+4f197acdcfd392b5	HP	2018			text	
+bdcd67c1201e1a90	HP	2019			text	
+add2a7ac3542c793	HP	2023			text	skip
+b752764eed7f55d8	HP	2023		Civil Law-I	text	
+ff12bab1f6017665	HP	2023		Civil Law-II	text	
+069b3065546b7c40	HP	2023		Criminal Law	text	
+070f22b68913d8fc	HR	2013			text	
+9ba51d6c1cec4d83	HR	2017			text	
+473033218e052e33	HR	2018			text	
+e53211242dfe9d10	HR	2021			text	
+4c7c525a55652431	HR	2024			text	
+a0e5b869398412f0	JH	2008			text	
+333d0d0f4b4a9bb8	JH	2015			text	
+180c16306eed4e72	JH	2016			text	
+3b0460c71c383054	JH	2018			text	
+907234ea097c6668	JH	2023			text	
+de620125061539d7	MH	2013			ocr	
+687397318e7824d9	MH	2019			text	
+18e811be6d19c1df	MH	2020			text	
+29be3e6caa284834	MH	2021			ocr	
+aec815d6a14010df	MH	2022			text	
+0b3729701fb6e6ab	MH	2023			text	
+7131678d2b024e7e	MP	2011			text	
+7567533a04660a39	MP	2012			text	
+62f3064f8a99c5de	MP	2013	I		text	
+bd01f9072006560f	MP	2013	II		text	
+5b829dbe34a760d7	MP	2014			text	
+a7d0e39e6f22c6ea	MP	2015			text	
+518852d8fc845e4d	MP	2016			text	
+3c06e1e1a6b8444a	MP	2017			text	
+3d2a92dbce07ccd4	MP	2018	I		text	
+4447ec16c1bf01ff	MP	2019	I		text	
+e17e917bee738bcb	MP	2022			text	
+eeb48ea1b2d366f6	OD	2019			text	
+7bea48dc74a58189	OD	2021			text	
+549d0b5ab0329b10	OD	2023			text	
+85bd3ad14bdd6643	PB	2013			text	
+51c9915d2080afc2	PB	2015			text	
+99e6d4727165f1b3	PB	2017			text	
+570d66a4de5063e5	PB	2019			text	
+3de3c3fc626f1176	PB	2023			text	
+beed575ea8443b68	RJ	2015			text	
+0b79e4121ca415fb	RJ	2016			ocr	
+09d8702feb4f92d5	RJ	2017			text	
+0972224cf9e3c89f	RJ	2018			text	
+db416db2b7eb5f6c	RJ	2021			text	
+9a862b89cb27619b	RJ	2024			ocr	
+683879d9ff69502c	UK	2014			text	
+d85853f86ec8fd26	UK	2018			text	
+04c45dc6f32dca58	UK	2019			text	
+7d1ceea351c6cfc9	UK	2022			text	
+5ff1997769c95516	UP	2013			text	
+bf8f5fb0e7597c52	UP	2015			text	
+cb9183710f9fe7a5	UP	2016			text	
+1aab59fb118e3811	UP	2022			text	
+7ac9d3e6625f8e98	WB	2018			text	
+5fa54942c929844d	WB	2019			text	
+1378c28328435dda	WB	2020			text	
+f1130b1131d3c622	WB	2021			text	
+bf7e7ce68b96ccf8	WB	2022			text	

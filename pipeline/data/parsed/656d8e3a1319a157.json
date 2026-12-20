@@ -1,0 +1,2602 @@
+[
+ {
+  "qno": 1,
+  "stem": "Alibi is governed by",
+  "options": {
+   "a": "Section 6 of the Indian Evidence Act",
+   "b": "Section 8 of the Indian Evidence Act",
+   "c": "Section 11 of the Indian Evidence Act",
+   "d": "Section 12 of the Indian Evidence Act"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 2,
+  "stem": "Communications \"without prejudice\" are protected by",
+  "options": {
+   "a": "Section 21 of the Indian Evidence Act",
+   "b": "Section 22 of the Indian Evidence Act",
+   "c": "Section 23 of the Indian Evidence Act",
+   "d": "Section 24 of the Indian Evidence Act"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 3,
+  "stem": "Under Section 27 of the Indian Evidence Act",
+  "options": {
+   "a": "The whole statement is admissible",
+   "b": "Only the portion of the statement which leads to the discovery to admissible",
+   "c": "Both the (a) and (b) are admissible",
+   "d": "None of the above are admissible"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 4,
+  "stem": "A dying declaration to be admissible must made be a",
+  "options": {
+   "a": "Magistrate",
+   "b": "Doctor",
+   "c": "Police Officer",
+   "d": "All of these"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 5,
+  "stem": "The opinion of an Expert is relevant under",
+  "options": {
+   "a": "Section 45 of the Indian Evidence Act",
+   "b": "Section 46 of the Indian Evidence Act",
+   "c": "Section 47 of the Indian Evidence Act",
+   "d": "Section 48 of the Indian Evidence Act"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 6,
+  "stem": "Burden of proof is lightened by",
+  "options": {
+   "a": "Presumptions",
+   "b": "Admissions",
+   "c": "Estoppel",
+   "d": "All of these"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 7,
+  "stem": "Legal Advisor",
+  "options": {
+   "a": "Can disclose the professional communication after death of his client.",
+   "b": "Can disclose the professional communication after the relationship with the client has ended.",
+   "c": "Can disclose professional communication if made in furtherance of any illegal purpose.",
+   "d": "Can disclose the professional communication in all the above instances."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 8,
+  "stem": "Power of the Court to suo motu examine any person at any stage is under",
+  "options": {
+   "a": "Section 163 of the Indian Evidence Act",
+   "b": "Section 164 of the Indian Evidence Act",
+   "c": "Section 165 of the Indian Evidence Act",
+   "d": "Section 167 of the Indian Evidence Act"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 9,
+  "stem": "Under Section 116 of the Indian Evidence Act, the tenant is stopped from denying the title of the landlord",
+  "options": {
+   "a": "During the continuance of the tenancy",
+   "b": "Before creation of tenancy",
+   "c": "After surrender of possession",
+   "d": "All of these"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 10,
+  "stem": "A fact under section 3 of the Indian Evidence Act means and includes",
+  "options": {
+   "a": "Anything capable of being perceived by the senses.",
+   "b": "State of things capable of being perceived by the senses.",
+   "c": "Relation to things capable of being perceived by the senses.",
+   "d": "All of these"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 11,
+  "stem": "An accomplice is a competent witness under",
+  "options": {
+   "a": "Section 118 of the Indian Evidence Act",
+   "b": "Section 119 of the Indian Evidence Act",
+   "c": "Section 132 of the Indian Evidence Act",
+   "d": "Section 133 of the Indian Evidence Act"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 12,
+  "stem": "Section 5 of the Limitation Act applies to",
+  "options": {
+   "a": "Suits",
+   "b": "Appeals/ Applications",
+   "c": "Both (a) and (b)",
+   "d": "None of these"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 13,
+  "stem": "The period of limitation for filing a suit for damages for defamation is",
+  "options": {
+   "a": "One year",
+   "b": "Two years",
+   "c": "Three years",
+   "d": "None of these"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 14,
+  "stem": "The period of limitation for filing a suit for possession under Section 6 of the Specific Relief Act is",
+  "options": {
+   "a": "Six months",
+   "b": "One year",
+   "c": "Three years",
+   "d": "Twelve years"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 15,
+  "stem": "If no period of limitation is provided in the Limitation Act, the proceedings can be instituted within",
+  "options": {
+   "a": "One year",
+   "b": "Three years",
+   "c": "Twelve years and two months",
+   "d": "None of these"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 16,
+  "stem": "Suit for arrears of maintenance can be filed within",
+  "options": {
+   "a": "One year",
+   "b": "Two years",
+   "c": "Three years",
+   "d": "None of these"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 17,
+  "stem": "The period of limitation for filing leave to defend in a suit under Order XXXVII of the Code of Civil Procedure is within",
+  "options": {
+   "a": "10 days of the receipt of summons for judgment.",
+   "b": "30 days of the receipt of summons for judgment.",
+   "c": "90 days of the receipt of summons for judgment.",
+   "d": "120 days of the receipt of summons for judgment"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 18,
+  "stem": "The period of limitation for filing an application for review is",
+  "options": {
+   "a": "30 days of the judgment/order.",
+   "b": "60 days of the judgment/order.",
+   "c": "90 days of the judgment/order.",
+   "d": "120 days of the judgment/order."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 19,
+  "stem": "The period of limitation for filing revision petition to the High Court under section 115 of the Code of Civil Procedure is",
+  "options": {
+   "a": "30 days of the judgment/order.",
+   "b": "60 days of the judgment/order.",
+   "c": "90 days of the judgment/order.",
+   "d": "180 days of the judgment/order."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 20,
+  "stem": "If the defendant is abroad during the period of limitation",
+  "options": {
+   "a": "such period is excluded from the period of limitation.",
+   "b": "such period is included in the period of limitation.",
+   "c": "such period is excluded from the period of limitation only if the period to stay abroad is more than thirty days.",
+   "d": "None of these"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 21,
+  "stem": "Question of title to an immovable property in a suit under Section 6 of the Specific Relief Act is",
+  "options": {
+   "a": "Relevant",
+   "b": "Irrelevant",
+   "c": "Both, depending upon the facts of the case",
+   "d": "None of these"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 22,
+  "stem": "An injunction can be granted",
+  "options": {
+   "a": "to prevent the breach of a contract the performance of which would not be specifically enforced.",
+   "b": "to prevent a continuing breach in which the plaintiff has acquiesced.",
+   "c": "to restrain any person from applying to a legislative body.",
+   "d": "None of these"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 23,
+  "stem": "Mandatory injunction is governed by",
+  "options": {
+   "a": "Section 38 of the Specific Relief Act",
+   "b": "Section 39 of the Specific Relief Act",
+   "c": "Section 40 of the Specific Relief Act",
+   "d": "Section 41 of the Specific Relief Act"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 24,
+  "stem": "A suit for declaration without seeking consequential relief is barred by",
+  "options": {
+   "a": "Section 28 of the Specific Relief Act",
+   "b": "Section 34 of the Specific Relief Act",
+   "c": "Section 37 of the Specific Relief Act",
+   "d": "Section 39 of the Specific Relief Act"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 25,
+  "stem": "A mandatory injunction is in the nature of",
+  "options": {
+   "a": "restitution",
+   "b": "prohibition",
+   "c": "Both (a) and (b)",
+   "d": "None of these"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 26,
+  "stem": "Contract for sale of a Maruti Ciaz car",
+  "options": {
+   "a": "can be specifically enforced.",
+   "b": "cannot be specifically enforced.",
+   "c": "only damages can be claimed.",
+   "d": "Both (b) and (c)"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 27,
+  "stem": "Contracts not specifically enforceable are enumerated in",
+  "options": {
+   "a": "Section 11 of the Specific Relief Act",
+   "b": "Section 12 of the Specific Relief Act",
+   "c": "Section 13 of the Specific Relief Act",
+   "d": "Section 14 of the Specific Relief Act"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 28,
+  "stem": "Which contract cannot be specifically enforced?",
+  "options": {
+   "a": "A contract which is in its nature determinable",
+   "b": "A contract which is so dependent on the personal qualifications of the parties that the court cannot enforce specific performance of its material terms",
+   "c": "Both (a) and (b)",
+   "d": "A contract of sale of immovable property"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 29,
+  "stem": "He is a lazy person and wants a touch of the spur. The italicized phrase in the above sentence means:",
+  "options": {
+   "a": "wants to get everything easily.",
+   "b": "wants to retire to bed.",
+   "c": "wants rousing up.",
+   "d": "wants his work done by someone."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 30,
+  "stem": "The faculty for myth is innate in the human race \"Faculty\" in the above sentence most nearly means:",
+  "options": {
+   "a": "capacity",
+   "b": "breach of learning",
+   "c": "authority",
+   "d": "teaching"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 31,
+  "stem": "These seats are set ___________ for ladies. The High Court set _______ the sentence. Winter has now set ______ The blanks in the above sentences can be most appropriately filled in the following order.",
+  "options": {
+   "a": "about; aside; on",
+   "b": "off; forth; in",
+   "c": "on, apart; forth",
+   "d": "apart; aside; in"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 32,
+  "stem": "Pick the list of correctly spelt words.",
+  "options": {
+   "a": "Experience; Receive; Acquiesce",
+   "b": "Experience; Receive; Acquiesce",
+   "c": "Experience; Receive; Acquiesce",
+   "d": "Experience; Receive; Acquiese"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 33,
+  "stem": "Pick a sentence that is grammatically incorrect.",
+  "options": {
+   "a": "My requirement is that everyone be punctual.",
+   "b": "The flock of geese have 30 birds.",
+   "c": "Either the table or the chair needs to be fixed.",
+   "d": "The union of carpenters advocates for better pay."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 34,
+  "stem": "Hardly had we entered _______ it started pouring. The blank can be filed most appropriately by using:",
+  "options": {
+   "a": "than",
+   "b": "when",
+   "c": "and",
+   "d": "lest"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 35,
+  "stem": "Scarcely did I fall asleep _______ my phone rang. The blank can be filled most appropriately by using:",
+  "options": {
+   "a": "than",
+   "b": "when",
+   "c": "and",
+   "d": "lest"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 36,
+  "stem": "No sooner had I sat down _______ the bell rang. The blank can be filed most appropriately by using:",
+  "options": {
+   "a": "than",
+   "b": "when",
+   "c": "and",
+   "d": "lest"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 37,
+  "stem": "She has ____________ sense. There is ________ money one kilogram of tea. The blanks in the above sentences can be most appropriately filled in the following order.",
+  "options": {
+   "a": "any; some; little",
+   "b": "much; any; more",
+   "c": "little; some; less",
+   "d": "little; some; fewer"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 38,
+  "stem": "He said, \"Where is the station\"? The above sentence can be expressed in indirect speech as",
+  "options": {
+   "a": "He inquired where was the station?",
+   "b": "He asked where is the station?",
+   "c": "He said where was the station?",
+   "d": "He inquired where the station was?"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 39,
+  "stem": "Geeta and _______ went to Delhi. Between you and ______ he is a liar. Let you and _______ work together. The blanks in the above sentences can be filled in the following order:",
+  "options": {
+   "a": "me; I; myself",
+   "b": "myself; I; me",
+   "c": "I; me; I",
+   "d": "I; myself; me"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 40,
+  "stem": "I shall meet her without__________ delay. Delhi is ________ from Mumbai than Surat. He had nothing ______ to say. You need not go_______ into the matter. The blanks in the above sentences can be filled in the following order:",
+  "options": {
+   "a": "further, farther; farther; further",
+   "b": "further; farther; further; further",
+   "c": "farther; further; further; farther",
+   "d": "further; further; farther; farther"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 41,
+  "stem": "This is a _________ Edition of the book. This is the ___________ news. I could not hear the __________ part of his speech.",
+  "options": {
+   "a": "later; latest; later",
+   "b": "latter; later; latest",
+   "c": "later; latest; latter",
+   "d": "latter; later; later"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 42,
+  "stem": "The word 'dilettante' means ________",
+  "options": {
+   "a": "amateur",
+   "b": "diligent",
+   "c": "serious",
+   "d": "depraved"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 43,
+  "stem": "He is so weak _________ The above sentence can be completed most appropriately by adding:",
+  "options": {
+   "a": "to walk",
+   "b": "and cannot walk",
+   "c": "so he cannot walk",
+   "d": "that he cannot walk"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 44,
+  "stem": "The thieves _________ the police. In his speech, he __________ To a great person. He _________ me into lending him my car. The blanks in the above sentences can be filled most appropriately in the following order:",
+  "options": {
+   "a": "alluded; deluded; eluded",
+   "b": "eluded; alluded; deluded",
+   "c": "deluded; alluded; eluded",
+   "d": "deluded; eluded; alluded"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 45,
+  "stem": "The judge acceded ______ my request. The master dispensed _________ the services of his servant. Nobody is free __________ faults. The blanks in the above sentences can be filled most appropriately in the following order:",
+  "options": {
+   "a": "with; off; of",
+   "b": "to; of; from",
+   "c": "with; with; of",
+   "d": "to; with; from"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 46,
+  "stem": "'Impecunious' means _________",
+  "options": {
+   "a": "impartial",
+   "b": "imprudent",
+   "c": "without money",
+   "d": "senseless"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 47,
+  "stem": "\"We don't care a fig for her,\" writes some unknown correspondent with a pretty little handwriting and a pink eal to her note. \"She is fade and insipid,\" and adds some more kind remarks in this strain, which I should never have repeated at all, but they are in truth prodigiously complimentary to the young lady whom they concern. The tone of the above passage can best be described as ______",
+  "options": {
+   "a": "ironical",
+   "b": "elegiac",
+   "c": "sceptical",
+   "d": "loving"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 48,
+  "stem": "\"To have a chip on one's shoulder\" means ________",
+  "options": {
+   "a": "to carry weight on one's shoulders",
+   "b": "to be arrogant",
+   "c": "to be hurt on the shoulder",
+   "d": "to have a disability"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 49,
+  "stem": "The Maharaja of the princely state of Jammu and Kashmir under whose reign the Instrument of Accession was signed on 26 October 1947 was",
+  "options": {
+   "a": "Hari Singh",
+   "b": "Harvinder Singh",
+   "c": "Harish Singh",
+   "d": "Karan Singh"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 50,
+  "stem": "Which of the following refers to a special fund initiated by the Delhi High Court for the victims of burn related injuries?",
+  "options": {
+   "a": "Aashray",
+   "b": "Aasra",
+   "c": "Sahara",
+   "d": "Asha"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 51,
+  "stem": "According to the Supreme Court (Number of Judges) Amendment Bill, 2019 the maximum number of judges of the Supreme Court of India has been increased from 30 to _______",
+  "options": {
+   "a": "31",
+   "b": "32",
+   "c": "33",
+   "d": "34"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 52,
+  "stem": "In April 2019 Julian Assange was arrested by the London Metropolitan Police from the Embassy of",
+  "options": {
+   "a": "El Salvador",
+   "b": "Ecuador",
+   "c": "Estonia",
+   "d": "Equatorial Guinea"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 53,
+  "stem": "The Indian Legal History Museum is located in ____________",
+  "options": {
+   "a": "Ahmedabad",
+   "b": "Gandhinagar",
+   "c": "Rajkot",
+   "d": "Vadodara"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 54,
+  "stem": "Which state has recently passed the anti-mob lynching bill?",
+  "options": {
+   "a": "Rajasthan",
+   "b": "Maharashtra",
+   "c": "Madhya Pradesh",
+   "d": "Uttar Pradesh"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 55,
+  "stem": "Which among the following countries recently allowed women to travel abroad without approval from a male guardian?",
+  "options": {
+   "a": "Kuwait",
+   "b": "Yemen",
+   "c": "Saudi Arabia",
+   "d": "Oman"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 56,
+  "stem": "Donald Trump accused two countries of exploiting the WTO's developing economics tag. Which are the two countries?",
+  "options": {
+   "a": "China and Taiwan",
+   "b": "India and China",
+   "c": "India and Pakistan",
+   "d": "Pakistan and Bangladesh"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 57,
+  "stem": "Wing Commander Abinandan Varthaman was felicitated with which one of these honours?",
+  "options": {
+   "a": "Vir Chakra",
+   "b": "Param Vir Chakra",
+   "c": "Maha Vir Chakra",
+   "d": "Shaurya Chakra"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 58,
+  "stem": "Which of the following Chief Ministers of Delhi initiated the Bhagidari Project to provide better public services by promoting civic participation?",
+  "options": {
+   "a": "Sushma Swaraj",
+   "b": "Sahib Singh Verma",
+   "c": "Arvind Kejriwal",
+   "d": "Sheila Dikshit"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 59,
+  "stem": "Tobacco companies in the USA exercise the rights\nlisted in this to prevent the display of graphic warning on cigarette packets. Which is the correct option?",
+  "options": {
+   "a": "First Amendment",
+   "b": "Second Amendment",
+   "c": "Third Amendment",
+   "d": "Fourth Amendment"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 60,
+  "stem": "Which of the following was the first woman to hold the office of the Ministry of External Affairs in India?",
+  "options": {
+   "a": "Sushma Swaraj",
+   "b": "Indira Gandhi",
+   "c": "Vijaya Lakshmi Pandit",
+   "d": "Sheila Dikshit"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 61,
+  "stem": "Who was the first woman Judge in the Supreme Court of USA?",
+  "options": {
+   "a": "Ruth Bader Ginsburg",
+   "b": "Sonia Sotomayor",
+   "c": "Sandra Day O'Connor",
+   "d": "Elena Kagan"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 62,
+  "stem": "Which of the following has come to be associated with the 2019 Hong Kong pro democratisation protests?",
+  "options": {
+   "a": "Bloodied eye patch",
+   "b": "Sunflowers",
+   "c": "Three Finger salute",
+   "d": "Fists in the Air"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 63,
+  "stem": "The Commission that drafted the Indian Penal Code in 1834 was headed by____________",
+  "options": {
+   "a": "Barnes Peacock",
+   "b": "T.B. Macaulay",
+   "c": "Stafford Cripps",
+   "d": "William Jones"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 64,
+  "stem": "The recently deceased Nobel Prize winning author Toni Morrison won the Pulitzer Prize for this fictional work in the year 1988. Identify the work.",
+  "options": {
+   "a": "The Bluest Eye",
+   "b": "Song of Solomon",
+   "c": "Beloved",
+   "d": "God Help the Child"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 65,
+  "stem": "Who was one of the first female judges in the British Empire and the first female judge in an Indian High Court?",
+  "options": {
+   "a": "Sujata Manohar",
+   "b": "Fathima Beevi",
+   "c": "Anna Chandy",
+   "d": "Ruma Pal"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 66,
+  "stem": "Who is the Indian woman sportsperson to be recommended a Padma Vibhushan?",
+  "options": {
+   "a": "Mary Kom",
+   "b": "Kamlajit Sandhu",
+   "c": "PT Usha",
+   "d": "Anju Bobby George"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 67,
+  "stem": "The US Secretary of State is ___________",
+  "options": {
+   "a": "Mike Pompeo",
+   "b": "Rex Tillerson",
+   "c": "John J Sullivan",
+   "d": "None of these"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 68,
+  "stem": "In 2019, India imposed 200% customs duty on goods imported from which country?",
+  "options": {
+   "a": "Pakistan",
+   "b": "China",
+   "c": "USA",
+   "d": "Nepal"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 69,
+  "stem": "The present UN Secretary General is ________",
+  "options": {
+   "a": "Antonio Guterres",
+   "b": "Ban ki Moon",
+   "c": "Kofi Annan",
+   "d": "None of these"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 70,
+  "stem": "India ratified the Kyoto Protocol to the UN Framework Convention on climate change in the year ___________",
+  "options": {
+   "a": "1997",
+   "b": "2010",
+   "c": "2017",
+   "d": "2000"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 71,
+  "stem": "Which state first adopted the Panchayati Raj system in 1959?",
+  "options": {
+   "a": "Rajasthan",
+   "b": "Karnataka",
+   "c": "Gujarat",
+   "d": "Punjab"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 72,
+  "stem": "The current Lok Sabha is the _________",
+  "options": {
+   "a": "15th",
+   "b": "16th",
+   "c": "17th",
+   "d": "18th"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 73,
+  "stem": "The Governor enjoys office at the pleasure of the _________",
+  "options": {
+   "a": "Parliament",
+   "b": "Legislative Assembly",
+   "c": "President",
+   "d": "Supreme Court"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 74,
+  "stem": "The Current Chief Economic Advisor to the Government of India is _________",
+  "options": {
+   "a": "Arvind Subramanian",
+   "b": "Raghu Ram Rajan",
+   "c": "Krishnamurthy Subramanian",
+   "d": "None of these"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 75,
+  "stem": "The total number of schedules in the Indian Constitution are ________",
+  "options": {
+   "a": "6",
+   "b": "14",
+   "c": "12",
+   "d": "10"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 76,
+  "stem": "The total number of High Courts in India at present are ________",
+  "options": {
+   "a": "20",
+   "b": "25",
+   "c": "30",
+   "d": "35"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 77,
+  "stem": "In 2019, India won a major dispute against the USA at the WTO. The subject matter dealt with _________",
+  "options": {
+   "a": "renewable energy programmes",
+   "b": "steel industry",
+   "c": "auto industry",
+   "d": "poultry industry"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 78,
+  "stem": "The RCEP treaty negotiations concern the subject matter of",
+  "options": {
+   "a": "Nuclear Non-Proliferation.",
+   "b": "Free Trade Agreement",
+   "c": "Environment treaty relating to hazardous substances.",
+   "d": "None of these"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 79,
+  "stem": "Gangubai Hangal was a well-known exponent of which of the following genres of music?",
+  "options": {
+   "a": "Thumri",
+   "b": "Dhrupad",
+   "c": "Khayal",
+   "d": "Tharana"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 80,
+  "stem": "Parliament's lack of power to alter the Basic Structure of the Constitution was propounded for the first time in",
+  "options": {
+   "a": "Sajjan Singh v. State of Rajasthan in a dissenting judgement.",
+   "b": "Keshavanand Bharati v. State of Kerala",
+   "c": "I.C. Golak Nath v. State of Punjab",
+   "d": "Minerva Mills v. UOI."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 81,
+  "stem": "A suit is dismissed wrongly on the ground of being barred by limitation. The order of dismissal would operate as res judicata and bar a subsequent suit on the same cause of action.",
+  "options": {
+   "a": "The above statement is true",
+   "b": "The above statement is false",
+   "c": "It would depend upon the facts and circumstances of each case",
+   "d": "None of these"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 82,
+  "stem": "Order VII Rule 11 of the Code of Civil Procedure provides for",
+  "options": {
+   "a": "rejection of the plaint.",
+   "b": "return of the plaint.",
+   "c": "dismissal of the suit.",
+   "d": "All of the above depending on the facts of the case."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 83,
+  "stem": "In a suit for recovery of Rs. 25 lakhs, the Defendant files its written statement and pleads that it does not owe any money to the Plaintiff but in fact, it is entitled to recover the sum of Rs. 40 lakhs from the plaintiff. The Defendant, however, does not file a counter claim. Can the Defendant file the counter claim at a subsequent stage in the suit or file a fresh suit seeking recovery of Rs. 40 lakhs?",
+  "options": {
+   "a": "The counter claim and suit would be barred,",
+   "b": "Only the counter claim would be barred.",
+   "c": "The Defendant can file both either a counter claim or a suit",
+   "d": "The Defendant's claim stands abandoned."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 84,
+  "stem": "'A' files a suit for partition in the High Court of Delhi against her brother 'B'. 'B' relies upon a Will executed by his father bequeathing the entire estate in his favour.",
+  "options": {
+   "a": "B has to necessary file counter claim seeking probate of the Will.",
+   "b": "An issue will be framed as to the genuineness and validity of the Will, which 'B' can establish without seeking probate.",
+   "c": "'B' has to necessarily file a separate probate petition.",
+   "d": "the suit for partition will be stayed until B obtains a probate."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 85,
+  "stem": "In a non-commercial suit when issues both of fact and law arise and the Court is of the opinion that the suit may be disposed of on an issue of law only, the Court can",
+  "options": {
+   "a": "Frame issues of law and facts and adjudicate the issues of law as preliminary issues",
+   "b": "Frame issues both of fact and law and decide all issues together.",
+   "c": "Frame issues only on the issues of law and postpone the settlement of other issues.",
+   "d": "Both (a) and (c)"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 86,
+  "stem": "For the purpose of amendment of pleadings under Order Vi Rule 17 CPC, the commencement of trial takes place",
+  "options": {
+   "a": "When the issues are framed.",
+   "b": "When the affidavits in evidence are filed.",
+   "c": "When the affidavits in evidence are tendered by the witness.",
+   "d": "Once cross-examination begins."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 87,
+  "stem": "'X' files a suit against 'Y', which is a Partnership of four private individuals. 'X' does not issue notice under Section 80 CPC. The suit",
+  "options": {
+   "a": "Cannot be dismissed for non-compliance.",
+   "b": "Has to be dismissed for non-compliance.",
+   "c": "Can be dismissed at the discretion of Court if the circumstances require a notice.",
+   "d": "Suit Plaint will be rejected"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 88,
+  "stem": "An ex-parte decree passed by Court 'A' was transferred to Court 'B' for execution and which execution proceedings are pending in Court 'B'. Court 'A' aside the ex parte decree and on re- hearing, a fresh decree was passed on the same terms.",
+  "options": {
+   "a": "Since the new decree is on the same terms, as the decree which is set aside, the execution proceedings will continue.",
+   "b": "Court 'B' can continue to execute the ex parte decree since the order of transfer has not been recalled.",
+   "c": "The Decree Holder can seek amendment to the execution proceedings.",
+   "d": "The execution proceedings in Court 'B' come to an end a fresh execution petition would have to be filed of the new decree."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 89,
+  "stem": "In a commercial suit, the time limit of 120 days for filing of written statement",
+  "options": {
+   "a": "Can be extended, if the Defendant shows adequate reasons for non-filing.",
+   "b": "Can be extended at the discretion of the Court",
+   "c": "Cannot be extended under any circumstances.",
+   "d": "Can be extended with imposition of heavy costs."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 90,
+  "stem": "When the plaintiff appears and Defendant fails to file written statement despite service, the Court",
+  "options": {
+   "a": "shall pronounce judgment under Order VIII Rule 10 CPC.",
+   "b": "may either require the Plaintiff to prove its case by leading evidence or pronounce judgment against the defendant depending upon the nature of the case",
+   "c": "shall necessarily require the Plaintiff to prove its case by leading evidence.",
+   "d": "Direct personal appearance of the Defendant."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 91,
+  "stem": "Where an interim injunction has been granted without notice to the opposite party and the plaintiff fails to comply with the provisions of Order XXXIX Rule 3 CPC:",
+  "options": {
+   "a": "The ex parte injunction lapses on the expiry of the time for compliance.",
+   "b": "The ex parte injunction would necessarily be liable to be vacated.",
+   "c": "The Court can extend the time for compliance of Order XXXIX Rule 3 CPC even after the Defendant has appeared and filed written statement.",
+   "d": "The ex parte injunction would be vacated if the non-compliance is prejudicial to the defendant."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 92,
+  "stem": "Issues are framed by a Court. Onus of some of the issues is on the plaintiff and of some of the issues, the onus is on the Defendant. The Plaintiff has to",
+  "options": {
+   "a": "file its affidavits in evidence on all issues.",
+   "b": "file its affidavits in evidence in affirmative on issues onus whereof is on the plaintiff and evidence in negative on issues onus where of is on defendant.",
+   "c": "file its affidavits in evidence in affirmative on the issues onus whereof is upon the Plaintiff.",
+   "d": "file its affidavits in evidence in affirmative on all issues, irrespective of onus."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 93,
+  "stem": "'X' leases 'Y' a property for 10 years from 2000- 2010 where the rent is payable on the 10th of every month. Y does not pay any rent from the inception of the lease. 'X' sues in 2011 for the arrears of rent from 2005-2010 only.",
+  "options": {
+   "a": "'X' can thereafter file a fresh suit for the arrears of rent for the period from 2000 to 2004.",
+   "b": "'X' can amend the plaint to include the recovery of rent from 2000-2004.",
+   "c": "'X's' claim for arrears of rent would be restricted for the period of 3 year prior to the institution of the suit.",
+   "d": "'X' having not claimed rent from 2000-2004, is barred from claiming rent for subsequent period."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 94,
+  "stem": "In a suit under Order XXXVII CPC, the Court grants the Defendant conditional leave to defend subject to the defendant securing the suit amount by way of Bank Guarantee. The Defendant fails to furnish the Bank Guarantee in the prescribed period. The Court shall",
+  "options": {
+   "a": "Permit the Defendant to file its written statement.",
+   "b": "Convert the suit into an ordinary suit.",
+   "c": "Decree the suit against the Defendant.",
+   "d": "Direct the Plaintiff to lead evidence."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 95,
+  "stem": "'A' supplies goods from Delhi to 'B' at Mumbai under a contract which provides \"Courts in Mumbai would have jurisdiction to deal with disputes arising out of this agreement.\" 'A' sues 'B' in a Court at Delhi for the outstanding balance.",
+  "options": {
+   "a": "The Court would not admit the Plaint owing to the jurisdiction clause in the contract.",
+   "b": "The suit would be admitted and only if 'B' raises an objection to jurisdiction at Delhi would the Court determine the same.",
+   "c": "'B' can prefer an appeal against the order of admission of the suit in the court at Delhi.",
+   "d": "'B' can approach the Delhi High Court for transfer under section 24 CPC."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 96,
+  "stem": "'A', a resident of Delhi, files a suit at Delhi for infringement of Trade Mark by 'B', a resident of Mumbai, for using the Mark at Mumbai.",
+  "options": {
+   "a": "The court at Delhi has jurisdiction.",
+   "b": "The court at Delhi has no jurisdiction because 'B' is a resident of Mumbai and cause of action has arisen in Mumbai.",
+   "c": "The court at Delhi has jurisdiction with leave of court.",
+   "d": "The court at Delhi has jurisdiction only if 'A' does not have an office in Mumbai."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 97,
+  "stem": "A compromise decree",
+  "options": {
+   "a": "Operates as res judicata between parties to the compromise",
+   "b": "Does not operate as res judicata",
+   "c": "(a) or (b) depending upon facts and circumstances of each case.",
+   "d": "(a) or (b) depending on the discretion of the court."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 98,
+  "stem": "A decree for permanent injunction restraining the defendant from interfering with the possession of the plaintiff, finding the possession of the plaintiff to be settled, would operate as res judicata in a suit for partition filed by the Defendant for the same property.",
+  "options": {
+   "a": "Yes",
+   "b": "No",
+   "c": "(a) and (b) depending on facts and circumstances of each case.",
+   "d": "(a) and (b) depending on the discretion of Court."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 99,
+  "stem": "On receipt of an application for execution of a decree, if the requirement of Order XXI Rules 11 to 14 have not been complied with the defects are not remedied then",
+  "options": {
+   "a": "The Court shall reject the application for execution.",
+   "b": "Allow process of the application for execution.",
+   "c": "(a) or (b) depends upon facts and circumstances of each case.",
+   "d": "None of these"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 100,
+  "stem": "'A' holds a decree against 'B' for Rs. 5000/-. 'B' holds a decree against 'A' for Rs. 3000/-.Both 'A' and 'B' apply for execution of decree to a Court which has jurisdiction to execute both decrees. The Court may",
+  "options": {
+   "a": "Allow execution of 'A's' decree of Rs. 2000/-",
+   "b": "Simultaneously proceed with execution of both decrees",
+   "c": "'B' shall proceed separately with his decree.",
+   "d": "None of these"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 101,
+  "stem": "The period of limitation for an application to restore a suit dismissed for default of appearance is",
+  "options": {
+   "a": "30 days from the date of dismissal.",
+   "b": "60 days from the date of dismissal.",
+   "c": "90 days from the date of dismissal.",
+   "d": "120 days from the date of dismissal."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 102,
+  "stem": "Where a suit is dismissed for non-appearance by the Plaintiff and the defendant is not yet served or after service of the defendant both parties do not appear, the Plaintiff may",
+  "options": {
+   "a": "Bring a fresh suit for the same cause of action",
+   "b": "Apply for an order to set aside the dismissal.",
+   "c": "File an appeal.",
+   "d": "Either (a) or (b)"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 103,
+  "stem": "'A' granted an injunction restraining 'B' from use of a trade mark. 'A' alleged that 'B' had willfully disobeyed the injunction order. 'B' pleaded that he had no knowledge of the injunction order. Evidence was non-conclusive. The Court shall order",
+  "options": {
+   "a": "Property to 'B' to be attached.",
+   "b": "'B' to be detained in civil prison.",
+   "c": "'B' to compensate 'A' by damages.",
+   "d": "None of these"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 104,
+  "stem": "A decree shall not operate as res judicata when",
+  "options": {
+   "a": "Judgment is passed by a Court which does not have subject jurisdiction.",
+   "b": "Judgment is obtained by fraud.",
+   "c": "If collusion is proved between parties.",
+   "d": "All these"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 105,
+  "stem": "'A' filed a suit against three defendants. Defendant No. 1 alleged that there was no cause of action against him under order VII Rule 11(d) CPC. The Plaint is to be",
+  "options": {
+   "a": "Rejected in whole.",
+   "b": "Rejected in part if the cause of action is not joint and several.",
+   "c": "proceeded with against all defendants.",
+   "d": "None of these"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 106,
+  "stem": "In a civil suit coming up for admission, if the Court does not have subject jurisdiction to grant relief in the suit, the court",
+  "options": {
+   "a": "cannot grant interim relief under Order XXXIX CPC.",
+   "b": "can still grant interim relief under Order XXXIX CPC.",
+   "c": "has to nevertheless issue summons of the suit.",
+   "d": "has to frame a question of law and refer it to the High Court"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 107,
+  "stem": "In a suit for permanent injunction against a defendant company, the plaintiff sought an interim injunction restraining the defendant from prosecution the suit in a foreign court,",
+  "options": {
+   "a": "temporary injunction can be granted restraining the foreign court from proceeding with the suit.",
+   "b": "a temporary injunction restraining the foreign court can be granted if there is a prior pending suit in India, irrespective of where the defendant resides or carries on business.",
+   "c": "a temporary injunction restraining the defendant from prosecuting the foreign suit can be granted if the defendant is amenable to the jurisdiction of the court.",
+   "d": "All of these"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 108,
+  "stem": "An order passed under Order XXXIX Rule 1 CPC can be challenged by filing",
+  "options": {
+   "a": "an appeal",
+   "b": "a writ petition",
+   "c": "a revision petition",
+   "d": "None of these"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 109,
+  "stem": "Under Order IX CPC where a suit is wholly or partly dismissed under Rule 8,",
+  "options": {
+   "a": "the Plaintiff shall be precluded from bringing a fresh suit in respect of the same cause of action.",
+   "b": "Plaintiff may apply for an order to set the dismissal aside.",
+   "c": "Plaintiff may bring a fresh suit in respect of the same cause of action.",
+   "d": "Either (a) or (b)"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 110,
+  "stem": "During the pendency of an appeal by the four defendants in the suit, one of the appellants (defendants) dies and no steps for substitution of his legal representatives are taken and the appealing so far as it relates to the said appellant abates. The five respondents (plaintiffs) apply for dismissal of the entire appeal as abated. Answer whether:",
+  "options": {
+   "a": "The entire appeal abates and has to be dismissed.",
+   "b": "The entire appeal abates only if the cause of action against all the defendants was one and allowing the appeal of the other defendants would lead to inconsistent decrees.",
+   "c": "The appeal only of the decreased appellant abates and as far as the other defendants (appellants) are concerned has to continue.",
+   "d": "the proceedings in the appeal have to be stayed and a second appeal is required to be filed for determination of this question."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 111,
+  "stem": "The Court, at the first hearing of the suit",
+  "options": {
+   "a": "can only frame issues.",
+   "b": "may permit cross examination of either party by the other.",
+   "c": "to elucidate the matters in controversy in the suit, may examine either of the parties.",
+   "d": "None of these"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 112,
+  "stem": "Failure of the judgment debtor to file affidavit of assets under Order XXI Rule 41(b) of the Code of Civil Procedure can result in:",
+  "options": {
+   "a": "civil imprisonment up to three months for the judgment debtor.",
+   "b": "civil imprisonment up to six months from the judgment debtor.",
+   "c": "civil imprisonment up to nine months from the judgment debtor.",
+   "d": "imposition of fine on the judgment debtor of the decretal amount."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 113,
+  "stem": "In which of the following cases a partnership does not exist?\n(I) Lender of money receiving profits.\n(II) Servants or agents receiving profits.\n(III) Widow or child of a deceased partner receiving profits.\n(IV) Seller of goodwill receiving profits.",
+  "options": {
+   "a": "(I), (II) and (III)",
+   "b": "(I), (II) and (IV)",
+   "c": "(II), (III) and (IV)",
+   "d": "All of these"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 114,
+  "stem": "A partner cannot contract himself out of which of the following duties?\n(I) Duty of utmost good faith, i.e. uberrimae fidei.\n(II) Duty of carry on business to greatest common advantage.\n(III) Duty to render true accounts and full information.\n(IV) Duty to indemnify for fraud.\n(V) Duty to indemnify for willful neglect.\n(VI) Duty to properly use the firm's property.",
+  "options": {
+   "a": "(I), (II), (III) and (VI)",
+   "b": "(I), (II) (IV) and (V)",
+   "c": "(I), (II), (III) and (V)",
+   "d": "(I), (II), (IV) and (VI)"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 115,
+  "stem": "A notice to one partner operates as a notice to the whole firm. However",
+  "options": {
+   "a": "The notice must have been given to partner who habitually acts in the business of the firm.",
+   "b": "Notice to a dormant or a sleeping partner would also suffice.",
+   "c": "Notice to a partner who commits a fraud on the firm will not be a notice to the firm.",
+   "d": "Both (a) and (c) are correct."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 116,
+  "stem": "The Vice President is elected",
+  "options": {
+   "a": "on the basis of adult franchise by the People of India",
+   "b": "by an electoral college consisting of all the members of Rajya Sabha by secret ballot.",
+   "c": "by an electoral college of all the members of both the Houses of Parliament.",
+   "d": "by electoral college consisting of all the members of both the Houses of Parliament in accordance with the system of proportional representation by means of single transferable vote and by secret ballot."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 117,
+  "stem": "There is no fundamental right of a person arrested not to be detained in custody without being informed, as soon as may be, of the grounds for such arrest or for period beyond that of twenty-four hours of such arrest (excluding the time necessary for journey from place of arrest to court) without the authority of a Magistrate",
+  "options": {
+   "a": "In case of one who for the time being is an enemy alien.",
+   "b": "In case of one who is arrested or detained under any law providing for preventive detention.",
+   "c": "Both (a) and (b)",
+   "d": "None of these"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 118,
+  "stem": "An amendment of the Constitution of India to make change in provision relating to establishment and constitution of the Supreme Court requires, before giving of assent by the President",
+  "options": {
+   "a": "To be passed by a majority of not less than two- thirds of members present and voting in each House.",
+   "b": "Ratification by resolution to that effect by legislatures of not less than one-half of the States.",
+   "c": "Both (a) and (b).",
+   "d": "None of these"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 119,
+  "stem": "An ordinance promulgated by the President of India, in exercise of his legislative power, shall cease to operate or to have effect or to be same force as an Act of Parliament",
+  "options": {
+   "a": "At the expiration of six weeks from reassembly of Parliament",
+   "b": "Upon passing of resolution by one House of Parliament endorsing the disapproval thereof expressed by resolution of the other House.",
+   "c": "Upon it being withdrawn by the President.",
+   "d": "All of these"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 120,
+  "stem": "If only a part of the single consideration for one or more objects is unlawful, the contract shall be",
+  "options": {
+   "a": "Valid to the extent the same are lawful.",
+   "b": "Void to the extent the same are unlawful.",
+   "c": "Void as a whole.",
+   "d": "Valid as a whole."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 121,
+  "stem": "A letter of acceptance sent by post is lost in transit",
+  "options": {
+   "a": "There is a concluded contract as the letter of acceptance is put in the course of transmission.",
+   "b": "There is no concluded contract as the acceptance has not come to the knowledge of the proposer.",
+   "c": "There is no concluded contract as the acceptance has not been communicated to the proposer.",
+   "d": "None of these"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 122,
+  "stem": "A' and 'B' go into a shop. 'B' says to the shopkeeper \"let 'A' have the goods. I will see that you are paid.\" This is a contract of",
+  "options": {
+   "a": "Guarantee",
+   "b": "Bailment",
+   "c": "Indemnity",
+   "d": "Pledge"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 123,
+  "stem": "An agreement in restraint of trade is",
+  "options": {
+   "a": "Valid",
+   "b": "Void",
+   "c": "Void to the extent of such restraint",
+   "d": "Voidable"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 124,
+  "stem": "If the compensation to be paid on breach of contract is the genuine pre-estimate of the prospective damages, it is known as",
+  "options": {
+   "a": "Liquidated damages",
+   "b": "Un-liquidated damages",
+   "c": "Special damages.",
+   "d": "Penalty."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 125,
+  "stem": "If the time of performance of contract is of essence and the promisor fails to perform his part of the specified time, the contract is",
+  "options": {
+   "a": "Void",
+   "b": "Voidable at the option of the promise",
+   "c": "Infructuous",
+   "d": "Valid"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 126,
+  "stem": "An agency is terminated by the",
+  "options": {
+   "a": "principal revoking the authority of the agent.",
+   "b": "agent renouncing the business of agency.",
+   "c": "death of principal or agent.",
+   "d": "All of these"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 127,
+  "stem": "Parties 'A' and 'B' have agreed on the seat of arbitration. The same",
+  "options": {
+   "a": "can be changed by the Arbitral Tribunal unilaterally.",
+   "b": "cannot be changed at all.",
+   "c": "can be changed by the agreement of parties.",
+   "d": "cannot be changed by the parties unless Arbitral Tribunal permits."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 128,
+  "stem": "An application to set aside the arbitral award under the Arbitration and Conciliation Act, 1996 may be made within a time period of the following number of days that have elapsed from the date on which the party making that application had received the arbitral award",
+  "options": {
+   "a": "one month",
+   "b": "two months",
+   "c": "three months",
+   "d": "forty-five days"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 129,
+  "stem": "An arbitration agreement entered into on 1st August 2019, provides for the arbitration to be in accordance with the Arbitration Act 1940.",
+  "options": {
+   "a": "The arbitration would be governed by the provisions of Arbitration and Conciliation Act, 1996.",
+   "b": "The arbitration would be governed by the provisions of Arbitration Act, 1940.",
+   "c": "The arbitration clause is void.",
+   "d": "The arbitration would be governed by the provisions of the Arbitration Act, 1940 as well as of the Arbitration and Conciliation Act, 1996."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 130,
+  "stem": "An arbitration agreement expressly ousts the jurisdiction of consumer forums. In such a case",
+  "options": {
+   "a": "Only arbitral tribunal will have jurisdiction.",
+   "b": "Only consumer forum will have jurisdiction as it is a Special Act.",
+   "c": "Both for a will have jurisdiction to adjudicate the disputes.",
+   "d": "The clause would be void and only a civil suit would lie."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 131,
+  "stem": "An arbitration clause contained in a deficiently stamped and compulsorily registrable document",
+  "options": {
+   "a": "is enforcement even without deficient stamp duty being paid.",
+   "b": "is enforceable only it the deficient stamp duty along with the penalty, if any, is paid.",
+   "c": "is invalid.",
+   "d": "is enforceable only if the deficient stamp duty along with the penalty if any is paid and the document is registered."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 132,
+  "stem": "A non-signatory to the arbitration agreement can be made party to arbitration proceedings",
+  "options": {
+   "a": "Always",
+   "b": "Never",
+   "c": "Under some circumstances / grounds",
+   "d": "Only on the application of such non signatory"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 133,
+  "stem": "In a pending arbitration case, the arbitral tribunal passed an order of interim injunction under Section 17 of the Arbitration and Conciliation Act, 1996 restraining encashment of a Bank Guarantee. The aggrieved party has the following remedies",
+  "options": {
+   "a": "File a review before the arbitrator",
+   "b": "File an appeal under Section 37 of the Arbitration and Conciliation Act, 1996.",
+   "c": "File a civil suit challenging the interim order.",
+   "d": "None of these"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 134,
+  "stem": "Disputes between 'A' and 'B' are referred to arbitration under the Arbitration and Conciliation Act, 1996. The final award is rendered on 1st June 2019 in favour of 'B'. During the ensuing summer vacations of the Court an urgent situation arises in which 'B' wishes to seek Interim relief. 'B' can",
+  "options": {
+   "a": "approach the arbitral tribunal under Section 17 of the Arbitration and Conciliation Act, 1996 for interim orders.",
+   "b": "approach the court of competent jurisdiction under Section 9 of the Arbitration and Conciliation Act, 1996 for interim orders.",
+   "c": "not obtain any interim orders as the final award has been passed.",
+   "d": "approach the Supreme Court for interim orders."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 135,
+  "stem": "Under section 8 of the Arbitration and Conciliation Act 1996, the reference of parties to arbitration is",
+  "options": {
+   "a": "mandatory",
+   "b": "directory",
+   "c": "discretionary",
+   "d": "None of these"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 136,
+  "stem": "A nomination of an arbitrator is made by a person who is himself ineligible to act as an arbitrator under section 12(5) read with the seventh schedule to be Arbitration and Conciliation Act, 1996. In such a case",
+  "options": {
+   "a": "The nominee cannot act as an arbitrator",
+   "b": "Such a nomination would be void ab initio",
+   "c": "Both (a) and (b)",
+   "d": "Such nomination is valid"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 137,
+  "stem": "A petition for execution of an arbitral award for recover of money by attachment and sale of immoveable property of the Judgment Debtor at Delhi is filed at New Delhi though the objections against the arbitral award were dismissed by the Court at Ludhiana and without seeking transfer from the Court. Would the execution petition be maintainable?",
+  "options": {
+   "a": "Yes",
+   "b": "No",
+   "c": "Yes, but the proceedings will be stayed till transfer certificate is obtained from the court at Ludhiana.",
+   "d": "Only if judgment debtor waives the requirement of transfer certificate."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 138,
+  "stem": "The parties to the arbitration agreement are residents of Lucknow and Kolkata. The contract was performed at Varanasi. The parties agreed that arbitration proceedings will be conducted at New Delhi and were held at New Delhi. Where will the petition under Section 34 of the Arbitration and Conciliation Act 1996 be filed?",
+  "options": {
+   "a": "Delhi",
+   "b": "Lucknow",
+   "c": "Varanasi",
+   "d": "Kolkata"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 139,
+  "stem": "An application under section 8 of the Arbitration and Conciliation Act, 1996 is filed by the Defendant after the defendant has filed his written statement on merits and after framing of issues in which no issue qua arbitrability is framed. The Court must",
+  "options": {
+   "a": "Issue notice of the application to plaintiff and call for reply.",
+   "b": "Allow the application if there is an Arbitration agreement",
+   "c": "Dismiss the same as not maintainable",
+   "d": "Frame as issue on the same to be determined at trial."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 140,
+  "stem": "A petition under section 34 of the Arbitration and Conciliation Act, 1996 is filed on the forty first day after the expiry of limitation prescribed in section 34(3) of the said Act along with an application for condoning the delay. The Court must",
+  "options": {
+   "a": "Condone delay and issue notice of the petition under section 34 of the Arbitration and Conciliation Act, 1996 to the Respondent.",
+   "b": "Issue notice to Respondent only of the application seeking condonation of delay.",
+   "c": "Dismiss the application for condonation of delay as well as petition under section 34 of the Arbitration and Conciliation Act, 1996 on ground of limitation.",
+   "d": "Issue notice of the application seeking condonation of delay as well as of the petition under section 34 of the Arbitration and Conciliation Act, 1996."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 141,
+  "stem": "A petition under section 48 of the Arbitration and Conciliation Act, 1996 against a foreign award must be filed before:",
+  "options": {
+   "a": "District Court having territorial and pecuniary jurisdiction",
+   "b": "High Court",
+   "c": "Supreme Court",
+   "d": "All of these"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 142,
+  "stem": "The petitioner in a petition under Section 34 of the Arbitration and Conciliation Act, 1996 shows that another method of calculating damages was preferable than the one adopted by the Arbitrator. The Court must",
+  "options": {
+   "a": "Set aside the award",
+   "b": "Remand the award to the Arbitrator for reconsideration",
+   "c": "Dismiss the petition",
+   "d": "Award damages on the basis of the other method"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 143,
+  "stem": "A institutes a suit against B with respect to disputes arising out of an agreement entered into with B. The said agreement provides for arbitration of all disputes including the disputes subject matter of suit. The court before which the suit comes up for admission",
+  "options": {
+   "a": "Will dismiss the suit",
+   "b": "Will refer to disputes and the parties to arbitration",
+   "c": "Will admit the suit if otherwise maintainable in law",
+   "d": "Will direct the plaintiff to approach the High Court under Section 11 of the Arbitration and Conciliation Act, 1996 for appointment of arbitrator."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 144,
+  "stem": "'A' has let out his property at Delhi to 'B' at a rent of Rs. 3000/- per month on the terms and conditions contained in a registered lease dead. The lease deed provided for arbitration of all disputes between the parties. 'B' fails to vacate the property inspite of expiry of period of lease of two years. 'A' initiates arbitral proceedings under the Arbitration and Conciliation Act, 1996 in accordance with an arbitration clause in the lease deed seeking eviction/ejectment of 'B' from the property",
+  "options": {
+   "a": "The arbitral proceedings are maintainable",
+   "b": "The arbitration proceedings are not maintainable.",
+   "c": "The arbitral proceedings are maintainable only if 'B' does not object to the same.",
+   "d": "The arbitral proceedings are maintainable with the express consent of 'B'."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 145,
+  "stem": "'A' files a suit against 'B' for recovery of money due under the agreement, term whereof has since expired, by efflux of time. 'B' files an application under Section 8 of the Arbitration and Conciliation Act, 1996 contending that the agreement contains an arbitration clause. The court would then",
+  "options": {
+   "a": "dismiss the application and continue with the suit as the agreement including the arbitration clause thereof has expired by efflux of time.",
+   "b": "refer the parties to arbitration.",
+   "c": "refer the parties to arbitration only if the plaintiff agrees to such arbitration.",
+   "d": "refer the parties to the High Court under Section 11 of the Arbitration and Conciliation Act, 1996 for determination if the arbitration needs to be appointed."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 146,
+  "stem": "The bar under Section 42 of the Arbitration and Conciliation Act 1996 is not applicable to",
+  "options": {
+   "a": "Application under Section 8 of the said Act.",
+   "b": "Application under Section 11 of the said Act.",
+   "c": "Applications under the Act filed in a Court that has no subject jurisdiction.",
+   "d": "All of these"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 147,
+  "stem": "On the very filing of a petition under Section 34 of the Arbitration and Conciliation Act, 1996 for setting aside of an arbitral award in an arbitral proceeding which has commenced after\n23.10.2015, the",
+  "options": {
+   "a": "arbitral award becomes inexecutable.",
+   "b": "the arbitral award is eclipsed.",
+   "c": "the arbitral award remains executable unless execution thereof is stayed by the court before which such petition is filed.",
+   "d": "arbitral award is executable only with the permission of the court before which the petition under Section 34 of the Arbitration and Conciliation Act, 1996 is filed."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 148,
+  "stem": "An arbitration agreement provides for arbitration under the Arbitration and Conciliation Act, 1996 by two arbitrators, one to be appointed by each party",
+  "options": {
+   "a": "the arbitration agreement is void.",
+   "b": "the arbitration agreement is of arbitration by three arbitrators with the third arbitrator to be appointed by the court.",
+   "c": "the arbitration agreement is of arbitration by one arbitrator, either to be appointed jointly by the two parties and if no by the court.",
+   "d": "the arbitration agreement will be enforced as it is."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 149,
+  "stem": "If a person fails to comply with the terms of a notice for appearance under Section 41A(1) of the Code of Criminal Procedure or is unwilling to identify himself, the police officer",
+  "options": {
+   "a": "may, subject to such orders as may have been passed by a competent court in this behalf, arrest him for the offence mentioned in the notice.",
+   "b": "shall arrest him for the offence mentioned in the notice.",
+   "c": "may not arrest him for the offence mentioned in the notice.",
+   "d": "may without an order from a Magistrate and without a warrant arrest him."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 150,
+  "stem": "The memorandum of arrest to be prepared by every police officer while making an arrest shall be",
+  "options": {
+   "a": "attested by at least two witnesses, one of which shall be a member of the family arrested.",
+   "b": "attested by at least two witnesses, one of which is a member of the family of the person arrested and the other a gazette officer living in the locality where the arrest is made.",
+   "c": "arrested by at least one witness, who is a member of the family of the person arrested or a respectable member of the locality where the arrest is made and shall be countersigned by the person arrested.",
+   "d": "as far as may be possible in the circumstances in which arrest is made attested by at least one witness."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 151,
+  "stem": "When any offence is committed in the presence of a Magistrate within his local jurisdiction, he may",
+  "options": {
+   "a": "only direct a police officer posted in a police station within his local jurisdiction to arrest the offender.",
+   "b": "order only a gazette officer to arrest the offender.",
+   "c": "himself arrest or order any person to arrest the offender.",
+   "d": "None of these"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 17
+ },
+ {
+  "qno": 152,
+  "stem": "If any court has reason to believe that any person against whom a warrant has been issued by it has absconded so that such warrant cannot be executed, such court may publish a written proclamation requiring him to appear at a specified place and at a specified time not less than ______ from the date of publishing of such proclamation.",
+  "options": {
+   "a": "fifteen days",
+   "b": "thirty days",
+   "c": "forty-five days",
+   "d": "sixty days"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 17
+ },
+ {
+  "qno": 153,
+  "stem": "Compensation can be awarded to the victim of a penal offence under ___________ of the Code of Criminal Procedure.",
+  "options": {
+   "a": "Section 340",
+   "b": "Section 357",
+   "c": "Section 357A",
+   "d": "Both (b) and (c)"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 17
+ },
+ {
+  "qno": 154,
+  "stem": "An order for a monthly allowance for the maintenance or interim maintenance and expenses of proceeding under Section 125 of the Code of Criminal Procedure shall be payable:",
+  "options": {
+   "a": "from the date of the order.",
+   "b": "from the date of the application for maintenance or interim maintainable and expenses of proceedings.",
+   "c": "from the date of the order, or, if so ordered, from the date of the application for maintenance or interim maintenance and expenses of proceedings.",
+   "d": "from any date as the Magistrate may deem fit and proper."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 17
+ },
+ {
+  "qno": 155,
+  "stem": "An order for alteration in the allowance for the maintenance or interim maintenance can be made by a Magistrate under Section 127 of the Code of Criminal Procedure on proof of a change in the circumstances, at the instance of",
+  "options": {
+   "a": "any person receiving under Section 125 a monthly allowance for the maintenance or interim maintenance.",
+   "b": "any person ordered under Section 125 to pay a monthly allowance for the maintenance or interim maintenance.",
+   "c": "relative of any person ordered under Section 125 to pay a monthly allowance for the maintenance or interim maintenance.",
+   "d": "Both (a) and (b)"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 17
+ },
+ {
+  "qno": 156,
+  "stem": "Which of the following statements is false in the context of Section 155 of the Code of Criminal Procedure regarding investigation of non- cognizable cases?",
+  "options": {
+   "a": "No police officer shall investigate a non- cognizable case without the order of a Magistrate having power to try such case or commit the case for trial.",
+   "b": "Any police officer receiving such order may exercise the same powers in respect of the investigation including the power to arrest without warrant, as an officer in charge of a police station may exercise in a cognizable case.",
+   "c": "Where a case relates to two or more offences of which at least one is cognizable, the case shall be deemed to be a cognizable case, notwithstanding that the other offences are non-cognizable.",
+   "d": "Upon receipt of information of the commission of a non-cognizable offence, the officer in charge of a police station shall enter the substance of the information in a book in such form as the state government may prescribe in this behalf."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 17
+ },
+ {
+  "qno": 157,
+  "stem": "A Magistrate may take cognizance under Section 190 of the Code of Criminal Procedure of any offence",
+  "options": {
+   "a": "upon receiving a complaint of facts which constitute such offence or upon his own knowledge that such offence has been committed.",
+   "b": "upon a police report of such facts.",
+   "c": "upon information received from any person other than a police officer, that such offence has been committed.",
+   "d": "All of these"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 17
+ },
+ {
+  "qno": 158,
+  "stem": "In a case an application for bail is filed by the accused who is alleged to have committed an offence under section 376 AB of the Indian Penal Code, in such a case it is",
+  "options": {
+   "a": "mandatory to give a notice of such bail application, before granting bail, to the public prosecutor within a period of fifteen days from the date of receipt of notice of such application.",
+   "b": "mandatory to give a notice of such bail application, before granting bail, to the public prosecutor within a period of seven days from the date of receipt of notice of such application.",
+   "c": "not mandatory to give notice to the public prosecutor if the complainant/ informant is represented through a private counsel.",
+   "d": "not mandatory to give notice to the public prosecutor if the court considers that it is not practicable to give such notice."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 17
+ },
+ {
+  "qno": 159,
+  "stem": "Any court may alter or add to any charge",
+  "options": {
+   "a": "before examination of an accused under Section 313 of the Code of Criminal Procedure.",
+   "b": "after examination of an accused under Section 313 of the Code of Criminal Procedure but before examination of defence witnesses.",
+   "c": "before examination of any prosecution witness.",
+   "d": "at any time before the judgment is pronounced"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 18
+ },
+ {
+  "qno": 160,
+  "stem": "When, in any warrant case instituted otherwise than on a police report, the accused appears or is brought before a Magistrate, the Magistrate shall",
+  "options": {
+   "a": "satisfy himself that he has complied with the provisions of Section 207 of the Code of Criminal Procedure.",
+   "b": "postpone issue of process against the accused if he is residing at a place beyond and area in which he exercises his jurisdiction.",
+   "c": "either inquire into the case himself or direct an investigation to be made by a police officer for the purpose of deciding whether or not there is sufficient ground for proceeding.",
+   "d": "shall proceed to hear the prosecution and take all such evidence as may be produced in support of the prosecution."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 18
+ },
+ {
+  "qno": 161,
+  "stem": "When in a summons-case the accused appears or is brought before the Magistrate",
+  "options": {
+   "a": "the prosecutor shall open his case by describing the charge brought against the accused and stating by what evidence he proposes to prove the guilt of the accused.",
+   "b": "the Magistrate shall frame in writing a charge against the accused if upon considering the police report and the documents sent with it and making such examination as the Magistrate thinks necessary the Magistrate is of the opinion that there is ground for presuming that the accused has committed an offence.",
+   "c": "the particulars of the offence of which he is accused shall be stated to him, and he shall be asked whether he pleads guilty or has any defence to make, but it shall not be necessary to frame a formal charge.",
+   "d": "None of these"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 18
+ },
+ {
+  "qno": 162,
+  "stem": "Section 293 of the Code of Criminal Procedure regarding reports of government scientific experts applies to",
+  "options": {
+   "a": "the Director of a Central or State Forensic Science Laboratory.",
+   "b": "the Deputy Director of a Central or State Forensic Science Laboratory.",
+   "c": "the Assistant Director of a Central or State Forensic Science Laboratory,",
+   "d": "All of these"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 18
+ },
+ {
+  "qno": 163,
+  "stem": "The authorities under Section 297 of the Code of Criminal Procedure before whom affidavits may be sworn to be used before any court under the Code of Criminal Procedure may be sworn or affirmed before",
+  "options": {
+   "a": "any Judge or any Judicial or Executive Magistrate.",
+   "b": "any Commissioner of Oats appointed by a High Court or Court of Session.",
+   "c": "any notary appointed under the Notaries Act, 1952.",
+   "d": "All of these"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 18
+ },
+ {
+  "qno": 164,
+  "stem": "The Court of Sessions shall ordinarily hold its sittings as per Section 9 of the Code of Criminal Procedure",
+  "options": {
+   "a": "at such place or places at the High Court may, by notification, specify, or if any particular case, the Court of Session is of opinion that it will tend to the general convenience of the parties and the witnesses to hold its sittings at any other place in the Session Division.",
+   "b": "at such place or places at the High Court may, by notification, specify, or if any particular case, the Court of Session is of opinion that it will tend to the general convenience of the parties and the witnesses to hold its sittings at any other place in the Session Division, it may with the consent of the prosecution and the accused sit at that place for the disposal of the case.",
+   "c": "at such place or places at the State Government may, by notification, specify, or if any particular case, the Court of Session is of opinion that it will tend to the general convenience of the parties and the witnesses to hold its sittings at any other place in the Session Division, it may with the consent of the prosecution and the accused sit at that place for the disposal of the case.",
+   "d": "if in any particular case, the court of Session is of opinion that it will tend to the general convenience of the parties and the witnesses to hold its sittings at any other place in the Sessions Division, it may with the consent of the Public Prosecutor sit at that place for the disposal of the case."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 18
+ },
+ {
+  "qno": 165,
+  "stem": "The amount of compensation which a Magistrate can direct the complainant or informant to pay for an accusation without reasonable cause under Section 250 of the Code of Criminal Procedure is",
+  "options": {
+   "a": "not exceeding rupees five thousand",
+   "b": "not exceeding rupees fifteen thousand.",
+   "c": "as he may determine but not exceeding the amount of fine he is empowered to impose.",
+   "d": "not exceeding the amount of fine he is empowered to impose for the particular offence for which the accusation was made without reasonable cause."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 18
+ },
+ {
+  "qno": 166,
+  "stem": "Withdrawal of the complaint in a Summons case under Section 257 of the Code of Criminal Procedure results in",
+  "options": {
+   "a": "acquittal of the accused.",
+   "b": "discharge of the accused.",
+   "c": "acquittal or discharge depending on the stage at which the withdrawal is permitted.",
+   "d": "acquittal after charge has been framed and discharge before charge has been framed."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 19
+ },
+ {
+  "qno": 167,
+  "stem": "Any Metropolitan Magistrate, may, if he thinks fit, try in a summary way the following offences under Section 260 of the Code of Criminal Procedure",
+  "options": {
+   "a": "theft, under Section 379, Section 380 or Section 381 of the Indian Penal Code, where the value of the property stolen does not exceed two thousand rupees.",
+   "b": "offences under Sections 454 and 456 of the Indian Penal Code.",
+   "c": "receiving or retaining stolen property, under Section 411 of the Indian Penal Code where the value of the property does not exceed two thousand rupees.",
+   "d": "All of these"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 19
+ },
+ {
+  "qno": 168,
+  "stem": "Section 363 of the Code of Criminal Procedure entitles a person accused of an offence to receive a copy of the judgment free of cost when",
+  "options": {
+   "a": "he is convicted of the offence",
+   "b": "he is sentenced to imprisonment",
+   "c": "he is confined in jail after being sentenced to imprisonment",
+   "d": "he is represented by a legal laid counsel."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 19
+ },
+ {
+  "qno": 169,
+  "stem": "In calculating fractions of terms of punishment, Section 57 of the Indian Penal Code prescribes that imprisonment for life shall be reckoned as equivalent to imprisonment for",
+  "options": {
+   "a": "ten years",
+   "b": "fourteen years",
+   "c": "twenty years",
+   "d": "twenty-five years"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 19
+ },
+ {
+  "qno": 170,
+  "stem": "The maximum term of imprisonment which can be imposed by the court for the offence under Section 304A of the Indian Penal Code is",
+  "options": {
+   "a": "thee years",
+   "b": "two years",
+   "c": "one year",
+   "d": "six months"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 19
+ },
+ {
+  "qno": 171,
+  "stem": "Under section 63 of the Indian Penal Code, where no sum is expressed to which a fine may extend, then the amount of fine to which the offender is liable, is prescribed as",
+  "options": {
+   "a": "limited to up to rupees one lakh",
+   "b": "limited to up to rupees fifty thousand.",
+   "c": "limited to such amount as the appropriate government may prescribe.",
+   "d": "unlimited but is directed not to be excessive."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 19
+ },
+ {
+  "qno": 172,
+  "stem": "Where an offence is punishable with imprisonment as well as fine, the term for which the court can direct the offender to be imprisonment in default of payment of fine shall not exceed",
+  "options": {
+   "a": "one fourth of the term of imprisonment which is the maximum fixed for the offence.",
+   "b": "one fourth of the term of imprisonment to which the offender has been sentenced.",
+   "c": "one fifth of the term of imprisonment to which the offender has been sentenced.",
+   "d": "one fifth of the term of imprisonment which is the maximum fixed for the offence."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 19
+ },
+ {
+  "qno": 173,
+  "stem": "In which case did the Supreme Court first hold that the right of a victim to file an appeal under the proviso to Section 372 of the Code of Criminal Procedure is available against orders of acquittal rendered after 31.12.2009 and that for exercising such right no leave to appeal is required to be sought?",
+  "options": {
+   "a": "Naval Kishore Mishra v. State of U.P. & Ors.",
+   "b": "Malikarjun Kodagali v. State of Karnataka",
+   "c": "Roopendra Singh v. State of Tripura",
+   "d": "Satya Pal Singh v. State of M.P."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 19
+ },
+ {
+  "qno": 174,
+  "stem": "In which case did a Five Judge Constitution Bench of the Supreme Court consider the ambit and scope of Section 319 of the Code of Criminal Procedure?",
+  "options": {
+   "a": "'Hardeep Singh v. State of Punjab",
+   "b": "Rajesh v. State of Haryana",
+   "c": "Preiyasami v. S. Nallasamy",
+   "d": "S. Mohammed Ispahani v. Yogendra Chandak"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 19
+ },
+ {
+  "qno": 175,
+  "stem": "'A' instigates 'B' to burn 'Z's house. 'B' sets fire to the house and at the same time commits theft of property there. In such a case 'A' would be",
+  "options": {
+   "a": "guilty of abetting the theft only",
+   "b": "guilty of abetting burning of the house but not guilty of abetting the theft",
+   "c": "guilty of abetting burning of the house and of abetting the theft.",
+   "d": "not guilty of any offence as he himself did not commit any act."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 19
+ },
+ {
+  "qno": 176,
+  "stem": "The ambit and scope of the offence of sedition under Section 124-A of the Indian Penal Code was considered by a Five Judge Constitution Bench of the Supreme Court in the case of",
+  "options": {
+   "a": "Common Cause v. Union of India",
+   "b": "Kedar Nath Singh v. State of Bihar",
+   "c": "Raghubir Singh v. State of Bihar",
+   "d": "Balbir Singh v. State of U.P."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 19
+ },
+ {
+  "qno": 177,
+  "stem": "'A' knows 'Z' to be behind a bush. 'B' does not know it. 'A', intending to cause, or knowing it to be likely to cause 'Z's death induces 'B' to fire at the bush. 'B' fires and kills 'Z'.",
+  "options": {
+   "a": "'B' has committed the offence of culpable homicide.",
+   "b": "'A' has committed the offence of abetment.",
+   "c": "'B' has committed the offence of causing death by negligence.",
+   "d": "'B' may be guilty of no offence; but 'A' has committed the offence of culpable homicide."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 20
+ },
+ {
+  "qno": 178,
+  "stem": "The offence of voyeurism under Section 354 C of the Indian Penal Code is committed when",
+  "options": {
+   "a": "A man commits the act of physical contact and advances involving unwelcome and explicit sexual overtures.",
+   "b": "A man makes sexually coloured remarks.",
+   "c": "A man who monitors the use by a woman of the internet, e-mail or any other form of electronic communication.",
+   "d": "Any man who watches, or captures the images of a woman engaging in a private act in circumstances where she would usually have the expectation of not being observed either by the perpetrator or by any other person at the behest of the perpetrator or disseminates such image."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 20
+ },
+ {
+  "qno": 179,
+  "stem": "\"Hurt\" as defined in Section 319 of the Indian Penal Code is causing of the following to any person",
+  "options": {
+   "a": "Bodily pain",
+   "b": "Disease",
+   "c": "Infirmity",
+   "d": "All these"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 20
+ },
+ {
+  "qno": 180,
+  "stem": "Section 377 of the Indian Penal Code regarding unnatural offences was partially struck down by the Supreme Court in the case of",
+  "options": {
+   "a": "Navtej Singh Johar v. Union of India",
+   "b": "Suresh Kumar Koushal v. Naz Foundation Trust",
+   "c": "Childline India Foundation v. Allan John Waters",
+   "d": "Common Cause v. Union of India"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 20
+ },
+ {
+  "qno": 181,
+  "stem": "Stolen property as per Section 410 of the Indian Penal Code includes",
+  "options": {
+   "a": "property, the possession whereof has been transferred by theft, extortion or robbery.",
+   "b": "property which has been criminally misappropriated.",
+   "c": "property in respect of which criminal breach of trust has been committed.",
+   "d": "All these"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 20
+ },
+ {
+  "qno": 182,
+  "stem": "The offence of cruelty in Section 498-A of the Indian Penal Code punishes subjecting a woman to cruelty by",
+  "options": {
+   "a": "the husband or relative of the husband of a woman.",
+   "b": "any person known to the woman.",
+   "c": "any person",
+   "d": "All of these"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 20
+ },
+ {
+  "qno": 183,
+  "stem": "Section 34 of the Indian Penal Code regarding a criminal act done by several persons in furtherance of the common intention of all is",
+  "options": {
+   "a": "a separate offence itself punishable separately.",
+   "b": "only a rule of evidence and does not create a substantive offence.",
+   "c": "attracted in cases of criminal conspiracy.",
+   "d": "Both (b) and (c) are correct"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 20
+ },
+ {
+  "qno": 184,
+  "stem": "The Supreme Court upheld the constitution validity of the offence of defamation under Section 499 of the Indian Penal Code in the case of",
+  "options": {
+   "a": "Subramanian Swamy v. Union of India",
+   "b": "Transparency International India v. State of Jammu & Kashmir",
+   "c": "Common Cause v. State of Karnataka",
+   "d": "Centre for Public Interest Litigation v. High Court of Delhi"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 20
+ },
+ {
+  "qno": 185,
+  "stem": "'A', intending to murder 'Z' by poison, purchases poison and mixes the same with food and delivers to it 'Z's servant to place it on Z's table. 'A' has committed",
+  "options": {
+   "a": "an offence of attempt to murder",
+   "b": "an offence of preparation to commit murder",
+   "c": "no offence",
+   "d": "an offence of culpable homicide not amounting to murder"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 20
+ },
+ {
+  "qno": 186,
+  "stem": "The offence of dowry death under Section 304-B of the Indian Penal Code is committed where the death of a woman is caused by any burns or bodily injury or occurs otherwise than under normal circumstances within",
+  "options": {
+   "a": "seven years of her marriage and it is shown that soon before her death she was subjected to cruelty or harassment by her husband or any relative of her husband.",
+   "b": "ten years of her marriage and it is shown that soon before her death she was subjected to cruelty or harassment by her husband or any relative of her husband for, or in connection with, any demand for dowry.",
+   "c": "seven years of her marriage and it is shown that soon before her death she was subjected to cruelty or harassment by her husband or any relative of her husband for, or in connection with, any demand for dowry.",
+   "d": "seven years of her marriage and it is shown that before her death she was subjected to cruelty or harassment by her husband or any relative of her husband for, or in connection with, any demand for dowry."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 20
+ },
+ {
+  "qno": 187,
+  "stem": "Section 317 of the Indian Penal Code punishes the offence of exposure and abandonment of a child under 12 years by parent or person having care of it. Section 304 of the Indian Penal code provides for punishment for the offence of culpable homicide not amounting to murder. 'A' exposes her child with the knowledge that she is thereby likely to cause its death. The child dies in consequence of such exposure. In such circumstances 'A' may be",
+  "options": {
+   "a": "charged with and convicted of the offence under Section 304 of the Indian Penal Code.",
+   "b": "charged with the convicted of the offences under Sections 317 and 304 of the Indian Penal Code.",
+   "c": "charged with the convicted of the offence under Section 317 of the Indian Penal Code.",
+   "d": "charged with the offences under Sections 317 and 304 of the Indian Penal Code but convicted only for the offence under Section 304."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 22
+ },
+ {
+  "qno": 188,
+  "stem": "'A' intentionally deceives 'Z' into a belief that 'A' has performed 'A's part of a contract made with 'Z', which he has not performed, and thereby dishonestly induces 'Z' to pay money. 'A' has committed",
+  "options": {
+   "a": "the offence of criminal breach of trust under Section 405 of the Indian Penal Code.",
+   "b": "the offence of criminal breach of trust by public servant, or by banker, merchant or agent under Section 409 of the Indian Penal Code.",
+   "c": "the offence of dishonest misappropriation of property under Section 403 of the Indian Penal Code.",
+   "d": "the offence of cheating under Section 415 of the Indian Penal Code."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 22
+ },
+ {
+  "qno": 189,
+  "stem": "Section 471 of the Indian Penal Code states that \"whoever fraudulently or dishonestly uses as genuine any document or electronic record which he knows or has reason to believe to be a forged document or electronic record, shall be punished in the same manner as if he had forged such document or electronic record\". If a person is convicted only for the offence under Section 471 of the Indian Penal Code he will then",
+  "options": {
+   "a": "be imposed punishment for the offence of forgery of the document in addition to having used the same as genuine.",
+   "b": "be imposed punishment as prescribed for having committed forgery of the document which he used as genuine.",
+   "c": "Both (a) and (b) depending on the facts and circumstances of the case.",
+   "d": "None of these"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 22
+ },
+ {
+  "qno": 190,
+  "stem": "'A', having insured a ship, voluntarily cause the same to be cast away, with the intention of causing damage to the under-writers. 'A' has committed the offence of",
+  "options": {
+   "a": "criminal breach of trust under Section 405 of the Indian Penal Code.",
+   "b": "cheating under Section 415 of the Indian Penal Code.",
+   "c": "criminal misappropriation of property under Section 403 of the Indian Penal Code.",
+   "d": "mischief under Section 425 of the Indian Penal Code."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 22
+ },
+ {
+  "qno": 191,
+  "stem": "Which of the following statements is false with respect to the offence of defamation under Section 499 of the Indian Penal Code",
+  "options": {
+   "a": "It is not defamation to impute anything which is true concerning any person, if it be for the public good that the imputation should be made or published. Whether or not it is for the public good is a question of fact.",
+   "b": "It is defamation to express in a good faith any opinion whatever respecting the conduct of a public servant in the discharge of his public functions, or respecting his character appears in the conduct, and no further.",
+   "c": "It is not defamation to express in good faith any opinion whatever respecting the conduct of any person touching any public question, and respecting his character, so far as his character appears in that conduct, and no further.",
+   "d": "It is not defamation in a person having over another any authority, either conferred by law or arising out of a lawful contract made with that other, to pass in good faith any censure on the conduct of that order in matters to which such lawful authority relates."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 22
+ },
+ {
+  "qno": 192,
+  "stem": "'A' makes an attempt to steal some jewels by breaking open a box, and finds after so opening the box, that there is no jewel in it. 'A' is",
+  "options": {
+   "a": "guilty of no offence as there were no jewels to steal.",
+   "b": "guilty of the offence of attempting to commit theft of the jewels as he has done an act towards the commission of theft.",
+   "c": "guilty of the offence of committing preparation to commit the offence of theft.",
+   "d": "guilty of theft as it immaterial whether he could succeed or not and stealing some jewels."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 22
+ },
+ {
+  "qno": 193,
+  "stem": "'A' begins to unloose the muzzle of a ferocious dog, intending or knowing it to be likely that he may thereby cause 'Z' to believe that he is about to cause the dog to attack 'Z'. 'A' has",
+  "options": {
+   "a": "committed no offence.",
+   "b": "committed the offence of assault under the Indian Penal Code.",
+   "c": "committed the offence of attempt to commit assault.",
+   "d": "committed the offence of criminal intimidation under the Indian Penal Code."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 22
+ },
+ {
+  "qno": 194,
+  "stem": "The punishment for the offence of forgery of a will is prescribed under Section",
+  "options": {
+   "a": "463 of the Indian Penal Code",
+   "b": "468 of the Indian Penal Code",
+   "c": "467 of the Indian Penal Code",
+   "d": "471 of the Indian Penal Code"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 23
+ },
+ {
+  "qno": 195,
+  "stem": "Dishonestly making false claim in court is an offence under Section",
+  "options": {
+   "a": "215 of the Indian Penal Code",
+   "b": "209 of the Indian Penal Code",
+   "c": "195 of the Indian Penal Code",
+   "d": "196 of the Indian Penal Code"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 23
+ },
+ {
+  "qno": 196,
+  "stem": "'A' is charged with the offence of causing simple hurt 'A' pleads guilty to the charge before the Metropolitan Magistrate and is accordingly convicted for the said offence and sentenced to imprisonment for one year. 'A' can file an appeal",
+  "options": {
+   "a": "against the order of conviction and sentence in the Court of Sessions.",
+   "b": "against the order of conviction and sentence in the High Court.",
+   "c": "against the extent or legality of sentence in the Court of Sessions.",
+   "d": "All of these"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 23
+ },
+ {
+  "qno": 197,
+  "stem": "'A' is the victim in a gang rape case. At the conclusion of the trial, the accused persons are convicted and sentenced to imprisonment and fine. The Court orders the fine amount to be paid to 'A' as compensation. 'A' has also filed an application for compensation under Section 337A of the Code of Criminal Procedure which is pending consideration before the competent authority. In such a situation",
+  "options": {
+   "a": "The fine amount cannot be paid to A as compensation since she has already filed an application for compensation under Section 357A of the Code of Criminal Procedure",
+   "b": "the State Government can pay compensation under Section 357A of the Code of Criminal Procedure in addition to the payment of fine as compensation to 'A' under Section 376D of the Indian Penal Code.",
+   "c": "The State Government cannot pay compensation under Section 357A of the Code of Criminal Procedure as the fine amount already been ordered to be paid to 'A' as compensation.",
+   "d": "The State Government shall pay compensation under Section 357A of the Code of Criminal Procedure in addition to the payment of fine as compensation to 'A' under Section 376D of the Indian Penal Code only if the Court mentions in the order on sentence that the amount of fine is inadequate."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 23
+ },
+ {
+  "qno": 198,
+  "stem": "Statement of a person recorded by a Magistrate under Section 164 (5A)(a) of the Code of Criminal Procedure can be taken as a statement in lieu of examination-in-chief, where the person is a victim in a case",
+  "options": {
+   "a": "punishable for the offence of kidnapping and the victim is mentally disabled.",
+   "b": "punishable for the offence of grievous hurt and the victim is physically disabled.",
+   "c": "punishable for an offence of stalking and the victim is temporarily physically disabled.",
+   "d": "punishable for the offence of Voyeurism."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 23
+ },
+ {
+  "qno": 199,
+  "stem": "'A' knowing that 'B', 'C', 'D', 'E', 'F' and 'G' are about to commit the offence of dacoity in Kathmandu, Nepal harbours them in his house in Sitamarhi, Bihar with the intention of facilitating the commission of such dacoity. 'A' has",
+  "options": {
+   "a": "not committed any offence as the dacoity was yet to take place.",
+   "b": "not committed any offence that can be tried in India.",
+   "c": "committed the offence of harbouring dacoits.",
+   "d": "committed an offence which can be tried and punished only in Nepal."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 23
+ },
+ {
+  "qno": 200,
+  "stem": "'A' as an employer deducts his employees' contribution from the wage payable to the employee for credit to the Employees State Insurance Fund held and administered by the Employees State Insurance Corporation established under the Employees State Insurance Act, 1948. 'A' has",
+  "options": {
+   "a": "not committed any offence",
+   "b": "committed the offence of criminal breach of trust.",
+   "c": "committed the offence of criminal misappropriation of property",
+   "d": "committed the offence of theft"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 23
+ }
+]

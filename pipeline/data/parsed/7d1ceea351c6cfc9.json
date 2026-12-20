@@ -1,0 +1,2602 @@
+[
+ {
+  "qno": 1,
+  "stem": "The eleventh schedule of the Constitution of India provides for",
+  "options": {
+   "a": "Election",
+   "b": "Reorganization of J&K",
+   "c": "Panchayati Raj",
+   "d": "New Delhi"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 2,
+  "stem": "The headquarter of UNESCO is located in",
+  "options": {
+   "a": "Hague",
+   "b": "Paris",
+   "c": "New York",
+   "d": "New Delhi"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 3,
+  "stem": "Total number of members of European Union are",
+  "options": {
+   "a": "28",
+   "b": "25",
+   "c": "27",
+   "d": "30"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 4,
+  "stem": "The Surrogacy (Regulation) Act, 2021 has received the ascent of the President on",
+  "options": {
+   "a": "24th December, 2021",
+   "b": "25th November, 2021",
+   "c": "24th July, 2021",
+   "d": "25th December, 2021"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 5,
+  "stem": "Which of the following is a series of the military tribunal held following World War II by the allied forces under International Law and Law of War?",
+  "options": {
+   "a": "Nuremberg Trial",
+   "b": "Tokyo Trial",
+   "c": "Eichmann Trial",
+   "d": "Peleux Trial"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 6,
+  "stem": "In Which of the following cases, it was held the 'right not to be deported' is concomitant to Article 19 and available only to Indian Citizens?",
+  "options": {
+   "a": "B.K. Pavitra & Others Vs. Union of India",
+   "b": "Joseph Shine Vs. Union of India",
+   "c": "Mohammad Sali Mullah Vs. Union of India",
+   "d": "Shayara Bano Vs. Union of India"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 7,
+  "stem": "Usha Rao Monari of India was appointed as under Secretary General and Associate Administrator of which agency of Union nations in 2021?",
+  "options": {
+   "a": "UNEP",
+   "b": "UNDP",
+   "c": "UNICEF",
+   "d": "UNESCO"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 8,
+  "stem": "Who among the following represented India at International Court of Justice in the case of Kulbhushan Yadav?",
+  "options": {
+   "a": "Advocate Soli Sorabjee",
+   "b": "Advocate Ashok Desai",
+   "c": "Advocate Siddharth Luthra",
+   "d": "Advocate Harish Salve"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 9,
+  "stem": "Which section of the Surrogacy (Regulation) Act, 2021 defines the term \"Commercial Surrogacy\"?",
+  "options": {
+   "a": "Section 2(g)",
+   "b": "Section 2(d)",
+   "c": "Section 2(k)",
+   "d": "Section 2(f)"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 10,
+  "stem": "In India total States and Union Territories are",
+  "options": {
+   "a": "29 States and 7 Union Territories",
+   "b": "28 States and 8 Union Territories",
+   "c": "27 States and 7 Union Territories",
+   "d": "30 States and 8 Union Territories"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 11,
+  "stem": "Which of the Constitutional Amendment Act lowered the voting age of elections from 21 years to 18 years by amending Article 326?",
+  "options": {
+   "a": "41th Amendment",
+   "b": "61th Amendment",
+   "c": "97th Amendment",
+   "d": "42th Amendment"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 12,
+  "stem": "Who was elected as the temporary President of the Constituent Assembly?",
+  "options": {
+   "a": "Dr. B.R. Ambedkar",
+   "b": "Pt. Jawahar Lal Nehru",
+   "c": "Dr. Rajendra Prasad",
+   "d": "Dr. Sachchidananda Sinha"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 13,
+  "stem": "Which one of the following is 1at leading case decided by Supreme Court on delegated legislation after the Constitution came into force?",
+  "options": {
+   "a": "Re- Delhi Laws Act, 1912",
+   "b": "Jatindra Nath Gupta Vs. Province of Bihar",
+   "c": "Kathi Raning Rawat Vs. State of Saurashtra",
+   "d": "Raj Narayan Singh Vs. Patna Administration Committee"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 14,
+  "stem": "Which Article of the UN Charter relates to \"Domestic Jurisdiction\"?",
+  "options": {
+   "a": "Article 23",
+   "b": "Article 51",
+   "c": "Article 2(7)",
+   "d": "Article 72"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 15,
+  "stem": "International Finance Corporation (IFC) comprises of",
+  "options": {
+   "a": "Board of Governors",
+   "b": "Board of Directors",
+   "c": "President and staff",
+   "d": "All of the above"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 16,
+  "stem": "Uttarakhand Day or State Foundation Day is celebrated on",
+  "options": {
+   "a": "November 10",
+   "b": "November 09",
+   "c": "November 11",
+   "d": "November (12)"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 17,
+  "stem": "As per Insurance (Amendment) Act, 2021 the FDI ceiling limit in the insurance sector has been",
+  "options": {
+   "a": "Increased from 50% to 85%",
+   "b": "Decreased from 85% to 54%",
+   "c": "Increased from 49% to 74%",
+   "d": "Decreased from 49% to 34%"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 18,
+  "stem": "Appointment of retired High Court Judges at the sittings of High Courts is provided in Constitution of India, Under",
+  "options": {
+   "a": "Article 224A",
+   "b": "Article 224",
+   "c": "Article 225",
+   "d": "Article 223"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 19,
+  "stem": "Muslim Women (Protection of Rights on Marriage) Act, 2019, came into effect from which date?",
+  "options": {
+   "a": "31 July, 2019",
+   "b": "19 August, 2018",
+   "c": "22 August, 2019",
+   "d": "19 September, 2018"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 20,
+  "stem": "Who was the first Women Judge in the Supreme Court of India?",
+  "options": {
+   "a": "Indira Banerjee",
+   "b": "Nagarathna",
+   "c": "Fatima Bibi",
+   "d": "Indu Malhotra"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 21,
+  "stem": "Justice K.S. Puttaswamy (Retd.) Vs. Union of India case was decided by how many judges?",
+  "options": {
+   "a": "5 Judges",
+   "b": "9 Judges",
+   "c": "7 Judges",
+   "d": "11 Judges"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 22,
+  "stem": "By which Constitutional Amendment, Clause (k) to Article 51A was added?",
+  "options": {
+   "a": "The Constitution (86th Amendment) Act, 2002",
+   "b": "The Constitution (42th Amendment) Act, 1976",
+   "c": "The Constitution (73th Amendment) Act, 1992",
+   "d": "The Constitution (92th Amendment) Act, 2005"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 23,
+  "stem": "The Highest Civilian Award \"Bharat Ratna\" was instituted in the year?",
+  "options": {
+   "a": "2005",
+   "b": "1954",
+   "c": "1947",
+   "d": "1950"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 24,
+  "stem": "Who among the following is not the exponent of \"Dualism Theory\"?",
+  "options": {
+   "a": "Triepel",
+   "b": "Anzilloti",
+   "c": "Oppenheim",
+   "d": "Duguit"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 25,
+  "stem": "Who was the Chief Justice of India?",
+  "options": {
+   "a": "Justice M.C. Mahajan",
+   "b": "Justice H.J. Kania",
+   "c": "Justice B.K. Mukherjee",
+   "d": "Justice A.K, Sarkar"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 26,
+  "stem": "Who was the first Attroney General for India?",
+  "options": {
+   "a": "M.C. Seetalvad",
+   "b": "M.H. Kania",
+   "c": "Millian K. Banerjee",
+   "d": "K.K. Venugopal"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 27,
+  "stem": "The term (Embargo\" of International Law is of which origin?",
+  "options": {
+   "a": "Latin origin",
+   "b": "English Origin",
+   "c": "Roman Origin",
+   "d": "Spanish Origin"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 28,
+  "stem": "Who coined the term 'International Law'?",
+  "options": {
+   "a": "Oppenheim",
+   "b": "J.L. Brierly",
+   "c": "Jeremy Bentham",
+   "d": "B.L. Kapoor"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 29,
+  "stem": "Who was the first Speaker of Lok Sabha?",
+  "options": {
+   "a": "Dr. Rajendra Prasad",
+   "b": "G.V. Mavalankar",
+   "c": "M.C. Seetalvad",
+   "d": "Dr. Zakir Hussain"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 30,
+  "stem": "Which State government recently decided that no 'Gorkha' citizen will be prosecuted under the Citizenship (Amendment) Act, 1955?",
+  "options": {
+   "a": "Assam",
+   "b": "Manipur",
+   "c": "Sikkim",
+   "d": "Nagaland"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 31,
+  "stem": "Andaman and Nicobar Islands come under the jurisdiction of which of the following High Court?",
+  "options": {
+   "a": "Delhi High Court",
+   "b": "Goa High Court",
+   "c": "Calcutta High Court",
+   "d": "Madras High Court"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 32,
+  "stem": "In which of the following case the 'Public Trust' doctrine was mentioned by the Supreme Court of India?",
+  "options": {
+   "a": "Vishakha Vs. State of Rajasthan",
+   "b": "D.K,. Vase Vs. State of West Bengal",
+   "c": "Ram Kumar Vs. State of Hary8ana",
+   "d": "M.C. Mehta Vs. Kamal Nath"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 33,
+  "stem": "Which one of the following provisions of the Constitution of India imposes duty on the st7ate to preserve and protect the environment?",
+  "options": {
+   "a": "Article 50",
+   "b": "Article 48A",
+   "c": "Article 45",
+   "d": "Article 40"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 34,
+  "stem": "By virtue of which of the following Article the Constitution may be called 'The Constitution of India'?",
+  "options": {
+   "a": "Article 393",
+   "b": "Article 390",
+   "c": "Article 45",
+   "d": "Article 40"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 35,
+  "stem": "Which of the following features of the Indian Constitution has been borrowed from the Irish Constitution?",
+  "options": {
+   "a": "Post of Prime Minister",
+   "b": "Fundamental Duties",
+   "c": "Fundamental Rights",
+   "d": "Directive Principles of State Policy"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 36,
+  "stem": "Who was the first Education Minister of India?",
+  "options": {
+   "a": "Kalu Lal Shrimali",
+   "b": "Humayun Kabir",
+   "c": "Maulana Abdul Kalam Azad",
+   "d": "M.C. Chhagla"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 37,
+  "stem": "The tenure of the judges of the International Court of Justice is",
+  "options": {
+   "a": "5 years",
+   "b": "6 years",
+   "c": "10 years",
+   "d": "9 years"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 38,
+  "stem": "UNM Commission on 'Human Rights' was replaced by",
+  "options": {
+   "a": "Human Rights Committee",
+   "b": "Human Rights Council",
+   "c": "International Human Rights Organization",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 39,
+  "stem": "Where the headquarters of 'International Commission of Jurists' is located?",
+  "options": {
+   "a": "Geneva",
+   "b": "Rome",
+   "c": "Paris",
+   "d": "London"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 40,
+  "stem": "Who was the first Law Minister of India?",
+  "options": {
+   "a": "Sardar Patel",
+   "b": "K.M. Munshi",
+   "c": "Dr. B.R. Ambedkar",
+   "d": "None of these"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 41,
+  "stem": "Which specific article of the Constitution of India makes the provision of the 'General Clauses Act, 1897' applicable for interpretation of the Constitution?",
+  "options": {
+   "a": "Article 366",
+   "b": "Article 367",
+   "c": "Article 363",
+   "d": "Article 372"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 42,
+  "stem": "Who said that 'International Law is the vanishing point of jurisprudence?",
+  "options": {
+   "a": "Kelson",
+   "b": "Black-Stone",
+   "c": "Wilfred Jenks",
+   "d": "Holland"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 43,
+  "stem": "Which Union Territory was merged into the other in the year 2020?",
+  "options": {
+   "a": "Daman and Diu with Dadar and Nagar Haveli",
+   "b": "J & K With Leh",
+   "c": "Leh with Ladakh",
+   "d": "Puducherry with Dadar and Nagar Haveli"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 44,
+  "stem": "Which Union Territory has been added by the Act of 2019?",
+  "options": {
+   "a": "Chandigarh",
+   "b": "Delhi",
+   "c": "Jammu & Kashmir",
+   "d": "Puducherry"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 45,
+  "stem": "Which state of the following has high court of its own?",
+  "options": {
+   "a": "Arunachal Pradesh",
+   "b": "Assan",
+   "c": "Goa",
+   "d": "Mizoram"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 46,
+  "stem": "Which is the biggest High Court in India?",
+  "options": {
+   "a": "Punjab & Haryana",
+   "b": "Uttarakhand",
+   "c": "Himanchal Pradesh",
+   "d": "Allahabad"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 47,
+  "stem": "How many High Court are in India?",
+  "options": {
+   "a": "28",
+   "b": "29",
+   "c": "25",
+   "d": "27"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 48,
+  "stem": "The Lokpal and Lokayukta Act came onto force in the year:",
+  "options": {
+   "a": "2014",
+   "b": "2021",
+   "c": "2009",
+   "d": "2013"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 49,
+  "stem": "Universal Declaration of Human Rights was adopted by United National General Assembly on",
+  "options": {
+   "a": "10th December 1947",
+   "b": "15th December 1948",
+   "c": "10th December 1948",
+   "d": "20th December 1947"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 50,
+  "stem": "World trade Organization (WTO) was established on",
+  "options": {
+   "a": "10th January 1994",
+   "b": "15th January 1997",
+   "c": "20th January 1995",
+   "d": "1st January 1995"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 51,
+  "stem": "The punishment for \"Gang as provided under section 376D of Indian Penal Code, 1860 is:",
+  "options": {
+   "a": "Rigorous imprisonment which will be not less than 20 years but it may be extended upto life imprisonment.",
+   "b": "Death sentence",
+   "c": "Life imprisonment only",
+   "d": "Rigorous imprisonment which will be not less than 10 years but it may extend upto life imprisonment."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 52,
+  "stem": "In which one of the following cases Section 303 of the Indian Penal Code, 1860 was declared unconstitutional?",
+  "options": {
+   "a": "R Vs Govinda",
+   "b": "D.K. Sharma Vs State of MP",
+   "c": "Bhagwan Bax Singh Vs State of UP",
+   "d": "Mithu Vs State of Punjab"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 53,
+  "stem": "'A' offers bribe to 'B' who is a public servant. 'B' refuses to accept the bribe. 'A' is punishable in IPC under:",
+  "options": {
+   "a": "Section 114",
+   "b": "Section 116",
+   "c": "Section 110",
+   "d": "Section 109"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 54,
+  "stem": "Provision relating to harbouring deserter has been prescribed under Indian Penal Code in-",
+  "options": {
+   "a": "Section 131",
+   "b": "Section 135",
+   "c": "Section 136",
+   "d": "Section 137"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 55,
+  "stem": "'A' puts jewels into a box belonging to 'Z', with the intention that they may be found in that box, and that this circumstance may cause 'Z' to be committed of theft. 'A' has committed the offence of",
+  "options": {
+   "a": "Fabricated false evidence",
+   "b": "Theft",
+   "c": "Threat to injury to public servant",
+   "d": "None of these"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 56,
+  "stem": "Negligent act likely to spread infection of disease dangerous to life is prescribed in IPC under:",
+  "options": {
+   "a": "Section 268",
+   "b": "Section 271",
+   "c": "Section 270",
+   "d": "Section 269"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 57,
+  "stem": "'Life' is defined in Indian Penal Code under:",
+  "options": {
+   "a": "Section 44",
+   "b": "Section 45",
+   "c": "Section 48",
+   "d": "Section 50"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 58,
+  "stem": "S ection 41 of the Indian Penal Code prescribes definition of",
+  "options": {
+   "a": "Special Law",
+   "b": "Local Law",
+   "c": "Injury",
+   "d": "Harbour"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 59,
+  "stem": "'A' instigates 'B' to instigate 'C' to murder 'Z'. 'B' accordingly instigates 'C' to murder 'Z' and thereby 'C' commits the offence on such instigation. Who shall be guilty for committing the offence of murder?",
+  "options": {
+   "a": "Only 'C'",
+   "b": "Only 'B' and 'C'",
+   "c": "Only 'A'",
+   "d": "All 'A', 'B' and 'C'"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 60,
+  "stem": "Which one of the following is essential ingredient for the offence of theft under Section of 378 of IPC?",
+  "options": {
+   "a": "Fraudulently",
+   "b": "Dishonestly",
+   "c": "Without good faith",
+   "d": "Maliciously"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 61,
+  "stem": "How many types of punishments have been mentioned under action 53 of Indian Penal Code, 1860?",
+  "options": {
+   "a": "Six",
+   "b": "Four",
+   "c": "Five",
+   "d": "Seven"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 62,
+  "stem": "A by pleading as diamonds articles which he knows are not diamonds, intentionally deceives 'Z', and thereby dishonestly induces 'Z' to lend money. What offence has been committed by 'A' under Indian Penal Code?",
+  "options": {
+   "a": "Theft",
+   "b": "Cheating",
+   "c": "Criminal misappropriation of property",
+   "d": "Criminal Breach of Trust"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 63,
+  "stem": "Section 489A of the Indian Penal Code is related to",
+  "options": {
+   "a": "Making false mark upon any receptacle containing goods",
+   "b": "Property mark",
+   "c": "Mischief",
+   "d": "Counterfeiting currency notes or bank notes"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 64,
+  "stem": "'A' makes an attempt to pick the pocket of Z' by thrusting his hands into 'Z's pockets. 'A' fails in the attempt in consequence of 'Z's having nothing in his pocket. 'A' is guilty of",
+  "options": {
+   "a": "Attempt to commit theft",
+   "b": "Attempt to commit trespass",
+   "c": "Theft in dwelling house",
+   "d": "None of these"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 65,
+  "stem": "Representative suit is dealt in CPC under:",
+  "options": {
+   "a": "Order 1 Rule 6",
+   "b": "Order 1 Rule 7",
+   "c": "Order 1 Rale 8",
+   "d": "Order 1 Rule 9 A ns. c"
+  },
+  "ans": null,
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 66,
+  "stem": "Rule of Set-off under CPC is dealt with under",
+  "options": {
+   "a": "Order 7 Rule 6",
+   "b": "Order 8 Rule 6",
+   "c": "Order 7 Rule 7",
+   "d": "Order 8 Rule 7"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 67,
+  "stem": "Pleading means\n(i) Plaint\n(ii) Written statement\n(iii) Documentary evidence\n(iv) Statement of witness Choose the correct option:",
+  "options": {
+   "a": "(i) and (ii)",
+   "b": "(i), (ii) and (iii)",
+   "c": "(i), (iii) and (iv)",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 68,
+  "stem": "Defendant may apply for setting aside ex-parte decree under the Civil Procedure Code:",
+  "options": {
+   "a": "Order 7 Rule 13",
+   "b": "Order 9 Rule 13",
+   "c": "Order 8 Rule 13",
+   "d": "Order 11 Rule 13"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 69,
+  "stem": "Res Judicata bars:",
+  "options": {
+   "a": "Filing of Appeal",
+   "b": "Continuation of Suit",
+   "c": "Execution Proceedings",
+   "d": "Institution of Suit"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 70,
+  "stem": "Which of the following Section of the Civil Procedure Code, 1908 defines \"Judge\"?",
+  "options": {
+   "a": "Section 2(8)",
+   "b": "Section 2(4)",
+   "c": "Section 2(6)",
+   "d": "Section 2(12)"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 71,
+  "stem": "What is a cheque upon a banker under the Indian Penal Code?",
+  "options": {
+   "a": "Document",
+   "b": "Counterfeit",
+   "c": "Valuable security",
+   "d": "None of these"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 72,
+  "stem": "Section 22 of the Indian Penal Code prescribes",
+  "options": {
+   "a": "Wrongful gain",
+   "b": "Wrongful loss",
+   "c": "Dishonesty",
+   "d": "Movable property"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 73,
+  "stem": "Court of Justice' is defined in Indian Penal Code under:",
+  "options": {
+   "a": "Section 19",
+   "b": "Section 21",
+   "c": "Section 20",
+   "d": "Section 22"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 74,
+  "stem": "In Civil Procedure Code the appointment of Receiver' has been dealt with",
+  "options": {
+   "a": "Under Order XLIV",
+   "b": "Under Order XL",
+   "c": "Under Order XLII",
+   "d": "Under Order XLV"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 75,
+  "stem": "The provision for substituted service of summons on defendant(s) has been made under:",
+  "options": {
+   "a": "Order V Rule 20 of CPC",
+   "b": "Order V Rule 19A of CPC",
+   "c": "Order V Rule 19 of CPC",
+   "d": "Order V Rule 21 of CPC"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 76,
+  "stem": "Which one of the following is based upon doctrine of equity?",
+  "options": {
+   "a": "Res Judicata",
+   "b": "Res Subjudice",
+   "c": "Suit for Civil Nature",
+   "d": "Estoppel"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 77,
+  "stem": "Principle of Res-Judicata is:",
+  "options": {
+   "a": "Mandatory",
+   "b": "Directory",
+   "c": "Optional",
+   "d": "Discretionary"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 78,
+  "stem": "By whom a decree can be executed?",
+  "options": {
+   "a": "By Collector",
+   "b": "By District Judge",
+   "c": "The Court passed decree or by court to whom it has been transferred",
+   "d": "By Tehsildar"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 79,
+  "stem": "A decree may be",
+  "options": {
+   "a": "Preliminary",
+   "b": "Final",
+   "c": "Partly preliminary and partly final",
+   "d": "All of the above"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 80,
+  "stem": "A suit regarding immovable property may be instituted in a court in whose jurisdiction:",
+  "options": {
+   "a": "Defendant resides",
+   "b": "Property is situated",
+   "c": "Defendant carries business",
+   "d": "All of these"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 81,
+  "stem": "Production of Shop-book is prescribed in Civil Procedure Code under:",
+  "options": {
+   "a": "Order VII Rule 17",
+   "b": "Order VII Rule 11",
+   "c": "Order VII Rule 10",
+   "d": "Order VII Rule 12"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 82,
+  "stem": "Order VIII Rule 1 of the Civil Procedure Code is related to",
+  "options": {
+   "a": "Denial to be specific",
+   "b": "Written statement",
+   "c": "Evasive denial",
+   "d": "New ground of defence"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 83,
+  "stem": "Which of the following under Civil Procedure Code is the duty of Appellate Court?",
+  "options": {
+   "a": "Duty to appreciate evidence",
+   "b": "Duty to decide appeal finally",
+   "c": "Duty to re-appreciate evidence",
+   "d": "All of these"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 84,
+  "stem": "Under Civil Procedure Code the Court may issue a Commission:",
+  "options": {
+   "a": "To examine any person",
+   "b": "To make local investigation",
+   "c": "To make a partition",
+   "d": "All of these"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 85,
+  "stem": "Meaning of Garnishee under Civil Procedure Code:",
+  "options": {
+   "a": "Creditor's debtor",
+   "b": "Debtor's debtor",
+   "c": "Judgement debtor's debtor",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 86,
+  "stem": "Direction accumulation of income from transfer of property is valid till:\n(i) Life of the transferor\n(ii) Life of the transferee\n(iii) Eighteen years from the date of transfer\n(iv) Twenty years from the date of transfer",
+  "options": {
+   "a": "(i), (ii) and (iii)",
+   "b": "(b) (i) and (iii)",
+   "c": "(ii) and (iii)",
+   "d": "(i), (ii) and (iv)"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 87,
+  "stem": "If the donee dies before acceptance of the gift, the gift is",
+  "options": {
+   "a": "Valid",
+   "b": "Void",
+   "c": "Voidable",
+   "d": "None of these Valid"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 88,
+  "stem": "Which of the following instruments have been excluded by application of Section 137 of the Transfer of Property Act, 1882?",
+  "options": {
+   "a": "Shares only",
+   "b": "Bills of Exchange only",
+   "c": "Both (a) & (b)",
+   "d": "Neither (a) nor (b)"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 89,
+  "stem": "Under Transfer of Property Act, 1882, Vested interest is:",
+  "options": {
+   "a": "Defeated by the death of the transferor",
+   "b": "Defeated by the death of the transferee",
+   "c": "Both (a) and (b)",
+   "d": "None of these"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 90,
+  "stem": "Which one of the following is included in immovable property?",
+  "options": {
+   "a": "Trees and shrubs rooted in earth",
+   "b": "Growing crops",
+   "c": "Grass",
+   "d": "Standing timber"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 91,
+  "stem": "A lets a farm to B on condition that he shall walk a hundred miles in an hour. The lease is",
+  "options": {
+   "a": "Valid",
+   "b": "Voidable",
+   "c": "Void",
+   "d": "None of these"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 92,
+  "stem": "Under Section 3 of the Transfer of Property Act, 1882 'Immovable Property' does not include:",
+  "options": {
+   "a": "Staning Timber",
+   "b": "Land",
+   "c": "Building",
+   "d": "Machinery, permanently attached to earth"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 93,
+  "stem": "Section 52 of the Transfer of Property Act, 1882 deals with",
+  "options": {
+   "a": "Fraudulent transfer",
+   "b": "Lis pendens",
+   "c": "Ostensible owner",
+   "d": "Part performance"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 94,
+  "stem": "The Transfer of Property Act, 1882 came into force on",
+  "options": {
+   "a": "17th February, 1882",
+   "b": "17th March, 1882",
+   "c": "1st June, 1882",
+   "d": "1st July, 1882"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 95,
+  "stem": "Section 63 of the Transfer of Property Act is related to",
+  "options": {
+   "a": "Right to inspection and production of documents",
+   "b": "Redemption of portion of mortgaged property",
+   "c": "Accession to mortgaged property",
+   "d": "Right of mortgagor to redeem"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 96,
+  "stem": "Which Section of Hindu Marriage Act, 1955 talks about restitution of conjugal rights?",
+  "options": {
+   "a": "Section 8",
+   "b": "Section 10",
+   "c": "Section 11",
+   "d": "Section 9"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 97,
+  "stem": "Who amongst the following is not 'Hindu' within the meaning of Section 2 of 'Hindu Marriage Act, 1955?",
+  "options": {
+   "a": "Buddhist",
+   "b": "Parsi",
+   "c": "Jain",
+   "d": "Sikh"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 98,
+  "stem": "Under Section 13 of the Hindu Minority and Guardianship Act 1956, what is the paramount consideration in the appointment or declaring a guardian of a 'Hindu' Minor?",
+  "options": {
+   "a": "will not effect the marriage",
+   "b": "will be a ground for making the marriage as voidable",
+   "c": "will be a ground for making the marriage as void",
+   "d": "will make the marriage ipso facto invalid"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 99,
+  "stem": "The author of 'Dayabhaga' was",
+  "options": {
+   "a": "Jimutavahana",
+   "b": "Vijnaneshwara",
+   "c": "Vashishtha",
+   "d": "Narada"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 100,
+  "stem": "Mitakshara' is a commentary on",
+  "options": {
+   "a": "Manusmriti",
+   "b": "Parashara Smriti",
+   "c": "Narad Smriti",
+   "d": "Yajnavalkya Smriti"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 101,
+  "stem": "Pregnancy of a girl at the time of her marriage under the 'Hindu Marriage Act, 1955':",
+  "options": {
+   "a": "will not effect the marriage",
+   "b": "will be a ground for making the marriage as voidable",
+   "c": "will be a ground for making the marriage as void",
+   "d": "will make the marriage ipso facto invalid"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 102,
+  "stem": "What property may not be transferred under Section 6 of the Transfer of Property Act?",
+  "options": {
+   "a": "Stipends allowed to military",
+   "b": "A right to future maintenance",
+   "c": "The chance of an heir-apparent succeeding to an estate.",
+   "d": "All of these"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 103,
+  "stem": "Transfer of property for the benefit of an unborn person made directly is",
+  "options": {
+   "a": "Valid",
+   "b": "Void",
+   "c": "Voidable",
+   "d": "A good and a foresighted move"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 104,
+  "stem": "Which is not an actionable claim?",
+  "options": {
+   "a": "Mesne profits",
+   "b": "Right to claim insured amount from LIC",
+   "c": "Sum of arrear payable in future",
+   "d": "Right to take share or accounts of a dissolved firm"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 105,
+  "stem": "Which Section of the Hindu Marriage Act, 1955 provides for registration of Hindu Marriages?",
+  "options": {
+   "a": "Section 7",
+   "b": "Section 8",
+   "c": "Section 10",
+   "d": "Section 11"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 106,
+  "stem": "Under which Section of Hindu Marriage Act, 1955, customary divorce is saved?",
+  "options": {
+   "a": "Section 13-B",
+   "b": "Section 16",
+   "c": "Section 30",
+   "d": "Section 29(2)"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 107,
+  "stem": "Under the Hindu Adoption and Maintenance Act, 1956, a child to be adopted should not have, in the absence of a valid custom, completed the age of",
+  "options": {
+   "a": "8 years",
+   "b": "10 years",
+   "c": "15 years",
+   "d": "12 years"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 108,
+  "stem": "Who is the natural guardian of a Hindu minor married girl under Hindu Minority and Guardianship Act 1956?",
+  "options": {
+   "a": "Husband",
+   "b": "Mother",
+   "c": "Mother-in-law",
+   "d": "Father"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 109,
+  "stem": "As per Hindu law, who among the following is not entitled for maintenance?",
+  "options": {
+   "a": "Divorced wife",
+   "b": "Judicial separated wife",
+   "c": "A wife who has ceased to be Hindu",
+   "d": "All of these"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 110,
+  "stem": "In the context of Hindu Succession Act, 1956, in which of the following case Supreme Court of India held that daughters are of a life time' and not just after 2005?",
+  "options": {
+   "a": "Satya Vs. Sushila",
+   "b": "Vineeta Sharma Vs. Rakesh Sharma",
+   "c": "Sulochana Vs. Ram Kumar",
+   "d": "Pushpu Vs. Archana"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 111,
+  "stem": "Status of Legitimacy in Hindu Law is recognized for",
+  "options": {
+   "a": "Children of valid marriage",
+   "b": "Children of voidable marriage",
+   "c": "Children of void marriage",
+   "d": "All of these"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 112,
+  "stem": "Under the Hindu Marriage Act, 1955, the marriage of a minor is",
+  "options": {
+   "a": "Valid",
+   "b": "Void",
+   "c": "Voidable",
+   "d": "None of these"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 113,
+  "stem": "Which of the following grounds is available to a wife only to seek divorce under Section 13(2) of the 'Hindu Marriage Act, 1955'?",
+  "options": {
+   "a": "Apostacy",
+   "b": "Desertion",
+   "c": "Leprosy",
+   "d": "Committing of offence of unnatural intercourse by husband"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 114,
+  "stem": "Under Hindu Succession Act, 1956, if a Hindu male dies leaving behind more than one widow:",
+  "options": {
+   "a": "All the widows together will get one share equal to that of other class I heirs.",
+   "b": "Each widow will get one share equal to that of other class I heirs.",
+   "c": "None of the widow will get any share.",
+   "d": "All the widows will be entitled only to maintenance."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 115,
+  "stem": "Russel V Russel is related",
+  "options": {
+   "a": "Desertion",
+   "b": "Cruelty",
+   "c": "Adultery",
+   "d": "Leprosy"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 116,
+  "stem": "Which one of the following Section of The Hindu Marriage Act, 1955 provides that proceedings shall be conducted in camera?",
+  "options": {
+   "a": "Section 22",
+   "b": "Section 21",
+   "c": "Section 21 C",
+   "d": "Section 21"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 117,
+  "stem": "The Sunni Law does not recognise",
+  "options": {
+   "a": "Sahi (Valid) Marriage",
+   "b": "Muta (Temporary) Marriage",
+   "c": "Fasid (Irregular) Marriage",
+   "d": "Batil (Void) Marriage"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 118,
+  "stem": "A Muslim male already having four wives, has contracted a fifth marriage. This fifth marriage is",
+  "options": {
+   "a": "Valid",
+   "b": "Voidable",
+   "c": "Void",
+   "d": "Irregular"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 119,
+  "stem": "According to Section 4 of the Dissolution of Muslim Marriage Act, 1939, apostasy from Islam of a Muslim wife:",
+  "options": {
+   "a": "will dissolve her marriage ipso facto in",
+   "b": "will not dissolve her marriage ipso facto",
+   "c": "dissolves her marriage and she loses her claim on Mehar",
+   "d": "dissolves her marriage, but she does not lose her claim of Mehar"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 120,
+  "stem": "Which one of the following is not essential for a Valid Hiba (gift) under the Muslim Law?",
+  "options": {
+   "a": "Declaration of gift",
+   "b": "Acceptance of gift",
+   "c": "Delivery of possession of the property by the donor to the donee",
+   "d": "Written documentary proof of the gift"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 121,
+  "stem": "A Muslim female can perform a valid marriage with non-Muslim under",
+  "options": {
+   "a": "Special Marriage Act, 1954",
+   "b": "Hindu Marriage Act, 1955",
+   "c": "Muslim Law",
+   "d": "Christian Marriage Act, 1872"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 122,
+  "stem": "Who is disentitled to dispose of property of a Hindu minor under Sec. 11 of The Hindu Minority and Guardianship Act, 1956?",
+  "options": {
+   "a": "De facto Guardian",
+   "b": "De-Jure Guardian",
+   "c": "Father",
+   "d": "Guardian appointed by Court"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 123,
+  "stem": "Under Sec. 21 of the Hindu Adoption and Maintenance Act 1956, word 'dependent means:",
+  "options": {
+   "a": "Father only",
+   "b": "Mother only",
+   "c": "Widow, so long as she does not remarry",
+   "d": "All of these"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 124,
+  "stem": "The Dattaka Mimansa and Dattaka Chandrika are related to",
+  "options": {
+   "a": "Joint family & Coparcenary",
+   "b": "Succession",
+   "c": "Adoption",
+   "d": "Guardianship"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 125,
+  "stem": "Which one of the following is not the valid object of Waqf under Muslim Law?",
+  "options": {
+   "a": "Celebrating the birth of Ali Murtaza",
+   "b": "Grant to an Idgah",
+   "c": "Payment of money to Fakirs",
+   "d": "A waqf in favour of utter strangers"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 126,
+  "stem": "The maximum shares of mother and widow under Sunni Law of inheritance may be -",
+  "options": {
+   "a": "1/2 and 1/4",
+   "b": "1/6 and1/2",
+   "c": "1/8 and 1/4",
+   "d": "1/8 and 1/2"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 127,
+  "stem": "Who is natural guardian of the property of a minor under Muslim Law?",
+  "options": {
+   "a": "Brother",
+   "b": "Mother",
+   "c": "Father",
+   "d": "Uncle"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 128,
+  "stem": "A marriage with a Muslim woman undergoing iddat is",
+  "options": {
+   "a": "Void",
+   "b": "Irregular",
+   "c": "Valid",
+   "d": "None of these"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 129,
+  "stem": "Under Muslim Law when wife and husband seek divorce on mutual consent. It is called",
+  "options": {
+   "a": "Mubarat",
+   "b": "Talaq-e-Tafavid",
+   "c": "Ila",
+   "d": "All of these"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 130,
+  "stem": "Which one of the following Section of the Indian Evidence Act deals with presumption as to powers of attorney?",
+  "options": {
+   "a": "Section 91",
+   "b": "Section 88",
+   "c": "Section 85",
+   "d": "Section 70"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 131,
+  "stem": "How many Sections and Chapters are there in the Indian Evidence Act, 1872?",
+  "options": {
+   "a": "160 Sections and 10 Chapters",
+   "b": "180 Sections and 14 Chapters",
+   "c": "172 Sections and 16 Chapters",
+   "d": "167 Sections and 11 Chapters"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 132,
+  "stem": "Which one of the following is not defined under Section 3 of the Indian Evidence Act, 1872?",
+  "options": {
+   "a": "Court",
+   "b": "Confession",
+   "c": "Evidence",
+   "d": "Document"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 133,
+  "stem": "Under the Indian Evidence Act, 1872, facts forming part of the same transaction are known as:",
+  "options": {
+   "a": "Plea of alibi",
+   "b": "Admission",
+   "c": "Res Gestae",
+   "d": "Dying declaration"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 134,
+  "stem": "Which one of the following Sections of the Indian Evidence Act, 1872 provides for \"refreshing memory'?",
+  "options": {
+   "a": "Section 159",
+   "b": "Section 158",
+   "c": "Section 155",
+   "d": "Section 160"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 135,
+  "stem": "Which of the following is not a form of divorce under Muslim Law?",
+  "options": {
+   "a": "Hasn Talak",
+   "b": "Talak-ul-bidda",
+   "c": "Idda",
+   "d": "Khula"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 136,
+  "stem": "In which school of Muslim, Muta marriage is recognized?",
+  "options": {
+   "a": "ithna ashari school",
+   "b": "Hanifi School",
+   "c": "Zayd School",
+   "d": "Ismaili School"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 137,
+  "stem": "Where there are one or more daughters, son's daughters and there is no son or son's The share of father in inheritance under Muslim Law would be",
+  "options": {
+   "a": "1/6 only",
+   "b": "1/6 + Residue",
+   "c": "Residue",
+   "d": "Excluded from any right"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 138,
+  "stem": "Which of the following is not considered as an evidence under Indian Evidence Act, 1872",
+  "options": {
+   "a": "Oral Evidence",
+   "b": "Hearsay Evidence",
+   "c": "Primary Evidence",
+   "d": "Expert Evidence"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 139,
+  "stem": "The case of Palvinder Kaur V State of Punjab relates to which of the following?",
+  "options": {
+   "a": "Confession",
+   "b": "Dying Declaration",
+   "c": "Relevancy of Judgement",
+   "d": "Entries in the books of account."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 140,
+  "stem": "Which of the following Sections of the Indian Evidence Act deals with the 'plea of alibi'?",
+  "options": {
+   "a": "Section 10",
+   "b": "Section 12",
+   "c": "Section 13",
+   "d": "Section 11"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 141,
+  "stem": "Which one of the following is not correctly matched?",
+  "options": {
+   "a": "Hostile Witness - Sec 154",
+   "b": "Impeaching Credit of Witness -Sec 155",
+   "c": "Professional Communication -Sec 124",
+   "d": "Refreshing Memory-Sec 159"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 142,
+  "stem": "The Indian Evidence Act applies to",
+  "options": {
+   "a": "Affidavits",
+   "b": "Judicial proceedings",
+   "c": "Arbitration proceedings",
+   "d": "All of these"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 143,
+  "stem": "A witness who is unable to speak gives his evidence in writing in open court. Such type of evidence is known as",
+  "options": {
+   "a": "Oral evidence",
+   "b": "No evidence",
+   "c": "Secondary evidence",
+   "d": "Primary evidence"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 144,
+  "stem": "In which case Section 27 of Indian Evidence Act was held by the Court to be Constitutionally valid?",
+  "options": {
+   "a": "Nathu V State of UP",
+   "b": "Ram Bharose V State of UP",
+   "c": "Devman Upadhayaya V State of UP",
+   "d": "Pakkala Narayan Swami V Emperor"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 145,
+  "stem": "Presumption as to absence of consent in certain prosecution for rape is provided under the Indian Evidence Act 1872 in",
+  "options": {
+   "a": "Section 113A",
+   "b": "Section 113B",
+   "c": "Section 114",
+   "d": "Section 114A"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 146,
+  "stem": "Generally when 'leading questions' may be asked?",
+  "options": {
+   "a": "In any examination",
+   "b": "In cross-examination",
+   "c": "In examination-in-chief",
+   "d": "In re-examination"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 147,
+  "stem": "Which Section of the Indian Evidence Act, 1872 protects from disclosing communication during marriage?",
+  "options": {
+   "a": "Section 125,",
+   "b": "Section 123",
+   "c": "Section 124",
+   "d": "Section 107"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 148,
+  "stem": "'A' is charged with travelling on a railway without ticket. The burden of proof the ticket will lie on",
+  "options": {
+   "a": "Prosecution",
+   "b": "Railway administration",
+   "c": "'A' himself",
+   "d": "Ticket examiner"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 149,
+  "stem": "A, a client says to B. an attorney - \"I have committed forgery and I wish you to defend me.\" Whether this is protected under the professional communication?",
+  "options": {
+   "a": "It is not protected",
+   "b": "This communication is a confession",
+   "c": "Proof of facts",
+   "d": "Protected from disclosure"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 150,
+  "stem": "Which one of the following Section of the Indian Evidence Act provides about the production of documents or electronic records which another person, having possession, could refuse to produce?",
+  "options": {
+   "a": "Section 130",
+   "b": "Section 131",
+   "c": "Section 129",
+   "d": "Section 132"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 151,
+  "stem": "How many witnesses are required for the proof of any fact?",
+  "options": {
+   "a": "No particular number of witnesses required.",
+   "b": "Two witnesses are required.",
+   "c": "Only one witness is required.",
+   "d": "None of these"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 152,
+  "stem": "Judge's power to put questions or order production is provided under the Indian Evidence Act 1872 in",
+  "options": {
+   "a": "Section 162",
+   "b": "Section 163",
+   "c": "Section 161",
+   "d": "Section 165"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 153,
+  "stem": "Classification of offences are given in Criminal Procedure Code under:",
+  "options": {
+   "a": "Section 406",
+   "b": "Second Schedule",
+   "c": "First Schedule",
+   "d": "Section 482"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 154,
+  "stem": "Under Section 167 of the CrPC the Magistrate can authorize detention for a total period of 90 days during investigation in case of offences punishable;",
+  "options": {
+   "a": "with death",
+   "b": "with imprisonment for life",
+   "c": "with imprisonment for a term not less than 10 years",
+   "d": "All of these"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 155,
+  "stem": "Section 118 of The Indian Evidence Act, 1872 is related to",
+  "options": {
+   "a": "Judges and Magistrates be",
+   "b": "Who may testify",
+   "c": "Accomplice",
+   "d": "Number of witnesses"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 156,
+  "stem": "Ranatish Saha Vs Smt. Soma Saha and another, AIR 2016 (NOC) 268 Cal, case is related to",
+  "options": {
+   "a": "DNA Test",
+   "b": "Presumption as to dowry death",
+   "c": "Burden of proving fact especially within knowledge",
+   "d": "Estoppel"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 157,
+  "stem": "A is accused before the Court of Session of attempting to murder a Police Office r his trial before B, a Session Judge. In this case, whether B may be examined?",
+  "options": {
+   "a": "B can not be examined",
+   "b": "B is protected by Sec 124 of Indian Evidence Act, 1872",
+   "c": "B may be examined as to what occurred",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 158,
+  "stem": "Which one of the following irregularities does not vitiate proceeding under Section 460 of the CrPC?",
+  "options": {
+   "a": "Demand Security to keep peace",
+   "b": "To make an order for maintenance",
+   "c": "To issue a search warrant under Sec 94 CrPC",
+   "d": "Discharge a person lawfully bound to be of good behavior."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 159,
+  "stem": "A case can be committed to the Court of Session by a Magistrate under CrPC:",
+  "options": {
+   "a": "Section 290 and 323",
+   "b": "Section 209 and 323",
+   "c": "Section 208 and 323",
+   "d": "Section 209 and 325"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 160,
+  "stem": "What is the meaning of Police Diary under CrPC?",
+  "options": {
+   "a": "Proceeding in investigation under Sec 172",
+   "b": "Information recorded under Sec 168",
+   "c": "Proceeding recorded under Sec 154",
+   "d": "Statement recorded under Sec 161"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 161,
+  "stem": "Chapter XXI A related to Plea Bargaining under CrPC was inserted in which year?",
+  "options": {
+   "a": "2000",
+   "b": "2002",
+   "c": "2009",
+   "d": "2006"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 162,
+  "stem": "According to Section 357A of the CrPC, where the offender is not traced or identified, the victim or his dependent applied for the award of compensation, within what period, the state or district legal services authorities are required to complete enquiry in this regard?",
+  "options": {
+   "a": "One Month",
+   "b": "Three Months",
+   "c": "Two Months",
+   "d": "Four Months"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 163,
+  "stem": "Which one of the following Section of the CrPC has created a duty on part of the public generally to give information to the police regarding certain offences?",
+  "options": {
+   "a": "Section 37",
+   "b": "Section 39",
+   "c": "Section 38",
+   "d": "Section 40"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 164,
+  "stem": "Under Sec 58 of CrPC, to whom officer in charge of the police station shall report the cases of all persons arrested without warrant?",
+  "options": {
+   "a": "District Magistrate",
+   "b": "Session Judge",
+   "c": "Public Prosecutor",
+   "d": "Superintendent of Police"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 165,
+  "stem": "Which one of the following Sections of the CrPC relate to the summary procedure for trial for giving false evidence?",
+  "options": {
+   "a": "Section 342",
+   "b": "Section 345",
+   "c": "Section 344",
+   "d": "Section 343"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 166,
+  "stem": "The term 'victim' is defined in Criminal Procedure Code under:",
+  "options": {
+   "a": "Section 2(w)",
+   "b": "Section 2(wa)",
+   "c": "Section 2(v)",
+   "d": "None"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 167,
+  "stem": "Under which Section of CrPC 1973, there is a provision regarding recording of magistrate respecting demeanour of witness?",
+  "options": {
+   "a": "Section 280",
+   "b": "Section 288",
+   "c": "Section 278",
+   "d": "Section 279"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 168,
+  "stem": "Under Section 482 of CrPC inherent power may be exercised by:",
+  "options": {
+   "a": "Supreme Court only",
+   "b": "High Court only",
+   "c": "Session Court only",
+   "d": "Any Criminal Court"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 169,
+  "stem": "What is the maximum period for security for keeping the peace can be asked for, under Section 107 of CrPC?",
+  "options": {
+   "a": "Three years",
+   "b": "Two years",
+   "c": "One year",
+   "d": "Seven years"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 170,
+  "stem": "Which one of the following Section of CrPC deals with the summary dismissal of appeal?",
+  "options": {
+   "a": "Section 320",
+   "b": "Section 390",
+   "c": "Section 381",
+   "d": "Section 384"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 171,
+  "stem": "Which one of the following Section of the CrPC deals with the powers of the Appellate Court?",
+  "options": {
+   "a": "Section 290",
+   "b": "Section 386",
+   "c": "Section 300",
+   "d": "Section 395"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 172,
+  "stem": "Under CrPC, which of the following courts are shown as criminal court?",
+  "options": {
+   "a": "The High Court",
+   "b": "Court of Session",
+   "c": "Judicial Magistrate First Class",
+   "d": "All of these"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 173,
+  "stem": "Criminal Procedure Code, 1973 does not have provision regarding",
+  "options": {
+   "a": "Review",
+   "b": "Revision",
+   "c": "Reference",
+   "d": "Appeal"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 174,
+  "stem": "Section 407 of the CrPC, 1973 deals with",
+  "options": {
+   "a": "Power of Supreme Court to transfer cases and appeal",
+   "b": "Power of Session Court to transfer cases and appeal",
+   "c": "Power of High Court to transfer cases and appeal",
+   "d": "All of these"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 175,
+  "stem": "Reports of certain government scientific experts is prescribed in CrPC under",
+  "options": {
+   "a": "Section 292",
+   "b": "Section 293",
+   "c": "Section 291",
+   "d": "Section 294"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 176,
+  "stem": "Offence of same kind committed, by a person accused of more than one offence within the space of twelve months, whether in respect of the same person or not, may be charged with and tried at one trial under CrPC, for how many offences?",
+  "options": {
+   "a": "Two",
+   "b": "Five",
+   "c": "Four",
+   "d": "Three"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 177,
+  "stem": "'A' has knocked down two teeth of 'B'. 'A' has committed the offence of",
+  "options": {
+   "a": "Grievous hurt",
+   "b": "Hurt",
+   "c": "Culpable homicide",
+   "d": "Attempt to hurt"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 178,
+  "stem": "According to Section 144 of CrPC, what is the maximum period for which state government has power to further extend the order made by the Magistrate?",
+  "options": {
+   "a": "Not exceeding 3 months",
+   "b": "Not exceeding 4 months",
+   "c": "Not exceeding 1 year",
+   "d": "Not exceeding 6 months"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 179,
+  "stem": "Which one of the following Section of CrPC provides the release of person mind on bail pending investigation or trial?",
+  "options": {
+   "a": "Section 328",
+   "b": "Section 330",
+   "c": "Section 329.",
+   "d": "Section"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 180,
+  "stem": "Which of the following Section of the CrPC deals with, how appeal to Court of Session heard?",
+  "options": {
+   "a": "Section 381",
+   "b": "Section 380",
+   "c": "Section 300",
+   "d": "Section 307"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 181,
+  "stem": "Under Indian Penal Code, 1860, when the right of private defence of the body extends to causing death.",
+  "options": {
+   "a": "Apprehension of death",
+   "b": "Kidnapping",
+   "c": "Acid attack",
+   "d": "All of these"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 182,
+  "stem": "'A' joins an insurrection against the Government of India. 'A' has committed the offence of:",
+  "options": {
+   "a": "Criminal Conspiracy",
+   "b": "Sedition",
+   "c": "Waging of war against the Government of India",
+   "d": "Criminal Breach of Trust"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 183,
+  "stem": "Which one of the following Sections of the Indian Penal Code, is based on the principles of dole incapax'?",
+  "options": {
+   "a": "Section 82",
+   "b": "Section 81",
+   "c": "Section 84",
+   "d": "Section 87"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 184,
+  "stem": "Disclosure of identity of victim of rape is punishable in Indian Penal Code under Section:",
+  "options": {
+   "a": "Section 228",
+   "b": "Section 228A",
+   "c": "Section 229",
+   "d": "Section 229A"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 185,
+  "stem": "Which of the following is not a correct match? Offence Section of IPC",
+  "options": {
+   "a": "Extortion - Section 383",
+   "b": "Dacoity - Section 391",
+   "c": "Robbery - Section 389",
+   "d": "Theft - Section 378"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 186,
+  "stem": "A hangman who hangs the prisoner in pursuant to the order of the Court is exempted from criminal liability by virtue of which Section of IPC?",
+  "options": {
+   "a": "Section 77",
+   "b": "Section 76",
+   "c": "Section 79",
+   "d": "Section 78"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 187,
+  "stem": "'A' incites a dog to spring upon 'Z' without 'Z's consent with the intention to annoy 'Z', Here 'A' has committed the offence of",
+  "options": {
+   "a": "Criminal force",
+   "b": "Grievous hurt",
+   "c": "Criminal assault",
+   "d": "Defamation"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 188,
+  "stem": "'A' instigates 'B' to murder 'C' who refuses to do so, 'A' is guilty of",
+  "options": {
+   "a": "No offence",
+   "b": "Criminal Conspiracy",
+   "c": "Abetment to commit murder",
+   "d": "Criminal Instigation"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 189,
+  "stem": "Definition of Criminal Conspiracy is given in the IPC, under",
+  "options": {
+   "a": "Chapter VA",
+   "b": "Chapter VI",
+   "c": "Chapter VII",
+   "d": "Chapter X"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 190,
+  "stem": "When the right of private defence of property does not extends to causing death?",
+  "options": {
+   "a": "House-breaking by night",
+   "b": "Mischief or house trespass",
+   "c": "Robbery",
+   "d": "Theft as reasonably caused apprehension of death if right of private defence not exercised."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 191,
+  "stem": "The offence of theft is punishable in IPC under:",
+  "options": {
+   "a": "Section 378",
+   "b": "Section 379",
+   "c": "Section 380",
+   "d": "Section 381"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 192,
+  "stem": "Under Indian Penal Code stalking as an offence has been added by",
+  "options": {
+   "a": "Cr. Law (Amendment) Act, 2013",
+   "b": "Cr. Law (Amendment) Act, 2005",
+   "c": "Cr. Law (Amendment) Act, 2015",
+   "d": "Cr. Law (Amendment) Act, 1955"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 193,
+  "stem": "Which of the following doesn't fall under grievous hurt?",
+  "options": {
+   "a": "Fracture of bone",
+   "b": "Emasculation",
+   "c": "Temporary privation of the sight of either eye",
+   "d": "Hurt which causes severe bodily pain to the sufferer for at least 20 days."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 194,
+  "stem": "Abetment of suicide has been defined under which Section of IPC?",
+  "options": {
+   "a": "Section 309",
+   "b": "Section 306",
+   "c": "Section 305",
+   "d": "Section 308"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 195,
+  "stem": "Punishment for Dowry death under Section 304-B of Indian Penal Code, 1860 is 0%",
+  "options": {
+   "a": "Life imprisonment",
+   "b": "Imprisonment upto seven years only",
+   "c": "Imprisonment upto ten years",
+   "d": "Not less than seven years but which may extend to imprisonment for life."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 196,
+  "stem": "Match the following:\nA. Rioting 1. 511\nB. Affray 2. 146\nC. Abetment 3. 107\nD. Attempt to commit offence4.159",
+  "options": {
+   "a": "A-4; B-2; C-1; D-3",
+   "b": "A-4; B-3; C-2; D-1",
+   "c": "A-2; B-4; C-3; D-1",
+   "d": "A-2; B-4; C-1; D-3"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 197,
+  "stem": "Criminal Conspiracy is defined in Indian Penal Code, 1860 under",
+  "options": {
+   "a": "Section 120A",
+   "b": "Section 107",
+   "c": "Section 120",
+   "d": "Section 120B"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 198,
+  "stem": "'A' causes Z' to go within a walled space and locks 'Z' in. 'A' shall be guilty of",
+  "options": {
+   "a": "Assault",
+   "b": "Wrongful confinement",
+   "c": "Wrongful restraint",
+   "d": "None of these"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 16
+ },
+ {
+  "qno": 199,
+  "stem": "'A' a Zamindar tortures a raiyat in order to compel him to pay his rent. 'A' is guilty of an offence in IPC under:",
+  "options": {
+   "a": "Section 329",
+   "b": "Section 333",
+   "c": "Section 330",
+   "d": "Section 331"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 16
+ },
+ {
+  "qno": 200,
+  "stem": "'A' denied food to his wife 'B' for several days by keeping her confined in a room with intention to accelerate her death, 'B' any how managed to escape. What offence 'A' has committed?",
+  "options": {
+   "a": "Wrongful confinement",
+   "b": "Mental torture",
+   "c": "Causing grievous hurt",
+   "d": "Attempt to murder"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 16
+ }
+]

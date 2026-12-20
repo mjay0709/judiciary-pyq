@@ -1,0 +1,1965 @@
+[
+ {
+  "qno": 1,
+  "stem": "Contract without consideration will be",
+  "options": {
+   "a": "voidable",
+   "b": "void",
+   "c": "illegal",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 2,
+  "stem": "The age of majority for contract is",
+  "options": {
+   "a": "18 years",
+   "b": "21 years",
+   "c": "16 years",
+   "d": "18 years for girls and 21 years for boys"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 3,
+  "stem": "A gives an offer to give 1,000 to whoever finds his lost dog. This is",
+  "options": {
+   "a": "a specific offer",
+   "b": "a general offer",
+   "c": "not certain",
+   "d": "an amount to acceptance 7"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 4,
+  "stem": "When the damages cannot be assessed, the party may be awarded by the court",
+  "options": {
+   "a": "actual damages",
+   "b": "liquidated damages",
+   "c": "exemplary damages",
+   "d": "nominal damages"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 5,
+  "stem": "Non east factum' means",
+  "options": {
+   "a": "document executed in ignorance",
+   "b": "document executed under coercion",
+   "c": "document executed under undue influence",
+   "d": "document executed outside India"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 6,
+  "stem": "A contract is not frustrated by",
+  "options": {
+   "a": "commercial impossibility",
+   "b": "imposition of government restrictions",
+   "c": "destruction of matter of contract subject",
+   "d": "All of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 7,
+  "stem": "An agreement, which is enforceable by law at the option of one or more of the parties thereto, but not at the option of the other there to",
+  "options": {
+   "a": "is a void contract",
+   "b": "is an illegal contract",
+   "c": "is a voidable contract",
+   "d": "is an unenforceable agreement"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 8,
+  "stem": "Which one of the following is a case on promissory estoppel?",
+  "options": {
+   "a": "Kedarnath vs. Gorie Mohammad",
+   "b": "Delhi Cloth and General Mills Ltd. vs. Union of India",
+   "c": "Both (a) and (b)",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 9,
+  "stem": "Which one of the following statements is correct? The communication of an acceptance is complete as against the acceptor",
+  "options": {
+   "a": "when it comes to the knowledge of the acceptor",
+   "b": "when it comes to the knowledge of the proposer",
+   "c": "when it comes to the knowledge of acceptor and proposer both",
+   "d": "when it comes to the knowledge of the third party."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 10,
+  "stem": "Which one of the following is not correctly matched",
+  "options": {
+   "a": "Coercion-Chikkam Ammi Raju vs. Chikkam Seshamma",
+   "b": "Liquidated Damages Dunlop Pneumatic Tyre Co. Ltd. vs. New Garage & Motor Co. Ltd",
+   "c": "Impossibility of Performance- Alopi Parshad & Sons Ltd. vs. Union of India",
+   "d": "Public Policy-Hadley vs. Baxendale"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 11,
+  "stem": "The Indian Contract (Amendment) Act, 1997 has amended",
+  "options": {
+   "a": "Section 26 of the Indian Contract Act",
+   "b": "Section 27 of the Indian Contract Act",
+   "c": "Section 28 of the Indian Contract Act",
+   "d": "Section 75 of the Indian Contract Act"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 12,
+  "stem": "The change of the nature of the obligation in a contract is known as",
+  "options": {
+   "a": "rescission",
+   "b": "novation",
+   "c": "renovation",
+   "d": "alteration"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 13,
+  "stem": "Under Section 68 of the Indian Contract Act",
+  "options": {
+   "a": "the minor is personally liable",
+   "b": "only minor's property is liable",
+   "c": "minor personally and his property both are liable",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 14,
+  "stem": "Continuing Guarantee' has been defined under",
+  "options": {
+   "a": "Section 124 of the Indian Contract Act",
+   "b": "Section 129 of the Indian Contract Act",
+   "c": "Section 146 of the Indian Contract Act",
+   "d": "Section 148 of the Indian Contract Act"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 15,
+  "stem": "An agreement of wager is",
+  "options": {
+   "a": "voidable",
+   "b": "unlawful",
+   "c": "void",
+   "d": "void and unlawful"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 16,
+  "stem": "The propounder of 'Pigeonhole Theory of Tort' is",
+  "options": {
+   "a": "Winfield",
+   "b": "Salmond",
+   "c": "Austin",
+   "d": "Clark"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 17,
+  "stem": "\"Res ipsa loquitur' is related to",
+  "options": {
+   "a": "rule of evidence",
+   "b": "weapon of offence",
+   "c": "defence of some factor which was beyond control of the person who caused injury/",
+   "d": "a dangerous weapon"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 18,
+  "stem": "The rule of 'Strict Liability' was propounded by",
+  "options": {
+   "a": "Justice Blackburn",
+   "b": "Lord Devlin",
+   "c": "Lord Atkin",
+   "d": "Justice Hold"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 19,
+  "stem": "'Qui facit per alium facit per se' means",
+  "options": {
+   "a": "liability under the law of negligence",
+   "b": "liability for unauthorized act",
+   "c": "vicarious liability",
+   "d": "strict liability"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 20,
+  "stem": "Who divided wrongs as private wrongs and public wrongs?",
+  "options": {
+   "a": "Fraser",
+   "b": "Sir F. Pollock",
+   "c": "Justice Blackburn",
+   "d": "Blackstone"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 21,
+  "stem": "Which one of the following is not a valid defence in tort?",
+  "options": {
+   "a": "Volenti non fit injuria",
+   "b": "Vis major",
+   "c": "Scienti non fit injuria",
+   "d": "Consent"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 22,
+  "stem": "The maxim 'damnum sine injuria' means",
+  "options": {
+   "a": "damage without infringement of legal right",
+   "b": "damage with infringement of legal right",
+   "c": "infringement of legal right without damage",
+   "d": "All of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 23,
+  "stem": "The duty under the law of tort is",
+  "options": {
+   "a": "towards general individuals only",
+   "b": "towards the world at large",
+   "c": "towards a specific individual only",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 24,
+  "stem": "The principle of ubi jus ibi remedium' was recognized in",
+  "options": {
+   "a": "Ashby vs. White",
+   "b": "Rylands vs. Fletcher",
+   "c": "Pasley vs. Freeman",
+   "d": "Lumley vs. Gye"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 25,
+  "stem": "The liability tortfeasors is of independent",
+  "options": {
+   "a": "joint only",
+   "b": "several only",
+   "c": "both joint and several",
+   "d": "neither joint nor several"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 26,
+  "stem": "The rule of 'Absolute Liability' implies",
+  "options": {
+   "a": "strict liability only",
+   "b": "State liability only",
+   "c": "stricter than strict liability",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 27,
+  "stem": "To succeed in an action for the tort of negligence, what is required to be proved?",
+  "options": {
+   "a": "Damages sustained",
+   "b": "Breach of duty owned to someone",
+   "c": "Breach of duty owned to the plaintiff",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 28,
+  "stem": "No action lies for defamation if defamatory matter is written",
+  "options": {
+   "a": "in a telegram",
+   "b": "on a notice board",
+   "c": "in a postcard",
+   "d": "in a letter but not posted and kept in own custody"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 29,
+  "stem": "Which of the following is a defence to the tort of nuisance?",
+  "options": {
+   "a": "Prescription",
+   "b": "Statutory authority",
+   "c": "Both (a) and (b)",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 30,
+  "stem": "The rule 'de minimis non curat lex' means that",
+  "options": {
+   "a": "trivial discrepancies must not be overlooked",
+   "b": "trivial discrepancies must be overlooked",
+   "c": "significant discrepancies must be overlooked",
+   "d": "significant discrepancies must not be overlooked"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 31,
+  "stem": "What does the term 'future goods' mean under Section 2(6) of the Sale of Goods Act, 1930?",
+  "options": {
+   "a": "Uncertained goods",
+   "b": "Ascertained goods",
+   "c": "Specific goods under delivery",
+   "d": "Goods which are not in existence"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 32,
+  "stem": "Answer as to which point of the following is not correct in making distinction between sale and agreement to sell.",
+  "options": {
+   "a": "A sale affects a transfer of the general property in the goods to the buyer but the agreement to sell gives to either party a remedy for any default in fulfilling this part of agreement",
+   "b": "A sale creates a jus in personam, whereas an agreement to sell creates a jus in rem",
+   "c": "In sale, if the buyer fails to pay for the goods, the seller may sue for the price but in agreement to sell, the seller can sue only for damages if the buyer fails to accept and pay for the goods.",
+   "d": "In sale, if goods are destroyed, the loss (unless otherwise agreed) falls on the buyer. However, in agreement to sell, if goods are destroyed, the loss (unless otherwise agreed) falls upon seller."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 33,
+  "stem": "The term 'caveat emptor' means that",
+  "options": {
+   "a": "the goods should be free from defect",
+   "b": "the ownership of the goods passes after sale",
+   "c": "let the buyer be aware",
+   "d": "the seller should disclose everything to the buyer"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 34,
+  "stem": "In the following statements, which one is incorrect when the sale is made by an auctioner of goods and the issue is to pass a good title to the buyer?",
+  "options": {
+   "a": "He is in possession of goods with the consent of the owner.",
+   "b": "The sale is made by him when acting in the ordinary course as an owner of the goods.",
+   "c": "The buyer acts in good faith.",
+   "d": "The buyer has no notice at the time of the contract that seller has no authority to sell."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 35,
+  "stem": "A seller delivers to the buyer a larger quantity of goods than what was ordered. Which of the following is incorrect?",
+  "options": {
+   "a": "The buyer has right to reject the whole goods.",
+   "b": "The buyer has right to accept the whole goods.",
+   "c": "The buyer has right to accept only the goods ordered and reject the rest.",
+   "d": "The buyer can retain the whole goods but make payment only for the goods ordered."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 36,
+  "stem": "Which one of the following statements is not correct for promissory note?",
+  "options": {
+   "a": "A promissory note is an instrument in writing",
+   "b": "It contains a conditional undertaking signed by the maker.",
+   "c": "It is for the payment of certain sum of money only.",
+   "d": "The payment is to a certain person or to bearer of instrument."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 37,
+  "stem": "Though a cheque resembles a bill of exchange in many respects but it is also a different instrument in other respects. Point out which one of the following statements regarding difference between cheque and bill of exchange is incorrect.",
+  "options": {
+   "a": "A cheque does not require acceptance but a bill of exchange requires it.",
+   "b": "A cheque is not intended for circulation but a bill of exchange is intended.",
+   "c": "A cheque is not entitled to some days of grace but it is in case of bill of exchange",
+   "d": "A cheque is dishonored by non- acceptance but this is not so in case of bill of exchange"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 38,
+  "stem": "Which one of the following conditions is not compatible with essential elements of holder in due course?",
+  "options": {
+   "a": "The holder must have taken the instrument for value.",
+   "b": "He must have obtained the instrument on the date of its maturity positively.",
+   "c": "The instrument must be complete and regular on its face.",
+   "d": "He must have taken the instrument in good faith and without notice of any defect in the instrument."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 39,
+  "stem": "Point out which one of the following statements is not correct regarding 'assignment' and 'negotiation of instrument.",
+  "options": {
+   "a": "In assignment, there is transfer of the right to receive the payment of debt but it is not in case of negotiation",
+   "b": "The assignee is not liable for any defect in the title of his assignor but a holder in due course of a negotiable instrument is liable for the defects in the title of the previous transferors.",
+   "c": "An assignment does not bind the debtor unless a notice of the assignment has been given to him but no information of the transfer of a negotiable instrument is to be given to the debtor.",
+   "d": "In assignment, there is no presumption in favour of assignee that he has given consideration. However, in case of holder in due course of negotiable instrument, he is presumed to have given consideration for the instrument."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 40,
+  "stem": "Point out in which of the following circumstances, a banker is not justified in refusing the payment of a cheque.",
+  "options": {
+   "a": "The date of the cheque falls after the date of presentment.",
+   "b": "The balance in the customer's account is not sufficient to meet the cheque's amount.",
+   "c": "The customer has countermanded the payment.",
+   "d": "The customer has become insolvent yet the bank has not received notice of it."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 41,
+  "stem": "The doctrine of indoor management has occupied vital place in a company's functioning but a number of decisions have made it subject to several exceptions. Point out which of the following is not an exception to the doctrine.",
+  "options": {
+   "a": "The party affected by the irregularity had actual notice of it/",
+   "b": "The circumstances surrounding the contract are such suspicious which require inquiry",
+   "c": "Where authority has claimed of delegated power beyond the Articles of Association",
+   "d": "Where there is forgery in the dealing"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 42,
+  "stem": "Which of the following is a correct statement giving true relationship between Articles of Association and Memorandum of Association of a company?",
+  "options": {
+   "a": "Articles of Association, being the byelaws for the general administration of the company, are superior to Memorandum of Association and in case of any inconsistency, they prevail.",
+   "b": "The Articles of Association are subordinate to the Memorandum of Association and in case of any inconsistency, the Articles must give way to the Memorandum",
+   "c": "There can be no comparison between Articles of Association and Memorandum of Association. Both are on equal footing.",
+   "d": "All of the above statements are irrelevant as they are detrimental to the growth of the company and no such inconsistency happens between them."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 43,
+  "stem": "When a company gets involved in an ultra vires transaction, there are several remedies available against it. Point out which one of the following is (not) a correct statement.",
+  "options": {
+   "a": "Any director can get an injunction to restrain the company from proceeding with it.",
+   "b": "The directors will be personally liable to redress the company",
+   "c": "The director in default will be personally liable to the third party for his loss.",
+   "d": "An ultra vires contract cannot become intra vires contract by reason of estoppel or ratification."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 44,
+  "stem": "The Companies Act, 2013 has provided Limits on minimum or maximum number of directors. Which one of the following statements is not correct?",
+  "options": {
+   "a": "A one-person company can have single director. A private company must have a minimum of two directors.",
+   "b": "The public company must have a minimum of three directors.",
+   "c": "The cap on maximum number of directors is placed at fifteen in private as well as in public companies.",
+   "d": "The number of directors can be increased beyond this limit by a special resolution of the company with prior approval of the government."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 45,
+  "stem": "In case of oppression and mismanagement in a company, an application may be made to the National Company Law Tribunal under the Companies Act, 2013. Point out which one of the\nstatements below is (not) correct in case of a company having share capital.",
+  "options": {
+   "a": "100 members or 1/10 of total number of its members whichever is less may make application.",
+   "b": "Any single member holding not less than 15 of the issued share capital of the company may make application",
+   "c": "Any single member holding not less than 1/10 of the issued share capital of the company may make application.",
+   "d": "Any group of members holding at least 1/10 of the issued share capital of the company may make application."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 46,
+  "stem": "Find out the correct answer from the following\nstatements for partnership.",
+  "options": {
+   "a": "In overall analysis, it appears that every agency is based on mutual partnership.",
+   "b": "On comparing the functions, every partner happens to be sleeping partner.",
+   "c": "There must be an agreement entered into by all the persons forming partnership",
+   "d": "The agreement must necessarily provide for sharing of profit as well as loss of the business."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 47,
+  "stem": "Which one of the following statements is not correct for a dormant partner?",
+  "options": {
+   "a": "A dormant partner is not interested in the business of the firm.",
+   "b": "A dormant partner is not liable for the firm's liability to outsiders.",
+   "c": "A dormant partner is entitled to share the profits of the firm.",
+   "d": "A dormant partner is neither active nor known to outsider."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 48,
+  "stem": "Out of the following statements, point out which one is not correct regarding implied authority of the partner to act as agent of the firm.",
+  "options": {
+   "a": "He has right to sell the goods or chattels of the firm.",
+   "b": "He has right to receive payment of debts due to the firm.",
+   "c": "He has right to make an equitable mortgage by depositing the title deeds belonging to the firm",
+   "d": "He has right to acquire immovable property on behalf of the firm."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 49,
+  "stem": "Which one of the following statements is correct for a minor who has been admitted to the benefits of the partnership?",
+  "options": {
+   "a": "A creditor of the firm sues against the minor's share in the firm for his credit.",
+   "b": "Such minor sues partners for access accounts of the firm.",
+   "c": "Such minor sues the partners for share of the profits of the firm.",
+   "d": "On finding some foulness in the business, he files a case of dissolution of the firm"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 50,
+  "stem": "A partner wants to dissolve the partnership firm before the agreed time. Select which one of the following is not a perfect ground for dissolution of the firm for such partner.",
+  "options": {
+   "a": "That one of the partners has become permanently incapable of performing his duties as a partner",
+   "b": "That other partner has transferred the whole of his interest in the firm to a third party",
+   "c": "That the business of the firm cannot be carried on except loss",
+   "d": "That the partner suing is in adulterous relationship with the wife of another partner which is apprehensive to affect the business of the firm"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 51,
+  "stem": "The mode of proof of a custom is contained in",
+  "options": {
+   "a": "Section 32(4) of the Indian Evidence Act",
+   "b": "Section 32(7) of the Indian Evidence Act",
+   "c": "Section 48 of the Indian Evidence Act",
+   "d": "All of the above"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 52,
+  "stem": "The case of Pakala Narayana Swami vs. Emperor pertains to",
+  "options": {
+   "a": "estoppels",
+   "b": "dying declaration",
+   "c": "hostile witness",
+   "d": "accomplice evidence"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 53,
+  "stem": "The doctrine of estoppel is a",
+  "options": {
+   "a": "substantive law",
+   "b": "rule of equity",
+   "c": "rule of evidence",
+   "d": "law of pleadings"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 54,
+  "stem": "Presumption as to abetment of suicide by a married woman has been provided in",
+  "options": {
+   "a": "Section 111 A of the Indian Evidence Act",
+   "b": "Section 113 A of the Indian Evidence Act",
+   "c": "Section 113B of the Indian Evidence Act",
+   "d": "Section 113 of the Indian Evidence Act"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 55,
+  "stem": "Zahira Sheikh was the prime witness in",
+  "options": {
+   "a": "Best Bakery case (2004)",
+   "b": "Best Bakery Retrial case (2006)",
+   "c": "Sukh Ram Disproportionate Assets case (2005)",
+   "d": "Gujjar Killings case (2003)"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 56,
+  "stem": "Sweeping change introduced by the Civil Procedure Code (Amendment) Act, 2002 is with the object to",
+  "options": {
+   "a": "give more power to Civil Courts",
+   "b": "reduce the power of Civil Courts",
+   "c": "cut short delay in disposal of suit",
+   "d": "make provisions stringent"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 57,
+  "stem": "The 'Rule of Damdupat' is",
+  "options": {
+   "a": "a rule relating to costs",
+   "b": "a rule relating to interest",
+   "c": "a rule of res judicata",
+   "d": "a rule of evidence"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 58,
+  "stem": "A commission to make local investigation can be issued under",
+  "options": {
+   "a": "Order XXVI, Rule 1, CPC",
+   "b": "Order XXVI, Rule 6, CPC",
+   "c": "Order XXVI, Rule 9, CPC",
+   "d": "Order XXVI, Rule 10, CPC"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 59,
+  "stem": "The grounds for review have been provided under",
+  "options": {
+   "a": "Order XLVII, Rule 1, CPC",
+   "b": "Order XLII, Rule 1, CPC",
+   "c": "Order XLIII, Rule 1, CPC",
+   "d": "Order XLIV, Rule 1, CPC"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 60,
+  "stem": "A caveat shall not remain in force after the expiry of",
+  "options": {
+   "a": "30 days",
+   "b": "60 days",
+   "c": "90 days",
+   "d": "180 days"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 61,
+  "stem": "The classification of compound able and non- compoundable offences has been provided under",
+  "options": {
+   "a": "1st Schedule of CrPC",
+   "b": "2nd Schedule of CrPC",
+   "c": "Section 320 of CrPC",
+   "d": "Section 321 of CrPC"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 62,
+  "stem": "A confession under Section 164 of CrPC can be recorded by the",
+  "options": {
+   "a": "Metropolitan/Judicial Magistrate",
+   "b": "Executive Magistrate",
+   "c": "Police Officer on whom the power of a Magistrate has been conferred",
+   "d": "Either (a) or (b)"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 63,
+  "stem": "Under Section 167 of CrPC for offences other than those punishable with death, imprisonment for life or imprisonment for a period not less than 10 years, the detention during investigation can be authorised for a total period of",
+  "options": {
+   "a": "30 days",
+   "b": "45 days",
+   "c": "60 days",
+   "d": "75 days Ans."
+  },
+  "ans": null,
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 64,
+  "stem": "Where the husband has obtained a decree of divorce against the wife on the ground of desertion, under Section 125",
+  "options": {
+   "a": "it is no bar for the wife to claim maintenance against the husband",
+   "b": "it is a bar for the wife to claim maintenance against the husband",
+   "c": "it may be a bar for the wife to claim maintenance against the husband",
+   "d": "Either (a) or (c) Ans."
+  },
+  "ans": null,
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 65,
+  "stem": "The Section dealing with the medical examination of the victim of rape as inserted by the Code of Criminal Procedure (Amendment) Act, 2005 (25 of 2005) is",
+  "options": {
+   "a": "Section 164A",
+   "b": "Section 166A",
+   "c": "Section 166B",
+   "d": "Section 53 A"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 66,
+  "stem": "The arbitrator in case of international commercial arbitration is appointed by the",
+  "options": {
+   "a": "parties themselves",
+   "b": "Attorney General of India",
+   "c": "Chief Justice of India",
+   "d": "Both (a) and (c)"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 67,
+  "stem": "An application for setting aside an arbitral award must be made by the party after receiving the award within",
+  "options": {
+   "a": "three months",
+   "b": "thirty days",
+   "c": "ninety days",
+   "d": "forty days"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 68,
+  "stem": "The provision for the appointment of the conciliator is laid down under",
+  "options": {
+   "a": "Section 64",
+   "b": "Section 67",
+   "c": "Section 62",
+   "d": "Section 61"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 69,
+  "stem": "The Provincial Small Cause Courts Act, 1887 came into force on",
+  "options": {
+   "a": "1st July, 1887",
+   "b": "27th January, 1887",
+   "c": "5th September, 1887",
+   "d": "8th January, 1887"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 70,
+  "stem": "Who is authorised to abolish courts of small causes?",
+  "options": {
+   "a": "The High Court",
+   "b": "The State Government",
+   "c": "The District Court",
+   "d": "The District Court after consultation with the High Court and the State Government"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 71,
+  "stem": "Who proposed the Preamble before the Drafting Committee of the Constitution?",
+  "options": {
+   "a": "Jawaharlal Nehru",
+   "b": "B. R. Ambedkar",
+   "c": "B. N. Rao",
+   "d": "Mahatma Gandhi"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 72,
+  "stem": "When was the first meeting of the Constituent Assembly held?",
+  "options": {
+   "a": "8th December",
+   "b": "9th December",
+   "c": "10th December",
+   "d": "12th December"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 73,
+  "stem": "The task of making the Constitution was over on",
+  "options": {
+   "a": "26th November, 1949",
+   "b": "26th January, 1950",
+   "c": "15th August, 1947",
+   "d": "25th November, 1949"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 74,
+  "stem": "The concept of fundamental rights was borrowed from the",
+  "options": {
+   "a": "British Constitution",
+   "b": "US Constitution",
+   "c": "Australian Constitution",
+   "d": "Canadian Constitution"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 75,
+  "stem": "What is the aim of DPSP in the Constitution?",
+  "options": {
+   "a": "To establish a Welfare State",
+   "b": "To promote communalism",
+   "c": "To establish Economic State",
+   "d": "To maintain law and order"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 76,
+  "stem": "Which committee is related to Panchayati Raj Institution?",
+  "options": {
+   "a": "Mudholkar Committee",
+   "b": "Balwant Rai Mehta Committee",
+   "c": "Malimath Committee",
+   "d": "Khullar Committee"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 77,
+  "stem": "Which constitutional amendment is known as 'Mini Constitution'?",
+  "options": {
+   "a": "31st Amendment",
+   "b": "42nd Amendment",
+   "c": "44th Amendment",
+   "d": "91st Amendment"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 78,
+  "stem": "Who has served/serving as India's 12th President?",
+  "options": {
+   "a": "Ram Nath Kovind",
+   "b": "A. P. J. Abdul Kalam",
+   "c": "Pratibha Patil",
+   "d": "Pranab Mukherjee"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 79,
+  "stem": "Who appoints the Advocate General of the State?",
+  "options": {
+   "a": "The President",
+   "b": "The Prime Minister",
+   "c": "The Governor",
+   "d": "The Chief Minister"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 80,
+  "stem": "The post of Deputy Prime Minister is",
+  "options": {
+   "a": "constitutional",
+   "b": "non-constitutional",
+   "c": "judicial",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 81,
+  "stem": "Which Part of the Constitution of India deals with the finance, property, contract and suits?",
+  "options": {
+   "a": "Part-XII",
+   "b": "Part-XIII",
+   "c": "Part-XVII",
+   "d": "Part-XIX"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 82,
+  "stem": "Which Article of the Indian Constitution talks about the Audit of Accounts of Cooperative Societies?",
+  "options": {
+   "a": "Article 243ZA",
+   "b": "Article 243ZE",
+   "c": "Article 243ZK",
+   "d": "Article 243ZM"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 83,
+  "stem": "Article 279 of the Indian Constitution defines",
+  "options": {
+   "a": "taxes on profession",
+   "b": "calculation of net proceeds",
+   "c": "Finance Commission",
+   "d": "grants from the Union to certain States"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 84,
+  "stem": "In which of the following cases, Justice Hidayatullah held that the Preamble is very soul of the Constitutioneternal and unalterable?",
+  "options": {
+   "a": "S. R. Bommai case",
+   "b": "Golaknath case",
+   "c": "Kesavananda Bharati case",
+   "d": "Minerva Mills case"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 85,
+  "stem": "Who among the following has said that \"the Preamble is an epitome of basic feature of the Constitution\"?",
+  "options": {
+   "a": "Justice Gajendragadkar",
+   "b": "Justice Subbarao",
+   "c": "Justice Mudholkar",
+   "d": "Justice Sikri"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 86,
+  "stem": "The concept of 'equal protection of laws' enshrined under Article 14 of the Indian Constitution finds its root from the",
+  "options": {
+   "a": "British Constitution",
+   "b": "American Constitution",
+   "c": "German Constitution",
+   "d": "Australian Constitution"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 87,
+  "stem": "In which of the following cases, the Supreme Court held that the equality clause cannot be applied to legitimize an illegal action?",
+  "options": {
+   "a": "UP State Sugar Corpn. Ltd. vs. Sant Raj Singh",
+   "b": "Vishal Properties Put. Ltd. vs. State of UP",
+   "c": "Ekta Shakti Foundation vs. Govt. of NCT of Delhi",
+   "d": "Bhagwan Dass vs. Punjab State Electricity Board"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 88,
+  "stem": "Promotion of International Peace and Security comes under the purview of which Article of the Indian Constitution?",
+  "options": {
+   "a": "Article 46",
+   "b": "Article 49",
+   "c": "Article 51",
+   "d": "Article 53"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 89,
+  "stem": "As per Article 77 of the Indian Constitution, all executive actions of the Government of India shall be expressed to be taken in the name of the",
+  "options": {
+   "a": "Government of India",
+   "b": "Union of India",
+   "c": "President",
+   "d": "Prime Minister"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 90,
+  "stem": "The Supreme Court of India declared which constitutional amendment as unconstitutional?",
+  "options": {
+   "a": "97th Amendment",
+   "b": "98th Amendment",
+   "c": "99th Amendment",
+   "d": "91st Amendment"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 91,
+  "stem": "What is the minimum number of judges who are to sit for the purpose of deciding any case involving substantial question of law as to the interpretation of the Constitution?",
+  "options": {
+   "a": "3 judges bench",
+   "b": "5 judges bench",
+   "c": "7 judges bench",
+   "d": "9 judges bench"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 92,
+  "stem": "The Comptroller and Auditor General of India shall submit his report relating to the accounts of the Union to the",
+  "options": {
+   "a": "Public Accounts Committee",
+   "b": "Parliament",
+   "c": "President",
+   "d": "Finance Minister"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 93,
+  "stem": "Which one among the following has exclusive power to expand All India Services?",
+  "options": {
+   "a": "The Parliament",
+   "b": "The Lok Sabha only",
+   "c": "The Rajya Sabha only",
+   "d": "The President"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 94,
+  "stem": "According to the Indian Constitution, which one of the following is the language of the Union?",
+  "options": {
+   "a": "Hindi in Bundeli script",
+   "b": "Hindi in Devanagari script",
+   "c": "Hindi and English both",
+   "d": "Only Hindi not English"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 95,
+  "stem": "Which Article of the Indian Constitution saves the judgement of the Privy Council?",
+  "options": {
+   "a": "Article 295",
+   "b": "Article 301",
+   "c": "Article 393",
+   "d": "Article 395"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 96,
+  "stem": "Who was the Chairman of the first Commission on review of the Indian Constitution?",
+  "options": {
+   "a": "Justice Venkatachaliah",
+   "b": "Justice Hidayatullah",
+   "c": "Justice A. M. Ahmadi",
+   "d": "Justice K. G. Balakrishnan"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 97,
+  "stem": "Which one of the following writs is also known as judicial remedy'?",
+  "options": {
+   "a": "Habeas corpus",
+   "b": "Mandamus",
+   "c": "Quo warranto",
+   "d": "Certiorari"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 98,
+  "stem": "Every proclamation issued under Article 352 shall be",
+  "options": {
+   "a": "laid before each House of the Parliament",
+   "b": "laid before the Lok Sabha",
+   "c": "decided by the Prime Minister and conveyed to the President",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 99,
+  "stem": "The Finance Commission consists of",
+  "options": {
+   "a": "five members",
+   "b": "four whole-time members",
+   "c": "a Chairman and four members",
+   "d": "a Chairman and three other members"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 100,
+  "stem": "The composition of the UPSC",
+  "options": {
+   "a": "has been laid down in the Constitution",
+   "b": "is determined by the Parliament",
+   "c": "is determined by the President",
+   "d": "is determined by the Home Minister"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 101,
+  "stem": "Article 340 of the Indian Constitution deals with the",
+  "options": {
+   "a": "Backward Classes Commission",
+   "b": "Election Commission",
+   "c": "UPSC",
+   "d": "Finance Commission"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 102,
+  "stem": "According to which Article of the Constitution of India, the term District Judge' shall not include the Tribunal Judge?",
+  "options": {
+   "a": "Article 235",
+   "b": "Article 235(a)",
+   "c": "Article 236(a)",
+   "d": "Article 236(b)"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 103,
+  "stem": "Mainly on whose advice, the President's Rule is imposed in a State?",
+  "options": {
+   "a": "The Chief Minister",
+   "b": "The Governor",
+   "c": "The Union Cabinet",
+   "d": "On his own motion"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 104,
+  "stem": "In which Article, the doctrine of 'Due Process of Law' is included?",
+  "options": {
+   "a": "Article 13",
+   "b": "Article 14",
+   "c": "Article 21",
+   "d": "Article 256"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 105,
+  "stem": "The doctrine of 'Separation of Powers' was systematically formulated by",
+  "options": {
+   "a": "Plato",
+   "b": "Montesquieu",
+   "c": "Dicey",
+   "d": "Aristotle"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 106,
+  "stem": "The 'Rule of Law' means",
+  "options": {
+   "a": "supremacy of the judiciary",
+   "b": "supremacy of the law",
+   "c": "equality before the law",
+   "d": "supremacy of the Parliament"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 107,
+  "stem": "Select the correct answer using the codes given below.",
+  "options": {
+   "a": "1 and 3",
+   "b": "3 and 4",
+   "c": "2 and 4",
+   "d": "2 and 3"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 108,
+  "stem": "Match List-I with List-II and select the correct answer using the codes given below:\nList - I List - II\nA Abuse of i Rule of Law Discretion\nB Equality before ii Lack Power Law\nC Delegated iii Check and Balance Legislation\nD Separation of iv Subordinate Powers Legislation\nCodes:",
+  "options": {
+   "a": "a-2, b-1, c-4 d-3",
+   "b": "a-1, b-2, c-4, d-3",
+   "c": "a-4, b-3, c-2, d-1",
+   "d": "a-3, b-4, c-1, d-2"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 109,
+  "stem": "Which one of the following statements is true?",
+  "options": {
+   "a": "Delegated legislation cannot have retrospective effect.",
+   "b": "Delegated legislation can have retrospective effect if authorised by Act or Statute.",
+   "c": "Delegated legislation can have retrospective effect if not authorised by Act or Statute but have reasonable and rational justification.",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 110,
+  "stem": "The application of doctrine of vicarious liability in crimes seems to have been actuated by a necessity rather than desirability. The justification is based on which of the following?",
+  "options": {
+   "a": "Public policy",
+   "b": "Failure to supervise",
+   "c": "Treated as unauthorized",
+   "d": "Strict liability"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 111,
+  "stem": "\"Administrative Law is the law concerning the powers and procedures of administrative agencies, including especially the law governing judicial review of administrative action.\" This definition of Administrative Law is given by",
+  "options": {
+   "a": "Ivor Jennings",
+   "b": "Garner",
+   "c": "V K. C. Davis",
+   "d": "Wade"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 112,
+  "stem": "The author of Dayabhaga was",
+  "options": {
+   "a": "Vijnaneshwara",
+   "b": "Jimutavahana",
+   "c": "Vashishtha",
+   "d": "Narada"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 113,
+  "stem": "Under which Section of the Hindu Marriage Act, 1955, a Hindu marriage may be declared as void?",
+  "options": {
+   "a": "Section 9",
+   "b": "Section 10",
+   "c": "Section 11",
+   "d": "Section 12"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 114,
+  "stem": "Section 16 of the Hindu Marriage Act, 1955 does not confer status of legitimacy to children born",
+  "options": {
+   "a": "out of a valid marriage",
+   "b": "out of a voidable marriage",
+   "c": "out of a void marriage",
+   "d": "without marriage"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 115,
+  "stem": "Under the Hindu Adoption and Maintenance Act, 1956, a child to be adopted should not have, in the absence of a valid custom, completed the age of",
+  "options": {
+   "a": "8 years",
+   "b": "10 years",
+   "c": "12 years",
+   "d": "15 years"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 116,
+  "stem": "After the Hindu Succession (Amendment) Act, 2005, the Mitakshara Hindu coparcenary does not include whom as its member?",
+  "options": {
+   "a": "Son",
+   "b": "Married daughter",
+   "c": "Adopted son",
+   "d": "Daughter-in-law"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 117,
+  "stem": "A Hindu male is survived by an adopted son, an after-born natural son and his married daughter. His self-acquired property shall devolve upon",
+  "options": {
+   "a": "all the three equally",
+   "b": "only to the two sons",
+   "c": "only to the natural son and to the daughter",
+   "d": "only to the natural son"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 118,
+  "stem": "A Hindu female is survived by a stepson, a married daughter and an illegitimate son. Her property shall devolve upon",
+  "options": {
+   "a": "all the three equally",
+   "b": "only to the married daughter",
+   "c": "her daughter and the stepson",
+   "d": "her daughter and her illegitimate son"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 119,
+  "stem": "On partition of a Hindu coparcenary property, the person not entitled for a share is",
+  "options": {
+   "a": "an adopted son",
+   "b": "a married daughter",
+   "c": "an illegitimate son",
+   "d": "widow of a coparcener"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 120,
+  "stem": "Stridhan does not include",
+  "options": {
+   "a": "the chastity of a female",
+   "b": "presents given to her",
+   "c": "property purchased by her",
+   "d": "property inherited by her"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 121,
+  "stem": "The legal position of a Hindu Idol is of a-",
+  "options": {
+   "a": "Hindu major male",
+   "b": "Hindu major female",
+   "c": "Mahanta",
+   "d": "Hindu minor"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 122,
+  "stem": "Among the sources of Muslim Law, the foremost is",
+  "options": {
+   "a": "Sunna",
+   "b": "Ijma",
+   "c": "Qiyas",
+   "d": "Koran"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 123,
+  "stem": "The Sunni Law does not recognize",
+  "options": {
+   "a": "Sahi (valid) marriage",
+   "b": "Muta (temporary) marriage",
+   "c": "Fasid (irregular) marriage",
+   "d": "Batil (void) marriage without"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 124,
+  "stem": "A Muslim dower is",
+  "options": {
+   "a": "valid",
+   "b": "void",
+   "c": "irregular",
+   "d": "voidable"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 125,
+  "stem": "gift in favour of an unborn child is",
+  "options": {
+   "a": "valid",
+   "b": "irregular",
+   "c": "voidable",
+   "d": "void"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 126,
+  "stem": "bequest may be made to a child in the womb provided it is born, from the date of the will, within",
+  "options": {
+   "a": "6 months",
+   "b": "8 months",
+   "c": "9 months",
+   "d": "10 months"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 127,
+  "stem": "A Wakf cannot be created for",
+  "options": {
+   "a": "celebrating the birth of Ali Murtaza",
+   "b": "construction of a church",
+   "c": "maintenance of a Khanqah",
+   "d": "construction of a bridge"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 128,
+  "stem": "The difference of ages between the acknowledger and the acknowledged child must be at least",
+  "options": {
+   "a": "8 years",
+   "b": "10 years",
+   "c": "11 years",
+   "d": "12 years"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 129,
+  "stem": "The custody of a minor wife shall be with her",
+  "options": {
+   "a": "husband",
+   "b": "father",
+   "c": "mother",
+   "d": "father-in-law"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 130,
+  "stem": "An illegitimate Shia Mohammedan dies intestate. His property will be inherited by",
+  "options": {
+   "a": "his mother",
+   "b": "his father",
+   "c": "his brother",
+   "d": "None of them"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 130,
+  "stem": "A Shia Muslim, already having four wives, has contracted a fifth marriage. This fifth marriage is",
+  "options": {
+   "a": "valid",
+   "b": "voidable",
+   "c": "void",
+   "d": "irregular"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 131,
+  "stem": "Match List-I with List-II and select the correct answer using the codes given below:\nList - I List - II\nA Feeding the Grant by i Section 92 Estoppel\nB Doctrine of Subrogation ii Section 17\nC Doctrine of Accumulation iii Section 14\nD Rule against Perpetuity iv Section 43\nCodes:",
+  "options": {
+   "a": "a-4, b-1, c-2, d-3",
+   "b": "a-1, b-2, c-3, d-4",
+   "c": "a-3, b-4, c-2, d-1",
+   "d": "a-4, b-2, c-1, d-3"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 132,
+  "stem": "The provision regarding the doctrine of 'Substituted Security' is contained under which of the following Sections of the Transfer of Property Act?",
+  "options": {
+   "a": "Section 74",
+   "b": "Section 75",
+   "c": "Section 73",
+   "d": "Section 72"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 133,
+  "stem": "Consider the following statements regarding the distinction between 'lease' and licence:\n1. A lease can be assigned but a licence cannot be assigned\n2. Both lessee and licence holders can sue a trespasser in his own name.\n3. A lease is a transfer of an interest in land, whereas a licence does not create any interest in land.\n4. A lease cannot be revoked until the end of the term but a licence, subject to certain exceptions, can be revoked. Which of the above\nstatements is/are correct?",
+  "options": {
+   "a": "2, 3 and 4",
+   "b": "Only 4",
+   "c": "1 and 2",
+   "d": "1, 3 and 4 Ans."
+  },
+  "ans": null,
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 134,
+  "stem": "Writing and registration are not required in which one of the following mortgages?",
+  "options": {
+   "a": "Usufructuary mortgage",
+   "b": "Mortgage by deposit of title deeds",
+   "c": "Simple mortgage",
+   "d": "English mortgage Ans."
+  },
+  "ans": null,
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 135,
+  "stem": "Which of the following does not constitute exception to the rule against perpetuity?",
+  "options": {
+   "a": "A fund is bequeathed to next seven generations",
+   "b": "Where a property is transferred for the benefit of public",
+   "c": "It does not apply to vested to interest",
+   "d": "A lease with a covenant for renewal Ans."
+  },
+  "ans": null,
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 136,
+  "stem": "The literary meaning of lis pendens' is",
+  "options": {
+   "a": "a previous decision bars the subsequent filing of the suit",
+   "b": "a suit under consideration of any court of law",
+   "c": "an exception to doctrine of res judicata",
+   "d": "None of the above Ans."
+  },
+  "ans": null,
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 137,
+  "stem": "Which one of the following Sections of the Transfer of Property Act provides for the competency to transfer any immovable property?",
+  "options": {
+   "a": "Section 17",
+   "b": "Section 6",
+   "c": "Section 10",
+   "d": "Section 7 Ans."
+  },
+  "ans": null,
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 138,
+  "stem": "Under which Section of the Transfer of Property Act, there is restriction for accumulation of property beyond a certain period?",
+  "options": {
+   "a": "Section 17",
+   "b": "Section 14",
+   "c": "Section 20",
+   "d": "Section 25 Ans."
+  },
+  "ans": null,
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 139,
+  "stem": "The principle of 'Marshalling and Contribution' is a principle under the law of the Transfer of Property Act which relates to the matter of",
+  "options": {
+   "a": "deposit",
+   "b": "lease",
+   "c": "security",
+   "d": "gift Ans."
+  },
+  "ans": null,
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 140,
+  "stem": "Where a gift is made of a property, which is not in existence, which one of the following Sections of the Transfer of Property Act declares it void?",
+  "options": {
+   "a": "Section 124",
+   "b": "Section 125",
+   "c": "Section 126",
+   "d": "Section 127 Ans."
+  },
+  "ans": null,
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 141,
+  "stem": "The primary source of equity is",
+  "options": {
+   "a": "written law",
+   "b": "conscience",
+   "c": "custom",
+   "d": "judicial decisions Ans."
+  },
+  "ans": null,
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 142,
+  "stem": "The statutory recognition of the principles of equity is not found in the",
+  "options": {
+   "a": "Indian Contract Act, 1872",
+   "b": "Specific Relief Act, 1877",
+   "c": "Sale of Goods Act, 1930",
+   "d": "Indian Succession Act, 1925 Ans."
+  },
+  "ans": null,
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 143,
+  "stem": "\"Equity has three-fold jurisdiction exclusive, con current and auxiliary.\" This is said by",
+  "options": {
+   "a": "Maitland",
+   "b": "Story",
+   "c": "Austin",
+   "d": "Roscoe Pound Ans."
+  },
+  "ans": null,
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 144,
+  "stem": "English rules of equity",
+  "options": {
+   "a": "have been substantially incorporated by the Indian legislature",
+   "b": "have not at all been incorporated by the Indian legislature",
+   "c": "have been wholly incorporated by the Indian legislature",
+   "d": "have been partially incorporated by the Indian legislature Ans."
+  },
+  "ans": null,
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 145,
+  "stem": "A trust is extinguished in which of the following conditions?",
+  "options": {
+   "a": "When the trust, being revokable, is expressly revoked",
+   "b": "When its purpose is completely fulfilled",
+   "c": "When its purpose becomes unlawful",
+   "d": "All of the above Ans."
+  },
+  "ans": null,
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 146,
+  "stem": "'Breach of Trust' has been defined under which Section of the Indian Trust Act, 1882?",
+  "options": {
+   "a": "Section 2",
+   "b": "Section 3",
+   "c": "Section 6",
+   "d": "Section 10 Ans."
+  },
+  "ans": null,
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 147,
+  "stem": "Who among the following cannot create a trust?",
+  "options": {
+   "a": "A juristic person",
+   "b": "A minor",
+   "c": "An advocate",
+   "d": "A person of 21 years of age Ans."
+  },
+  "ans": null,
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 148,
+  "stem": "Recovery of specific immovable property may be made under Section 5 of the Specific Relief Act according to the.",
+  "options": {
+   "a": "Law of Code of Civil Procedure",
+   "b": "Law of Contract Act",
+   "c": "Law of Transfer of Property Act",
+   "d": "Law of Sale of Goods Ac Ans."
+  },
+  "ans": null,
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 149,
+  "stem": "The general principle on which the perpetual injunctions could be granted is contained in",
+  "options": {
+   "a": "Section 39",
+   "b": "Section 36",
+   "c": "Section 38",
+   "d": "Section 40 Ans."
+  },
+  "ans": null,
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 150,
+  "stem": "The relief by the way of mandatory injunction is",
+  "options": {
+   "a": "discretionary",
+   "b": "prohibitory",
+   "c": "mandatory",
+   "d": "None of the above Ans."
+  },
+  "ans": null,
+  "section": "",
+  "page": 14
+ }
+]

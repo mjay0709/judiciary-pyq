@@ -1,0 +1,1924 @@
+[
+ {
+  "qno": 1,
+  "stem": "\"Duchess of Kingstone's Case' is a leading case on the subject:",
+  "options": {
+   "a": "foreign judgement",
+   "b": "ex parte decree",
+   "c": "res judicata",
+   "d": "inherent powers of the courts"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 2,
+  "stem": "Explanation VII to Section 11 in the Code of Civil Procedure, 1908 was inserted by:",
+  "options": {
+   "a": "Code of Civil Procedure (Amendment) Act, 1976",
+   "b": "Code of Civil Procedure (Amendment) Act, 1999",
+   "c": "Code of Civil Procedure (Amendment) Act, 2002",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 3,
+  "stem": "Whether the pendency of a suit in a foreign court will preclude courts in India from trying a suit founded on the same cause of action?",
+  "options": {
+   "a": "Yes",
+   "b": "No",
+   "c": "Only the High Court can try",
+   "d": "Only the Supreme Court can try"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 4,
+  "stem": "Which of the following sections of the Code of Civil Procedure stipulate the provision for the place of institution of suit where local limit of jurisdiction of Courts are uncertain\"?",
+  "options": {
+   "a": "Section 18",
+   "b": "Section 21",
+   "c": "Section 24",
+   "d": "Section 27"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 5,
+  "stem": "Which of the following statements is not correct?",
+  "options": {
+   "a": "A decree may be partly preliminary and partly final.",
+   "b": "Every decree is appealable unless otherwise expressly provided.",
+   "c": "Every order is not appealable unless specified in the Code.",
+   "d": "A decree is a adjudication of a court of law while an order under the Code of Civil Procedure is not adjudication of a court of law."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 6,
+  "stem": "An agreement by which a person agrees to waive the benefit on any exemption under Section 60 of the Code of Civil Procedure is:",
+  "options": {
+   "a": "Valid",
+   "b": "Void",
+   "c": "Voidable",
+   "d": "Valid if reasonable"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 7,
+  "stem": "In Ghan Shyam Das Gupta V. Anant Kumar Sinha, AIR 1991 SC 2251, the Supreme Court explains:",
+  "options": {
+   "a": "Res judicata",
+   "b": "Res subjudice LAW-I",
+   "c": "Execution of decree",
+   "d": "Review"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 8,
+  "stem": "Which is not an instance of 'material irregularity' under Order 21, Rule 90 of the Code of Civil Procedure?",
+  "options": {
+   "a": "misdescription of the property in the proclamation",
+   "b": "sale after an order of stay of execution",
+   "c": "omission to hold sale at stated time and place",
+   "d": "omission to send a copy of the decree to the executing court"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 9,
+  "stem": "By the Amendment Act of 1976 in the Code of Civil Procedure, a specific provision has been made for the",
+  "options": {
+   "a": "set off",
+   "b": "cross-claims",
+   "c": "cross-decree",
+   "d": "counter-claim"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 10,
+  "stem": "Who is entitled to exemption from personal appearance in the court?",
+  "options": {
+   "a": "Bishop of the Church",
+   "b": "Sponker of the State Legislature Assembly",
+   "c": "Chairman of the State Legislative Council",
+   "d": "Judges of the High Court"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 11,
+  "stem": "Under Section 96 of the Code of Civil Procedure, the consent decree is:",
+  "options": {
+   "a": "appealable",
+   "b": "not appealable",
+   "c": "appealable to the High Court only",
+   "d": "appealable to the Supreme Court only"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 12,
+  "stem": "A Section 153-B of the Code of Civil Procedure contains the provision for:",
+  "options": {
+   "a": "classes of persons who cannot be arrested",
+   "b": "suits relating to matters concerning the family",
+   "c": "trial in open court",
+   "d": "attendance of witnesses confined"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 13,
+  "stem": "Who can apply for an injunction?",
+  "options": {
+   "a": "plaintiff only",
+   "b": "defendant only",
+   "c": "plaintiff and defendant",
+   "d": "None of these"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 14,
+  "stem": "Under Section 152 of the Code of Civil Procedure, the clerical mistakes can be corrected in:",
+  "options": {
+   "a": "judgements only",
+   "b": "decrees only",
+   "c": "judgements, decrees or orders",
+   "d": "orders only"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 15,
+  "stem": "In the exercise of inherent power, a court cannot:",
+  "options": {
+   "a": "extend time for payment of court foe",
+   "b": "override substantive rights of any party",
+   "c": "revive execution applications",
+   "d": "set aside an ex parte order passed against the party"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 16,
+  "stem": "Which is the incorrect statement regarding the execution of decree?",
+  "options": {
+   "a": "A decree does not become inexecutable on the death of the judgement debtor",
+   "b": "A court can execute a decree in respect of the property situated entirely outside its local jurisdiction",
+   "c": "An executing court has no power to question its legality",
+   "d": "The court which passed the decree may of its own motion send it for execution to any subordinate court of competent court"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 17,
+  "stem": "Under the Himachal Pradesh Courts Act, 1976, the Superintendent of District Court shall be appointed by:",
+  "options": {
+   "a": "High Court",
+   "b": "District Judge",
+   "c": "Additional District Judge",
+   "d": "Himachal Pradesh Public Service Commission"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 18,
+  "stem": "Under the Himachal Pradesh Courts Act, 1976, who can divide the Himachal Pradesh into Civil Districts?",
+  "options": {
+   "a": "High Court",
+   "b": "State Government",
+   "c": "Supreme Court",
+   "d": "Central Government"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 19,
+  "stem": "Cancellation of adhesive stamp can be done:",
+  "options": {
+   "a": "only by the person who affixes the adhesive stamp",
+   "b": "only by the person who execute the instrument bearing an adhesive stamp",
+   "c": "by the person who affixes the adhesive stamp to any instrument or by the person who execute the instrument bearing an adhesive stamp",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 20,
+  "stem": "Under the Indian Stamp Act, 1899, the duty shall be liable in transfer",
+  "options": {
+   "a": "registered ownership of securities from a person to a depository",
+   "b": "registered ownership of securities from a depository to a beneficial owner",
+   "c": "beneficial ownership of units of a Mutual Fund",
+   "d": "beneficial ownership of shares of a Company"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 21,
+  "stem": "Section 23 A of the Indian Stamp Act, 1899, deals instruments connected with:",
+  "options": {
+   "a": "sale of marketable securities",
+   "b": "mortgages of marketable securities",
+   "c": "lease of marketable securities",
+   "d": "sale, lease and mortgage of marketable securities"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 22,
+  "stem": "Impressed stamps include:",
+  "options": {
+   "a": "labels affixed by the proper authority",
+   "b": "labels impressed by the proper authority",
+   "c": "labels affixed and impressed by the proper authority",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 23,
+  "stem": "Whether the 'guarantees agreements' fall within the purview of sub-section (1) of the section 4 of the Indian Stamp Act, 1899?",
+  "options": {
+   "a": "Yes",
+   "b": "No",
+   "c": "Depend upon the parties",
+   "d": "Depend upon the guarantor"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 24,
+  "stem": "Under the Indian Stamp Act, 1899, in case of a conveyance, in the absence of any agreement to the contrary, the expenses for providing proper stamps shall be borne by:",
+  "options": {
+   "a": "grantee",
+   "b": "grantor",
+   "c": "grantor and grantee",
+   "d": "None of these"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 25,
+  "stem": "All instruments chargeable with duty and executed by any person in India shall be stamped:",
+  "options": {
+   "a": "only before execution",
+   "b": "only at the time execution",
+   "c": "before or at the time of execution",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 26,
+  "stem": "Which section of the Indian Stamp Act, 1899 contains 'special provision as to unstamped receipts?",
+  "options": {
+   "a": "Section 32",
+   "b": "Section 33",
+   "c": "Section 34",
+   "d": "Section 35"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 27,
+  "stem": "In determining the amount of compensation under Section 21 of the Specific Relief Act, 1963, the court shall be guided by the principles specified in:",
+  "options": {
+   "a": "Section 73 of the Indian Contract Act, 1872",
+   "b": "Section 74 of the Indian Contract Act, 1872",
+   "c": "Section 75 of the Indian Contract Act, 1872",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 28,
+  "stem": "Temporary injunctions under Section 37 of the Specific Relief Act, 1963 is regulated by:",
+  "options": {
+   "a": "Code of Civil Procedure",
+   "b": "Indian Contract Act",
+   "c": "Criminal Procedure Code",
+   "d": "Transfer of Property Act"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 29,
+  "stem": "Under the Specific Relief Act, 1963, the ground of rectification of instruments",
+  "options": {
+   "a": "coercion",
+   "b": "mutual mistake",
+   "c": "misrepresentation",
+   "d": "undue-influence"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 30,
+  "stem": "Section 13 of the Specific Relief Act, 1963 applies to:",
+  "options": {
+   "a": "movable property only",
+   "b": "immovable property only",
+   "c": "movable and immovable property",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 31,
+  "stem": "Under Section 12(2) of the Specific Relief Act, 1963, the part performance of a contract can be enforced by:",
+  "options": {
+   "a": "only by the defaulting party",
+   "b": "only by the non-defaulting party",
+   "c": "both the defaulting party and the non- defaulting party",
+   "d": "None of the above"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 32,
+  "stem": "Section 34 of the Specific Relief Act, grants the declaration of:",
+  "options": {
+   "a": "legal character only",
+   "b": "any right to property only",
+   "c": "legal character or any right to any property",
+   "d": "none of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 33,
+  "stem": "\"Alternate prayer for rescision in suit for specific performance is provided in the Specific Relief Act, 1963 in:",
+  "options": {
+   "a": "Section 28",
+   "b": "Section 29",
+   "c": "Section 30",
+   "d": "Section 31"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 34,
+  "stem": "Section 20 of the Specific Relief Act, 1963 contains the provision regarding:",
+  "options": {
+   "a": "discretion as to decreeing specific performance",
+   "b": "power to award compensation",
+   "c": "power to grant relief for possession",
+   "d": "power to grant relief for refund of earnest money"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 35,
+  "stem": "The Indian Evidence Act applies to:",
+  "options": {
+   "a": "affidavits",
+   "b": "departmental proceedings",
+   "c": "arbitration proceedings",
+   "d": "an inquiry to determine a jural relation between persons"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 36,
+  "stem": "Which section of the Indian Evidence Act, 1872 is substituted for the old section by the Information Technology Act, 2000?",
+  "options": {
+   "a": "Section 22",
+   "b": "Section 39",
+   "c": "Section 81",
+   "d": "Section 85"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 37,
+  "stem": "Which of the following sections of the Indian Evidence Act deals only civil cases?",
+  "options": {
+   "a": "Section 20",
+   "b": "Section 21",
+   "c": "Section 22",
+   "d": "Section 23"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 38,
+  "stem": "What is not correct regarding 'admission'?",
+  "options": {
+   "a": "Admission may be documentary",
+   "b": "All confessions are admissions but all admissions are not confessions",
+   "c": "Admission relates to a civil transaction only",
+   "d": "Admission may be proved against the representative in interest of the maker"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 39,
+  "stem": "The case of Budhsen Vs. State of U.P., AIR 1970, S.C. 1321 is related to:",
+  "options": {
+   "a": "Identification parades",
+   "b": "Dying declaration",
+   "c": "Documentary evidence",
+   "d": "Burden of proof"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 40,
+  "stem": "What is correct in reference to dying declaration?",
+  "options": {
+   "a": "It is a weaker kind of evidence",
+   "b": "It cannot form basis of conviction without corroboration",
+   "c": "It stands on the same footing as other types of evidence",
+   "d": "It is by verbal statement only"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 41,
+  "stem": "Which of the following is not exception to the rule against hearsay?",
+  "options": {
+   "a": "Admissions",
+   "b": "Entries in public records",
+   "c": "Statements contained in public documents",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 42,
+  "stem": "Section 114 of the Indian Evidence Act deals with:",
+  "options": {
+   "a": "presumption of facts",
+   "b": "rebuttable presumption of law",
+   "c": "irrebuttable presumption of law",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 43,
+  "stem": "Section 108 of the Indian Evidence Act provides presumption for:",
+  "options": {
+   "a": "Life",
+   "b": "Marriage",
+   "c": "Death",
+   "d": "Legitimacy"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 44,
+  "stem": "A dumb witness who gives his evidence by writing in open court is:",
+  "options": {
+   "a": "not admissible as evidence",
+   "b": "oral evidence",
+   "c": "documentary evidence",
+   "d": "None of these"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 45,
+  "stem": "Section 13 of the Indian Evidence Act applies to:",
+  "options": {
+   "a": "public and private rights",
+   "b": "public rights only",
+   "c": "private rights only",
+   "d": "None of these"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 46,
+  "stem": "In the case of State of Bombay Ve. Kathi Kalu, AIR 1961, SC 1908, the Supreme Court judge the validity of:",
+  "options": {
+   "a": "Section 68 of the Indian Evidence Act",
+   "b": "Section 73 of the Indian Evidence Act",
+   "c": "Section 79 of the Indian Evidence Act",
+   "d": "Section 88 of the Indian Evidence Act."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 47,
+  "stem": "In which case it was held that 'identification parades' do not contravene Article 20(3) of the Constitution of India, which requires that no CIVIL\n51. In which of the following cases the Supreme Court held that even the wife of a void marriage is entitled to maintenance?",
+  "options": {
+   "a": "Amarjit Kaur Vs. Harbhajan Singh (2003)10 SCC 228",
+   "b": "Nirmala Devi Vs. Ram Dass (2001)2 SCC4",
+   "c": "Chand Dhawan Vs. Jawahar Lal Dhawan (1993)3 SCC 406",
+   "d": "Ramesh Chandra Vs. Veena Kausal AIR 1976 SC 1807"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 5,
+  "tail": "52.   Find correct answer using codes given below: Assertion (A): \"Option of puberty\" is an easy process to repudiate the marriage under Hindu Reason (R): \"Option of puberty\" is not an easy process to repudiate the marriage under Muslim Codes: (a) 'A' is correct but 'R' is incorrect (b) 'A' and 'R' both are correct (c) 'R' is correct but 'A' is not correct (d) (a) and (b) both are not correct accu"
+ },
+ {
+  "qno": 48,
+  "stem": "By which 'Amendment' Section 113-A was inserted in the Indian Evidence Act?",
+  "options": {
+   "a": "Dowry Prohibition (Amendment) Act, 1986",
+   "b": "The Information Technology Act, 2000",
+   "c": "Criminal Law (Amendment) Act, 1986",
+   "d": "Criminal Law (Amendment) Act, 1983"
+  },
+  "ans": "d",
+  "section": "Law",
+  "page": 5
+ },
+ {
+  "qno": 49,
+  "stem": "Under Sec. 45 of the Indian Evidence Act, the opinion of Expert cannot be on the question of:",
+  "options": {
+   "a": "Foreign Law",
+   "b": "Science",
+   "c": "Indian Law",
+   "d": "Art"
+  },
+  "ans": "d",
+  "section": "Law",
+  "page": 5
+ },
+ {
+  "qno": 50,
+  "stem": "Under Sec. 44 of the Indian Evidence Act, evidence of judgement, order or decree can be challenged on the ground of:",
+  "options": {
+   "a": "Fraud Only",
+   "b": "Collusion Only",
+   "c": "Incompetence of the court only",
+   "d": "Fraud or collusion or incompetence of the court"
+  },
+  "ans": "d",
+  "section": "Law",
+  "page": 5,
+  "tail": "LAW-II Ans. b"
+ },
+ {
+  "qno": 53,
+  "stem": "Find correct answer using codes given below:\nAssertion (A): Srutis and Smritis form the greatest treasure house of Hinduism\nReason (R): Srutis and Smritis are considered immemorial timeless and eternal\nCodes:",
+  "options": {
+   "a": "Both 'A' and 'R' are true but \"R' is not the correct explanation of 'A'",
+   "b": "Both 'A' and 'R' are true but is correct explanation of 'A'",
+   "c": "'A' is true, but 'R' is false",
+   "d": "'A' is false but R' is true"
+  },
+  "ans": "b",
+  "section": "Law",
+  "page": 5
+ },
+ {
+  "qno": 54,
+  "stem": "The junior widow has adopted a child without the consent of senior widow before HA & M Act 1956. Decide the adoption:",
+  "options": {
+   "a": "Valid",
+   "b": "Void",
+   "c": "Voidable",
+   "d": "None of these"
+  },
+  "ans": "c",
+  "section": "Law",
+  "page": 5
+ },
+ {
+  "qno": 55,
+  "stem": "In which states, where a widow may adopt a child without an express authority from her husband, before HA and M Act, 1956?",
+  "options": {
+   "a": "Orissa and Andhra Pradesh",
+   "b": "Madras and Bombay",
+   "c": "Bihar and Madhya Pradesh",
+   "d": "U.P. and Himachal Pradesh"
+  },
+  "ans": "b",
+  "section": "Law",
+  "page": 7
+ },
+ {
+  "qno": 56,
+  "stem": "Daughter has become a coparcenary by virtue of the Hindu Succession (Amendment) Act, 2006 under:",
+  "options": {
+   "a": "Section 5 of HS (Amendment) Act, 2005",
+   "b": "Section 6 of HS (Amendment) Act, 2005",
+   "c": "Section 6(1) of HS (Amendment) Act, 2005",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "Law",
+  "page": 7
+ },
+ {
+  "qno": 57,
+  "stem": "Partition can be re-opined, under what circumstances?",
+  "options": {
+   "a": "Removal of disability",
+   "b": "Fraud",
+   "c": "After son born",
+   "d": "All of these"
+  },
+  "ans": "d",
+  "section": "Law",
+  "page": 7
+ },
+ {
+  "qno": 58,
+  "stem": "Mitakshara Commentary was written by whom?",
+  "options": {
+   "a": "Jimuthvahna",
+   "b": "Vijnanshawra (Vijnavalkya)",
+   "c": "Chintamony",
+   "d": "None of these"
+  },
+  "ans": "b",
+  "section": "Law",
+  "page": 7
+ },
+ {
+  "qno": 59,
+  "stem": "A' marries 'B' the widow of his elder brother under Hindu Law. The marriage",
+  "options": {
+   "a": "Valid",
+   "b": "Void",
+   "c": "Voidable",
+   "d": "None of these"
+  },
+  "ans": "b",
+  "section": "Law",
+  "page": 7
+ },
+ {
+  "qno": 60,
+  "stem": "In ancient 'Hindu Marriage', which one is approved form of marriage?",
+  "options": {
+   "a": "Brahma",
+   "b": "Davia",
+   "c": "Prajapatya",
+   "d": "Asura"
+  },
+  "ans": "a",
+  "section": "Law",
+  "page": 7
+ },
+ {
+  "qno": 61,
+  "stem": "'A' contract may be vitiated by\n(i) Fraud\n(ii) Mistake\n(iii) Frustration\n(iv) Unduc influence Find correct answer using codes;",
+  "options": {
+   "a": "Only (i) is correct",
+   "b": "only (i) and (ii) are correct",
+   "c": "Only (i), (ii) and (iii) are correct",
+   "d": "All are correct"
+  },
+  "ans": "d",
+  "section": "Law",
+  "page": 7
+ },
+ {
+  "qno": 62,
+  "stem": "Essentials of valid contract is:",
+  "options": {
+   "a": "Meeting of Mind",
+   "b": "Meeting of Parties",
+   "c": "Meeting to discuss consideration",
+   "d": "Meeting to discuss proposal and acceptance"
+  },
+  "ans": "a",
+  "section": "Law",
+  "page": 7
+ },
+ {
+  "qno": 63,
+  "stem": "Tender is:",
+  "options": {
+   "a": "An offer",
+   "b": "An invitation to offer",
+   "c": "A counteroffer",
+   "d": "A promise"
+  },
+  "ans": "b",
+  "section": "Law",
+  "page": 7
+ },
+ {
+  "qno": 64,
+  "stem": "An agreement not enforceable by law ls stated to be void, under:\n(1) Section 2(d) of Contract Act\n(b) Section 2(c) of Contract Act\n(c) Section 20 of Contract Act\n(d) Section 2(g) of Contract Act",
+  "options": {},
+  "ans": "d",
+  "section": "Law",
+  "page": 7
+ },
+ {
+  "qno": 65,
+  "stem": "Get correct answer using codes given below:\nAssertion (A): A proposal, when accepted, results in an agreement.\nReason (R): It is only after the acceptance of the proposal that a contract between the two parties can arise.\nCodes:",
+  "options": {
+   "a": "Both 'A' and 'R' are true and 'R' la correct explanation of 'A",
+   "b": "Both 'A' and 'R' are true and 'R' is not correct explanation of 'A'",
+   "c": "'A' is true, but 'R' is false",
+   "d": "\"A\" is false but \"R' is true"
+  },
+  "ans": "a",
+  "section": "Law",
+  "page": 7
+ },
+ {
+  "qno": 66,
+  "stem": "Match Liat I with List II and select the correct answer by using the codes given below the lists:\nList I List II\ni. Chandra Das Mushib VS. A. Fraud Ganga Prasad Das Mushib\nii. Mithu Lal Nayak VS. LIC B. Undue of India influence\niii. Satyabrata Ghose VS. C. Waiver Mugneeram Bangur\niv. Jagad Bandhu Chatterjee D. Frustration VS. Nilma Rani of contract Code",
+  "options": {
+   "a": "i-B, ii-A, iii-D, iv-C",
+   "b": "i-A, ii-D, iii-C, iv-B",
+   "c": "i-D, ii-A, iii-B, iv-C",
+   "d": "i-A, ii-C, iii-B, iv-D"
+  },
+  "ans": "a",
+  "section": "Law",
+  "page": 7
+ },
+ {
+  "qno": 67,
+  "stem": "Match List I with List II and select the correct answer by using the codes given below the lists:\nList I List II\ni. Agreements in A. Section 28 restraint of legal proceeding\nii. Agreement in restraint B. Section 31 of Marriage\niii. 'Wagering Contract C. Section 26\niv. Contingent Contract D. Section 30 Code",
+  "options": {
+   "a": "i-D, ii-A, iii-C, iv-B",
+   "b": "i-A, ii-D, iii-B, iv-C",
+   "c": "i-A, ii-B, iii-D, iv-C",
+   "d": "i-D, ii-B, iii-C, iv-A"
+  },
+  "ans": "b",
+  "section": "Law",
+  "page": 7
+ },
+ {
+  "qno": 68,
+  "stem": "Arrange the following concepts in sequence in which they occur, using codes given below:\n(i) Offer\n(ii) Acceptance\n(iii) Damage\n(iv) Damages Code",
+  "options": {
+   "a": "(iv) (iii) (ii) (i)",
+   "b": "(i) (ii) (iv) (iii)",
+   "c": "(i) (iv) (ii) (iii)",
+   "d": "(i) (ii) (iii) (iv)"
+  },
+  "ans": "d",
+  "section": "Law",
+  "page": 8
+ },
+ {
+  "qno": 69,
+  "stem": "An agreement not pursue legal remedies but to refer the dispute to the arbitrator under Section 28 of Contract Act is:",
+  "options": {
+   "a": "Valid",
+   "b": "Void",
+   "c": "Voidable",
+   "d": "Unenforceable"
+  },
+  "ans": "a",
+  "section": "Law",
+  "page": 8
+ },
+ {
+  "qno": 70,
+  "stem": "Goods displayed in a shop with a price tag is a/an:",
+  "options": {
+   "a": "Offer",
+   "b": "Invitation to offer",
+   "c": "Counter-offer",
+   "d": "None of these"
+  },
+  "ans": "b",
+  "section": "Law",
+  "page": 8
+ },
+ {
+  "qno": 71,
+  "stem": "Match List I with List II and select the correct answer by using the codes given below the lists:\nList I List II\ni. Subrogation A. Section 94\nii. Rights of mesne B. Section 126 mortgagee\niii. Universal done C. Section 92\niv. Revocation of gift D. Section 128 Code",
+  "options": {
+   "a": "i-C, ii-D, iii-A, iv-B",
+   "b": "i-D, ii-C, iii-B, iv-A",
+   "c": "i-B, ii-D, iii-A, iv-C",
+   "d": "i-A, ii-B, iii-D, iv-C"
+  },
+  "ans": "c",
+  "section": "Law",
+  "page": 8
+ },
+ {
+  "qno": 72,
+  "stem": "Universal donee is defined under:",
+  "options": {
+   "a": "Section 127 TPA",
+   "b": "Section 126 TPA",
+   "c": "Section 125 TPA",
+   "d": "Section 128 TPA"
+  },
+  "ans": "d",
+  "section": "Law",
+  "page": 8
+ },
+ {
+  "qno": 73,
+  "stem": "In which of the following cases, the Supreme Court had held that \"There is no ban on the transfer of interest in favour of an unborn person. Section 20 permits an interest being created for the benefit of an unborn person who acquires interest upon his birth.\"",
+  "options": {
+   "a": "F.M. Devaru Ganapathi Bhai Vs. P.Ganapathi Bhai AIR 2004 SC 2665",
+   "b": "Rajes Kanta Roy Vs. Santi Debi AIR 1957 SC 255",
+   "c": "Rukhamanbai Vs. Shivaram AIR 1981 SC 881",
+   "d": "Kokilambal Vs. N. Raman AIR 2005 SC 2468"
+  },
+  "ans": "a",
+  "section": "Law",
+  "page": 8
+ },
+ {
+  "qno": 74,
+  "stem": "'A' transfers property to 'B' in trust for 'C' and directs 'B' to give possession of the property to 'C' when he attains the age of C is entitled to possession at the age of 18 years, under Section:",
+  "options": {
+   "a": "S. 25 TP Act",
+   "b": "S. 21 TP Act",
+   "c": "S. 19 TP Act",
+   "d": "S. 18 TP Act"
+  },
+  "ans": "c",
+  "section": "Law",
+  "page": 8
+ },
+ {
+  "qno": 75,
+  "stem": "'A' settled property in favour of 'B' authorising him to collect rent of his house, A created in favour of 'B' is",
+  "options": {
+   "a": "Vested interest",
+   "b": "No vested interest",
+   "c": "Contingent interest",
+   "d": "None of these"
+  },
+  "ans": "b",
+  "section": "Law",
+  "page": 8
+ },
+ {
+  "qno": 76,
+  "stem": "Match the List I with List II and select the answer with the help of codes given below:\nList I (Name of the case) List II (Sections TPA)\ni. Kokilambal Vs. N. A. Section 14 Raman AIR 2005 S.C. 2468\nii. John Vallamattom Vs. B. Section 13 Union of India AIR 2003 S.C. 2902\niii. Kempraj Vr. Barton C. Section 19 Son & Co. AIR 1970 S.C. 1872\niv. Gavaru Ganapathi Bhai D. Section 18\nV.Ganapathi Bhai AIR 2004 S.C. 2665 Codes Code",
+  "options": {
+   "a": "i-b, ii-c, iii-d, iv-a",
+   "b": "i-a, ii-b, iii-c, iv-d",
+   "c": "i-d, ii-c, iii-a, iv-b",
+   "d": "i-c, ii-d, iii-a, iv-b"
+  },
+  "ans": "d",
+  "section": "Law",
+  "page": 8
+ },
+ {
+  "qno": 77,
+  "stem": "A gift was made by a Hindu to his grandson 'K' who was in existence at the date of the gift, and \"S' grandson who might be born after the date of the gift; and P is born in fact after the date of the gift? Who will have the capacity to take the gift?",
+  "options": {
+   "a": "\"S' will take the gift",
+   "b": "K will take the gift",
+   "c": "\"P\" will take the gift",
+   "d": "None of these"
+  },
+  "ans": "b",
+  "section": "Law",
+  "page": 8
+ },
+ {
+  "qno": 78,
+  "stem": "In Section 6 clause (dd) was added:",
+  "options": {
+   "a": "By the Amending Act, 1900",
+   "b": "By the Amending Act, 1929",
+   "c": "By the Amending Act, 2002",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "Law",
+  "page": 8
+ },
+ {
+  "qno": 79,
+  "stem": "Where the property of a deceased Mohammedan was inherited by A, B, C grandsons and W. and X daughters. The grandsons took possession of the whole property, entered it in their own names in the 'Khatoni' Register, and two years later Mortgaged it. The daughters first heard of the Mortgage when the Mortgagee brought the property to sale und although it does not appear that they had husbands to protect their interest, there was held:",
+  "options": {
+   "a": "Covered under Section 41 TP Act",
+   "b": "Covered under Section 43 TP Act",
+   "c": "Barred by Section 43 TP Act",
+   "d": "Barred by Section 41 TP Act"
+  },
+  "ans": "d",
+  "section": "Law",
+  "page": 8
+ },
+ {
+  "qno": 80,
+  "stem": "The amendments made the Amending Act of 1929, both under the TP Act as well as the Registration Act, 1908, to even unregistered documents for the purpose of Section 53-A have now been withdrawn by the amendments made by the Registration and other related laws (Amendment) Act, 2001, which has come into force with effect from:",
+  "options": {
+   "a": "First September, 2001",
+   "b": "23rd September 2001",
+   "c": "26th September, 2001",
+   "d": "24th September, 2001"
+  },
+  "ans": "d",
+  "section": "Law",
+  "page": 9
+ },
+ {
+  "qno": 81,
+  "stem": "The Limitation (Amendment) Act, 1969 came with effect from the date:",
+  "options": {
+   "a": "25th March, 1969",
+   "b": "23rd March, 1969",
+   "c": "26th March, 1969",
+   "d": "24th March, 1969"
+  },
+  "ans": "c",
+  "section": "Law",
+  "page": 9
+ },
+ {
+  "qno": 82,
+  "stem": "The Limitation Act, 1963 extend to Sikkim and came into force on:",
+  "options": {
+   "a": "1st January, 1981",
+   "b": "1st September, 1984",
+   "c": "24th August 1984",
+   "d": "23rd August, 1984"
+  },
+  "ans": "c",
+  "section": "Law",
+  "page": 9
+ },
+ {
+  "qno": 83,
+  "stem": "On the third Law Commission recommendations the Limitation Bill was introduced in the Lok Sabha on 23rd December, 1960. But it lapsed on account of dissolution of the Lok Sabha. It was again introduced in parliament in the year:",
+  "options": {
+   "a": "1961",
+   "b": "1968",
+   "c": "1962",
+   "d": "1963"
+  },
+  "ans": "d",
+  "section": "Law",
+  "page": 9
+ },
+ {
+  "qno": 84,
+  "stem": "Match List I with List II and select the correct answer by using the codes given below the lists:\nList I List II\ni. Effect A. Section 24 acknowledgment in writing\nii. Continuing wrong B. Section 25\niii. Acquisition of C. Section 18 easement by prescription\niv. Computation of time D. Section 22 Code",
+  "options": {
+   "a": "i-D, ii-C, iii-A, iv-B",
+   "b": "i-A, ii-C, iii-B, iv-D",
+   "c": "i-B, ii-D, iii-A, iv-C",
+   "d": "i-C, ii-D, iii-B, iv-A"
+  },
+  "ans": "a",
+  "section": "Law",
+  "page": 9
+ },
+ {
+  "qno": 85,
+  "stem": "Match the List I with List II and select the correct answer by using the codes given below the lists:\nList I List II\ni. Section 5 A. When the court closed limitation act period expired\nii. Section 3 B. Disability of one several limitation act persons\niii. Section 4 C. Condonation of delay limitation act\niv. Section 7 D. Bar of limitation limitation act Code",
+  "options": {
+   "a": "i-A, ii-B, iii-D, iv-C",
+   "b": "i-B, ii-C, iii-A, iv-D",
+   "c": "i-C, ii-D, iii-A, iv-B",
+   "d": "i-D, ii-C, iii-B, iv-A"
+  },
+  "ans": "c",
+  "section": "Law",
+  "page": 9
+ },
+ {
+  "qno": 86,
+  "stem": "The limitation period from the date of the ex-parte decree is:",
+  "options": {
+   "a": "60 days",
+   "b": "90 days",
+   "c": "120 days",
+   "d": "30 days"
+  },
+  "ans": "d",
+  "section": "Law",
+  "page": 9
+ },
+ {
+  "qno": 87,
+  "stem": "Match List I with List II and sclect the correct answer by using the codes given below the lists:\nList I (Name of the List II (Sections) case)\ni. Krishna Murthy S. A. Exclusion of Setlur V: O.V. time in legal Narsimha Setty proceedings (2007)3SCC.569\nii. Tilak Ram Vs. Nathu B. Suit for (1967) S.C. 935 possession\niii. State of Uttar C. Acknowledgment Pradesh Vs. Maharaja Narain AIR (1968) S.C. 960\niv. Darshan Singh Vs. D. Adverse Gurdeep Singh AIR possession 1995 S.C.75 Code",
+  "options": {
+   "a": "i-C, ii-D, iii-B, iv-A",
+   "b": "i-A, ii-B, iii-D, iv-C",
+   "c": "i-B, ii-C, iii-D, iv-A",
+   "d": "i-C, ii-B, iii-A, iv-D"
+  },
+  "ans": "a",
+  "section": "Law",
+  "page": 9
+ },
+ {
+  "qno": 88,
+  "stem": "In which of the following the Supreme Court held that \"The expression 'sufficient cause\" should be considered with pragmatics in justice-oriented approach rather than the technical detection of sufficient cause for explaining every day's delay.\"",
+  "options": {
+   "a": "Darshan Singh V8. Gurdeep Singh AIR 1995 S.C.75",
+   "b": "State (NCT of Delhi) Vs. Ahmad Jaan (2008)10 JT179",
+   "c": "Udnyan Chinubhai Vs. R.C. Bali AIR 1977 S.C. 2319",
+   "d": "Anandilal Vs. Ram Narain ATR 1984 S.C. 1383"
+  },
+  "ans": "b",
+  "section": "Law",
+  "page": 9
+ },
+ {
+  "qno": 89,
+  "stem": "Where the judgement debtor has, by fraud or force, prevented the execution of a decree or order within the period of limitation on the application of the Judgment debtor made after the expiry of the said period, the court may extend the time for execution of decree provided such application is made within one year from the date of the discovery of fraud under Section:",
+  "options": {
+   "a": "Section 17(2) of the TP Act",
+   "b": "Section 18(2) of the TP Act",
+   "c": "Section 15(3) of the TP Act",
+   "d": "Section 1565) of the TP Act."
+  },
+  "ans": "a",
+  "section": "Law",
+  "page": 9
+ },
+ {
+  "qno": 90,
+  "stem": "In which of the following cases, the Supreme Court held that 'a suit for damages for wrongful detention of goods is based on different footing vis-a-vis continuing Wrong. The period of limitation would run from time when property wrongfully taken.'",
+  "options": {
+   "a": "Sankar Dostidar Vs. Banjula Dostidar AIR 2007 S.C. 514",
+   "b": "Tilak Ram Vs. Nathu AIR 1967 SC 935",
+   "c": "Bondar Singh Vs. Nihal Singh (2003)4 SCC 161",
+   "d": "Asian Resorts Ltd. Vs. Usha Bre Co. Ltd. AIR 2002 SC 55"
+  },
+  "ans": "a",
+  "section": "Law",
+  "page": 10
+ },
+ {
+  "qno": 91,
+  "stem": "Under the H.P. Urban Rent Control Act, 1987, which Court has the power to transfer proceedings:",
+  "options": {
+   "a": "Supreme Court",
+   "b": "High Court",
+   "c": "District Court",
+   "d": "All of these Courts"
+  },
+  "ans": "b",
+  "section": "Law",
+  "page": 10
+ },
+ {
+  "qno": 92,
+  "stem": "Under which of the following sections the residential building converted into a non- residential building?",
+  "options": {
+   "a": "Section 13, HPURC Act",
+   "b": "Section 14, HPURC Act",
+   "c": "Section 12, HPURC Act",
+   "d": "Section 11. HPURC Act"
+  },
+  "ans": "c",
+  "section": "Law",
+  "page": 10
+ },
+ {
+  "qno": 93,
+  "stem": "\"Every Landlord shall be bound to keep the building or rented land in good and tenantable repairs\"; under which section of H.P. Urban Rent Control Act, 1971?",
+  "options": {
+   "a": "Section 13(3) of the Act",
+   "b": "Section 13(1) of the Act",
+   "c": "Section 10(2) of the Act",
+   "d": "Section 11(3) of the Act"
+  },
+  "ans": "b",
+  "section": "Law",
+  "page": 10
+ },
+ {
+  "qno": 94,
+  "stem": "How many Schedules are there in H.P. Urban Rent Control Act?",
+  "options": {
+   "a": "1 (one)",
+   "b": "2 (two)",
+   "c": "4 (four)",
+   "d": "3 (three)"
+  },
+  "ans": "b",
+  "section": "Law",
+  "page": 10
+ },
+ {
+  "qno": 95,
+  "stem": "\"The Landlord shall not claim or receive any premium or other like sum in addition to fair rent or any rent in excess of such fair rent, but the landlord may stipulate for and receive in advance an amount not exceeding one month rent\", provided under:",
+  "options": {
+   "a": "Section 813) of the Act",
+   "b": "Section 5(1)(a) of the Act",
+   "c": "Section 5(4c) of the Act",
+   "d": "Section 7(1)(a) of the Act"
+  },
+  "ans": "d",
+  "section": "Law",
+  "page": 10
+ },
+ {
+  "qno": 96,
+  "stem": "In which of the following cases are related to H.P. Urban Rent Control Act?",
+  "options": {
+   "a": "Ram Murthi Vs. Bhole Nath",
+   "b": "Santosh Mehta Vs. Om Prakash & others",
+   "c": "Both (a) and (b)",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "Law",
+  "page": 10
+ },
+ {
+  "qno": 97,
+  "stem": "On which date HP Urban Rent Control Act came into force?",
+  "options": {
+   "a": "17th November, 1971",
+   "b": "26th January, 1971",
+   "c": "17th November, 1987",
+   "d": "26th January, 1987"
+  },
+  "ans": "a",
+  "section": "Law",
+  "page": 10
+ },
+ {
+  "qno": 98,
+  "stem": "Match List I with List II and select the correct answer by using the codes given below the lists:\nList I List II (Sections)\ni. Tenant A. Section 23\nii. Scheduled building B. Section 16\niii. Leases pf vacant C. Section 2(i) buildings\niv. Execution of orders D. Section 2(h) Code",
+  "options": {
+   "a": "i-D, ii-C, iii-A, iv-B",
+   "b": "i-A, ii-B, iii-D, iv-C",
+   "c": "i-C, ii-A, iii-B, iv-D",
+   "d": "i-A, ii-C, iii-D, iv-B"
+  },
+  "ans": "a",
+  "section": "Law",
+  "page": 10
+ },
+ {
+  "qno": 99,
+  "stem": "Which of the following Sections of the H.P. Urban Rent Control Act, 1971 Prescribes penalties for the contravention of the provisions of Section 10, 11, 12 or 24 the Act, 1971?",
+  "options": {
+   "a": "Section 30",
+   "b": "Section 31",
+   "c": "Section 25",
+   "d": "Section 28"
+  },
+  "ans": "c",
+  "section": "Law",
+  "page": 10
+ },
+ {
+  "qno": 100,
+  "stem": "Under which Sections of the H.P. Urban Rent Control Act, 1987, Power to summon and enforce attendance of witnesses?",
+  "options": {
+   "a": "Section 26",
+   "b": "Section 28",
+   "c": "Section 25",
+   "d": "Section 27"
+  },
+  "ans": "c",
+  "section": "Law",
+  "page": 10,
+  "tail": "CRIMINAL"
+ },
+ {
+  "qno": 101,
+  "stem": "Which one of the following Sections of the Wildlife (Protection) Act, 1972 deals with the power of Central Government to declare areas as sanctuaries or National Park?",
+  "options": {
+   "a": "Section 35",
+   "b": "Section 36A",
+   "c": "Section 38A",
+   "d": "Section 38B"
+  },
+  "ans": "a",
+  "section": "Law",
+  "page": 12
+ },
+ {
+  "qno": 102,
+  "stem": "The licence for the possession of arm with which an offence was committed against the Wildlife (Protection) Act, 1972 may be cancelled by the court on conviction of such person and he shall not be eligible for a licence for a period of:",
+  "options": {
+   "a": "One year from the date of conviction",
+   "b": "Two years from the date of conviction",
+   "c": "Three years from the date of conviction",
+   "d": "Five years from the date of conviction"
+  },
+  "ans": "d",
+  "section": "Law",
+  "page": 12
+ },
+ {
+  "qno": 103,
+  "stem": "Experts or professionals appointed under Clause\n(d) of Sub-section (2) of Section 38 L of the Wildlife (Protection) Act shall hold office not exceeding:",
+  "options": {
+   "a": "Five years",
+   "b": "Three years",
+   "c": "Two years",
+   "d": "One year"
+  },
+  "ans": "b",
+  "section": "Law",
+  "page": 12
+ },
+ {
+  "qno": 104,
+  "stem": "Meat under the Wildlife (Protection) Act does not include:",
+  "options": {
+   "a": "Blood",
+   "b": "Bones",
+   "c": "Vermin",
+   "d": "Flesh"
+  },
+  "ans": "d",
+  "section": "Law",
+  "page": 12
+ },
+ {
+  "qno": 105,
+  "stem": "Which one of the following Sections of the Wildlife (Protection) Act, 1972 deals with the protection of sanctuary?",
+  "options": {
+   "a": "Section 18",
+   "b": "Section 18A",
+   "c": "Section 18B",
+   "d": "Section 24"
+  },
+  "ans": "b",
+  "section": "Law",
+  "page": 12
+ },
+ {
+  "qno": 106,
+  "stem": "Which one of the following Sections of the Indian Forest Act, 1927 deals with the formation of Village Forest?",
+  "options": {
+   "a": "Section 28",
+   "b": "Section 30",
+   "c": "Section 31",
+   "d": "Section 32"
+  },
+  "ans": "a",
+  "section": "Law",
+  "page": 12
+ },
+ {
+  "qno": 107,
+  "stem": "A person who commits an offence under Section 33 of the Indian Forest Act, 1927 shall be punishable with imprisonment for a term which may extend to",
+  "options": {
+   "a": "Sixth months",
+   "b": "One year",
+   "c": "Two years",
+   "d": "Three years"
+  },
+  "ans": "c",
+  "section": "Law",
+  "page": 12
+ },
+ {
+  "qno": 108,
+  "stem": "Whenever, it is decided to constitute any land as a reserved forest under the Indian Forest Act, 1927, the State Government shall issue notification in the Official Gazette under:",
+  "options": {
+   "a": "Section 3",
+   "b": "Section 4",
+   "c": "Section 5",
+   "d": "Section 7 LAW"
+  },
+  "ans": "b",
+  "section": "Law",
+  "page": 12
+ },
+ {
+  "qno": 109,
+  "stem": "Which of the following Sections of the Indian Forest Act, 1927 provides powers of Forest Settlement Officers:",
+  "options": {
+   "a": "Section 8",
+   "b": "Section 11",
+   "c": "Section 12",
+   "d": "Section 14"
+  },
+  "ans": "a",
+  "section": "Law",
+  "page": 12
+ },
+ {
+  "qno": 110,
+  "stem": "A duty may be imposed on timber and other forest- produce under Section 39 of the Indian Forest Act, 1927 by:",
+  "options": {
+   "a": "Collector",
+   "b": "Forest officer",
+   "c": "State Government",
+   "d": "Central Government"
+  },
+  "ans": "d",
+  "section": "Law",
+  "page": 12
+ },
+ {
+  "qno": 111,
+  "stem": "Intoxicant under the Punjab Excise Act, 1914, shall be imported, exported or transported in compliance with such conditions as imposed by:",
+  "options": {
+   "a": "The State Government",
+   "b": "Financial Commissioner",
+   "c": "Collector",
+   "d": "Excise Officer"
+  },
+  "ans": "a",
+  "section": "Law",
+  "page": 12
+ },
+ {
+  "qno": 112,
+  "stem": "No Tari producing tree under the Punjab Excise Act, 1914 shall be tapped except under the authority and subject to terms and conditions of a licence granted by the:",
+  "options": {
+   "a": "State Government",
+   "b": "Excise Commissioner",
+   "c": "Collector",
+   "d": "Excise Officer"
+  },
+  "ans": "c",
+  "section": "Law",
+  "page": 12
+ },
+ {
+  "qno": 113,
+  "stem": "Who has the power to prohibit the transport of any intoxicant under the Punjab Excise Act, 1914?",
+  "options": {
+   "a": "Financial Commissioner",
+   "b": "Collector",
+   "c": "State Government",
+   "d": "Excise Officer"
+  },
+  "ans": "c",
+  "section": "Law",
+  "page": 12
+ },
+ {
+  "qno": 114,
+  "stem": "Under the Punjab Excise Act, 1914, the power to make rules regulating the manufacture, supply, storage or sale of any intoxicant may be made by:",
+  "options": {
+   "a": "State Government",
+   "b": "Financial Commissioner",
+   "c": "Excise Officer",
+   "d": "Collector"
+  },
+  "ans": "a",
+  "section": "Law",
+  "page": 12
+ },
+ {
+  "qno": 115,
+  "stem": "The collector may, by notification, under the Punjab Excise Act, make rules regulating:",
+  "options": {
+   "a": "The bottling of liquor for purpose of sale",
+   "b": "The transport of intoxicant",
+   "c": "The manufacture of intoxicant",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "Law",
+  "page": 12
+ },
+ {
+  "qno": 116,
+  "stem": "If the offence is committed under Section 138 of the Negotiable Instruments, Act, 1881, the drawer of the cheque shall be punished with imprisonment for a term which may extend to:",
+  "options": {
+   "a": "60 days",
+   "b": "Three months",
+   "c": "One year",
+   "d": "Two years"
+  },
+  "ans": "d",
+  "section": "Law",
+  "page": 13
+ },
+ {
+  "qno": 117,
+  "stem": "The court shall take cognizance of the offence under Section 138 of the Negotiable Instruments Act, 1881 if the payec, after receipt of the information by him from the bank regarding the return of the cheque as unpaid, makes a demand for the payment of the amount of money by giving notice in writing to the drawer of the cheque and the drawer fails to make payment within:",
+  "options": {
+   "a": "One month",
+   "b": "Fifteen days",
+   "c": "Seven days",
+   "d": "Twenty-one days"
+  },
+  "ans": "b",
+  "section": "Law",
+  "page": 13
+ },
+ {
+  "qno": 118,
+  "stem": "The court shall not take cognizance of the offence under Section 138 of the Negotiable Instruments Act, 1881, if the payee after receipt of the information by him from the bank regarding the return of the cheque as unpaid, makes a demand by giving notice in writing to the drawer after the expiry",
+  "options": {
+   "a": "Fifteen days",
+   "b": "Two weeks",
+   "c": "One month",
+   "d": "None of these"
+  },
+  "ans": "c",
+  "section": "Law",
+  "page": 13
+ },
+ {
+  "qno": 119,
+  "stem": "In which of the following Sections of the Negotiable Instrument Act, 1881, the power of court to try cases summarily has been provided:",
+  "options": {
+   "a": "Section 139",
+   "b": "Section 140",
+   "c": "Section 141",
+   "d": "Section 143"
+  },
+  "ans": "d",
+  "section": "Law",
+  "page": 13
+ },
+ {
+  "qno": 120,
+  "stem": "Amendment in Sections 138, 141, 142 and 143 of the Negotiable Instrument Act, 1881 was made by the Negotiable Instruments (Amendment and Miscellaneous Provisions) Act in:",
+  "options": {
+   "a": "2001",
+   "b": "2002",
+   "c": "2004",
+   "d": "2005"
+  },
+  "ans": "b",
+  "section": "Law",
+  "page": 13
+ },
+ {
+  "qno": 121,
+  "stem": "A child of the following age is presumed to be doli incapax:",
+  "options": {
+   "a": "A child under 7 years of age",
+   "b": "A child above 7 years of age and under 12 years",
+   "c": "A child above 8 years of age and under 14 years",
+   "d": "A child above 7 years of age and under 10 years"
+  },
+  "ans": "a",
+  "section": "Law",
+  "page": 13
+ },
+ {
+  "qno": 122,
+  "stem": "The right of private defence of property does not extend to causing death in:",
+  "options": {
+   "a": "Mischief by fire on any tent used for human dwelling",
+   "b": "House breaking by night",
+   "c": "House trespass",
+   "d": "Robbery"
+  },
+  "ans": "c",
+  "section": "Law",
+  "page": 13
+ },
+ {
+  "qno": 123,
+  "stem": "The right of private defence of body extends to causing death:",
+  "options": {
+   "a": "In case of wrongful restraint",
+   "b": "In case of apprehension of hurt",
+   "c": "In case of assault with intention of abduction",
+   "d": "In case of wrongful confinement"
+  },
+  "ans": "c",
+  "section": "Law",
+  "page": 13
+ },
+ {
+  "qno": 124,
+  "stem": "A instigates B to give false evidence, B does not give false evidence. In this case:",
+  "options": {
+   "a": "A is not liable of any offence",
+   "b": "A is liable for abetment by instigation",
+   "c": "A is liable for abetment by conspiring",
+   "d": "All the above answers are correct"
+  },
+  "ans": "b",
+  "section": "Law",
+  "page": 13
+ },
+ {
+  "qno": 125,
+  "stem": "A with the guilty intention abets a child of 6 years to commit theft. The act is not committed. Here:",
+  "options": {
+   "a": "Both A and the child can be tried",
+   "b": "A has not committed any offence:",
+   "c": "A has not abetted theft",
+   "d": "A is liable for abetting theft"
+  },
+  "ans": "d",
+  "section": "Law",
+  "page": 13
+ },
+ {
+  "qno": 126,
+  "stem": "A administers a poisonous drug to a woman B to cause miscarriage. It is found that B was not pregnant. Here:",
+  "options": {
+   "a": "A is not guilty of attempt",
+   "b": "A is guilty of attempt",
+   "c": "A is guilty of murder",
+   "d": "A is guilty of no offence"
+  },
+  "ans": "b",
+  "section": "Law",
+  "page": 13
+ },
+ {
+  "qno": 127,
+  "stem": "Which one of the following is normally an essential element of crime?",
+  "options": {
+   "a": "Volition",
+   "b": "Actus Reus",
+   "c": "Motive",
+   "d": "Will"
+  },
+  "ans": "b",
+  "section": "Law",
+  "page": 13
+ },
+ {
+  "qno": 128,
+  "stem": "For the application of Section 34 of IPC, it is necessary that Criminal Act is done by:",
+  "options": {
+   "a": "Two persons only",
+   "b": "Five persons",
+   "c": "More than two but less than five persons",
+   "d": "More than one person"
+  },
+  "ans": "d",
+  "section": "Law",
+  "page": 13
+ },
+ {
+  "qno": 129,
+  "stem": "McNaghten case relates to the defence on the ground of:",
+  "options": {
+   "a": "Intoxication",
+   "b": "Necessity",
+   "c": "Consent",
+   "d": "Unsoundness of mind"
+  },
+  "ans": "d",
+  "section": "Law",
+  "page": 13
+ },
+ {
+  "qno": 130,
+  "stem": "Right of private defence of the body extends to causing death has been dealt with under:",
+  "options": {
+   "a": "Section 100 of IPC",
+   "b": "Section 101 of IPC",
+   "c": "Section 102 of IPC",
+   "d": "Section 103 of IPC"
+  },
+  "ans": "a",
+  "section": "Law",
+  "page": 13
+ },
+ {
+  "qno": 131,
+  "stem": "For abetment:",
+  "options": {
+   "a": "It is necessary that the person abetted should be capable of committing an offence under the law",
+   "b": "It is necessary that the person abetted should have the same guilty intention",
+   "c": "It is not necessary that the person abetted should be capable of committing an offence under the law or should have the same guilty intention",
+   "d": "Both (a) and (b)"
+  },
+  "ans": "c",
+  "section": "Law",
+  "page": 14
+ },
+ {
+  "qno": 132,
+  "stem": "Rioting means use of force or violence by an unlawful assembly, or by a member thereof, in prosecution of common object of such assembly, as per:",
+  "options": {
+   "a": "Section 144 of IPO",
+   "b": "Section 145 of IPC",
+   "c": "Section 146 of IPC",
+   "d": "Section 148 of IPC"
+  },
+  "ans": "c",
+  "section": "Law",
+  "page": 14
+ },
+ {
+  "qno": 133,
+  "stem": "During the scuffle between A and B, A gave a blow on the face of 'B' and consequently two teeth of 'B' were broken. In these circumstances 'A' has committed an offence of causing:",
+  "options": {
+   "a": "Simple injury",
+   "b": "Attempt to cause culpable homicide not amounting to murder",
+   "c": "Grievous hurt",
+   "d": "No offence at all"
+  },
+  "ans": "c",
+  "section": "Law",
+  "page": 14
+ },
+ {
+  "qno": 134,
+  "stem": "Wrongful restraint has been defined under:",
+  "options": {
+   "a": "Section 339 of IPC",
+   "b": "Section 340 of IPC",
+   "c": "Section 341 of IPC",
+   "d": "Section 342 of IPC"
+  },
+  "ans": "a",
+  "section": "Law",
+  "page": 14
+ },
+ {
+  "qno": 135,
+  "stem": "Assault can be caused by:",
+  "options": {
+   "a": "Gestures",
+   "b": "Mere words",
+   "c": "Preparation",
+   "d": "Neither (a) nor (b)"
+  },
+  "ans": "a",
+  "section": "Law",
+  "page": 14
+ },
+ {
+  "qno": 136,
+  "stem": "Warrant case has been defined under Section 20) of Cr. P.C. as a case relating to an offence punishable with death, imprisonment for life or imprisonment for a term:",
+  "options": {
+   "a": "Exceeding three years",
+   "b": "Exceeding two years",
+   "c": "Exceeding one year",
+   "d": "Exceeding one year but less than two years"
+  },
+  "ans": "b",
+  "section": "Law",
+  "page": 14
+ },
+ {
+  "qno": 137,
+  "stem": "It is mandatory to produce the person arrested before the Magistrate, with 24 hours of his arrest, under:",
+  "options": {
+   "a": "Section 56 of Cr. P.C.",
+   "b": "Section 57 of Cr. P.C.",
+   "c": "Section 58 of Cr. P.C.",
+   "d": "Section 59 of Cr. P.C."
+  },
+  "ans": "b",
+  "section": "Law",
+  "page": 14
+ },
+ {
+  "qno": 138,
+  "stem": "It is mandatory for a police officer to inform the person arrested, the grounds of arrest and right of bail if the offence is not non-bailable, under:",
+  "options": {
+   "a": "Section 49 of Cr. P.C.",
+   "b": "Section 50 of Cr. P.C.",
+   "c": "Section 51 of Cr. P.C.",
+   "d": "Section 54 of Cr. P.C."
+  },
+  "ans": "b",
+  "section": "Law",
+  "page": 14
+ },
+ {
+  "qno": 139,
+  "stem": "A proclamation under Section 82(1) requiring a person to appear must be published giving:",
+  "options": {
+   "a": "not less than 30 days time to the person concerned",
+   "b": "not less than 10 days time to the person concerned",
+   "c": "not less than 20 days time to the person concerned",
+   "d": "not less than 15 days time to the person concerned"
+  },
+  "ans": "a",
+  "section": "Law",
+  "page": 14
+ },
+ {
+  "qno": 140,
+  "stem": "Section 92 of Cr. P.C. lays down the procedure for:",
+  "options": {
+   "a": "Production of documents) in the custody of postal or telegraph authority",
+   "b": "Production of document(s) in the custody of any person other than the accused",
+   "c": "Production of document(a) in the custody of an accused person",
+   "d": "All of the above"
+  },
+  "ans": "a",
+  "section": "Law",
+  "page": 14
+ },
+ {
+  "qno": 141,
+  "stem": "A declaration of forfeiture under Section 95 of Cr. P.C. can be set aside by:",
+  "options": {
+   "a": "Magistrate issuing the search warrant",
+   "b": "Chief Judicial Magistrate/Chief Metropolitan Magistrate",
+   "c": "Court of Sessions",
+   "d": "High Court"
+  },
+  "ans": "d",
+  "section": "Law",
+  "page": 14
+ },
+ {
+  "qno": 142,
+  "stem": "When the police register a case regarding commission of cognizable offence, the registration of the case is under:",
+  "options": {
+   "a": "Section 154 of Cr. P.C.",
+   "b": "Section 155 of Cr. P.C.",
+   "c": "Section 156 (3) of Cr. P.C.",
+   "d": "Section 190 of Cr. P.C."
+  },
+  "ans": "a",
+  "section": "Law",
+  "page": 14
+ },
+ {
+  "qno": 143,
+  "stem": "The investigating police officer in a case has power to require attendance of a person acquainted with the facts and circumstances of the case under:",
+  "options": {
+   "a": "Section 158 of Cr. P.C.",
+   "b": "Section 159 of Cr. P.C.",
+   "c": "Section 160 of Cr. P.C.",
+   "d": "Section 161 of Cr. P.C."
+  },
+  "ans": "c",
+  "section": "Law",
+  "page": 15
+ },
+ {
+  "qno": 144,
+  "stem": "The investigating officer under Section 160 of Cr. P.C. cannot require the attendance of a male, at a place other than the place of his residence, who",
+  "options": {
+   "a": "Under the age of 15 years",
+   "b": "Under the age of 16 years",
+   "c": "Under the age of 18 years",
+   "d": "Under the age of 21 years"
+  },
+  "ans": "a",
+  "section": "Law",
+  "page": 15
+ },
+ {
+  "qno": 145,
+  "stem": "A Magistrate records the confession of an accused or a statement of a witness during investigation, under:",
+  "options": {
+   "a": "Section 164 of Cr. P.C.",
+   "b": "Section 281 of Cr. P.C.",
+   "c": "Section 162 of Cr. P.C.",
+   "d": "Chapter XXIII of Cr. P.C."
+  },
+  "ans": "a",
+  "section": "Law",
+  "page": 15
+ },
+ {
+  "qno": 146,
+  "stem": "Statement recorded during investigation under Section 161 of Cr. P.C. can be used during trial",
+  "options": {
+   "a": "For corroborating the witness",
+   "b": "For contradicting the witness",
+   "c": "Cannot be used for any purpose",
+   "d": "Neither (a) nor (b)"
+  },
+  "ans": "b",
+  "section": "Law",
+  "page": 15
+ },
+ {
+  "qno": 147,
+  "stem": "Section 164 or Cr.P.C. provides a special procedure for recording of:",
+  "options": {
+   "a": "Confession",
+   "b": "Statements made during the course of investigation.",
+   "c": "Confession as well as statements made during the course of investigation",
+   "d": "Either (a) or (b)"
+  },
+  "ans": "c",
+  "section": "Law",
+  "page": 15
+ },
+ {
+  "qno": 148,
+  "stem": "Under Section 167 of Cr.P.C. for offences other than those punishable with death, imprisonment for life or imprisonment for a period not less than 10 years, the detention during investigation, can be authorised for a total period of:",
+  "options": {
+   "a": "30 days",
+   "b": "45 days",
+   "c": "60 days",
+   "d": "75 days"
+  },
+  "ans": "c",
+  "section": "Law",
+  "page": 15
+ },
+ {
+  "qno": 149,
+  "stem": "An order for maintenance or interim allowance can be cancelled under the circumstances stated under:",
+  "options": {
+   "a": "Section 125(5) Of Cr.P.C.",
+   "b": "Section 127(2) Of Cr.P.C.",
+   "c": "Section 127 (3) Of Cr.P.C.",
+   "d": "None of these"
+  },
+  "ans": "a",
+  "section": "Law",
+  "page": 15
+ },
+ {
+  "qno": 150,
+  "stem": "A case can be committed to the Court of Sessions, by a Magistrate under:",
+  "options": {
+   "a": "Section 209 of Cr.P.C.",
+   "b": "Section 323 of Cr. P.C.",
+   "c": "Section 324 of Cr.P.C.",
+   "d": "Both (a) and (b)"
+  },
+  "ans": "d",
+  "section": "Law",
+  "page": 15
+ }
+]

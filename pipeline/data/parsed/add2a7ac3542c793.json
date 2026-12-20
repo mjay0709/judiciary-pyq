@@ -1,0 +1,652 @@
+[
+ {
+  "qno": 1,
+  "stem": "Accused X, after committing murder, comes to his wife and discloses to her about the said murder. This communication is-",
+  "options": {
+   "a": "Relevant and admissible",
+   "b": "Relevant but inadmissible",
+   "c": "Not relevant",
+   "d": "Hearsay"
+  },
+  "ans": null,
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 2,
+  "stem": "Husband and wife are competent witnesses against each other in-",
+  "options": {
+   "a": "Civil cases only",
+   "b": "Criminal cases only",
+   "c": "Civil and criminal both",
+   "d": "None of the above"
+  },
+  "ans": null,
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 3,
+  "stem": "Which of the following sections of the Evidence Act, 1872 propounds that *admissions are not conclusive proof of the matters admitted'?",
+  "options": {
+   "a": "Section 30",
+   "b": "Section 31",
+   "c": "Section 33",
+   "d": "Section 34"
+  },
+  "ans": null,
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 4,
+  "stem": "Choose the correct alternative for the Assertions\n(A) and Reasons (R).\nAssertion (A): A lunatic is not incompetent to testify.\nReason (R): All persons are competent to testify unless prevented from understanding the questions or cannot give rational answers to questions due to tender years, extreme old age, disease etc.",
+  "options": {
+   "a": "Both A and R are true, and R is the correct explanation of A.",
+   "b": "Both A and R are true, but R does not explain A correctly.",
+   "c": "A is true, but R is false.",
+   "d": "If both A and R are false."
+  },
+  "ans": null,
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 5,
+  "stem": "A is on trial for the murder of C. There is evidence to show that C was murdered by A and B, and during the trial, B said \"A and I murdered C\". This\nstatement is-",
+  "options": {
+   "a": "Relevant and admissible against A only.",
+   "b": "Relevant and admissible against A&B both.",
+   "c": "Not relevant at all",
+   "d": "Inadmissible against both."
+  },
+  "ans": null,
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 6,
+  "stem": "When one fact is declared conclusive proof of another, which of the following is untrue?",
+  "options": {
+   "a": "It is a mandatory presumption.",
+   "b": "It is an irrebuttable presumption.",
+   "c": "The court may, at its discretion, allow evidence to refute the presumption.",
+   "d": "The court shall not allow evidence to be given to disprove the presumption."
+  },
+  "ans": null,
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 7,
+  "stem": "A document is transcribed from a copy of another document. After the transcribed. copy is prepared, the same is compared with the copy of the original document. Under the Indian Evidence Act 1872 the transcription so prepared is-",
+  "options": {
+   "a": "Primary evidence",
+   "b": "Secondary evidence",
+   "c": "Neither primary nor secondary evidence",
+   "d": "Secondary Document"
+  },
+  "ans": null,
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 8,
+  "stem": "Which of the following provisions of the Evidence Act, 1872 incorporates the rule of res gestae?",
+  "options": {
+   "a": "Section 5",
+   "b": "Section 6",
+   "c": "Section 16",
+   "d": "Section 22"
+  },
+  "ans": null,
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 9,
+  "stem": "With respect to the burden of proof under Section 104 of the Indian Evidence Act, 1872, choose the correct response between the two statements given below- A: The prosecution wishes to prove a dying declaration by \"Y' B: The prosecution must prove Y's death.",
+  "options": {
+   "a": "A & B, both are correct",
+   "b": "A is correct, and B is incorrect.",
+   "c": "A is incorrect, and B is Correct",
+   "d": "A&B, both are incorrect"
+  },
+  "ans": null,
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 10,
+  "stem": "Save as otherwise provided by any other law for the time being in force, under the Himachal Pradesh Courts Act, 1976, the Court of the District Judge shall have jurisdiction in all original civil suits, the value of which does not exceed-",
+  "options": {
+   "a": "twenty lakhs rupees.",
+   "b": "thirty lakhs rupees.",
+   "c": "fifty lakhs rupees.",
+   "d": "one crore rupee"
+  },
+  "ans": null,
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 11,
+  "stem": "Under the Himachal Pradesh Courts Act, 1976 which of the following is being given power to confer the jurisdiction of Small Causes Court to the court of Civil Judge, for the trial of suits, cognizable by Small Causes Court, up to such value not exceeding two thousand rupees?",
+  "options": {
+   "a": "District Court of relevant jurisdiction",
+   "b": "High Court of Himachal Pradesh",
+   "c": "State Government",
+   "d": "Governor"
+  },
+  "ans": null,
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 12,
+  "stem": "With respect to the Indian Stamp (H.P. Amendment) Act, 1952, where, in the case of any sale, several instruments are employed for completing the transaction, choose the incorrect response given below-",
+  "options": {
+   "a": "The principal instrument only shall be chargeable with the duty prescribed in Schedule.",
+   "b": "The other instruments shall be chargeable with a duty of one rupee instead of the duty (if any) prescribed for it in that Schedule.",
+   "c": "The parties may determine for themselves which of the instruments shall be treated as the principal instrument.",
+   "d": "The duty chargeable on the principal instrument so determined shall be the highest duty which would be chargeable in respect of any of the said instruments employed."
+  },
+  "ans": null,
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 13,
+  "stem": "Which of the following is not a suit of civil nature?",
+  "options": {
+   "a": "Suit in which the right to property is contested.",
+   "b": "Suit in which the right office is contested.",
+   "c": "Suit relating to taking out of a religious procession.",
+   "d": "Suit against expulsion from Caste."
+  },
+  "ans": null,
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 14,
+  "stem": "Choose the correct alternative from the Assertions\n(A) and Reasons (R).\nAssertion (A): A suit may be barred from the cognizance of the Civil Court on the grounds of Public Policy.\nReason (R): A court should not countenance matters injurious to and against the public weal.",
+  "options": {
+   "a": "Both A and R are true, and R is the correct explanation of A.",
+   "b": "Both A and R are true, but R does not explain A correctly.",
+   "c": "A is true, but R is false.",
+   "d": "If both A and R are false."
+  },
+  "ans": null,
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 15,
+  "stem": "Which of the following situations is covered under the principle of constructive resjudicata?",
+  "options": {
+   "a": "Section 11 Explanation II",
+   "b": "Section 11 Explanation III",
+   "c": "Section 11 Explanation IV",
+   "d": "Section 11 Explanation V"
+  },
+  "ans": null,
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 16,
+  "stem": "Choose the correct alternative for the Assertions\n(A) and Reasons (R).\nAssertion (A): Civil Court's jurisdiction should be readily inferred unless expressly provided under any statute.\nReason (R): There is no presumption in favour of the court's jurisdiction.",
+  "options": {
+   "a": "Both A and R are true, and R is the correct explanation of A.",
+   "b": "Both A and R are true, but R does not explain A correctly.",
+   "c": "A is true, but R is false.",
+   "d": "If both A and R are false."
+  },
+  "ans": null,
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 17,
+  "stem": "Plaintiff 'P' presents his plaint in the court of original jurisdiction against Defendant 'D'. The defendant resists the plaint claiming that 'the matter in issue is also directly and substantially in issue in a previously instituted suit between the same parties' in the United Kingdom. After hearing the parties on 'res-sub judice', the court exercised the power contained in Section 151 and stays the proceedings. Choose the correct response with respect to Section 10 of the Code of Civil Procedure, 1908.",
+  "options": {
+   "a": "The order is illegal as it violates the power contained under Section 10.",
+   "b": "The order is illegal as Section 10 prohibits the institution of suits and the trial.",
+   "c": "Suit pending in foreign jurisdiction can't be considered in India.",
+   "d": "The order is legal, as the court can stay a suit in the interest of justice"
+  },
+  "ans": null,
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 18,
+  "stem": "In which of the following cases a foreign judgment will not be conclusive?",
+  "options": {
+   "a": "where it has not been given on the merits of the case.",
+   "b": "where the proceedings in which the judgment was obtained are opposed to natural justice.",
+   "c": "where it has been obtained by fraud.",
+   "d": "All the above."
+  },
+  "ans": null,
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 19,
+  "stem": "Choose the correct response: No objections as to the competence of a Court with reference to the pecuniary limits of its jurisdiction shall be allowed by any Appellate or Revisional Court unless-\nI. Such objection was taken in the Court of the first instance, and at the earliest possible opportunity.\nII. Such an objection was taken at or before the settlement of issues.\nIII. There has been a consequent failure of justice.",
+  "options": {
+   "a": "Only I & III are required.",
+   "b": "Only II & III are required.",
+   "c": "Only I & II are required.",
+   "d": "All three conditions must co-exist."
+  },
+  "ans": null,
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 20,
+  "stem": "Where the former suit was dismissed because of________ the principle of res judicata will apply.",
+  "options": {
+   "a": "Want of jurisdiction",
+   "b": "Non joinder of parties",
+   "c": "Misjoinder of parties.",
+   "d": "Relief claimed but not granted.."
+  },
+  "ans": null,
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 21,
+  "stem": "Where the appellant has withdrawn the appeal filed against a decree passed ex parte, his application under Order 9 Rule 13 shall be-",
+  "options": {
+   "a": "Rejected",
+   "b": "Returned",
+   "c": "Maintainable",
+   "d": "None of the above"
+  },
+  "ans": null,
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 22,
+  "stem": "Which of the following provisions of the Code of Civil Procedure, 1908 deals with 'Interpleader Suit'?",
+  "options": {
+   "a": "Order XXVI",
+   "b": "Order XXVII",
+   "c": "Order XXXIII",
+   "d": "Order XXXV"
+  },
+  "ans": null,
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 23,
+  "stem": "A document shall be deemed to be admitted where-",
+  "options": {
+   "a": "a party is called upon to admit, fails to deny specifically or by necessary implication.",
+   "b": "a party is called upon to admit, fails to deny in the pleading.",
+   "c": "fails to deny in reply to the notice to admit documents.",
+   "d": "All the above"
+  },
+  "ans": null,
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 24,
+  "stem": "With respect to abatement of suits under the Code of Civil Procedure, 1908, which of the following is incorrect?",
+  "options": {
+   "a": "No abatement by party's death if the right to sue survives.",
+   "b": "In case of more than one plaintiff or defendant is there, the death of one plaintiff or defendant will not result in abatement of the suit if the right to sue survives.",
+   "c": "In case of death of the sole defendant, where the right to sue survives, the court shall allow a legal representative of said defendant to become party to the suit.",
+   "d": "The legal representation of the deceased defendant will not be allowed to file an additional written statement or statement of objections even though such statement/objections could have been raised by the deceased defendant."
+  },
+  "ans": null,
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 25,
+  "stem": "Which of the following are not entitled to exemption from personal appearance under the Code of Civil Procedure, 1908?",
+  "options": {
+   "a": "President of India",
+   "b": "Public Officer",
+   "c": "Women who, according to the customs and manners of the country, ought not to be compelled to appear in public.",
+   "d": "Member of Parliament"
+  },
+  "ans": null,
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 26,
+  "stem": "Which of the following is not correctly matched?",
+  "options": {
+   "a": "Order III: Recognised Agents and Pleaders",
+   "b": "Order X: Examination of parties by Court",
+   "c": "Order XIII: Admissions",
+   "d": "Order XV: Disposal of Suits at the First Hearing."
+  },
+  "ans": null,
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 27,
+  "stem": "Which of the following provisions of the Code of Civil Procedure, 1908, deals with the appointment of a receiver?",
+  "options": {
+   "a": "Order XX",
+   "b": "Order XL",
+   "c": "Order XV",
+   "d": "Order XVI"
+  },
+  "ans": null,
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 28,
+  "stem": "Choose the correct alternative for the Assertions\n(A) and Reasons (R).\nAssertion (A): Where a plaintiff omits to sue in respect of, or intentionally relinquishes, any portion of his claim, he shall not afterwards sue for the portion so omitted or relinquished.\nReason (R): Every litigation must reach its finality.",
+  "options": {
+   "a": "Both A and R are true, and R is the correct explanation of A.",
+   "b": "Both A and R are true, but R does not explain A correctly.",
+   "c": "A is true, but R is false.",
+   "d": "If both A and R are false."
+  },
+  "ans": null,
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 29,
+  "stem": "Which of the following provisions of the Code of Civil Procedure, 1908 deals with revision?",
+  "options": {
+   "a": "Section 112",
+   "b": "Section 113",
+   "c": "Section 114",
+   "d": "Section 115"
+  },
+  "ans": null,
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 30,
+  "stem": "Which of the following provisions deals with the inherent power of the Civil Court?",
+  "options": {
+   "a": "Section 141",
+   "b": "Section 151",
+   "c": "Section 153",
+   "d": "Section 114"
+  },
+  "ans": null,
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 31,
+  "stem": "Under Section 64 of the Code of Civil Procedure, 1908, a private alienation of property after attachment is-",
+  "options": {
+   "a": "Permissible",
+   "b": "Prohibited",
+   "c": "Void",
+   "d": "Voidable"
+  },
+  "ans": null,
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 32,
+  "stem": "Which of the following sections of the Code of Civil Procedure. 1908, makes it mandatory to serve notice in writing only?",
+  "options": {
+   "a": "Section 141",
+   "b": "Section 142",
+   "c": "Section 143",
+   "d": "Section 145"
+  },
+  "ans": null,
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 33,
+  "stem": "Order 32 of the Code of Civil Procedure deals with-",
+  "options": {
+   "a": "Suit by or against minor",
+   "b": "Suit by or against persons of unsound mind",
+   "c": "Both A & B",
+   "d": "A suit against the trustee and executors"
+  },
+  "ans": null,
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 34,
+  "stem": "In a suit for specific performance of a contract, the plaintiff has not claimed any compensation for its breach in addition to such specific performance. If, in any such suit, the court is of the opinion that specific performance ought to be granted, and to do justice, some compensation for breach of the contract should also be awarded to the plaintiff. Choose the most appropriate response from the below-",
+  "options": {
+   "a": "No compensation can be granted since no such claim is there from the plaintiff.",
+   "b": "Notwithstanding the claim, a court can grant compensation using inherent power.",
+   "c": "Plaintiff should be allowed to amend the plaint at the earliest and claim compensation.",
+   "d": "Plaintiff should be allowed to amend the plaint at any stage of proceedings and claim compensation."
+  },
+  "ans": null,
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 35,
+  "stem": "Under Section 20 of the Specific Relief Act, 1963, no substituted performance of the contract shall be undertaken unless the party who suffers due to the breach of contract has given a notice in writing, of not less than -------------- to the party in breach calling upon him to perform the contract within such time as specified in the notice, and on his refusal or failure to do so, he may get the same performed by a third party. or by his own agency.",
+  "options": {
+   "a": "15 days",
+   "b": "30 days",
+   "c": "45 days",
+   "d": "60 days"
+  },
+  "ans": null,
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 36,
+  "stem": "In the case of substituted performance of the contract by a third party in accordance with the provisions of the Specific Relief Act, 1963, which of the following is incorrect?",
+  "options": {
+   "a": "After the substituted performance, a claim of specific performance is maintainable.",
+   "b": "After the substituted performance, a claim form compensation is not maintainable.",
+   "c": "A party who suffers the breach would not be entitled to recover the expenses and costs unless has got the contract performed through a third party or by his own agency.",
+   "d": "All the above are correct."
+  },
+  "ans": null,
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 37,
+  "stem": "Under Section 6 of the Specific Relief Act, 1963, if any person is dispossessed without his consent of immovable property by the government in the exercise of law in force, he or any person through whom he has been in possession or any person claiming through him may, by suit, recover possession thereof. Such suit must be filed within-",
+  "options": {
+   "a": "One month from the date of dispossession",
+   "b": "Two months from the date of dispossession",
+   "c": "Six months from the date of dispossession",
+   "d": "No suit can lie under Section 6 against the government."
+  },
+  "ans": null,
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 38,
+  "stem": "Which of the following is incorrect with respect to Section 34 of the Specific Relief Act, 1963?",
+  "options": {
+   "a": "Any person entitled to any legal character or to any right as to any property may institute a suit against any person denying his title to such character or right.",
+   "b": "The court may, in its discretion, make therein a declaration that he is so entitled.",
+   "c": "The plaintiff need not, in such a suit, ask for any further relief.",
+   "d": "The court shall make such declaration where the plaintiff, being able to seek further relief than a mere declaration of title, omits to do so."
+  },
+  "ans": null,
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 39,
+  "stem": "Which of the following provisions of the Specific Relief Act, 1963, deals with perpetual injunction?",
+  "options": {
+   "a": "Section 36",
+   "b": "Section 38",
+   "c": "Section 40",
+   "d": "Section 41"
+  },
+  "ans": null,
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 40,
+  "stem": "In case where to Mr X applies for an injunction to prevent the breach of a contract. the performance of which would not be specifically enforced, the court-",
+  "options": {
+   "a": "may grant a temporary injunction.",
+   "b": "May grant a mandatory injunction.",
+   "c": "Shall have the discretion to grant an injunction in such matter.",
+   "d": "Shall refuse to grant an injunction in such matter."
+  },
+  "ans": null,
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 41,
+  "stem": "With respect to estoppel, which of the following is incorrect?",
+  "options": {
+   "a": "Estoppel aims to prevent fraud and secure justice between the parties by promoting honesty and good faith.",
+   "b": "Estoppel is a rule of evidence.",
+   "c": "Estoppel is applicable against the statute..",
+   "d": "All are correct."
+  },
+  "ans": null,
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 42,
+  "stem": "With respect to Section 165 of the Evidence Act 1872, which of the following is incorrect?",
+  "options": {
+   "a": "The Judge may, to discover or to obtain proper proof of relevant facts, ask any question he pleases.",
+   "b": "Such questions may be asked to any witness or the parties about any fact.",
+   "c": "The questions asked must be relevant questions only.",
+   "d": "Neither the parties nor their agents shall be entitled to make any objection to any such question."
+  },
+  "ans": null,
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 43,
+  "stem": "Which of the following is incorrect with respect to Circumstantial Evidence Rule?",
+  "options": {
+   "a": "The circumstances from which an inference is sought to be drawn must be cogently and firmly established.",
+   "b": "Those circumstances should be of a definite tendency.",
+   "c": "The Circumstances must be unerringly pointing towards the guilt/innocence of the accused.",
+   "d": "The circumstances, taken cumulatively, should form a chain so complete that there is no escape from the conclusion that, within all human probability, the crime was committed by the accused and no one else"
+  },
+  "ans": null,
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 44,
+  "stem": "The defence counsel intends to cross-examine and contradict the person who lodged the First Information Report (FIR) before the police and who is called as a witness. The defence can do so-",
+  "options": {
+   "a": "Only after showing the contents of the FIR.",
+   "b": "Without showing the contents of the FIR.",
+   "c": "It's the judge's sole discretion to disclose the contents of the FIR.",
+   "d": "Oral narration of the contents are sufficient."
+  },
+  "ans": null,
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 45,
+  "stem": "Which of the following is not subject to the rule of relevancy?",
+  "options": {
+   "a": "Examination in-chief",
+   "b": "Cross-examination",
+   "c": "Re-examination",
+   "d": "Expert opinion"
+  },
+  "ans": null,
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 46,
+  "stem": "Which of the following is a leading case law on privileged communication between husband and wife?",
+  "options": {
+   "a": "Ram Bharose v. State of UP (1954)",
+   "b": "RK Jain v Union of India (1993)",
+   "c": "State of Maharashtra v CK Jain (1990)",
+   "d": "Bhuboni Sahu v Emperor (1949)"
+  },
+  "ans": null,
+  "section": "",
+  "page": 6
+ },
+ {
+  "qno": 47,
+  "stem": "Which of the following is not relevant under Section 14 of the Indian Evidence Act, 1872?",
+  "options": {
+   "a": "Knowledge",
+   "b": "Ill-will",
+   "c": "Good-will",
+   "d": "Character"
+  },
+  "ans": null,
+  "section": "",
+  "page": 6
+ },
+ {
+  "qno": 48,
+  "stem": "Which of the following is not covered as a relevant fact under Section 8 of the Evidence Act of 1872?",
+  "options": {
+   "a": "Motive",
+   "b": "Previous & Subsequent conduct",
+   "c": "Preparation",
+   "d": "Cause and effect"
+  },
+  "ans": null,
+  "section": "",
+  "page": 6
+ },
+ {
+  "qno": 49,
+  "stem": "Which of the following provision of the Indian Evidence Act, 1872 would cover the Test identification Parade conducted by police?",
+  "options": {
+   "a": "Section 8",
+   "b": "Section 9.",
+   "c": "Section 10",
+   "d": "Section 11"
+  },
+  "ans": null,
+  "section": "",
+  "page": 6
+ },
+ {
+  "qno": 50,
+  "stem": "In which of the following case does the Supreme Court permit the recording of evidence through video conferencing?\n(a) State of Maharashtra v. Praful B Desai (2003).\n(b) State of UP v. RP Mittal (1992)\n(c) Umedbhai v. State of Gujarat (1978)\n(d) Laxman Naik v State of Orissa (1995) CIVIL LAW-II\n1. Match List I and List II as per the provisions of maintenance under Hindu Adoption and Maintenance Act, 1956, and select the correct answer by using the codes given below the lists.\nList I List II\na) Wife i. Sec. 20\nb) Widowed Daughter-in-Law ii. Sec. 18\nc) Children and aged parents iii. Sec. 19\nd) Dependents iv. Sec. 22\nCodes: a b c d\n(a) A-(ii), B- (iii), C-(i), D-(iv)\n(b) A-(iv), B- (iii), C-(ii), D-(i)\n(c) A-(iii),B- (ii), C-(i), D-(iv)\n(d) A-(i), B- (ii), C-(iii), D-(iv)\n2. Under the Hindu Succession Act, 1956, the following is true for Computation of degrees:\ni. For the purpose of determining the order of succession among agnates or cognates, relationship shall be reckoned from the intestate to the heirs in terms of the degrees of ascent or descent or both.\nii. Only ascending generation would constitute a degree and not a descending one.\niii. Degrees of ascent and descent shall not be computed inclusive of the intestate.\n(a) All (i), (ii) and (iii) are true.\n(b) Only (ii) and (iii) are true.\n(c) Only (i) is true.\n(d) Only (i) and (ii) are true.\n3. Once a decree for judicial separation has been passed under the Hindu Marriage Act, 1955, the couple can:\n(a) never cohabit together.\n(b) live together after the court rescinds the decree.\n(c) can live together after remarriage.\n(d) can decide as per their choice.\n4. Any marriage solemnized will be null and void as per the Hindu Marriage Act, 1955, if:\ni. either party has a spouse living at the time of marriage\nii. parties are not within the degrees of prohibited relationship If the custom or usage governing each of them permits a marriage between the two.\niii. parties are not within the degrees of prohibited relationship if the custom or usage governing any of them permits a marriage between the two. Choose the correct option:\n(a) Only (i) and (ii) are true.\n(b) Only (i) and (iii) are true.\n(c) Only (ii) and (iii) are true.\n(d) All (i), (ii) and (iii) are true.\n5. The period prescribed in Section 13-B (2) of the Hindu Marriage Act, 1955 can be waived or reduced by the Supreme Court in exercise of its jurisdiction under Article 142 of the Constitution in view of settlement between the parties. The SC has the discretion to grant divorce on the ground of irretrievable breakdown of marriage by passing a decree of divorce by mutual consent, without being bound by the procedural requirement to move the second motion. This has been laid down very recently in the following SC judgment:\n(a) Savitri Pandey v. Prem Chandra Pandey\n(b) Munish Kakkar v. Nidhi Kakkar\n(c) Manish Goel v. Rohini Goel\n(d) Shilpa Sailesh v Varun Sreenivasan\n6. T. Sareetha v T. Venkata Subbaiah is a case relating to:\n(a) Monogamy (b) Inheritance\n(c) Conjugal rights (d) Partition of Property\n7. Assertion (A): A bigamous marriage is void under Hindu Law.\nReason (R): A child born out of void marriage is legitimate child of his parents. Choose the correct answer:\n(a) Both A and R are true, and R is the correct explanation of A.\n(b) Both A and R are true, and R is not the correct explanation of A.\n(c) A is true but R is false.\n(d) A is false but R is true.\n8. A child who was in the womb at the time of the death of an intestate and who is subsequently born alive shall have:\nI. the same right to inherit to the intestate as if he or she had been born before the death of the intestate, and the inheritance shall be deemed to vest in such a case with effect from the date of the death of the intestate.\nII. Section 20 permits an interest being created for the benefit of an unborn person who acquires interest upon his birth.\nIII. Shall not have the same rights to inherit to the intestate as if he or she had been born before the death of the intestate, and the inheritance shall be deemed to vest in such a case with effect from the date of the death of the intestate. Choose the correct option:\n(a) Only I (b) Only III\n(c) Only II (d) Both I & II\n9. A Guardian\" means a person having the care of the person of a minor or of his property or of both his person and property, and includes-\ni. a natural guardian,\nii. a guardian appointed by the will of the minor's father or mother,\niii. a guardian appointed or declared by a court.\niv. a person empowered to act as such by or under any enactment relating to any court of wards. Choose the correct option:\n(a) All are true (b) Only ii and iv\n(c) Only i and iii (d) Only i, ii and iii\n10. A Hindu can dispose of his interest in a Mitakshara Coparcenary property by:\n(a) Will\n(b) Sale\n(c) Gift\n(d) Any other than mentioned above.\n11. As per the Transfer of Property Act, 1882; If the donee dies before acceptance of the gift, such gift is:\n(a) Void (b) Voidable\n(c) Valid (d) Converted into will\n12. Read the following statements:\nStatement I: Where, on a transfer of property, an interest is created for the benefit of a person not then living, he acquires upon his birth a vested interest.\nStatement II: Such a person would always be entitled to the enjoyment thereof immediately on his birth. Choose the CORRECT option:\n(a) Only Statement I is correct.\n(b) Only Statement II is correct.\n(c) Both Statement I and II are correct\n(d) Statement I is correct, but Statement II may not always be correct.\n13. 'Attested' in relation to an instrument means:\ni. Attested by two or more witnesses.\nii. Each of the witnesses has seen the executant sign or affix his mark to the instrument.\niii. Each of the witnesses has signed the instrument in the presence of the executant.\niv. More than one of such witnesses shall have been present at the same time. Choose the correct option:\n(a) Only ii and iv are correct.\n(b) Only i, ii and iii are correct.\n(c) Only i, ii and iv are correct.\n(d) Only i and iii are correct.\n14. Doctrine of subrogation applies to:\n(a) Lease (b) Sale\n(c) Mortgage (d) Gift\n15. With reference to the TPA 1882. Match List I with\nList II and select the answer by using the codes given below the lists:\nList I List II\na) Transfer of property defined i. Sec. 14\nb) Rule against Perpetuity ii. Sec. 21\nc) Transfer by ostensible owner iii. Sec. 41\nd) Contingent Interest iv. Sec. 5\nCodes: a b c d\n(a) A-(iii), B-(i), C-(ii), D-(iv)\n(b) A-(iv), B-(i), C-(iii), D-(ii)\n(c) A-(iv), B-(iii), C-(i), D-(ii)\n(d) A-(iii), B-(iv), C-(i), D-(ii)\n16. Under Section 10, TPA, transfer of property subject to a condition or limitation absolutely restraining the transferee from parting with his interest in the property, the condition or limitation is:\n(a) Illegal (b) Void\n(c) Voidable (d) Enforceable\n17. Mr. Sukant transfers property X to Mr Kushal for Rs. 60 Lakh representing that he has a present interest therein, whereas he has, in fact, only a spes successionis. Kushal, however, has taken the transfer on the faith of that representation and for consideration. Kushal, in this case, is entitled to the benefit of the property X under the following provision of the Transfer of Property Act:\n(a) Sec. 43 as laid down in Jumma Masjid Mercara v Kodia Manindra Deviah\n(b) Sec. 6(a) as laid down in Rajesh Kanta Roy v Shanti Devi\n(c) Sections 43 and Sec. 6(a) operate on two different grounds. Therefore, both would be applicable.\n(d) Sec. 11 as in Abdul Jabbar v Venkata Shastri\n18. Under TPA, Sale is a transfer of:\n(a) A right to enjoy immovable property.\n(b) A right to enjoy movable property.\n(c) An interest in a specific immovable property\n(d) Ownership\n19. A lease of immovable property from year to year is terminable, on the part of either lesser or lessee, by giving a notice of -------- days.\n(a) Thirty days (b) Six months\n(c) Sixty days (d) Three months\n20. Which of the following is NOT true about the rule of lis pendens:\n(a) Any suit or proceeding should be pending in any court.\n(b) Any suit or proceeding should be pending in any court having authority.\n(c) The suit or proceeding pending may be collusive.\n(d) In the suit or proceeding, any right to immovable property should be directly in question.\n21. With reference to the Limitation Act, Match List I with List II and select the correct answer by using the codes given below the lists:\nList I List II\na) Effect of fraud or mistake i. Sec. 13\nb) Suit in forma pauperis ii. Sec. 3\nc) Defect in jurisdiction iii. Sec. 14\nd) Bar of limitation iv. Sec. 17\nCodes: a b c d\n(a) (iv) (i) (iii) (ii)\n(b) (iv) (ii) (iii) (i)\n(c) (i) (ii) (iii) (iv)\n(d) (iv) (i) (ii) (iii)\n22. As per the definitions provided under the Limitation Act, 1963, which of the following options is correct?\n(a) An application does not include a petition.\n(b) An application includes a petition.\n(c) Suit includes an appeal.\n(d) Suit includes an application.\n23. In the case of continuing breach of contract or in the case of a continuing tort, the Limitation Act provides as follows:\nI. A fresh period of limitation begins to run every time during which the said breach or the tort continues.\nII. The test is not whether the right is a continuing right but whether the wrong is a continuing wrong.\nIII. A continuing breach is different from successive breaches. Choose the correct option:\n(a) Only I and II are correct.\n(b) Only II and III are correct.\n(c) Only I and III are correct.\n(d) All three are correct.\n24. Where the prescribed period of limitation for any application or suit is expiring on a holiday, such application or suit may be made:\n(a) On the day when the Court re-opens.\n(b) A day prior to that holiday\n(c) Within 30 days of re-opening of the court.\n(d) Within 45 days of re-opening of the court.\n25. What would be the effect of acknowledgement of debt in writing by the defendant after the prescribed day of limitation:\n(a) Acknowledgement provides a fresh period of limitation.\n(b) Usually, the courts have discretion in such situations.\n(c) Such acknowledgement shall have no effect on limitation.\n(d) It may have an effect if the writing is clear in meaning.\n26. Choose the correct option:\n(a) The law of limitation is only substantive in nature.\n(b) Limitation bars the judicial remedy.\n(c) Limitation extinguishes the right.\n(d) Limitation bars the extra-judicial remedy\n27. Any other application for which no limitation period is provided elsewhere, the period of limitation will be:\n(a) Thirty Years (b) Twelve years\n(c) Five years (d) Three years\n28. The period of limitation for filing an application for review of a judgment by a court other than the Supreme Court is ------------ days:\n(a) 120 (b) 60\n(c) 30 (d) 90\n29. Assertion (a): Section 5 of the Limitation Act empowers the Court to admit a suit after the prescribed period if the plaintiff satisfies the Court that he had sufficient cause for not instituting the suit.\nReason (R): Even an appeal may be admitted after the prescribed period if the appellant shows sufficient cause for not preferring the appeal within the prescribed period.\n(a) (A) is true but (R) is false.\n(b) (A) is false but (R) is True.\n(c) Both (A) and (R) are true but (R) is not correct explanation of (A).\n(d) Both (A) and (R) are true but (R) is correct explanation of (A).\n30. Read the following statements with regard to computing period of limitation for an appeal or application:\nStatement I: The day from which such period is to be reckoned, shall be excluded.\nStatement II: The day on which the judgment complained was pronounced and the time requisite for obtaining a copy of the decree or order, shall be excluded. Choose the correct option:\n(a) Only Statement I is correct.\n(b) Only Statement II is correct\n(c) Both are correct.\n(d) Both are incorrect.\n31. Which of the following is false:\n(a) A contract is frustrated where the actual and specific subject matter of the contract has ceased to exist.\n(b) A contract is not frustrated where the actual and specific subject matter of the contract has ceased to exist. It merely amounts to commercial hardship.\n(c) A contract which required personal performance by the promisor is frustrated on the death of the promisor.\n(d) A contract will be frustrated where circumstances arise that make the performance of the contract impossible in the manner contemplated.\n32. When the promisor offers to perform his part of obligation to the promise, it is known as:\ni. Performance\nii. Part-Performance\niii. Tender of Performance\niv. Offer of Performance Choose the correct answer:\n(a) (i) and (ii) only (b) (i) and (iii) only\n(c) (iii) and (iv) only (d) (ii) & (iii) only\n33. Under the Indian Contract Act, a minor's agreement would have the same consequence as that of any:\n(a) Religious Guru/Spiritual leader\n(b) Drunken person who is under influence of alcohol\n(c) Fraudulent person\n(d) A person whose identity has been mistaken for someone else.\n34. If a party to the contract, in the performance of his obligations, has done some work and the further performance has been rendered useless by the act of the other party, the party which performed the said obligation is entitled to recover reasonable compensation for that work done. The said doctrine is:\n(a) Nudum Pactum\n(b) Nemo dat quod non habet\n(c) Quasi contract\n(d) Quantum Meruit\n35. Statement I: All illegal contracts are void but all void contracts are not illegal.\nStatement II: All wagering agreements are void. Choose the correct answer:\n(a) Only Statement I is true\n(b) Only Statement II is true\n(c) Both I & II are false.\n(d) Both I & II are true.\n36. As per section 35 of the Contract Act, a contingent contract based on the specified uncertain event not happening within a fixed time.\n(a) Becomes void at the expiration of the time fixed.\n(b) Becomes void if the happening of that event becomes impossible before the expiration of the time fixed.\n(c) Both a and b\n(d) May be enforced even if the specified uncertain event does not happen within that fixed time.\n37. In which of the following types of contracts, consideration is not necessary:\n(a) Bailment (b) Agency\n(c) Partnership (d) Pledge\n38. With reference to the Contract Act, 1872; Match\nList I with List II and select the correct answer by using the codes given below the lists:\nList I List II\na) Carlill v Carbolic\ni. General offer Smoke Ball & Co.\nb) Tweedle v ii. Privity of Atkinson Contract\nc) Bhagwan Das Govardhan Das\niii. Communication Kedia v Girdhari Lal\niv. Frustration of\nd) Krell v Henry Contract\nCodes:\n(a) a-(i), b-(ii), c-(iii), d-(iv)\n(b) a-(ii), b-(iii), c-(iv), d-(i)\n(c) a-(iv), b-(iii), c-(i), d-(ii)\n(d) a-(i), b-(iv), c-(iii), d-(ii)\n39. While interpreting Standard Form Contracts, the Courts have been applying the doctrine of Contra Proferentum. The said doctrine refers to a legal doctrine in contract law which states:\n(a) that a promise is enforceable by law, even if made without formal consideration when a promisor has made a promise to a promisee and the promisee then relies on that promise to his subsequent detriment.\n(b) that the wrongful gain obtained by one party can be restored back to the party who is the rightful owner of the same\n(c) that if a person has gained benefit from another person and thereby causing loss to the other person, then the person who has gained is required to reimburse the plaintiff equal to the amount of benefit received by the defendant.\n(d) that any clause considered to be ambiguous in a contract should be interpreted against the interests of the party that created, introduced, or requested that a clause be included.\n40. Arrange the following events in sequence in which they occur during formation of a contract:\ni. Offer is communicated.\nii. Counter-offer is made\niii. Offer is rejected.\niv. Counter-offer is accepted\n(a) (i), (iv), (iii), (ii) (b) (i), (iii), (ii), (iv)\n(c) (iv). (iii), (ii), (i) (d) (i), (ii), (iii), (iv)\n41. Which of the following is not a non-residential building under the Himachal Pradesh Urban Rent Control Act (HPURCA). 1987:\n(a) a building being used mainly for the purpose of business.\n(b) a building being used mainly for the purpose of trade.\n(c) a building let out for residential and nonresidential purposes, separately, to more than one person, the portion thereof let out for the purpose of residence.\n(d) a building being used partly for the purpose of business or trade and partly for the purpose of residence of the trader.\n42. With reference to the HPURCA, Match List I with\nList II and select the correct answer by using the codes given below the lists:\nList I List II\na) Conversion of a residential building into a non- i. Sec 14(3) residential building.\nb) Bona fide requirement ii. Sec.12\nc) Right to recover immediate possession of premises to iii. Sec.20 certain persons\nd) Receipt to be given for fair\niv. Sec.15 rent.\nCodes:\n(a) a-(i), b-(ii), c-(iii), d-(iv)\n(b) a-(ii), b-(i), c-(iv), d-(iii)\n(c) a-(iv), b-(iii), c-(i), d-(ii)\n(d) a-(i), b-(iv), c-(iii), d-(ii)\n43. Which of the following is not a 'specified landlord\" under HPURCA:\n(a) a retired army personal, who purchases a building after his retirement from the military service.\n(b) a person who is entitled to receive rent in respect of a building on his own account.\n(c) a person who is holding or has held an appointment in a public service.\n(d) a person who is holding a post in connection with the affairs of the Union or of a State\n44. As per the Sec. 7 Proviso HPURC, any agreement for the payment of any sum in addition to fair rent or any rent in excess of such fair rent shall:\n(a) Be binding on both parties.\n(b) Shall be null and void.\n(c) Not exceed the prescribed threshold.\n(d) Depend on the terms of the agreement as it is a private affair between the parties.\n45. The Controller under HPURCA can exercise power of a magistrate for the following purpose:\n(a) Validation\n(b) Recovery of fine\n(c) To make rules for proper implementation of the act\n(d) All of the above\n46. Which of the following statements are correct as per HPURCA:\ni. The provisions of this Act shall not apply to any building or rented land owned by the Government.\nii. The fair rent fixed under section 4 shall be operative from the date on which the application is filed under this section.\niii. When the fair rent of a building or rented land has been fixed under section 4, decrease may be allowed in cases where there is a decrease or diminution in the accommodation or amenities provided. Choose the correct option:\n(a) Only (i) (b) Only (ii)\n(c) Only (ii) and (iii) (d) All are correct.\n47. The deposit under Sec. 21 of HPURC Act shall NOT be accompanied by an application by the tenant containing the following particulars:\n(a) the building or rented land for which the rent is deposited with a description blue sufficient for identifying the building or rented land.\n(b) the period for which the rent is deposited.\n(c) the name and address of the tenant or the persons claiming to be entitled to such rent.\n(d) the name and address of the landlord or the persons claiming to be entitled to such rent.\n48. No rent deposited under section 21 of HPURC Act shall be considered to have been validly deposited under that section, unless the deposit is made:\nI. within thirty-one days of the time referred to in section 20 for payment of the rent.\nII. if the tenant wilfully makes any false\nstatement in his application for depositing the rent. Choose the correct option:\n(a) Only II (b) Only I\n(c) Both I & II (d) Both are false.\n49. Any person aggrieved by an order passed by the Controller under HPURC Act may prefer an appeal. Choose the correct option after reading the following statements:\ni. within fifteen days from the date of such order.\nii. or such longer period as the appellate authority may allow for reasons to be recorded in writing.\niii. In computing the period of fifteen days, the time taken to obtain a certified copy of the order appealed against shall be excluded.\n(a) Only I (b) Only ii\n(c) Only iii (d) All i, ii and iii\n50. In which of the following cases, increase in fair rent is NOT admissible:\n(a) Alteration (b) Improvement\n(c) Addition (d) None of the above. CRIMINAL LAW\n1. In which of the following cases, the Supreme Court held that it is necessary to get permission of the Chief Justice of India before registering an FIR against a sitting judge of High Court or Supreme Court\n(a) S.P. Gupta v. Union of India\n(b) All India judges Association v. Union of India\n(c) Veeraswamy v. Union of India\n(d) None of the above\n2. The Medical Examination of a victim under the Protection of Children from Sexual Offences Act, 2012 shall be conducted\n(a) in accordance with section 161 of the Code of Criminal Procedure, 1973\n(b) in accordance with section 157 of the Code of Criminal Procedure, 1973\n(c) in accordance with section 164A of the Code of Criminal Procedure, 1973\n(d) none of the above\n3. Which of the following section provides the definition of shared household under the Protection of Women from Domestic Violence Act, 2005?\n(a) Section 2 (d) (b) Section 2 (f)\n(c) Section 2 (s) (d) Section 3\n4. Delhi Domestic Working Women's Forum v. Union of India and Others 1995 SCC (1) 14 is a landmark case in which Supreme Court provided some guidelines for assisting the victims ------------ and was decided by the bench of ----------\n(a) Rape & Justice S. Mohan, Justice M.N. Venkatachalliah, Justice S.B. Majmudar\n(b) Domestic Violence & Justice Umesh C. Banerjee and Justice K.G. Balakrishnan\n(c) Rape & Chief Justice Verma, Justice Sujata V. Manohar and Justice B.N. Kripal\n(d) Domestic Violence & Justice S. Mohan, Justice M.N. Venkatachalliah, Justice S.B. Majmudar\n5. Section 12 of The Juvenile Justice Act 2015 deals with -----------?\n(a) Bail to a person who is apparently a child alleged to be in conflict with the law\n(b) Preliminary assessment into heinous offenses by Board\n(c) Powers of Children's Court\n(d) Removal of disqualification on the findings of an offense\n6. Which of the following is the competent court to try the offence under section 326A and section 326B of the Indian Penal Code 1860?\n(a) Court of Session\n(b) Court of Chief Judicial Magistrate\n(c) Court of Judicial Magistrate\n(d) Any of the above\n7. Which of the following sections of the Indian Penal Code deals with the offence namely 'voyeurism\"?\n(a) Section 354A of the Indian Penal Code 1860\n(b) Section 354B of the Indian Penal Code 1860\n(c) Section 354C of the Indian Penal Code 1860\n(d) Section 354D of the Indian Penal Code 1860\n8. Assertion (A): Gender roles are culturally influenced than biologically determined\nReason (R): The cultural conception of gender divided the entire boundaries of the human quality into two opposite areas of masculinity and womanhood and their regressive behavior.\nCodes:\n(a) (A) is true, but (R) is false\n(b) (A) and (R) both are true and (R) is the correct explanation of (a)\n(c) (A) is false, but (R) is true and (R) is the correct explanation of (a)\n(d) (A) and (R) both are false\n9. In which of the following case the Supreme Court held that it is appropriate for National Legal Services Authority (NALSA) to set up a Committee to make a Model Rules for providing the compensation for the victims of rape and acid attack\n(a) Laxmi v. Union of India\n(b) Mukesh & Anr v. State for NCT of Delhi & Others\n(c) Nipun Saxena v. Union of India\n(d) Campaign and Struggle Against Acid Attacks on Women (CSAAAW) v. Department of Women and Child Welfare\n10. Recently the Supreme Court, in its landmark decision has recognized and reinforced the fundamental role of the judiciary in protecting the autonomy and dignity of children. The Court held that the words \"physical contact\" and \"touch' cannot be qualified and restricted to \"skin to skin\" contact was held in the case of\n(a) Attorney General for India and Ors. v. Satish and Others\n(b) Jarnail Singh v. State of Haryana\n(c) State of Karnataka v. Shivanna\n(d) Bijoy @ Guddu Das v. The State of West Bengal\n11. Notwithstanding anything contained in the Code of Criminal Procedure, 1973 no court shall take cognizance of any offence punishable under section 138 except upon a complaint, in writing, made by the payee or, as the case may be, the holder in due course of the cheque and such complaint is made of the date on which the cause of action arises under clause(c) of the proviso to section 138:\n(a) Within three months\n(b) Within two months\n(c) Within one month\n(d) Within fifteen day\n12. Killing of wild animal in self defence is justified. In which of the following case it was observed that if any animal is killed or wounded as by an individual as a means to protect himself, then such animal is the property of government. No claim should be made by any person who killed the animal\n(a) Rajendra Kumar v. Union of India, AIR 1998 Raj\n(b) Tilak Bahadur Rai v. State of Arunachal Pradesh, 1979 Cr. LJ 1404\n(c) Wildlife v. Md. Ishaq Baig 2010\n(d) Baburao v. State of Maharashtra and others (2012)\n13. Match the following as per the sections of Himachal Pradesh Excise Act, 2011\nList I List II\ni. Powers of Excise Officers to\na. Sec. 30 obtain information\nii. Power to cancel or suspend\nb. Sec. 72 licenses etc.\niii. Power to cancel any other\nc. Sec. 12 license and to recover fee.\niv. Power of Collector to take grants under his management or resell d. Sec. 29 and recover deficiency.\n(a) i-d, ii-a, iii-b, iv-c (b) i-a, ii-b, iii-c, iv-d\n(c) i-c, ii-d, iii-a, iv-b (d) i-a, ii-c, iii-d, iv-b\n14. The landmark judgement in the case of Mohammad Ahmed Khan v. Shah bano Begum & Others (1985 AIR 945) was pronounced by\n(a) CJI Y.V. Chandrachud\n(b) J. P.N. Bhagwati\n(c) J. M. Hameedullah Beg\n(d) J. Sabyasachi Mukharji\n15. Which section of The Protection of Children from Sexual Offences Act, 2012 deals with the Punishment for using child for pornographic purposes?\n(a) Section 17\n(b) Section 14\n(c) Section 24\n(d) Section 15\n16. In which of the following cases has the Supreme Court set aside the Delhi High Court judgement which decriminalised section 377 IPC?\n(a) Naz Foundation v. Union of India\n(b) Suresh Kumar Kaushal v. Naz Foundation\n(c) Sakshi v. Union of India\n(d) None of the above\n17. In which of the following case it was held by the court that DNA test is mandatory for the accused of rape provided under section 53-A of the Code of Criminal Procedure, 1973.\n(a) Richal Kharra v. State\n(b) Mir Md. Omar v. State of West Bangal\n(c) Delhi Domestic Working Women's Forum v. Union of India and Others\n(d) None of the above\n18. Match the followings as per the sections of Indian Penal Code\nList I List II\ni. Act done by a person bound, or a. Sec. 92 by mistake of fact believing himself bound, by law\nii. Act done in good faith for benefit b. Sec. of a person without consent 268\niii. Abetment of mutiny, if mutiny is c. Sec. committed in consequence 132 thereof\niv. Public nuisance d. Sec. 76\n(a) i-a, ii-b, iii-c, iv-d (b) i-d, ii-a, iii-c, iv-b\n(c) i-b, ii-c, iii-d, iv-a (d) i-d, ii-c, iii-a, iv-b\n19. Liquor Vend or Bar or any other place where liquor or other intoxicants are sold or stored or served under section 26 of the HP Excise Act, 2011 is\n(a) punishable with imprisonment for one three months\n(b) punishable with fine which may extend to ten thousand rupees\n(c) punishable imprisonment for one months and with fine which may extend to two thousand rupees\n(d) punishable with imprisonment for a term which may extend to three months and with fine which may extend to fifty thousand rupees or with both.\n20. The base of the 'Sexual Harassment of Women at Workplace Act, 2013' is 'Convention on the Elimination of all Forms of Discrimination against Women'. India ratified this convention on\n(a) 25th June 1993 (b) 8th March 1995\n(c) 14th March 1993 (d) 16th December 2013\n21. F.I.R under section 154 of the Code of Criminal Procedure, 1973 is not a substantial piece of evidence. Its only use is to contradict or corroborate the matter thereof was held by Hon'ble Supreme Court in\n(a) Shambhu Das v. State of Assam AIR 2010 SC 3300\n(b) Mir Md. Omar v. State of West Bangal AIR 1989 SC 1875\n(c) Joginder kumar v. State of U.P (1994) 4 SCC 260\n(d) None of the above\n22. Which section of The Wildlife Protection Act 1972 deals with the Dealings in trophy and animal articles without license prohibited?\n(a) Section 47 (b) Section 49\n(c) Section 44 (d) Section 45\n23. Match the followings:\nList I List II\ni. Information in cognizable a. Section cases 161 CrPC\nii. Examination of witnesses by b. Section police 173 CrPC\niii. Medical examination of c. Section victims of rape 154 CrPC\niv. Report of Police of Police d. Section Officer on investigation 164 CrPC\n(a) i-c, ii-a, iii-d, iv-b (b) i-a, ii-b, iii-c, iv-d\n(c) i-c, ii-b, iii-a, iv-d (d) i-d, ii-c, iii-b, iv-a\n24. In the case of any conviction in a summary trial under section 143 of Negotiable Instruments Act, 1881, it shall be lawful for the Magistrate to pass a sentence of imprisonment for a term:\n(a) not exceeding two year and an amount of fine exceeding five thousand rupees.\n(b) not exceeding one year and an amount of fine exceeding five thousand rupees:\n(c) not exceeding six month and an amount of fine exceeding five thousand rupees:\n(d) not exceeding one month and an amount of fine exceeding five thousand rupees.\n25. Section 195A of Code of Criminal Procedure, 1973 provides a right to file a complaint to the witness of any other person in relation to an offence under Section Penal Code 1860 of Indian\n(a) Section 319 (b) Section 304A\n(c) Section 141 (d) Section 195A\n26. Which of the followings is not a power provided to an Excise Officer provided under section 8 of the HP Excise Act, 2011\n(a) Power to enter and inspect, at any time, any place in which any licensed manufacturer carries on the manufacture of or stores any liquor;\n(b) Power to examine any accounts and registers, test, measure or weigh any materials, stills, utensils, implements, apparatus or testing instruments or liquor found in that place;\n(c) Power to seize any accounts, register, measure, weights or testing instruments which he has\nreason to believe to be false or incorrect;\n(d) Power to punish if he has reasons to believe that the accounts are false or incorrect\n27. Krishna Kumar v. State of Haryana & Another (2022) is a recent and very important case on\n(a) Victim's rights (b) Bail\n(c) Probation of offender (d) All the above\n28. X while committing a murder, removed some ornaments from the dead body. Though the accused X was guilty of an offence of murder, the removal of ornaments amount to which one of the following?\n(a) Theft (b) Robbery\n(c) Misappropriation (d) None of the above\n29. Which of the following statements is true?\n(i) The Protection of Children from Sexual Offences Act, 2012 Act provides for compensation for medical expenses for the child offended\n(ii) The medical expenses may be provided after the registration of FIR only\n(a) Only i (b) Only ii\n(c) Both i and ii (d) None of the above\n30. ------------- can proceed under section 340 of the Code of Criminal Procedure, 1973 and hold a preliminary enquiry.\ni. Civil Court\nii. Revenue Court\niii. Criminal Court\n(a) i and ii (b) ii and iii\n(c) iii and I (d) i, ii and iii\n31. Section ------------- of the Code of Criminal Procedure, 1973 states that compensation payable to the victim under section 357-A will be in addition to the compensation payable under section 326-A or 376-D of the IPC.\n(a) Section 357 (b) Section 357-A\n(c) Section 357-B (d) Section 357-C\n32. As per Section 8 of the Indian Forest Act 1927 which of the followings is/are the Powers of Forest Settlement-officer\n(a) Power to enter, by himself or any officer authorised by him for the purpose, upon any land, and to survey, demarcate and make a map of the same; and\n(b) The powers of a Civil Court in the trial of suits.\n(c) Only A\n(d) Both A & B\n33. Section ------------ of the Code of Criminal Procedure, 1973 deals with the power of the Magistrate to arrest?\n(a) Section 40 (b) Section 44\n(c) Section 48 (d) Section 52\n34. X was convicted by an Additional Session Judge for an offence under section 302 of the Indian Penal Code. Later on the appointment of judge was quashed by the High Court on the ground that his appointment was in violation of the provisions of Art.233 of the Constitution. Thereupon, a point was raised that the judgements rendered by the Additional Sessions Judge were void and required to be set aside. Decide\n(a) The judgement is void\n(b) The judgement is not void\n(c) Depends\n(d) None of the above\n35. How many categories of forests are established under the Indian Forest Act 1927?\n(a) Two (b) Three\n(c) Four (d) Eight\n36. Dr. Rahul gave a statement to police that his 14 year old daughter Reema was killed by his servant Manu. The Police registered an FIR based on the\nstatement of Dr. Rahul. The police questioned Dr. Geeta, wife of Dr. Rahul and she also gave\nstatement in tune with the statement of Dr. Rahul. On investigation it was revealed that Reema was killed by the Doctor Couple. In such circumstances\n(a) Police shall register a new FIR\n(b) There is no need of registering a new FIR, only a report shall be filed\n(c) The second FIR should be treated as the original FIR\n(d) None of the above\n37. The offence under section 138 of the Negotiable Instruments Act, 1881 is\n(a) Cognizable and Bailable\n(b) Non-cognizable and Non-bailable\n(c) Cognizable and Non-bailable\n(d) Non-cognizable and bailable\n38. Order to pay costs in non-cognizable cases is covered under section ------------- of the Code of Criminal Procedure, 1973\n(a) Section 359 (b) Section 287\n(c) Section 388 (d) Section 372\n39. \"A\" is accused of a theft on one occasion and of causing grievous hurt on another occasion. Applying Section 218 of the Code of Criminal Procedure, 1973\n(a) \"A\" must be charged and tried for the theft and causing grievous hurt\n(b) A\" must be separately charged and separately tried for the theft and causing grievous hurt\n(c) \"A\" can be charged and tried only for the theft\n(d) none of them\n40. Which one of the following cases is not related with Section 84, Indian Penal Code?\n(a) Ashiruddin Ahmed v. King\n(b) R v. Dudley & Stephens\n(c) Dayabhai Chhaganbhai Thakkar v. State of Gujarat\n(d) State of M.P. v. Ahmadullah\n41. As per the Criminal Law (Amendment) Act, 2013, the right of private defence of body extends to the voluntary causing of death or of any harm to the assailant if the offence which occasions the exercise of the right is the act of\n(a) Stalking (b) Voyeurism\n(c) Acid Attack (d) All the above.\n42. India has adopted the Convention on the Rights of the Child in the year of\n(a) 1995 (b) 1992\n(c) 2006 (d) 2013\n43. Which of the following Amendment inserted Section 228A in the Indian Penal Code to prevent social stigma and shunning out of sexual offence victims\n(a) The Criminal Law Amendment Act, 19\n(b) The Criminal Law Amendment Act, 1983\n(c) The Criminal Law Amendment Act, 2013\n(d) The Criminal Law Amendment Act, 2018\n44. The first biological theory of crime causation in the 19th century was given by\n(a) Cesare Lombroso (b) Sigmund Freud\n(c) Robert K. Merton (d) None of the above\n45. Which of the following new sections have been introduced by the Negotiable Instrument (Amendment) Ordinance, 2015?\n(a) Section 138A\n(b) Section 139A\n(c) Section 142A\n(d) All the above ANSWER KEY AND CIVIL LAW-I\n1. (b) Relevant but inadmissible Under Section 122 of the Indian Evidence Act, 1872, no person who is or has been married shall be compelled to disclose any communication made to him/her during marriage by his/her spouse. This is the privilege of marital/spousal communication. The confession by X to his wife about the murder is a relevant fact (as it is a\nstatement by the accused relating to the crime), but it is inadmissible because it is a privileged communication made during marriage. The wife cannot be compelled to disclose it without X's consent.\n2. (c) Civil and criminal both Under Section 120 of the Indian Evidence Act, 1872: • In civil proceedings, the parties to the suit and the husband or wife of any party to the suit shall be competent witnesses. • In criminal proceedings, the husband or wife of the accused shall be a competent witness. Therefore, spouses are competent to testify against each other in both civil and criminal proceedings. Competence to testify is different from compellability; Section 122 protects privileged marital communications.\n3. (b) Section 31 Section 31 of the Indian Evidence Act, 1872 explicitly states: \"Admissions are not conclusive proof of the matters admitted, but they may operate as estoppels under the provisions hereinafter contained.\" This means admissions are only prima facie evidence and can be rebutted by showing them to be untrue.\n4. (a) Both A and R are true, and R is the correct explanation of A. Under Section 118 of the Indian Evidence Act, 1872, all persons are competent to testify unless the Court considers that they are prevented from understanding the questions put to them or from giving rational answers by reason of tender years, extreme old age, disease (whether of body or mind), or any similar cause. A lunatic is not per se incompetent; the test is whether they can understand questions and give rational answers at the time of giving evidence. Thus, R correctly explains A.\n5. (a) Relevant and admissible against A only Under Section 30 of the Indian Evidence Act, 1872, when more persons than one are being tried jointly for the same offence, and a confession made by one of such persons affecting himself and some other of such persons is proved, the Court may take into consideration such confession as against such other person as well. However, in this case, B is not a co- accused on trial; B is merely a witness. Therefore, B's\nstatement implicating A is admissible as a confession by an accomplice against A, but is not a confession by a co-accused under Section 30. The statement is relevant and admissible against A.\n6. (c) The court may, at its discretion, allow evidence to refute the presumption. EXPLANATIONS Under Section 4 of the Indian Evidence Act, 1872, when one fact is declared by the Act to be \"conclusive proof\" of another, the Court shall not allow evidence to be given for the purpose of disproving it. It is\na mandatory and irrebuttable presumption. Therefore, option (c) is untrue/false because the court has no discretion to allow rebuttal evidence.\n7. (b) Secondary evidence Under Section 63 of the Indian Evidence Act, 1872, secondary evidence includes copies made from the original, copies compared with copies of the original, and copies of copies. A transcription made from a copy (not the original) and compared with that copy clearly falls within the definition of secondary evidence under Section 63(3).\n8. (b) Section 6 Section 6 of the Indian Evidence Act, 1872 embodies the doctrine of res gestae (things done/said as part of the same transaction). It provides that facts which, though not in issue, are so connected with a fact in issue as to form part of the same transaction, are relevant, whether they occurred at the same time and place or at different times and places.\n9. (a) A & B, both are correct Under Section 104 of the Indian Evidence Act, 1872, the burden of proving any fact necessary to be proved in order to enable any person to give evidence of any other fact lies on the person who wishes to give such evidence. Therefore: • Statement A is correct: The prosecution wants to prove the dying declaration. • Statement B is correct: To make the dying declaration admissible under Section 32(1), the prosecution must first establish the foundational fact that Y is dead (or that the cause of Y's death is in question). This is a prerequisite under Section 104.\n10. (b) thirty lakhs rupees Under section 10 of the Himachal Pradesh Courts Act, 1976 (as amended), the Court of the District Judge exercises original civil jurisdiction in suits whose value does not exceed thirty lakhs rupees, save as otherwise provided by any other law.\n11. (b) High Court of Himachal Pradesh Under section 13 of the Himachal Pradesh Courts Act, 1976, the High Court is empowered to confer upon the Court of a Civil Judge the jurisdiction of a Court of Small Causes for the trial of suits cognizable by such courts, up to a value not exceeding two thousand rupees.\n12. (b) The other instruments shall be chargeable with a duty of one rupee instead of the duty (if any) prescribed for it in that Schedule Based on Section 4 of the Indian Stamp Act, 1899:\n(1) Where, in the case of any sale, mortgage or settlement, several instruments are employed for completing the transaction, the principal instrument only shall be chargeable with the duty prescribed in Schedule I, for the conveyance, mortgage or settlement, and each of the other instruments shall be chargeable with a duty of one rupee instead of the duty (if any) prescribed for it in that Schedule.\n(2)The parties may determine for themselves which of the instrument so employed shall, for the purposes of sub-section (1), be deemed to be the principal instrument:Provided that the duty chargeable on the instrument so determined shall be the highest duty which would be chargeable in respect of any of the said instruments employed.\n13. (d) Suit against expulsion from Caste. Based on Section 9 of the Code of Civil Procedure (CPC), 1908, a suit against expulsion from caste is considered a matter of social or caste privilege, not a legal or civil right. While some cases suggest a suit challenging wrongful expulsion to reclaim property/status might be, generally, disputes purely relating to social expulsion are not considered of a civil nature. Therefore, the correct answer is (D) Suit against expulsion from Caste. • (A) Property suits are civil (Section 9). • (B) Office suits (right to an office) are civil (Section\n9). • (C) Rights relating to religious processions are considered civil as they relate to the right to use public streets, a common law right.\n14. (a) Both A and R are true, and R is the correct explanation of A. Under Section 9 of the CPC, while civil courts have wide jurisdiction, suits that are opposed to public policy are barred. The rationale (R) correctly explains why: courts should not entertain actions that are against the public interest or welfare (public weal). This is a well- established principle of civil jurisprudence.\n15. (c) Section 11 Explanation IV Explanation IV to Section 11 of the CPC embodies the doctrine of constructive res judicata. It states that any matter which might and ought to have been made a ground of defence or attack in the former suit shall be deemed to have been a matter directly and substantially in issue in such suit. This prevents parties from raising issues they could have raised but chose not to in the earlier suit.\n16. (c) A is true, but R is false.\nAssertion (A) is true: Under Section 9 of the CPC, civil courts have inherent jurisdiction to try all suits of a civil nature unless expressly or impliedly barred. The presumption is always in favour of the jurisdiction of a civil court (as held in Dhulabhai v. State of M.P., AIR 1969 SC 78). Therefore, Reason (R) is false because there is a presumption in favour of the civil court's jurisdiction.\n17. (d) The order is legal, as the court can stay a suit in the interest of justice Section 10 of the CPC applies only when the previously instituted suit is pending in a court in India (a court \"established or continued by any authority in India\"). It does not apply to suits pending in foreign courts. However, the court retains its inherent powers under Section 151 CPC to stay proceedings in the interest of justice, even where Section 10 is not directly applicable. The Supreme Court has upheld this principle in cases involving parallel proceedings in foreign jurisdictions.\n18. (d) All the above Under Section 13 of the Code of Civil Procedure, 1908, a foreign judgment is not conclusive in the following cases: • (a) Where it has not been given on the merits of the case [Section 13(a)]. • (b) Where the proceedings are opposed to natural justice [Section 13(d)]. • (c) Where it has been obtained by fraud [Section 13(e)]. Additionally, Section 13 also covers: lack of competent jurisdiction (b), wrong international law (c), and breach of Indian law (f).\n19. (d) All three conditions must co-exist. Under Section 21 of the Code of Civil Procedure, 1908, no objection as to the competence of a court with reference to the pecuniary limits of its jurisdiction shall be allowed by any Appellate or Revisional Court unless:\n1. Such objection was taken in the court of first instance at the earliest possible opportunity;\n2. In cases where issues are settled, at or before the settlement of issues; AND\n3. There has been a consequent failure of justice. All three conditions must be satisfied cumulatively.\n20. (d) Relief claimed but not granted The principle of res judicata under Section 11 CPC applies when a matter has been heard and finally decided on merits. If a suit is dismissed for: • Want of jurisdiction (a) - res judicata does NOT apply (no decision on merits). • Non-joinder of parties (b) - res judicata does NOT apply (procedural defect). • Misjoinder of parties (c) - res judicata does NOT apply (procedural defect). • Relief claimed but not granted (d) - res judicata APPLIES because the court has adjudicated on the merits of the claim and refused to grant the relief sought. This constitutes a decision on the substance of the matter.\n21. (c) Maintainable By the Explanation to Order IX Rule 13 CPC, once an appeal against an ex parte decree is disposed of on any ground other than withdrawal, an application under Order IX Rule 13 does not lie. If the appeal is withdrawn, the bar does not apply. Hence the application remains maintainable.\n22. (d) Order XXXV Order XXXV CPC contains the provisions relating to interpleader suits, i.e. suits by a neutral stakeholder against rival claimants.\n23. (d) All the above Deemed admission of documents may arise where a party: • fails to deny specifically or by necessary implication, • fails to deny in pleadings, or • fails to reply properly to a notice to admit documents. This is governed mainly by Order XII CPC read with the rules on pleadings.\n24. (d) The legal representative ... will not be allowed to file an additional written statement... This is incorrect. Under Order XXII Rule 4(2) CPC, the legal representative of a deceased defendant may make any defence appropriate to his character as legal representative, and may file an additional written\nstatement raising such pleas.\n25. (d) Member of Parliament • President of India: exempt under Section 133 CPC. • Women in purdah/customary seclusion: exempt under Section 132 CPC. • Public officers may in certain suits be exempted under Section 81 CPC. A Member of Parliament is not generally exempt from personal appearance under these provisions, though there is limited protection from arrest under Section 135A CPC.\n26. (c) Order XIII: Admissions • Order III - Recognised Agents and Pleaders • Order X - Examination of Parties by Court • Order XIII actually deals with Production, Impounding and Return of Documents, not admissions. • Admissions are under Order XII. So (c) is wrongly matched.\n27. (b) Order XL Order XL CPC deals with the appointment, powers, duties and liabilities of receivers.\n28. (a) Both A and R are true, and R is the correct explanation of A. This is the principle of Order II Rule 2 CPC. A plaintiff must claim the whole relief arising from one cause of action. The reason is correct: the rule prevents multiplicity of suits and ensures finality of litigation.\n29. (d) Section 115 Section 115 CPC confers revisional jurisdiction on the High Court.\n30. (b) Section 151 Section 151 CPC saves the inherent powers of the court to make such orders as may be necessary for the ends of justice or to prevent abuse of the process of the court.\n31. (c) Void Under Section 64(1) CPC, where an attachment has been made, any private transfer or delivery of the attached property, or of any interest therein, is void as against all claims enforceable under the attachment. So, in exam language, the correct answer is void, though technically it is void against claims under the attachment.\n32. (b) Section 142 Section 142 CPC provides that all orders and notices served on or given to any person under the Code shall be in writing.\n33. (c) Both A & B Order XXXII CPC deals with suits by or against minors and persons of unsound mind.\n34. (d) Plaintiff should be allowed to amend the plaint at any stage of proceedings and claim compensation. This is governed by Section 21 of the Specific Relief Act, 1963. Under Section 21(5), compensation cannot ordinarily be awarded unless claimed; however, the court shall, at any stage of the proceeding, allow the plaintiff to amend the plaint to include such a claim.\n35. (b) 30 days Under Section 20(1) of the Specific Relief Act, 1963 (as amended in 2018), the aggrieved party must give the defaulting party a written notice of not less than 30 days calling upon him to perform the contract.\n36. (a) After the substituted performance, a claim of specific performance is maintainable. Under Section 20(5) of the Specific Relief Act, 1963, once substituted performance has been obtained, the party suffering breach shall not be entitled to claim specific performance against the party in breach. So option (a) is clearly incorrect.\n37. (d) No suit can lie under Section 6 against the government. Under Section 6(2)(b) of the Specific Relief Act, 1963, no suit under Section 6 shall be brought against the Government. Although Section 6 generally requires such a suit to be filed within 6 months, that provision does not apply against the Government.\n38. (d) The court shall make such declaration where the plaintiff, being able to seek further relief than a mere declaration of title, omits to do so. Section 34 provides that the court shall not make such declaration where the plaintiff, being able to seek further relief than a mere declaration, omits to do so. Therefore, option (d) is the incorrect statement.\n39. (b) Section 38 Section 38 of the Specific Relief Act, 1963 deals with perpetual injunctions. • Section 36: preventive relief generally • Section 37: temporary and perpetual injunctions • Section 38: when perpetual injunction may be granted\n40. (d) Shall refuse to grant an injunction in such matter. Under Section 41(e) of the Specific Relief Act, 1963, an injunction cannot be granted to prevent the breach of a contract the performance of which would not be specifically enforced. Hence, the court must refuse such injunction.\n41. (c) Estoppel is applicable against the statute. Estoppel under Section 115 of the Indian Evidence Act, 1872 is a rule of evidence meant to prevent a person from denying what he has earlier represented, when another has acted upon it. However, there is a settled principle that there can be no estoppel against a statute. Therefore, option (c) is incorrect.\n42. (c) The questions asked must be relevant questions only. Under Section 165, the Judge may ask any question he pleases, in any form, at any time, of any witness or party, about any fact relevant or irrelevant, in order to discover or obtain proper proof of relevant facts. Hence, option (c) is incorrect.\n43. (c) The circumstances must be unerringly pointing towards the guilt/innocence of the accused. In cases based on circumstantial evidence, the circumstances must unerringly point towards the guilt of the accused, not \"guilt/innocence.\" The standard principles were authoritatively laid down in Sharad Birdhichand Sarda v. State of Maharashtra (1984). Hence option (c) is incorrect.\n44. (b) Without showing the contents of the FIR. Under Section 145 of the Indian Evidence Act, 1872, a witness may be cross-examined as to previous\nstatements made by him in writing without such writing being shown to him. However, if it is intended to contradict him by the writing, his attention must first be drawn to those specific parts before they are proved. So, among the options, (b) is correct.\n45. (b) Cross-examination Under Section 138 read with Section 146 of the Indian Evidence Act, 1872, cross-examination is wider in scope and is not confined strictly to relevant facts in issue. Questions may be put to test veracity, discover identity, and shake the credit of the witness. Therefore, cross-examination is the correct answer.\n46. (a) Ram Bharose v. State of U.P. (1954) Section 122 of the Indian Evidence Act, 1872 protects marital communications made during marriage. Ram Bharose v. State of U.P. is a leading authority on privileged spousal communication.\n47. (d) Character Section 14 makes relevant facts showing a person's state of mind, such as knowledge, ill-will, good-will, intention, good faith, negligence, rashness, etc. Character is dealt with separately under Sections 52-55, not under Section 14.\n48. (d) Cause and effect Section 8 covers motive, preparation, and previous or subsequent conduct. \"Cause and effect\" is not the language or subject-matter of Section 8.\n49. (b) Section 9 Section 9 makes relevant those facts which are necessary to explain or introduce relevant facts, including facts establishing the identity of any person whose identity is relevant. A Test Identification Parade (TIP) falls under this provision.\n50. (a) State of Maharashtra v. Praful B. Desai (2003) In State of Maharashtra v. Praful B. Desai, (2003) 4 SCC 601, the Supreme Court held that recording evidence through video conferencing is permissible and satisfies the requirement of recording evidence in the presence of the accused. CIVIL LAW-II\n1. (a) A-(ii), B-(iii), C-(i), D-(iv) • Wife - Section 18 • Widowed daughter-in-law - Section 19 • Children and aged parents - Section 20 • Dependants - Section 22 So the correct matching is: a-ii, b-iii, c-i, d-iv\n2. (c) Only (i) is true. Under Section 12 of the Hindu Succession Act, 1956, for determining the order of succession among agnates and cognates, relationship is reckoned from the intestate in terms of degrees of ascent or descent or both. • (i) True • (ii) False - both ascent and descent count as degrees. • (iii) False - degrees are computed inclusive of the intestate as per the statutory explanation.\n3. (b) live together after the court rescinds the decree. Under Section 10(2) of the Hindu Marriage Act, 1955, a decree for judicial separation suspends the obligation to cohabit. The court may, on application by either party and on being satisfied of the truth of the statements made, rescind the decree if it considers it just and\nreasonable to do so.\n4. (b) Only (i) and (iii) are true. Under Section 11 read with Section 5(i), (iv), (v) of the Hindu Marriage Act: • (i) True - marriage is void if either party has a spouse living at the time of marriage. • For prohibited relationship, the marriage is void unless the custom or usage governing each of them permits such marriage. Thus: • (ii) False because it says \"are not within\" prohibited degrees; the voidness applies when they are within prohibited relationship, unless custom permits. • (iii) appears intended to test the custom clause but is not correctly worded in the question. However, among the given choices, (b) is the intended answer.\n5. (d) Shilpa Sailesh v. Varun Sreenivasan In Shilpa Sailesh v. Varun Sreenivasan (2023), the Supreme Court held that in exercise of its powers under Article 142, it may dissolve a marriage on the ground of irretrievable breakdown and can waive procedural requirements such as the second motion under Section 13-B(2) in appropriate cases.\n6. (c) Conjugal rights T. Sareetha v. T. Venkata Subbaiah is the well-known Andhra Pradesh High Court case which declared Section 9 of the Hindu Marriage Act (Restitution of Conjugal Rights) unconstitutional. Though later overruled by the Supreme Court in Saroj Rani v. Sudarshan Kumar Chadha, it remains a leading case on conjugal rights.\n7. (b) Both A and R are true, and R is not the correct explanation of A. Explanation: • Assertion is true: Under Section 11 read with Section 5(i) of the Hindu Marriage Act, a bigamous marriage is void. • Reason is also true: Under Section 16 of the Hindu Marriage Act, a child of a void marriage is treated as legitimate. But the legitimacy of such child is not the reason why bigamous marriage is void. So R does not explain A.\n8. (d) Both I & II • Statement I is correct under Section 20 of the Hindu Succession Act, 1956: a child in the womb at the time of the intestate's death, if subsequently born alive, inherits as if born before the death, and inheritance vests from the date of death. • Statement II is also correct in legal principle, though it reflects the rule under Section 13 of the Transfer of Property Act, 1882 regarding transfer for benefit of unborn person. • Statement III is false. Among the given options, Both I & II is the best answer.\n9. (a) All are true Under Section 4(b) of the Hindu Minority and Guardianship Act, 1956, \"guardian\" includes:\n1. a natural guardian,\n2. a guardian appointed by the will of the minor's father or mother,\n3. a guardian appointed or declared by a court, and\n4. a person empowered to act as such by or under any enactment relating to any Court of Wards. So all four are correct.\n10. (a) Will Under Section 30 of the Hindu Succession Act, 1956, any Hindu may dispose of by will or other testamentary disposition any property capable of being so disposed of by him, including his interest in Mitakshara coparcenary property. He cannot ordinarily gift away the undivided coparcenary interest inter vivos without legal basis, but testamentary disposition by will is expressly recognized.\n11. (a) Void Under Section 122 of the Transfer of Property Act, 1882, a gift must be accepted by or on behalf of the donee during the lifetime of the donor and while he is still capable of giving. If the donee dies before acceptance, there can be no valid acceptance; therefore the gift becomes void.\n12. (d) Statement I is correct, but Statement II may not always be correct. Under Section 20 of the Transfer of Property Act, 1882, where an interest is created for the benefit of an unborn person, he acquires a vested interest upon birth, unless a contrary intention appears. However, vesting of interest is not the same as immediate enjoyment. Enjoyment may be postponed. So Statement I is correct, but Statement II is not always correct.\n13. (b) Only i, ii and iii are correct. Under Section 3 of the Transfer of Property Act, 1882, \"attested\" means:\n1. attested by two or more witnesses;\n2. each witness has seen the executant sign or affix his mark, or has received a personal acknowledgment of such signature/mark;\n3. each witness has signed the instrument in the presence of the executant. It is not necessary that more than one witness should have been present at the same time. Therefore,\nstatement iv is incorrect.\n14. (c) Mortgage The doctrine of subrogation is specifically recognized in Section 92 of the Transfer of Property Act, 1882 in relation to mortgages. A person who redeems a mortgage steps into the shoes of the mortgagee whose mortgage he has redeemed.\n15. (b) a-iv, b-i, c-iii, d-ii • Transfer of property defined - Section 5 • Rule against perpetuity - Section 14 • Transfer by ostensible owner - Section 41 • Contingent interest - Section 21 So the proper sequence is: a-iv, b-i, c-iii, d-ii\n16. (b) Void Under Section 10 of the Transfer of Property Act, 1882, where property is transferred subject to a condition or limitation absolutely restraining the transferee from alienating or parting with his interest, such condition is void, except in the case of a lease for the benefit of the lessor or those claiming under him.\n17. (a) Section 43 as laid down in Jumma Masjid, Mercara v. Kodimaniandra Deviah This is the doctrine of feeding the grant by estoppel under Section 43 of the Transfer of Property Act, 1882. Where a person fraudulently or erroneously represents that he is authorized to transfer certain immovable property and professes to transfer it for consideration, the transfer operates on any interest he later acquires, at the option of the transferee. This was explained in Jumma Masjid, Mercara v. Kodimaniandra Deviah.\n18. (d) Ownership Under Section 54 of the Transfer of Property Act, 1882, sale is a transfer of ownership in exchange for a price paid or promised or part-paid and part-promised.\n19. (b) Six months Under Section 106 of the Transfer of Property Act, 1882, in the absence of a contract or local law to the contrary, a lease from year to year is terminable by six months' notice expiring with the end of a year of the tenancy.\n20. (c) The suit or proceeding pending may be collusive. Under Section 52 of the Transfer of Property Act, 1882, the doctrine of lis pendens applies only when a non-collusive suit or proceeding is pending in a competent court and rights to immovable property are directly and specifically in question. Therefore, a collusive suit is outside the doctrine.\n21. (a) (iv) (i) (iii) (ii) • Effect of fraud or mistake - Section 17 • Suit in forma pauperis - Section 13 • Defect in jurisdiction - Section 14 • Bar of limitation - Section 3 So the correct matching is: a-iv, b-i, c-iii, d-ii.\n22. (b) An application includes a petition. Under Section 2(b) of the Limitation Act, 1963, \"application\" includes a petition. Also, \"suit\" does not include an appeal or application.\n23. (d) All three are correct. Under Section 22 of the Limitation Act, 1963: • a fresh period of limitation begins to run at every moment during which the breach or tort continues; • the correct test is whether the wrong is continuing, not merely whether the right is continuing; • a continuing breach is distinct from successive breaches. Hence, all three statements are correct.\n24. (a) On the day when the Court re-opens. This is provided under Section 4 of the Limitation Act, 1963.\n25. (c) Such acknowledgement shall have no effect on limitation. Under Section 18 of the Limitation Act, 1963, acknowledgment must be made before the expiration of the prescribed period. If made after limitation has already expired, it does not revive the claim.\n26. (b) Limitation bars the judicial remedy. Generally, the law of limitation is procedural, and it bars the remedy, not the right. Exception: in certain cases, such as Section 27 of the Limitation Act, the right itself is extinguished in suits for possession of property. But as a general proposition, the correct statement is that limitation bars the judicial remedy.\n27. (d) Three years The residuary provision is Article 137 of the Schedule to the Limitation Act, 1963, which prescribes 3 years.\n28. (c) 30 days Under Article 124 of the Schedule to the Limitation Act, 1963, the limitation for an application for review of judgment by a court other than the Supreme Court is 30 days.\n29. (b) (A) is false but (R) is true. Section 5 of the Limitation Act, 1963 applies to appeals and applications, not to suits. Therefore, the assertion is false. The reason is true because delay in filing an appeal can be condoned on showing sufficient cause.\n30. (c) Both are correct. Under Section 12 of the Limitation Act, 1963: • the day from which the period is to be reckoned is excluded; • in computing limitation for an appeal or certain applications, the day of the judgment/order/decree and the time requisite for obtaining a copy are also excluded. So both statements are correct.\n31. (b) A contract is not frustrated where the actual and specific subject matter of the contract has ceased to exist. It merely amounts to commercial hardship. Under Section 56 of the Indian Contract Act, 1872, a contract is frustrated when performance becomes impossible due to destruction of the specific subject matter. Mere commercial hardship does not frustrate a contract, but destruction of the actual subject matter does. Hence (b) is false.\n32. (c) (iii) and (iv) only Under Section 38 of the Indian Contract Act, 1872, this is called Tender of Performance or Offer of Performance. Both expressions are used interchangeably.\n33. (b) Drunken person who is under influence of alcohol A minor is incompetent to contract under Section 11. Similarly, a drunken person, if incapable of understanding the nature of the contract, is treated like a person of unsound mind under Section 12. In both cases, the agreement is not enforceable. Hence (b) is the best answer.\n34. (d) Quantum Meruit The doctrine of quantum meruit means \"as much as earned.\" It allows compensation for work done where the contract cannot be fully performed because of the other party's act. This principle is recognized under the Contract Act through quasi-contractual principles.\n35. (d) Both I & II are true. • Illegal agreements are always void, but every void agreement is not necessarily illegal. • Under Section 30 of the Indian Contract Act, 1872, wagering agreements are void. So both statements are correct.\n36. (d) May be enforced even if the specified uncertain event does not happen within that fixed time. Under Section 35 of the Indian Contract Act, 1872, where a contract depends on an event not happening within a fixed time, it becomes enforceable when: • the time expires and the event has not happened, or • before expiry, if it becomes certain that the event will not happen. So among the given options, (d) is the nearest correct answer.\n37. (b) Agency Under Section 185 of the Indian Contract Act, 1872, no consideration is necessary to create an agency.\n38. (a) a-(i), b-(ii), c-(iii), d-(iv) • Carlill v. Carbolic Smoke Ball Co. → General offer • Tweedle v. Atkinson → Privity of contract • Bhagwandas Goverdhandas Kedia v. Girdharilal → Communication • Krell v. Henry → Frustration of contract\n39. (d) Any ambiguous clause in a contract should be interpreted against the interests of the party that created or introduced it. The doctrine of contra proferentem applies especially to standard form contracts. If a term is ambiguous, it is construed against the drafter.\n40. (c) (i), (ii), (iv), (iii). This is a logic trap. In the formation of a contract: (i) Offer is communicated, (ii) Counter-offer is made, (iv) Counter-offer is accepted, and then (iii) the Original offer is rejected (by operation of law). A counter-offer is a rejection of the original offer. Therefore, the rejection of the original offer happens automatically upon the counter-offer being made or its subsequent processing.\n41. (c) a building let out for residential and nonresidential purposes, separately, to more than one person, the portion thereof let out for the purpose of residence. Under Section 2(e) of the HPURCA, 1987, a \"non- residential building\" includes buildings used mainly for business or trade, or partly for business and partly for residence of the trader. However, under the proviso to Section 2(e), if a building is let out for residential and non-residential purposes separately, the portion let out for the purpose of residence is treated as a \"residential building\", not a non-residential building.\n42. (b) a-(ii), b-(i), c-(iv), d-(iii)\na) Conversion of a residential building into a non- residential building.- Section 12\nb) Bona fide requirement - Section 14(3)\nc) Right to recover immediate possession of premises to certain persons- Section 15\nd) Receipt to be given for rent paid.- Section 20\n43. (a) a retired army personnel, who purchases a building after his retirement from the military service. Section 2(i) of the HPURCA, 1987 defines a \"specified landlord\" to give a special right of immediate eviction (under Section 15) to public servants and armed forces personnel so they can settle in their own homes upon retirement. However, the Supreme Court has clarified in various judgments interpreting such rent control provisions that a person who purchases a property after already having retired cannot avail the benefit of a \"specified landlord,\" as the provision is not meant to allow retired persons to buy tenanted properties and summarily evict tenants.\n44. (b) Shall be null and void. Section 7 of the HPURCA, 1987 prohibits landlords from claiming or receiving anything in excess of the fair rent. The Proviso to Section 7 explicitly states that any agreement for the payment of any sum in addition to fair rent or of rent in excess of such fair rent shall be null and void.\n45. (b) Recovery of fine Under Section 30 of the HPURCA, 1987 (Recovery of Fine), any fine imposed by a Controller or an Appellate Authority under the Act shall be paid in the prescribed manner, and the Controller may exercise the powers of a Magistrate under the Code of Criminal Procedure exclusively for the recovery of the fine.\n46. (d) All are correct. • Statement i: Section 3 exempts buildings owned by the Government from the application of the Act. • Statement ii: Section 4(5) explicitly states that the fair rent fixed shall be operative from the date on which the application is filed. • Statement iii: Section 5 provides that while rent cannot generally be increased after fair rent is fixed, a decrease is permissible if there is a diminution in accommodation or amenities. Hence, all three statements are statutorily correct.\n47. (c) the name and address of the tenant or the persons claiming to be entitled to such rent. Under Section 21(2) of the HPURCA, 1987, when a tenant deposits rent with the Controller, the application must contain the description of the building, the period of rent, and the name and address of the landlord (the person entitled to the rent). It does not require the name and address of the tenant as the person claiming to be entitled to the rent, because the tenant is the one paying it, not claiming it.\n48. (d) Both are false. • Statement I: Section 21 of HPURCA does not stipulate a \"31-day\" strict validity limitation linked to Section 20. It is 21 days. • Statement II: Section 22(2) states that no deposit is valid if the tenant wilfully makes any false\nstatement. The phrasing in the question (\"unless the deposit is made... if the tenant wilfully makes a false statement\") presents a double negative that is legally and grammatically false as a condition for validity. A false statement makes it invalid, it is not a prerequisite for validity.\n49. (d) All i, ii and iii Under Section 24(1)(b) of the HPURCA, 1987, an aggrieved person may prefer an appeal: • (i) within fifteen days from the date of the order, • (ii) or within such longer period as the appellate authority may allow for reasons recorded in writing. • (iii) The section also expressly provides that in computing this period of fifteen days, the time taken to obtain a certified copy of the order appealed against shall be excluded.\n50. (d) None of the above. Under Section 5 of the HPURCA, 1987, once fair rent is fixed, no further increase is permissible except in cases where some addition, improvement or alteration has been carried out at the landlord's expense. Since an increase is admissible for Alterations (a), Improvements\n(b), and Additions (c), the correct answer to when it is \"NOT admissible\" is None of the above. CRIMINAL LAW\n1. (c) Veeraswamy v. Union of India In the landmark case of K. Veeraswami v. Union of India (1991), a Constitution Bench of the Supreme Court held that in order to protect the independence of the judiciary, no criminal case (FIR) shall be registered under the Prevention of Corruption Act against a sitting Judge of a High Court or the Supreme Court without prior consultation with and the permission of the Chief Justice of India.\n2. (c) in accordance with section 164A of the Code of Criminal Procedure, 1973 Section 27 of the POCSO Act, 2012 explicitly mandates that the medical examination of a child in respect of whom any offence has been committed under the Act shall be conducted in accordance with Section 164A of the Code of Criminal Procedure, 1973, even if an FIR or complaint has not yet been registered.\n3. (c) Section 2(s) Under the Protection of Women from Domestic Violence Act, 2005: • Section 2(a) defines 'Aggrieved person'. • Section 2(f) defines 'Domestic relationship'. • Section 2(s) defines 'Shared household', which means a household where the person aggrieved lives or at any stage has lived in a domestic relationship.\n4. (a) Rape & Justice S. Mohan, Justice M.N. Venkatachalliah, Justice S.B. Majmudar The Supreme Court in this case laid down broad guidelines for assisting victims of Rape, emphasizing the need for legal representation, anonymity of the victim, and the establishment of a Criminal Injuries Compensation Board. The judgment was delivered by a bench comprising Chief Justice M.N. Venkatachaliah, Justice S. Mohan, and Justice S.B. Majmudar.\n5. (a) Bail to a person who is apparently a child alleged to be in conflict with the law Section 12 of the Juvenile Justice (Care and Protection of Children) Act, 2015 is specifically titled: \"Bail to a person who is apparently a child alleged to be in conflict with law.\" It provides that such a child shall be released on bail with or without surety, overriding the Cr.P.C. restrictions on non-bailable offences, unless release brings them into association with criminals.\n6. (a) Court of Session Sections 326A (Voluntarily causing grievous hurt by use of acid) and 326B (Voluntarily throwing or attempting to throw acid) were inserted into the IPC by the Criminal Law (Amendment) Act, 2013. According to the First Schedule of the Code of Criminal Procedure, 1973, both of these severe offences are triable exclusively by the Court of Session.\n7. (c) Section 354C of the Indian Penal Code 1860 The Criminal Law (Amendment) Act, 2013 added specific offences against women into the IPC: • Section 354A: Sexual harassment • Section 354B: Assault with intent to disrobe • Section 354C: Voyeurism • Section 354D: Stalking\n8. (b) (A) and (R) both are true and (R) is the correct explanation of (a) This is a fundamental concept in feminist jurisprudence and sociology. While \"sex\" is biologically determined, \"gender roles\" are social and cultural constructs (Assertion A is true). The reason these roles exist is because cultures have historically forced human behaviors into two strict, binary categories- masculinity and womanhood-often with regressive consequences (Reason R is true). Therefore, R correctly explains A.\n9. (c) Nipun Saxena v. Union of India In Nipun Saxena v. Union of India (2018), the Supreme Court directed NALSA to frame a model scheme for compensation to victims of sexual offences and acid attacks. This led to the formulation of the \"Compensation Scheme for Women Victims/Survivors of Sexual Assault/Other Crimes - 2018\" to ensure uniform compensation across all States and UTs.\n10. (a) Attorney General for India and Ors. v. Satish and Others In November 2021, the Supreme Court in Attorney General for India v. Satish overturned the highly controversial \"skin-to-skin\" judgment of the Bombay High Court (Nagpur Bench). The Supreme Court ruled that restricting the meaning of \"touch\" or \"physical contact\" under Section 7 of the POCSO Act to \"skin-to- skin\" contact would lead to an absurd interpretation and defeat the very purpose of the Act.\n11. (c) Within one month Under Section 142(1)(b) of the Negotiable Instruments Act, 1881, a complaint for the dishonour of a cheque under Section 138 must be made within one month of the date on which the cause of action arises (which is upon the failure of the drawer to pay the amount within 15 days of receiving the demand notice as per proviso (c) to Section 138).\n12. (b) Tilak Bahadur Rai v. State of Arunachal Pradesh, 1979 Cr. LJ 1404 In the landmark case of Tilak Bahadur Rai v. State of Arunachal Pradesh (1979), the accused shot and killed a tiger in good faith to protect himself. The Court acquitted him of offences under the Wild Life (Protection) Act, 1972 citing self-defence under Section 11(2), but firmly reiterated that pursuant to Section 39 of the Act, any wild animal killed or wounded in defence of any person strictly becomes the property of the Government, and the individual can claim no right over the carcass.\n13. (c) i-c, ii-d, iii-a, iv-b By anchoring to the statutory sections of the HP Excise Act, 2011:\ni. Powers of Excise Officers to obtain information - section 12\nii. Power to cancel or suspend licenses etc. - section 29\niii. Power to cancel any other license and to recover fee. - section 30\niv. Power of Collector to take grants under his management or resell and recover deficiency. - Section\n14. (a) CJI Y.V. Chandrachud The historic Shah Bano judgment, which held that a divorced Muslim woman is entitled to maintenance under Section 125 of the Cr.P.C. irrespective of her personal law, was delivered by a five-judge Constitution Bench. The unanimous opinion of the Court was authored and pronounced by the then Chief Justice of India, Y.V. Chandrachud.\n15. (b) Section 14 Under the POCSO Act, 2012: • Section 13 defines the offence of \"Use of child for pornographic purposes.\" • Section 14 prescribes the \"Punishment for using child for pornographic purposes.\"\n16. (b) Suresh Kumar Kaushal v. Naz Foundation The Delhi High Court had decriminalized consensual homosexual acts in Naz Foundation v. Govt. of NCT of Delhi (2009). However, the Supreme Court set aside this judgment and recriminalized Section 377 IPC in the case of Suresh Kumar Koushal v. Naz Foundation (2013). Section 377 was eventually read down and finally decriminalized by a Constitution Bench in Navtej Singh Johar v. Union of India in 2018.\n17. (a) Richpal Kharra v. State Section 53-A of the Cr.P.C. (inserted by the 2005 Amendment) mandates the medical examination of a person accused of rape, which includes DNA profiling. The Supreme Court laid down that conducting a DNA test under this section is mandatory in the landmark case of Richpal Kharra v. State.\n18. (b) i-d, ii-a, iii-c, iv-b Matching the IPC provisions: • (i) Act done by a person bound, or by mistake of fact believing himself bound, by law - Section 76 (matches d) • (ii) Act done in good faith for benefit of a person without consent - Section 92 (matches a) • (iii) Abetment of mutiny, if mutiny is committed in consequence thereof - Section 132 (matches c) • (iv) Public nuisance - Section 268 (matches b)\n19. (d) punishable with imprisonment for a term which may extend to three months and with fine which may extend to fifty thousand rupees or with both. Section 26 of the HP Excise Act, 2011 strictly prohibits the employment of persons under the age of 21 years and women at liquor vends or bars. Any violation of this statutory prohibition attracts rigorous summary penalties under the Act, which extend to imprisonment up to three months and a fine up to ₹50,000.\n20. (a) 25th June 1993 The UN Convention on the Elimination of All Forms of Discrimination Against Women (CEDAW) was adopted in 1979. India signed the convention on 30th July 1980 and officially ratified it on 25th June 1993 (with certain declarations and reservations). This ratification formed the bedrock for the Vishaka Guidelines and eventually the POSH Act, 2013.\n21. (a) Shambhu Das v. State of Assam AIR 2010 SC 3300 The Supreme Court in Shambhu Das v. State of Assam (2010) authoritatively reaffirmed that an FIR is not a substantive piece of evidence. It can only be used:\n1. To contradict the maker of the FIR under Section 145 of the Evidence Act; or\n2. To corroborate the statement of the maker under Section 157 of the Evidence Act. This principle was also recognized earlier in Hasib v. State of Bihar.\n22. (c) Section 44 Section 44 of the Wildlife Protection Act, 1972 specifically prohibits any person from: • Commencing or carrying on the business of a taxidermist, or • Dealing in trophies or animal articles, or • Manufacturing articles from trophies without obtaining a prior licence from the Chief Wildlife Warden.\n23.",
+  "options": {
+   "a": "i-c, ii-a, iii-d, iv-b • (i) Information in cognizable cases (FIR) - Section 154 Cr.P.C. (i-c) • (ii) Examination of witnesses by police - Section 161 Cr.P.C. (ii-a) • (iii) Medical examination of victims of rape - Section 164A Cr.P.C. • (iv) Report of Police Officer on investigation (charge sheet) - Section 173 Cr.P.C. (iv-b) 24.",
+   "b": "not exceeding one year and an amount of fine exceeding five thousand rupees Under the proviso to Section 143(1) of the Negotiable Instruments Act, 1881, in the case of summary trial, it shall be lawful for the Magistrate to pass a sentence of imprisonment for a term not exceeding one year and a fine exceeding five thousand rupees (₹5,000). This is specifically derogated from the normal summary trial sentencing limits of the Cr.P.C. 25. (d) Section 195A Section 195A of the Cr.P.C. (inserted by the 2008 Amendment) provides the right to file a complaint related to the offence of threatening a witness or any other person to give false evidence. The corresponding IPC offence is Section 195A of IPC (Threatening any person to give false evidence). 26. (d) Power to punish if he has reasons to believe that the accounts are false or incorrect Under Section 8 of the HP Excise Act, 2011, an Excise Officer has the following powers: • Power to enter and inspect licensed premises, • Power to examine accounts and registers, test, measure, or weigh materials, and • Power to seize accounts, registers, or instruments which appear false or incorrect. However, the power to punish offenders is not an executive or inspection power; it is a judicial function which cannot be delegated to an Excise Officer. Hence, option (d) is not a power under Section 8. 27. (b) bail the 2022 case Krishan Kumar v. State of Haryana & Another (often arising from a 2020 final judgment) is a significant precedent regarding (b) Bail. The Supreme Court clarified that seeking the suspension of a sentence and release on bail is a statutory right of the appellant. 28. (a) Theft Under Section 378 of the IPC, theft requires taking movable property out of the possession of any person. After death, a body cannot legally \"possess\" property, but the ornaments on the dead body are considered to be in the possession of persons interested in the deceased (heirs/executors). The ornaments are still movable property and removal thereof without consent constitutes theft. 29. (a) Only • Statement (i) is true: Section 33(8) of the POCSO Act, 2012 and Section 357A of the Cr.P.C. provide for compensation to child victims, including for medical expenses, which may be awarded by the Special Court. • Statement (ii) is false: The provision for interim compensation for medical expenses under the POCSO Act does not require registration of an FIR as a pre-condition. Medical treatment and compensation can be directed even before formal FIR registration. 30. (d) i, ii and iii Under Section 340 of the Code of Criminal Procedure, 1973, a Civil Court, Revenue Court, or Criminal Court can initiate a preliminary inquiry if they believe an offense against the administration of justice (as defined in Section 195(1)(b) CrPC) was committed in relation to their proceedings. Therefore, all three types of courts can proceed. 31.",
+   "c": "Section 357-B Section 357B of the Cr.P.C. was inserted by the Criminal Law (Amendment) Act, 2013. It specifically states that the compensation payable by the State Government under Section 357A shall be in addition to the payment of fine to the victim under Sections 326A (Acid attack), 376AB, 376D (Gang rape), 376DA, and 376DB of the Indian Penal Code. 32.",
+   "d": "Both A & B Section 8 of the Indian Forest Act, 1927 explicitly grants the Forest Settlement Officer two main powers for the purpose of making an inquiry: 1. Power to enter, survey, demarcate, and make a map of any land (Option A). 2. The powers of a Civil Court in the trial of suits (Option B). 33. (b) Section 44 Section 44 of the Cr.P.C. empowers a Magistrate (whether Executive or Judicial) to arrest or order any person to arrest an offender when an offence is committed in his presence, within his local jurisdiction. 34. (b) The judgement is not void This scenario is governed by the De Facto Doctrine, which was authoritatively applied by the Supreme Court in the landmark case of Gokaraju Rangaraju v. State of A.P. (1981). The Court held that the acts of officers de facto (in fact) performed within the scope of their assumed official authority, in the interest of the public or third persons, are valid and binding, even if their appointment is later found to be defective or is quashed. Therefore, the judgments rendered by the judge before his appointment was quashed are not void. 35. (b) Three The Indian Forest Act, 1927 primarily classifies forests into three main categories: 1. Reserved Forests (Chapter II) 2. Village Forests (Chapter III) 3. Protected Forests (Chapter IV) 36. (b) There is no need of registering a new FIR, only a report shall be filed The facts of this question are a direct parallel to the famous 2008 Aarushi Talwar murder case. Legally, as per the Supreme Court's jurisprudence in cases like T.T. Antony v. State of Kerala (2001), there cannot be a second FIR for the same cognizable offence. If the police, during the investigation of the first FIR, discover that the informant themselves committed the crime, they do not need to register a new FIR. They simply conclude the investigation and file a charge-sheet (police report under Section 173 Cr.P.C.) arraying the informants as the accused. 37. (d) Non-cognizable and bailable The offence of cheque bounce under Section 138 of the NI Act is: • Non-cognizable: Section 142 explicitly states that no court shall take cognizance of any offence under Section 138 except upon a written complaint by the payee, meaning police cannot arrest without a warrant. • Bailable: The maximum punishment is two years. Under Part II of the First Schedule to the Cr.P.C., offences punishable with imprisonment for less than three years are bailable. 38. (a) Section 359 Section 359 of the Cr.P.C. deals with the \"Order to pay costs in non-cognizable cases.\" It empowers the Court to order the accused, if convicted, to pay the complainant the costs incurred in the prosecution. 39. (b) \"A\" must be separately charged and separately tried for the theft and causing grievous hurt Section 218 of the Cr.P.C. lays down the general rule that for every distinct offence of which a person is accused, there shall be a separate charge, and every such charge shall be tried separately. The scenario in the question is the exact Illustration (a) appended to Section 218, which strictly mandates separate charges and separate trials for distinct, unrelated offences. 40. (b) R v. Dudley & Stephens • Section 84 IPC deals with the defence of unsoundness of mind (insanity). Ashiruddin Ahmed, Dayabhai Chhaganbhai Thakkar, and State of M.P. v. Ahmadullah are all landmark cases interpreting the defence of insanity under Section 84. • R v. Dudley & Stephens (1884), however, is the foundational case on the defence of Necessity (codified in India under Section 81 IPC). It established that necessity (killing a cabin boy to survive at sea) is not a valid defence to murder. 41. (c) Acid Attack The Criminal Law (Amendment) Act, 2013 expanded the scope of Section 100 of the Indian Penal Code (situations where private defence of the body extends to causing death). It added a seventh clause to Section 100: \"An act of throwing or administering acid or an attempt to throw or administer acid which may reasonably cause the apprehension that grievous hurt will otherwise be the consequence of such act.\" Stalking and voyeurism are not included in Section 100. 42. (b) 1992 The United Nations Convention on the Rights of the Child (UNCRC) was adopted by the UN in 1989. India acceded to and ratified the convention on December 11, 1992, which subsequently led to various legislative changes, including the enactment of the Juvenile Justice Acts. 43. (b) The Criminal Law Amendment Act, 1983 Section 228A (Disclosure of identity of the victim of certain offences, etc.) was inserted into the IPC by the Criminal Law (Amendment) Act, 1983. This amendment was largely a response to the Mathura Rape Case and aimed to protect the privacy and dignity of rape victims. 44. (a) Cesare Lombroso Cesare Lombroso is considered the father of modern criminology. In the 19th century, he proposed the Theory of the Born Criminal, suggesting that criminality was inherited and that someone \"born criminal\" could be identified by physical defects (atavistic stigmata). This was the first major biological theory of crime. 45. (c) Section 142A The Negotiable Instruments (Amendment) Ordinance, 2015 (and the subsequent Act of 2015) introduced Section 142A to provide for the transfer of pending cases to the court having jurisdiction after the clarification of territorial jurisdiction rules (following the Dashrath Rupsingh Rathod case). It also clarified jurisdiction under Section 142(2). Sections 138A and 139A do not exist in the NI Act."
+  },
+  "ans": null,
+  "section": "",
+  "page": 6
+ }
+]

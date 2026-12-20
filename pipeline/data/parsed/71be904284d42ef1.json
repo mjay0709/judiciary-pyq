@@ -1,0 +1,2597 @@
+[
+ {
+  "qno": 1,
+  "stem": "A document claimed to be a Will shall not be used as evidence until",
+  "options": {
+   "a": "All attesting witnesses have been called for the purpose of proving its execution,",
+   "b": "All attesting witnesses alive and subject to the process of the Court and capable of giving evidence have been called for the purpose of proving its execution.",
+   "c": "One attesting witness at least has been called for the purpose of proving its execution, if there be an attesting witness alive, and subject to the process of the Court and capable of giving evidence.",
+   "d": "It has been registered in accordance with the provisions of the Indian Registration Act, 1908."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 2,
+  "stem": "An attested document not required by law to be attested:",
+  "options": {
+   "a": "Has to be necessarily proved by examining an attesting witness.",
+   "b": "May be proved as if it was unattested.",
+   "c": "Is inadmissible in evidence.",
+   "d": "Can only be proved by examining the executant."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 3,
+  "stem": "For leading secondary evidence:",
+  "options": {
+   "a": "Moving an application seeking permission therefor, immediately after admission/denial of documents and before framing of issues, is essential.",
+   "b": "An application seeking permission of the Court is to be filed before commencement of evidence of the party seeking to lead secondary evidence.",
+   "c": "No application seeking permission of the court is necessary.",
+   "d": "Application seeking permission if not filed earlier can be filed even after conclusion of evidence."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 4,
+  "stem": "In a suit to which the bank is not a party, the contents of a book of a bank can be proved:",
+  "options": {
+   "a": "By compelling an officer of the bank to produce the said books.",
+   "b": "By tendering in evidence, a copy of the said contents certified by the Bank in terms of Sections 2(8), 2A and 4 of the Bankers Books Evidence Act, without compelling the presence as a witness of the officer of the bank.",
+   "c": "By compelling the presence of the person in charge of computer system of the bank to prove certified copies of the printouts of the data stored on the said computer system.",
+   "d": "By examining the principal accountant or branch manager of the bank."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 5,
+  "stem": "The court has issued a commission for recording of evidence in a suit by appointing a Local Commissioner. The counsel for the plaintiff raises objections to certain questions put by the counsel for the defendant to the witnesses of the plaintiff in cross examination. The Commissioner:",
+  "options": {
+   "a": "Is necessarily required to stall further recording of evidence and to refer the said objections to the court for decision thereof.",
+   "b": "Is empowered to decide the said objections and proceed with the recording of evidence.",
+   "c": "Is empowered to decide the said objections only if there is no bar in the order of the Court issuing the commission to the Commissioner deciding the said objections.",
+   "d": "Is required to record the said objections and ask the witness to answer the question so objected to without prejudice to the plaintiffs right to have the said objection decided from the Court at the time of final arguments in the suit."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 6,
+  "stem": "Putting an exhibit mark on a document:",
+  "options": {
+   "a": "Disentitles either party to the suit from contending that the document is not to be read into evidence.",
+   "b": "Disentitles either party from contending at the stage of final arguments that the document should not be read into evidence unless such party had at the time of putting of exhibit mark raised objection to its admission into evidence and such objection was kept open for decision.",
+   "c": "Does not ipso facto amount to admission of the document in evidence especially if the document is per se not admissible into evidence.",
+   "d": "Is final as far as the Suit Court is concerned, of admission of the document into evidence."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 7,
+  "stem": "The Court may presume,",
+  "options": {
+   "a": "That when a document creating an obligation is in the hands of the obligor, the obligation has been discharged.",
+   "b": "That an accomplice is unworthy of credit unless he is corroborated in material particulars.",
+   "c": "That judicial and official acts have been regularly performed and that a bill of exchange, accepted or endorsed was accepted or endorsed for good consideration and that judicial and official acts have been regularly performed and that the common course of business have been followed in particular cases and that evidence which could be and is not produced would, if produced, be unfavourable to the person who withholds it and that if a man refuses to answer a question which he is not compelled to answer by law, the answer, if given would be unfavourable to him.",
+   "d": "All of the above."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 8,
+  "stem": "The fact that any person was born during the continuance of a valid marriage between his mother and any man:",
+  "options": {
+   "a": "Is conclusive proof that he is the legitimate child of that man.",
+   "b": "Is conclusive proof that he is the legitimate child of that man unless it can be shown that the parties to the marriage had no access to each other at any time when the child could have been begotten.",
+   "c": "Is no proof that the child is the legitimate child of that man",
+   "d": "Is no proof of legitimacy unless proved by other evidence."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 9,
+  "stem": "Estoppel:",
+  "options": {
+   "a": "Is an equitable principle.",
+   "b": "Is a Rule of common law.",
+   "c": "Is a principle evolved by judicial pronouncements.",
+   "d": "Is codified in Indian law."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 10,
+  "stem": "A party to a suit can prove a fact in issue,",
+  "options": {
+   "a": "By examining one witness only in proof thereof.",
+   "b": "By examining not more than three witnesses in proof thereof.",
+   "c": "By examining any number of witnesses in proof thereof unless the Court is satisfied that examination of any particular witness is not relevant and is with the intent to delay the trial.",
+   "d": "By examining any number of witnesses in proof thereof and the Court cannot limit the number of witnesses sought to be examined."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 11,
+  "stem": "During continuance of possession of immovable property, the person in possession is estopped from denying the title to such immovable property of the person who put him in such possession, if:",
+  "options": {
+   "a": "the possession is as a tenant.",
+   "b": "the possession is as a licencee.",
+   "c": "the person in possession is in unauthorized occupation.",
+   "d": "both (a) and (b)."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 12,
+  "stem": "Limitation for claiming compensation for defamation is\n(a) Three years from the date when the published libel comes to the knowledge of the plaintiff\n(b) One year from the date when the libel is published.\n(c) One year from the date when the published libel comes to the knowledge of the plaintiff or from the date when the damage for which compensation is claimed is caused, whichever is later.",
+  "options": {},
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 13,
+  "stem": "Limitation for a suit for compensation for inducing the person to break a contract with the plaintiff",
+  "options": {
+   "a": "Is of one year from the date of the breach.",
+   "b": "Is of three years from the date of the breach.",
+   "c": "Is of three years from the date when the damage caused by the breach has occurred.",
+   "d": "Is of one year from the date when the damage caused by the breach has occurred."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 14,
+  "stem": "In computing the period of limitation for any suit, once the time has begun to run,",
+  "options": {
+   "a": "No subsequent disability or inability to institute a suit stops it.",
+   "b": "The number of public holidays and court holidays have to be excluded.",
+   "c": "A suit has to be filed to stop the time from running .",
+   "d": "A Writ Petition has to be filed to stop the said time from running."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 15,
+  "stem": "Delay in institution can be condoned under Section 5 of the Limitation Act:",
+  "options": {
+   "a": "In respect of suits.",
+   "b": "In respect of appeals and applications.",
+   "c": "Only in respect of appeals.",
+   "d": "All of the above."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 16,
+  "stem": "The limitation available in law to 'A' for instituting a suit at Delhi for recovery of money against 'B' is till 1st December, 2018. 'A' dies intestate on 1st November, 2018 leaving a widow, an adult son, adult daughter and a minor son who amicably inherit the entire estate of 'A'.",
+  "options": {
+   "a": "The widow and children or any of them can, on or before 1st December, 2018, institute the suit for recovery of money owed by 'B' to 'A'.",
+   "b": "The widow and children of 'A' or any of them can institute a suit for recovery of money owed by 'B' to 'A' within three years of 1st November, 2018,",
+   "c": "The widow and children of 'A' can institute the suit for recovery of money owed by 'B' to 'A' within three years of the date when the minor son of 'A' attains majority.",
+   "d": "The widow and children cannot institute the suit as the right to sue 'B' abates on the demise of 'A'."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 17,
+  "stem": "A bank has loaned money to 'B' on 2nd January, 2015. The limitation available to the bank for suing for recovery of said monies from 'B' expires on:",
+  "options": {
+   "a": "1st January, 2018.",
+   "b": "2nd January, 2018.",
+   "c": "3rd January, 2018.",
+   "d": "2nd January, 2016."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 18,
+  "stem": "'A' has within the prescribed period of limitation sued 'B' for recovery of debt owed by 'B' to 'A' The suit remains pending. After nine years of institution of suit 'A' assigns the debt for recovery of which the suit was filed to 'C'. 'C' after nearly one year of such assignment, applies in the suit for substitution in place of 'A':",
+  "options": {
+   "a": "The application for substitution is barred by time.",
+   "b": "The application for substitution does not lie as 'C' is not the heir of 'A'.",
+   "c": "'C' as an assignee of 'A' has a right to be substituted and no limitation is prescribed for seeking substitution.",
+   "d": "The suit will be dismissed as 'A' has lost the right to recover the loaned amount."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 19,
+  "stem": "'A', on 9th January 2015 agrees to sell his immovable property to 'B' and out of the total sale consideration of Rs. 3,00,000/- receives a sum of Rs. 1,00,000/- from 'B' as advance payment and agrees to vacate the property and handover vacant peaceful physical possession thereof to 'B' and to execute the Sale Deed of the property in favour of 'B' on receipt of balance sale 'consideration' on or before 9th July, 2015. 'A' fails to vacate the property or to execute the Sale Deed or to deliver possession of the property to 'B', 'B' after waiting patiently till 31st January, 2016, on 1st February, 2016 got issued a legal notice to 'A' to take the balance sale consideration and execute the Sale Deed and deliver vacant peaceful physical possession. 'A' vides his reply received by 'B' on 17th February, 2016 denies the agreement. The limitation of three years available to 'B' for instituting a suit for specific performance is:",
+  "options": {
+   "a": "With effect from 9th January, 2015",
+   "b": "With effect from 9th July, 2015.",
+   "c": "With effect from 17th February, 2016.",
+   "d": "With effect from 1st February, 2016."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 20,
+  "stem": "A Counter Claim, for the purposes of Limitation Act, is deemed to have been instituted:",
+  "options": {
+   "a": "On the same day as the suit in which the Counter Claim is made has been filed.",
+   "b": "On the day on which the Counter Claim is made",
+   "c": "Either (a) or (b) whichever is beneficial to the defendant.",
+   "d": "Either (a) or (b) whichever is beneficial to the plaintiff."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 21,
+  "stem": "The right to access and use of light or air shall be absolute and indefeasible where the access and use of light or air to and for any building have been peaceably enjoyed therewith as an easement, and as of right without interruption for:",
+  "options": {
+   "a": "One year",
+   "b": "Three years",
+   "c": "Five years",
+   "d": "Twenty years"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 22,
+  "stem": "A suit filed on the day next to the last date of limitation for filing thereof will not be barred by time:",
+  "options": {
+   "a": "If the plaintiff was outside India on the last date of limitation.",
+   "b": "If the plaintiff was unwell and suffering from viral fever on the last date of limitation.",
+   "c": "If the court was closed for half an hour on the last date of limitation.",
+   "d": "If the advocate for the plaintiff forgot to file plaint on the last date of limitation."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 23,
+  "stem": "The share/interest of a partner in the partnership having immovable properties is:",
+  "options": {
+   "a": "movable property.",
+   "b": "immovable property,",
+   "c": "a right to sue.",
+   "d": "All of the above."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 24,
+  "stem": "A minor acting through a guardian:",
+  "options": {
+   "a": "can be inducted as a partner of a firm.",
+   "b": "can be admitted to the benefit of partnership with personal liability.",
+   "c": "can be admitted to the benefit of partnership without personal liability.",
+   "d": "cannot be admitted to the benefit of partnership."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 25,
+  "stem": "A partnership firm situated in Delhi institutes a suit for recovery of price of goods sold, supplied and delivered by the said firm to the defendant. The firm is not registered under the Partnership Act.",
+  "options": {
+   "a": "The suit is not maintainable and the plaint will be rejected.",
+   "b": "The suit will be admitted but summons of the suit will not be issued to the defendant till the firm is got registered.",
+   "c": "The suit is maintainable and will be admitted subject to the plaintiff firm paying costs as may be determined by the Court to the defendant.",
+   "d": "The suit will be admitted, summons thereof ordered to be issued and will be dismissed after trial only if the defendant in the written statement takes such an objection and an issue is framed thereon."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 26,
+  "stem": "The blanks in the following sentences can be most appropriately filled with:\n(i) After many days of deliberation, the jury finally____________ returned with a verdict.\n(ii) Neither the minister nor his aide _______ expected to speak to the press today.\n(iii) Each of the students in the class ________ expected to give a presentation next week.\n(iv) Although Matthew and John have established themselves as successful businessmen, neither born into a wealthy family.",
+  "options": {
+   "a": "have; are; are; was",
+   "b": "has; is; are; were",
+   "c": "has; is; is; was",
+   "d": "have; is; are; were"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 27,
+  "stem": "Planned obsolescence, a practice whereby products are designed to have a limited period of usefulness, has been a cornerstone of manufacturing strategy for the past 50 years. In the above sentence 'obsolescence' means:",
+  "options": {
+   "a": "process of becoming outdated",
+   "b": "weeding out",
+   "c": "competitive",
+   "d": "obsignation"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 28,
+  "stem": "The blanks in the following sentences:\n(i) A dispute arose the shopkeeper and the customer.\n(ii) The four sisters quarreled ______ themselves.\n(iii) The book was kept on the table___________ the bed. Can be most appropriately filled with:",
+  "options": {
+   "a": "between; between; besides",
+   "b": "among; between; off",
+   "c": "among; among; beside",
+   "d": "between; among; beside"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 29,
+  "stem": "'Flog a dead horse' means:",
+  "options": {
+   "a": "to beat a horse to death",
+   "b": "cruelty to animals",
+   "c": "waste effort on something when there is no chance of succeeding",
+   "d": "to try to get work out of someone who is already exhausted"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 30,
+  "stem": "Although Lily was a tractable young woman, she had a streak of defiance. In the above sentence, 'tractable' is closest in meaning to:",
+  "options": {
+   "a": "malleable",
+   "b": "willful",
+   "c": "inelastic",
+   "d": "steady"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 31,
+  "stem": "'Achilles heel' means:",
+  "options": {
+   "a": "a painful spot",
+   "b": "a weak point",
+   "c": "a foot disease",
+   "d": "a kind of fungus"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 32,
+  "stem": "Choose the correct spelling:",
+  "options": {
+   "a": "Abstenence",
+   "b": "Abstinence",
+   "c": "Abstinance",
+   "d": "Abstinnence"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 33,
+  "stem": "Choose the correct spelling:",
+  "options": {
+   "a": "Assesment",
+   "b": "Asessment",
+   "c": "Assessement",
+   "d": "Assessment"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 34,
+  "stem": "Choose the correct spelling:",
+  "options": {
+   "a": "Connoisseur",
+   "b": "Conoissuer",
+   "c": "Connoiseur",
+   "d": "Connoissuer"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 35,
+  "stem": "Choose the correct spelling:",
+  "options": {
+   "a": "Emberassing",
+   "b": "Embarrassing",
+   "c": "Emberrasing",
+   "d": "Embarassing"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 36,
+  "stem": "Choose the correct spelling:",
+  "options": {
+   "a": "Homogeneity",
+   "b": "Homogineity",
+   "c": "Hommogeneity",
+   "d": "Homogeniety"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 37,
+  "stem": "Choose the correct spelling:",
+  "options": {
+   "a": "Indiscrimenate",
+   "b": "Indescriminate",
+   "c": "Indiscriminate",
+   "d": "Indescrimenate"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 38,
+  "stem": "Choose the correct spelling:",
+  "options": {
+   "a": "Survellience",
+   "b": "Surveilenee",
+   "c": "Surveillance",
+   "d": "Surveilance"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 39,
+  "stem": "Choose the correct spelling:",
+  "options": {
+   "a": "Indigenous",
+   "b": "Indegenous",
+   "c": "Indiginous",
+   "d": "Indiegenus"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 40,
+  "stem": "Choose the correct spelling:",
+  "options": {
+   "a": "Susceptible",
+   "b": "Susseptible",
+   "c": "Susciptible",
+   "d": "Suscepteble"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 41,
+  "stem": "Choose the correct spelling:",
+  "options": {
+   "a": "Supercede",
+   "b": "Superscede",
+   "c": "Supersede",
+   "d": "Superseed"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 42,
+  "stem": "Fill in the blank appropriately: His research methods often attract____",
+  "options": {
+   "a": "suspision",
+   "b": "suspicion",
+   "c": "suspecion",
+   "d": "suspeceon"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 43,
+  "stem": "Fill in the blank appropriately: His political visage is a _______",
+  "options": {
+   "a": "scharade",
+   "b": "charade",
+   "c": "sharade",
+   "d": "kharade"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 44,
+  "stem": "Fill in the blank with the most appropriate word. The forces of _______ seek the most efficient means to- suppress.",
+  "options": {
+   "a": "hegemoney",
+   "b": "hegemeny",
+   "c": "hegemony",
+   "d": "hagemony"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 45,
+  "stem": "Fill in the blank with the most appropriate word. The leader's speech was a _______ expression of his intellectual vision.",
+  "options": {
+   "a": "succint",
+   "b": "suscinct",
+   "c": "succinct",
+   "d": "sussinct"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 46,
+  "stem": "Fill in the blank with the most appropriate word. Music is often _________",
+  "options": {
+   "a": "therapeutic",
+   "b": "therapuetic",
+   "c": "therepeutic",
+   "d": "therappeutic"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 47,
+  "stem": "Which provision of Constitution recognizes right of accused to remain silent?",
+  "options": {
+   "a": "Article 19",
+   "b": "Article 21",
+   "c": "Article 20",
+   "d": "Article 14"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 48,
+  "stem": "Who decides in Parliament whether a Bill is a money bill?",
+  "options": {
+   "a": "Speaker of the Lok Sabha.",
+   "b": "Chairperson of the Rajya Sabha.",
+   "c": "President of India.",
+   "d": "Minister for Parliamentary Affairs."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 49,
+  "stem": "The Goods and Service Tax was introduced by:",
+  "options": {
+   "a": "Insertion of Art. 246A by the Constitution (One Hundred and First Amendment) Act, 2016",
+   "b": "Insertion of Art. 279A by the Constitution (One Hundred and First Amendment) Act, 2016",
+   "c": "Insertion of Art. 368A by the Constitution (One Hundred and First Amendment) Act, 2016",
+   "d": "Without amending the Constitution"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 50,
+  "stem": "'Public order' and 'Police' fall in which List in the Seventh Schedule of the Constitution?",
+  "options": {
+   "a": "Union List",
+   "b": "State List",
+   "c": "Concurrent List",
+   "d": "All lists."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 51,
+  "stem": "The Union Territory of Delhi came to be called \"The National Capital Territory of Delhi\" by virtue of:",
+  "options": {
+   "a": "Amendment to Art. 239 of the Constitution",
+   "b": "By insertion of Art. 239 AA in the Constitution",
+   "c": "By appointing a Governor",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 52,
+  "stem": "Control over the subordinate courts including posting and promotion of persons belonging to the judicial services vests with the:",
+  "options": {
+   "a": "State Government",
+   "b": "Central Government",
+   "c": "President of India",
+   "d": "High Court"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 53,
+  "stem": "Challenge to a judgment passed by a Division Bench of the High Court upholding a decree for partition, is maintainable:",
+  "options": {
+   "a": "As a Civil Appeal to the Supreme Court",
+   "b": "As a Special Leave Petition to the Supreme Court",
+   "c": "As a Reference to the Supreme Court",
+   "d": "Only if the Division Bench gives a certificate of appeal"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 54,
+  "stem": "Right to Privacy is a part of the Fundamental Right:",
+  "options": {
+   "a": "Under Art. 14 of the Constitution",
+   "b": "Under Art. 21 of the Constitution",
+   "c": "Under Art. 32 of the Constitution",
+   "d": "Under Art. 19 of the Constitution"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 55,
+  "stem": "If any person is dispossessed of immovable property without his consent otherwise than in due course of law, he may, by a suit, recover possession thereof, notwithstanding any other title that may be set up in such suit, within a period of:",
+  "options": {
+   "a": "Six months from the date of dispossession.",
+   "b": "Three months from the date of dispossession.",
+   "c": "One year from the date of dispossession.",
+   "d": "Three years from the date of dispossession."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 56,
+  "stem": "Where a decree for specific performance of a contract for sale of immovable property has been made and the purchaser within the period allowed by the court does not pay the purchase money which the court has ordered him to pay:",
+  "options": {
+   "a": "The vendor may apply in the same suit in which the decree is made, to have the contract rescinded.",
+   "b": "The purchaser may apply in the same suit in which the decree is made to have the contract rescinded and for a direction to the vendor to refund the earnest money/advance consideration received till then along with cost of the suit.",
+   "c": "The vendor can forfeit the earnest money.",
+   "d": "The vendor has to file a fresh suit for recovery of purchase money."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 57,
+  "stem": "An injunction cannot be granted;",
+  "options": {
+   "a": "To restrain any person from instituting or prosecuting any proceeding in a Court not subordinate to that from which injunction is sought.",
+   "b": "To restrain any person from instituting or prosecuting any proceeding in any Court",
+   "c": "To restrain any person from instituting or prosecuting any proceeding in a Court subordinate to that from which injunction is sought.",
+   "d": "To restrain any person from instituting or prosecuting any proceeding in the same court from which injunction is sought."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 58,
+  "stem": "The principle enshrined in the Specific Relief Act qua injunctions are not applicable to temporary injunctions under Order XXXIX of the CPC. The said\nstatement is;",
+  "options": {
+   "a": "Correct",
+   "b": "Not correct",
+   "c": "Misleading",
+   "d": "Merely a belief"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 59,
+  "stem": "A defendant in a suit for recovery of possession of immovable property,",
+  "options": {
+   "a": "Can take the plea of lawful title and in the alternative the plea of adverse possession.",
+   "b": "Cannot take the plea of lawful title and in the alternative the plea of adverse possession as the two are antithetical to each other,",
+   "c": "Can take a plea \"of lawful title and in the alternative the plea of adverse possession and succeed on both.",
+   "d": "Can take a plea of lawful title and in the alternative the plea of adverse possession and succeed on either."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 60,
+  "stem": "For granting specific performance of a contract for the construction of any building, the following conditions has/have to be fulfilled?",
+  "options": {
+   "a": "The building is described in the contract in terms sufficiently precise to enable the Court to determine the exact nature of the building.",
+   "b": "The plaintiff has sufficient interest in the performance of the contract and the interest is of such a nature that compensation in money for non-performance of the contract is not an adequate relief.",
+   "c": "The defendant has, in pursuance to the contract, obtained possession of the whole or any part of the land on which the building is to be constructed.",
+   "d": "All of the above"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 61,
+  "stem": "A Court is empowered to grant in injunction to perform the negative agreement:",
+  "options": {
+   "a": "Where the contract comprises an affirmative agreement to do a certain act, coupled with a negative agreement not to do a certain act.",
+   "b": "In all cases where a contract comprises an affirmative agreement to do a certain act.",
+   "c": "Only in the case of contracts of musical performance.",
+   "d": "Only in the case of contracts of stage performance musical or theatrical."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 62,
+  "stem": "In a suit for specific performance of a contract, the plaintiff has not claimed compensation for breach in substitution of such performance. The court concludes that though the defendant is in breach but the discretion implicit in the grant of relief of specific performance be not exercised in favour of the plaintiff. The court in such a situation,",
+  "options": {
+   "a": "In the absence of the claim in the plaint for compensation cannot award such compensation to the plaintiff",
+   "b": "Notwithstanding the plaintiff having not claimed compensation is empowered to award such compensation to the plaintiff as may be deemed appropriate.",
+   "c": "Notwithstanding the plaintiff having not claimed compensation, is empowered to award compensation to the plaintiff if the plaintiff has led any evidence qua compensation.",
+   "d": "Notwithstanding the plaintiff having not claimed compensation and having not led evidence, is required to give an opportunity to the plaintiff to lead evidence qua compensation."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 63,
+  "stem": "An agency is terminated:",
+  "options": {
+   "a": "By the principal revoking the authority of the agent.",
+   "b": "By the agent renouncing the business of agency.",
+   "c": "By the death of principal or agent.",
+   "d": "All of the above."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 64,
+  "stem": "Which of the following contracts cannot be specifically enforced?",
+  "options": {
+   "a": "A contract which is so dependent on the personal qualifications of the parties that the Court cannot enforce specific performance of its material terms.",
+   "b": "A contract which is in its nature determinable.",
+   "c": "Where a party to the contract has obtained substituted performance of the contract.",
+   "d": "All of the above."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 65,
+  "stem": "The act of submission of a tender is:",
+  "options": {
+   "a": "An act of making an offer pursuant to the notice inviting tender.",
+   "b": "An act of acceptance of the offer contained in the notice inviting tender.",
+   "c": "An act of entering into the contract",
+   "d": "An act of making a counter proposal in pursuance to the notice inviting tender."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 66,
+  "stem": "When consent to an agreement is caused by coercion, fraud or misrepresentation:",
+  "options": {
+   "a": "The agreement is not a contract.",
+   "b": "The agreement is a contract voidable at the option of the party whose consent was so caused.",
+   "c": "The agreement is a contract voidable at the option of either party.",
+   "d": "The agreement is a binding contract between the parties."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 67,
+  "stem": "If parties to an agreement are under a mistake as to a matter of fact essential to the agreement:",
+  "options": {
+   "a": "The agreement is void.",
+   "b": "The agreement is voidable at the instance of both the parties.",
+   "c": "The agreement is binding between the parties.",
+   "d": "The agreement is voidable only at the instance of the party making the offer and not at the instance of the party accepting the offer."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 68,
+  "stem": "An agreement without consideration is void unless:",
+  "options": {
+   "a": "It is expressed in writing.",
+   "b": "It is expressed in writing and registered under the law for the time being in force for registration of documents.",
+   "c": "It is expressed in writing and registered under the law for the time being in force for registration of documents and is made on account of natural love and affection between the parties standing in a near relation to each other.",
+   "d": "All of the above."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 69,
+  "stem": "'X' on 1st July, 2018 agrees to sell his house to 'Y' for a price of Rs. I crore, if the entire price is paid on or before 31st July, 2018 and for the price of Rs. 1,25,00,000/- after 31st July, 2018 but before 30th September, 2018. It was further agreed that if the entire price is not paid by 30th September, 2018, 'Y' shall not be entitled to purchase the house and the earnest money paid by 'Y' to 'X' shall stand forfeited. Such an agreement:",
+  "options": {
+   "a": "Is void for uncertainty.",
+   "b": "Is void because the meaning of it is not certain on account of being by way of wager.",
+   "c": "Is enforceable in law.",
+   "d": "None of the above."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 70,
+  "stem": "'X' and 'Y' jointly take a loan, from 'Z' with promise to repay the loan amount with interest within two years. Soon after taking the loan 'X' is declared as an insolvent and remains insolvent till the date of repayment of loan. 'Y' also fails to repay the loan. 'X' on account of his status as insolvent enjoys immunity from legal proceedings. In these circumstances:",
+  "options": {
+   "a": "'Z' can in law institute a suit for recovery of, only 50% of the outstanding from 'Y'.",
+   "b": "'Z' is entitled in law to sue 'Y' alone for recovery of the entire outstanding amount.",
+   "c": "'Z' is not entitled to sue 'Y' also for recovery of loan amount till the order of insolvency of 'X' ceases to operate .",
+   "d": "'Z' is entitled in law to sue 'Y' for 50% of the principal amount due and the entire interest outstanding."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 71,
+  "stem": "'X' and 'Y' have jointly taken a loan from Z with promise to repay the same with interest within two years. The loan is not repaid. 'Z' releases 'X' from liability and institutes a suit for recovery of the entire amount due from 'Y' alone. 'Z' in law is entitled to recover:",
+  "options": {
+   "a": "The entire outstanding from 'Y'.",
+   "b": "'Z' having unilaterally released 'X' from the promise to repay has forfeited his right to recovery the loan amount from Y also.",
+   "c": "'Z' having unilaterally released 'X' is entitled to recover only 50% of the outstanding from 'Y'.",
+   "d": "Unilateral release by 'Z' of 'X' from liability is void and 'Z' can maintain a suit against both 'X' and 'Y'."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 72,
+  "stem": "Which State Government has launched 'Bhudaar' portal to make land records accessible to people?",
+  "options": {
+   "a": "Karnataka",
+   "b": "Assam",
+   "c": "Odisha",
+   "d": "Andhra Pradesh"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 73,
+  "stem": "Which of the following Indian cities has been selected by UN for Global Sustainable Cities 2025 initiative?",
+  "options": {
+   "a": "Pune",
+   "b": "Noida and Greater Noida",
+   "c": "Chennai",
+   "d": "Kochi"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 74,
+  "stem": "Which of the following has been inscribed on the Representative List of the Intangible Cultural Heritage of Humanity in 2017?",
+  "options": {
+   "a": "Kumbh Mela",
+   "b": "Chhau Dance",
+   "c": "Buddhist Chanting in Ladakh and Vedic Chanting",
+   "d": "All of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 75,
+  "stem": "Who was named the Person of the Year 2018 by Time?",
+  "options": {
+   "a": "Meghan Markle",
+   "b": "Crown Prince Mohammad Bin Salman",
+   "c": "Jamal Khashoggi",
+   "d": "Elon Musk"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 76,
+  "stem": "Which river does the Statue of Unity face?",
+  "options": {
+   "a": "Narmada",
+   "b": "Godavari",
+   "c": "Krishna",
+   "d": "Ganga"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 77,
+  "stem": "In whose honour was a commemorative coin worth Rs. 100 released recently?",
+  "options": {
+   "a": "Deendayal Upadhyaya",
+   "b": "Atal Bihari Vajpayee",
+   "c": "Vallabhbhai Patel",
+   "d": "P.V. Narasimha Rao"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 78,
+  "stem": "Swaraj Dweep is the new name of",
+  "options": {
+   "a": "Ross Island",
+   "b": "Neil Island",
+   "c": "Havelock Island",
+   "d": "Bompoka Insland"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 79,
+  "stem": "Which is the first country in Southeast Asia to legalise the use of marijuana medically?",
+  "options": {
+   "a": "Philippines",
+   "b": "Thailand",
+   "c": "Indonesia",
+   "d": "Malaysia"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 80,
+  "stem": "Which author has been awarded the Jnanpith Award 2018?",
+  "options": {
+   "a": "Sri Lal Sukla",
+   "b": "Krishna Sobti",
+   "c": "Amitav Ghosh",
+   "d": "Bhalchandra Nemade"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 81,
+  "stem": "With whom would you associate \"The Thinker\", a sculpture cast in Bronze?",
+  "options": {
+   "a": "Michelangelo",
+   "b": "Leonardo da Vinci",
+   "c": "Auguste Rodin",
+   "d": "Vincent Van Gogh"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 82,
+  "stem": "With which Dance form will you associate the dancer, Yamini Krishnamurthy?",
+  "options": {
+   "a": "Mohiniyattam",
+   "b": "Kathak",
+   "c": "Bharatanatyam & Kuchipudi",
+   "d": "Kathakali"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 83,
+  "stem": "For which disciplines did Madam Curie win the Nobel Prize twice?",
+  "options": {
+   "a": "Twice for Chemistry",
+   "b": "Twice for Physics",
+   "c": "One for Physics and one for Chemistry",
+   "d": "One for Chemistry and one for Peace"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 84,
+  "stem": "In which ocean is Madagascar located?",
+  "options": {
+   "a": "Atlantic",
+   "b": "Indian",
+   "c": "Pacific",
+   "d": "Artic"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 85,
+  "stem": "Which two rivers have their confluence at Rudraprayag in Uttarakhand?",
+  "options": {
+   "a": "Alaknanda and Mandakini",
+   "b": "Alaknanda and Bhagirathi",
+   "c": "Alaknanda and Pindar",
+   "d": "Mandakini and Dhauliganga"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 86,
+  "stem": "Which sub atomic particle is referred to as the \"God Particle\"?",
+  "options": {
+   "a": "Electron",
+   "b": "Higgs Boson",
+   "c": "Quark",
+   "d": "Neutrino"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 87,
+  "stem": "The Great Bath of the Indus Valley Civilization was discovered in:",
+  "options": {
+   "a": "Mohenjodaro",
+   "b": "Harappa",
+   "c": "Lothal",
+   "d": "Dholavira"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 88,
+  "stem": "The Justice V.R, Krishna lyer Award for 2018 has been awarded to:",
+  "options": {
+   "a": "Justice K.S. Puttaswamy",
+   "b": "Keshavananda Bharti",
+   "c": "The LGBT Community",
+   "d": "Prof. Madhav Menon"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 89,
+  "stem": "In the Sabrimala judgment, which judge of the Supreme Court held that \"it is not for courts to decide what is an essential religious practice\", and dissented from the majority view?",
+  "options": {
+   "a": "Justice Indira Banerjee",
+   "b": "Justice Indu Malhotra",
+   "c": "Justice D.Y. Chandrachud",
+   "d": "Justice R. Banumathi"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 90,
+  "stem": "What service continues to have to be mandatorily linked with the Aadhaar Card, as per the judgment in KS Puttaswamy v. Union of India dated 26th September, 2018?",
+  "options": {
+   "a": "Bank account",
+   "b": "Mobile number",
+   "c": "PAN Card",
+   "d": "Voter ID"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 91,
+  "stem": "A bench of how many judges of the Supreme Court passed the judgment in Navtej Singh Joharv. Union of India?",
+  "options": {
+   "a": "3 judges",
+   "b": "5 judges",
+   "c": "7 judges",
+   "d": "9 judges"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 92,
+  "stem": "Justice Thottathil B. Radhakrishnan was sworn in as the first Chief Justice of which Court?",
+  "options": {
+   "a": "Gauhati High Court",
+   "b": "Telangana High Court",
+   "c": "Tripura High Court",
+   "d": "Manipur High Court"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 93,
+  "stem": "The Supreme Court is open for general public on which day?",
+  "options": {
+   "a": "Thursday",
+   "b": "Monday",
+   "c": "Friday",
+   "d": "Saturday"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 94,
+  "stem": "Which judge of the Supreme Court gave a dissenting opinion in the Bhima Koregaon SIT probe case?",
+  "options": {
+   "a": "Justice D. Y. Chandrachud",
+   "b": "Justice A.K. Sikri",
+   "c": "Justice A.M. Khanwilker",
+   "d": "Justice Indu Malhotra"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 95,
+  "stem": "In Joseph Shine v. Union of India, the Supreme Court struck down which provision as being unconstitutional?",
+  "options": {
+   "a": "Section 57 of the Aadhaar Act",
+   "b": "Section 377 of the Indian Penal Code",
+   "c": "Section 33(b) of the Aadhaar Act",
+   "d": "Section 497 of the Indian Penal Code"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 96,
+  "stem": "In Swapnil Tripathi & Ors. v. Union of India, Supreme Court allowed live streaming of what kind of matters?",
+  "options": {
+   "a": "All public interest litigations",
+   "b": "All cases except criminal cases",
+   "c": "All cases of constitutional importance",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 97,
+  "stem": "The draft Data Protection Bill was drafted by which committee?",
+  "options": {
+   "a": "Justice Srikrishna Committee",
+   "b": "Justice Satyakrishna Committee",
+   "c": "Justice Sriram Committee",
+   "d": "Justice Shankar Committee"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 98,
+  "stem": "Which commodity is exempt from Goods and Services Tax?",
+  "options": {
+   "a": "Contraceptives",
+   "b": "Sanitary Napkins",
+   "c": "Both (a)and (b)",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 99,
+  "stem": "In Government of NCT of Delhi v. Union of India, the Supreme held as under:",
+  "options": {
+   "a": "LG is not bound by the aid and advice of the Government of NCT of Delhi in all areas.",
+   "b": "LG is to mandatorily adhere to the aid and advice of the Government of NCT of Delhi in all areas .",
+   "c": "LG is bound by the aid and advice of the Government of NCT of Delhi in areas other than those exempted.",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 100,
+  "stem": "Foreign law firms/companies and lawyers cannot practice profession of law in India, but can advise their clients in India:",
+  "options": {
+   "a": "Once a month",
+   "b": "Thrice a year",
+   "c": "On a fly in and fly out basis",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 101,
+  "stem": "In the Hadiya case, the Supreme held that right to marry a person of one's own choice is integral to:",
+  "options": {
+   "a": "Article 19 of the Constitution of India",
+   "b": "Article 14 of the Constitution of India",
+   "c": "Article 25 of the Constitution of India",
+   "d": "Article 21 of the Constitution of India"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 102,
+  "stem": "A Constitution Bench of the Supreme Court while holding that Parliamentary Committee Reports can be relied on in a Court, also observed that:",
+  "options": {
+   "a": "They can used for the purpose of interpretation of a statutory provision.",
+   "b": "They are admissible under Section 74 of the Indian Evidence Act.",
+   "c": "The report cannot be impinged or challenged in a court,",
+   "d": "All of the above"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 103,
+  "stem": "Which of the following sections in the Indian Penal Code was dealt with in the judgment of the Supreme Court in Navtej Singh Johar v. Union of India:",
+  "options": {
+   "a": "Section 376",
+   "b": "Section 377",
+   "c": "Section 420",
+   "d": "Section 302"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 104,
+  "stem": "The only floating national park in the world is located at:",
+  "options": {
+   "a": "Assam",
+   "b": "Manipur",
+   "c": "Kolkata",
+   "d": "Jharkhand"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 105,
+  "stem": "Amnesty International has its headquarters at:",
+  "options": {
+   "a": "Brussels",
+   "b": "New York",
+   "c": "London",
+   "d": "Paris"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 106,
+  "stem": "The issue whether section 497 IPC is violative of Article 14 and Article 15 of the Constitution was decided by the Supreme Court for the first time in the case of:",
+  "options": {
+   "a": "Yusuf Abdul Aziz v. State of Bombay",
+   "b": "Sowmithri Vishnu v. Union of India",
+   "c": "V. Revathi v. Union of India",
+   "d": "Joseph Shine v. Union of India"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 107,
+  "stem": "The Supreme Court in 2018 observed that every attempt should be made by all the courts not to disclose the identity of the victim in terms of Section 228-A IPC in the case of:",
+  "options": {
+   "a": "Lalit Yadav v. The State of Chhattisgarh",
+   "b": "Dev Singh v. State of Punjab",
+   "c": "Ratan Lal v. State of Madhya Pradesh",
+   "d": "Sunil Kumar v. State of Bihar"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 108,
+  "stem": "The Supreme Court in Sher Singh @ Partapa V. State of Haryana held that the prosecution cart discharges the initial burden to prove the ingredients of which of the following sections of the IPC even by preponderance of probabilities?",
+  "options": {
+   "a": "Section 500",
+   "b": "Section 498A",
+   "c": "Section 489",
+   "d": "Section 304B"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 109,
+  "stem": "The Supreme Court in 2017 read down Exception 2 to Section 375 IPC to be Meaningfully read as: \"Sexual intercourse or sexual acts by a man with his own wife, the wife not being under eighteen years of age, is not rape, \"in the case of:",
+  "options": {
+   "a": "Independent Thought v. Union of India",
+   "b": "Assn. for Social Justice & Research v. Union of India",
+   "c": "Court on its Own Motion (Lajja Devi) v. 5. State",
+   "d": "None of the above."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 110,
+  "stem": "The Supreme Court in 2015 had laid down that an amendment to a criminal complaint to cure a simple infirmity curable by means of a formal amendment not causing any prejudice to the other side is permissible even though there is no specific provision in the Code of Criminal Procedure to amend a complaint filed under Code of Criminal procedure in the case of:",
+  "options": {
+   "a": "CREF Finance Ltd. v. Shree Shanthi Homes (P) Ltd.",
+   "b": "Devarapalli Lakshminarayana Reddy V. Narayana Reddy",
+   "c": "S. R. Sukumar v. S. Sunaad Raghuram",
+   "d": "None of the above."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 111,
+  "stem": "'A' instigates 'B' to instigate 'C' to secretly bury the dead body of 'C's baby in order to conceal the birth of the child. 'B' instigates 'C' in consequence thereof, 'C' refuses to do the needful. In such a situation which of the following denotes the correct position?",
+  "options": {
+   "a": "'A' has committed no offence.",
+   "b": "'B' has committed an offence.",
+   "c": "'B' has committed no offence.",
+   "d": "Both (a) and (c)."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 112,
+  "stem": "The maximum period of solitary confinement provided under Section 73 IPC is:",
+  "options": {
+   "a": "one month",
+   "b": "two months",
+   "c": "three months",
+   "d": "six months"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 113,
+  "stem": "An act resulting in death done with the knowledge of its very serious consequences does not by itself become murder under clause(d) of Section 300\nI.P.C., it must further be shown that:",
+  "options": {
+   "a": "the accused had some knowledge about the fact that it will cause death.",
+   "b": "even though the accused knew about the consequences, he did the act without any excuse for incurring the risk of causing death,",
+   "c": "the accused had no valid excuse for the act done by him.",
+   "d": "his intention was to kill the victim as the victim had certain qualities which were against the norms of the society."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 114,
+  "stem": "Dislodging a tooth by a fist blow is an offence punishable under",
+  "options": {
+   "a": "Section 325 IPC",
+   "b": "Section 323 IPC",
+   "c": "Section 324 IPC",
+   "d": "Section 326 IPC"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 115,
+  "stem": "Theft is committed when:",
+  "options": {
+   "a": "The moment one takes into possession S another's property.",
+   "b": "There is moving of property out of the possession of another without his consent.",
+   "c": "There is dishonest taking of any movable property out of the possession of another.",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 116,
+  "stem": "The offence of voyeurism is punishable under:",
+  "options": {
+   "a": "Section 354A IPC",
+   "b": "Section 354B IPC",
+   "c": "Section 354C IPC",
+   "d": "Section 354D IPC"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 117,
+  "stem": "'A' for the sake of 'B', his insane son gives consent for an open-heart surgery (which the surgeon informs is essential to save 'B's life), knowing that the operation will likely cause the death of 'B' but not intending so. 'A' falls within the general exception provided in:",
+  "options": {
+   "a": "Section 86 IPC",
+   "b": "Section 87 IPC",
+   "c": "Section 88 IPC",
+   "d": "Section 89 IPC"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 118,
+  "stem": "Which of the following statements is incorrect?",
+  "options": {
+   "a": "To attract the offence under section 149 IPC, it must be shown that the accused persons had done the incriminating act to accomplish the unlawful common object of the unlawful assembly.",
+   "b": "To attract the offence under section 149 IPC, it must be shown that the accused persons shared the knowledge amongst themselves that the act likely to be committed is in prosecution of the unlawful common object.",
+   "c": "To attract the offence under section 149 IPC, some overt act on the pail of a member of the unlawful assembly is necessary to render him liable under section 149 IPC.",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 119,
+  "stem": "Which of the following is an offence under the Indian Penal Code?",
+  "options": {
+   "a": "Keeping an office for the purpose of drawing any lottery not being a state lottery.",
+   "b": "Receiving profits from a business which the person knows is for making obscene books to be sold.",
+   "c": "Selling an obscene object to a person aged 19 years.",
+   "d": "All of the above."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 120,
+  "stem": "'A' commits theft on property in 'B's possession; and while committing this theft, he has a loaded pistol under his garment, having provided this pistol for the purpose of hurting 'B' in case 'B' should resist. 'A' has committed an offence under:",
+  "options": {
+   "a": "Section 392 IPC",
+   "b": "Section 382 IPC",
+   "c": "Section 397 IPC",
+   "d": "Section 379 IPC"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 121,
+  "stem": "Stolen property under Section 410 of the Indian Penal Code includes:",
+  "options": {
+   "a": "property which has been criminally misappropriated.",
+   "b": "property in respect of which criminal breach of trust has been committed.",
+   "c": "property the possession whereof has been transferred by robbery.",
+   "d": "All of the above."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 122,
+  "stem": "'Good faith' defined in Section 52 of the Indian Penal Code means:",
+  "options": {
+   "a": "An actual belief that the act done is not contrary to any law in force",
+   "b": "An act done honestly, in fact",
+   "c": "An act done under bona fide belief",
+   "d": "An act done with due care and attention"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 123,
+  "stem": "'A' the landlord, knowing of the commission of a murder within the limits of his estate willfully misinforms the Magistrate of the district that the death has occurred because of an asthma attack followed with an attack of epilepsy. In such a situation 'A' is:",
+  "options": {
+   "a": "liable for no offence",
+   "b": "liable for the offence punishable under Section 177 IPC",
+   "c": "liable for the offence punishable under Section 193 IPC",
+   "d": "liable for the offence punishable under Section 196 IPC"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 124,
+  "stem": "Lawful Guardian\" in the context of the offence of kidnapping under Section 361 of the IPC includes:",
+  "options": {
+   "a": "only parents",
+   "b": "only blood relatives",
+   "c": "any person lawfully entrusted with the care or custody of the minor",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 125,
+  "stem": "Which of the following propositions relating to euthanasia was laid down by the Supreme Court in 2018 in the case of common Cause v. Union of India?",
+  "options": {
+   "a": "An adult human being having mental capacity to take an informed decision has right to refuse medical treatment including withdrawal from life saving devices.",
+   "b": "An adult human being not having mental capacity to take an informed decision has a right to refuse medical treatment including withdrawal from life saving devices.",
+   "c": "An adult human being having mental capacity to take an informed decision has right to refuse medical treatment but not the right to decide withdrawal from life saving devices.",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 126,
+  "stem": "Under section 468 Cr.P.C. the period of limitation for an offence punishable with a term not exceeding one year is:",
+  "options": {
+   "a": "Six months",
+   "b": "One year",
+   "c": "Two years",
+   "d": "Three years"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 127,
+  "stem": "Which section of the Cr.P.C directs for free treatment to victims of sexual offence?",
+  "options": {
+   "a": "Section 357",
+   "b": "Section 359",
+   "c": "Section 357B",
+   "d": "Section 357C"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 128,
+  "stem": "The Supreme Court in the case of Lalitha Kumari, held that while ensuring and protecting the rights of the accused and the complainant, a preliminary inquiry should be made in a time bound manner and in any case, it should not exceed:",
+  "options": {
+   "a": "7 days",
+   "b": "5 days",
+   "c": "10 days",
+   "d": "14 days"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 129,
+  "stem": "An accused is entitled to statutory bail (default bail) if the police tails to file the charge-sheet within how many days of his arrest for the offence punishable with 'imprisonment up to years'?",
+  "options": {
+   "a": "30 days",
+   "b": "60 days",
+   "c": "90 days",
+   "d": "180 days"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 130,
+  "stem": "Which of the following statements is incorrect?",
+  "options": {
+   "a": "'A' is accused of the theft of a certain article at a certain time and place. The charge need not to set out the manner in which the theft was effected.",
+   "b": "'A' is accused of disobeying a direction of the law with intent to save 'B' from punishment. The charge must set out the disobedience charge and the law infringed.",
+   "c": "The charge can be altered even after final arguments but before the judgment is pronounced.",
+   "d": "'A' is accused of cheating 'B' at a given time and place. The charge need not set out the manner in which 'A' cheated 'B'."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 131,
+  "stem": "Under Section 389 (c) Cr.P.C the Trial Court can release an accused on bail after conviction where:",
+  "options": {
+   "a": "the accused is sentenced with imprisonment for a term not exceeding 2 years and no fine is imposed, whether he is on bail or not.",
+   "b": "the accused is on bail and he is sentenced with imprisonment for a term not exceeding 5 years and no fine is imposed.",
+   "c": "the accused is on bail and he is sentenced with imprisonment for a term not exceeding 3 years.",
+   "d": "the accused is on bail and he is sentenced with imprisonment for a term not exceeding 7 years and no fine is imposed."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 132,
+  "stem": "With regard to proceedings under section 125 Cr.P.C which of the following propositions is correct?",
+  "options": {
+   "a": "Strict proof of marriage is necessary",
+   "b": "Standard of proof is very high as required in a proceeding under the Hindu Marriage Act, 1955.",
+   "c": "Prima facie proof showing that the parties are living as husband and wife is sufficient.",
+   "d": "Prima facie proof showing that the parties are living as husband and wife is not sufficient and something more is required."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 133,
+  "stem": "Period of limitation for execution of the order of maintenance under Section 125 Cr.P.C. is:",
+  "options": {
+   "a": "One year from the date on which it becomes due.",
+   "b": "Three years from the date on which it becomes due.",
+   "c": "Five years from the date on which it becomes due.",
+   "d": "Twelve years from the date on which it becomes due."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 134,
+  "stem": "Recording of pre-summoning evidence may be dispensed with under section 200 Cr.P.C.:",
+  "options": {
+   "a": "If the complaint is supported by the affidavit of the complainant",
+   "b": "If the complaint is made in writing by a public servant in the discharge of his official duties",
+   "c": "It the complainant is a senior citizen.",
+   "d": "All of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 135,
+  "stem": "Section 164 Cr.P.C. provides for recording of a confession or statement:",
+  "options": {
+   "a": "In the course of the investigation only.",
+   "b": "At any time after conclusion of investigation and before commencement of the trial.",
+   "c": "During investigation or at any time afterwards before commencement of inquiry or trial.",
+   "d": "During investigation, inquiry and trial."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 136,
+  "stem": "Under Section 260 Cr.P.C. which of the following offences cannot be tried summarily?",
+  "options": {
+   "a": "Offence of theft where the value of the property does not exceed two thousand rupees",
+   "b": "Offences punishable with imprisonment up till one year.",
+   "c": "Offence under Section 454 and 456 IPC",
+   "d": "Offences punishable with imprisonment exceeding two years."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 137,
+  "stem": "Which of the following persons has/have the right to file an appeal under Section 372 Cr.P.C. against an order of acquittal?",
+  "options": {
+   "a": "Victim",
+   "b": "Victim's guardian",
+   "c": "Victim's legal heir",
+   "d": "All of the above"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 138,
+  "stem": "Which of the following offences cannot be compounded under the provisions of Section 320 Cr.P.C?",
+  "options": {
+   "a": "Causing miscarriage punishable under section 312 IPC.",
+   "b": "Wrongfully confining a person in secret punishable under section 346 IPC.",
+   "c": "Criminal trespass punishable under section 447 IPC.",
+   "d": "Extortion punishable under section 384 IPC,"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 139,
+  "stem": "Which of the following statements is incorrect?",
+  "options": {
+   "a": "A court imposing a sentence of fine may \"while passing judgment, order the whole or any part of it to be applied in defraying the expenses of the prosecution.",
+   "b": "A court can order compensation for the rehabilitation of a victim even if the case ends in acquittal or discharge.",
+   "c": "If the court does not impose a sentence of fine, then it cannot order any compensation to the victim of the offence.",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 17
+ },
+ {
+  "qno": 140,
+  "stem": "A court can stop the proceedings of a case under section 258 Cr.P.C. in which of the following cases?",
+  "options": {
+   "a": "Warrant cases instituted otherwise on a police report.",
+   "b": "Summon cases instituted otherwise on a police report.",
+   "c": "Warrant cases instituted on a police report",
+   "d": "Summons case instituted otherwise than upon a police report."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 17
+ },
+ {
+  "qno": 141,
+  "stem": "In computing the period of limitation for the purpose of section 468 Cr.P.C. which of the following period has to be excluded?",
+  "options": {
+   "a": "The time during which the offender has been absent from India.",
+   "b": "The time during which the offender has avoided his arrest by absconding or concealing himself.",
+   "c": "Both the above.",
+   "d": "None of the above."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 17
+ },
+ {
+  "qno": 142,
+  "stem": "Which section of the Code of Criminal Procedure 1973 enacts the rule of autrefois acquit and autrefois convict?",
+  "options": {
+   "a": "Section 300",
+   "b": "Section 302",
+   "c": "Section 303",
+   "d": "Section 304"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 17
+ },
+ {
+  "qno": 143,
+  "stem": "Which of the following statements is correct with regard to the application of Section 313 Cr.P.C.?",
+  "options": {
+   "a": "The statement of the accused is recorded on oath.",
+   "b": "The section does not apply to an inquiry but only to a trial.",
+   "c": "The court may permit filing of written statement by the accused as sufficient compliance of Section 313 Cr.P.C.",
+   "d": "All of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 17
+ },
+ {
+  "qno": 144,
+  "stem": "Which of the following statements is incorrect with regard to the application of Section 319 Cr.P.C.?",
+  "options": {
+   "a": "When an additional accused is summoned proceedings in respect of such person shall commence afresh.",
+   "b": "An accused one discharged can never be summoned under Section 319 Cr.P.C.",
+   "c": "When an additional accused is summoned witnesses will be re-heard.",
+   "d": "Any person attending the Court although not under arrest may be detained by such Court for the purpose of trial of the offence which he appears to have committed."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 17
+ },
+ {
+  "qno": 145,
+  "stem": "In the context of Section 161 Cr.P.C. which of the following statements is incorrect?",
+  "options": {
+   "a": "The statement of a female victim of a sexual offence can be recorded only by a woman police officer.",
+   "b": "The person so examined shall be bound to answer truly all questions relating to the case put to him by the police officer other than questions the answers to which would have a tendency to expose him a criminal charge.",
+   "c": "The police officer has to record the statement and get it signed by the person so examined",
+   "d": "All of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 17
+ },
+ {
+  "qno": 146,
+  "stem": "The Magistrate has power to issue Commission, for examination of witness imprison under which section of the Indian Penal Code?",
+  "options": {
+   "a": "Section 270 Cr.P.C.",
+   "b": "Section 271 Cr.P.C.",
+   "c": "Section 272 Cr.P.C.",
+   "d": "Section 273 Cr.P.C."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 17
+ },
+ {
+  "qno": 147,
+  "stem": "'X' files a private complaint in the Court of the Magistrate. During the course of the enquiry, it transpired that the Police is also investigating into the same subject matter. The Magistrate in such a case shall:",
+  "options": {
+   "a": "continue with the complaint case and record the statement of the witnesses.",
+   "b": "call for a report from the police officer.",
+   "c": "stay the proceedings of such enquiry or trial and call for a report on the matter from the police officer conducting the investigation.",
+   "d": "dismiss the complaint."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 17
+ },
+ {
+  "qno": 148,
+  "stem": "A Magistrate to whom a complaint is made under Section 340 or 341 Cr.P.C.:",
+  "options": {
+   "a": "Shall deal with the same as if it were a complaint case",
+   "b": "Shall deal with the same as if it were warrant trial case",
+   "c": "Shall deal with the same as far as may be as if it were instituted on a police report",
+   "d": "Shall deal with the same as if it were a summons case"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 17
+ },
+ {
+  "qno": 149,
+  "stem": "The Magistrate at the time of delivery of judgment returns a finding that witness 'X' had knowingly given false evidence intending that such evidence should be used in such proceedings as evidence, and the Magistrate is satisfied that it is necessary and expedient in the interest of justice that 'X' should be tried for doing so, in such a case:",
+  "options": {
+   "a": "The Magistrate may convict the person without affording him any further opportunity",
+   "b": "The Magistrate may take cognizance of the offence and after giving a reasonable opportunity of showing cause, convict him or may make a complaint under section 340 Cr.P.C. for the offence",
+   "c": "The Magistrate may direct registration of an FIR",
+   "d": "All of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 18
+ },
+ {
+  "qno": 150,
+  "stem": "Which out of the following is an irregularity, which even if committed by a Magistrate not empowered by law to do so, but done erroneously in good faith, does not vitiate his proceedings or render the same to be set aside merely on the ground of h not being so empowered?",
+  "options": {
+   "a": "Attaches and sells property under Section 83",
+   "b": "Cancels a bond to keep the peace",
+   "c": "To recall a case and try it himself under Section",
+   "d": "Makes an order under Part C or Part D of Chapter X"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 18
+ },
+ {
+  "qno": 151,
+  "stem": "A suit was filed and disposed of by a court which had no pecuniary jurisdiction to try it. That judgment and decree became final. Whether the findings recorded in it operate as res judicata in a subsequent suit between the same parties?",
+  "options": {
+   "a": "No.",
+   "b": "Yes.",
+   "c": "Depends on the facts and circumstances of each case.",
+   "d": "At the discretion of the court."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 18
+ },
+ {
+  "qno": 152,
+  "stem": "'A' sues for possession of Math property as an heir of Mahant. The suit is dismissed on his failure to produce the succession certificate. 'A' files subsequent suit as manager of the Math:",
+  "options": {
+   "a": "The second suit will be barred by res judicata.",
+   "b": "The second suit will not be barred by res judicata.",
+   "c": "The second suit is liable to be stayed.",
+   "d": "None of the above."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 18
+ },
+ {
+  "qno": 153,
+  "stem": "An application for review of judgment would lie only when:",
+  "options": {
+   "a": "The applicant has accepted the judgment.",
+   "b": "The applicant gives an undertaking to the Court to accept the judgment.",
+   "c": "An appeal lies against the judgment and has been preferred.",
+   "d": "An appeal lies against the judgment but has not been preferred."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 18
+ },
+ {
+  "qno": 154,
+  "stem": "Ram Lal & Co., a sole proprietary of Ram Lal, files a suit against 'X' for recovery of money. 'X' files a Counter Claim in the said suit for recovery of money owed by Shyam Lal & Co., a sole proprietary of Shyam Lal, son of Ram Lal:",
+  "options": {
+   "a": "Issues will be framed in the suit and Counter Claim.",
+   "b": "Shyam Lal will be impleaded as plaintiff in the suit.",
+   "c": "Shyam Lal will be impleaded as defendant in the suit.",
+   "d": "Counter Claim will be returned."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 18
+ },
+ {
+  "qno": 155,
+  "stem": "Limitation for substitution of legal representatives of a judgment debtor in execution proceedings is:",
+  "options": {
+   "a": "of 30 days from the date of death of judgment debtor.",
+   "b": "of 60 days from the date of death of judgment debtor.",
+   "c": "of 90 days from the date of death of judgment debtor.",
+   "d": "None of the above."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 18
+ },
+ {
+  "qno": 156,
+  "stem": "Non-substitution of legal representatives of either party to the suit who dies, between the conclusion of hearing and pronouncement of the judgment:",
+  "options": {
+   "a": "Renders the judgment a nullity.",
+   "b": "Renders the judgment liable to be set aside in appeal.",
+   "c": "Renders the judgment nullity only at the option of other party.",
+   "d": "Has no consequences."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 18
+ },
+ {
+  "qno": 157,
+  "stem": "'Issues' under the Code of Civil Procedure means:",
+  "options": {
+   "a": "Material proposition of fact affirmed by plaintiff and denied by defendant.",
+   "b": "Material proposition of fact affirmed by defendant and denied by plaintiff.",
+   "c": "Every proposition of factor law affirmed by one party and denied by the other.",
+   "d": "Material proposition of fact or law affirmed by one party and denied by the other."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 18
+ },
+ {
+  "qno": 158,
+  "stem": "Service of summons of a Civil Suit on the defendant thereto can he ordered by publication in a newspaper, when:",
+  "options": {
+   "a": "The plaintiff is willing to bear the costs thereof.",
+   "b": "The defendant stays outside the territorial jurisdiction of the Court.",
+   "c": "The defendant is avoiding service or cannot be served in ordinary way.",
+   "d": "The plaintiff fails to take steps for service of the defendant."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 19
+ },
+ {
+  "qno": 159,
+  "stem": "If a party to a suit who has obtained an order to amend its pleadings fails to amend accordingly,",
+  "options": {
+   "a": "If the party is the plaintiff, the suit has to be dismissed and if the party is the defendant the written statement is to be taken off the record.",
+   "b": "The right to amend has to be closed.",
+   "c": "The right to lead evidence in support of the amendment has to be closed.",
+   "d": "The right to amend has to be closed but that party can file another application seeking that amendment."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 19
+ },
+ {
+  "qno": 160,
+  "stem": "'X' files a suit against his sister 'Y' seeking partition of properties of their parents. 'Y' in her written\nstatement admits the shares of 'X' and 'Y' in the properties as pleaded by 'X'. The Court should:",
+  "options": {
+   "a": "Frame issues and direct evidence to be led.",
+   "b": "Direct admission/denial of documents,",
+   "c": "Pass judgment forthwith.",
+   "d": "Direct the parties to enter into compromise."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 19
+ },
+ {
+  "qno": 161,
+  "stem": "An order of dismissal in default of a suit, for non- appearance of plaintiff or his advocate, is:",
+  "options": {
+   "a": "Appealable",
+   "b": "Revisable",
+   "c": "Reviewable",
+   "d": "Not subject to any of the above."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 19
+ },
+ {
+  "qno": 162,
+  "stem": "'A' dies leaving two sons and two daughters. One of the sons files a suit against the other son for partition of estate of 'A' pleading that 'A' left a Will bequeathing the estate jointly to the two sons. The defendant denies that 'A' left any Will. The suit is put to trial and the Will is proved and a decree for partition passed dividing the estate between the two sons. Thereafter one of the daughters of 'A' files a suit for partition of estate of 'A' impleading her three siblings as defendants thereto and pleading that \"A' died intestate. The two sons in their written\nstatement plead that the Will has already been proved in the earlier suit and the estate stands partitioned and the suit is not maintainable. The Court will:",
+  "options": {
+   "a": "Dismiss the suit.",
+   "b": "Stay further proceedings in the suit.",
+   "c": "Frame issues in the suit and relegate the parties to lead evidence on all matters in issue including the validity of the Will.",
+   "d": "Frame issues in the suit and relegate the parties to lead evidence but no issue will be framed with respect to Will of 'A' because judgment of the Court in the earlier suit between the two sons is a judgment in rem."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 19
+ },
+ {
+  "qno": 163,
+  "stem": "Notice under Section 80 of CPC is required, for filing a suit against:",
+  "options": {
+   "a": "A Public Sector Undertaking and/or a Statutory Body",
+   "b": "A Company, 100% shares of which are held by the Government and/or against a Public Officer.",
+   "c": "Both (a) and (b)",
+   "d": "Neither (a) nor (b)"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 19
+ },
+ {
+  "qno": 164,
+  "stem": "For non-compliance of Section 80 of the CPC:",
+  "options": {
+   "a": "The suit is to be dismissed on very first day.",
+   "b": "The suit is to be admitted but summons have to be issued of a date after two months.",
+   "c": "The plaint is to be returned.",
+   "d": "Costs have to be imposed."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 19
+ },
+ {
+  "qno": 165,
+  "stem": "'A', 'B', 'C', 'D' & 'E' are jointly severally liable for Rs. 2,53,000/- under a decree obtained by 'F'. 'A' obtains a decree for Rs. 2,00,000/ against 'F' singly and applies for execution to the Court in which the joint decree is being executed. The Court has to:",
+  "options": {
+   "a": "if 'F' opts to treat his joint decree against 'A', 'B', 'C', 'D' & 'E' as a cross-decree, record satisfaction to the extent of Rs. 2,00,000/- of the joint decree for Rs. 2,53,000/- and proceed with the execution only of the decree in favour of 'F' for remaining Rs. 53,000/- against 'A', 'B','C', 'D' & 'E'.",
+   "b": "proceed simultaneously with execution of both the decrees.",
+   "c": "ask 'A' to separately apply for execution of his decree against 'F'.",
+   "d": "record satisfaction of the joint decree of Rs. 2,53,000/- only to the extent of 1/5th amount thereof against 'A' and proceed with execution of joint decree for the balance amount against 'B', 'C', 'D' & 'E'."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 19
+ },
+ {
+  "qno": 166,
+  "stem": "Wife obtains a decree for restitution of conjugal rights against the husband. The husband fails to comply with the decree. The Court, in execution:",
+  "options": {
+   "a": "Shall direct the Police to ensure that the husband does not obstruct the wife from cohabiting with the husband.",
+   "b": "Shall order arrest of the husband and detention in civil prison till he complies with the decree or for a maximum period of three months, whichever is earlier.",
+   "c": "Shall order arrest and attachment of the property of the husband and detention in civil prison and continuance of attachment till the husband complies with the decree.",
+   "d": "May direct the husband to make periodical payments, as may be fixed, to be made to the wife and recover the said monies as under a decree for recovery of money."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 20
+ },
+ {
+  "qno": 167,
+  "stem": "A decree for recovery of money is executable by detention of the judgment debtor in civil prison:",
+  "options": {
+   "a": "If the judgment debtor has failed to comply with the decree within 90 days of passing thereof.",
+   "b": "If the judgment debtor, despite having means to satisfy the decree has arranged his affairs in such a manner as to defeat and delay the execution of the decree.",
+   "c": "If the judgment debtor is likely to abscond or leave the local limits of jurisdiction of the Court.",
+   "d": "If the judgment debtor, despite notice of execution has failed to comply with the decree."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 20
+ },
+ {
+  "qno": 168,
+  "stem": "'B' a bank, under a scheme for grant of educational loan to females, grants a loan of Rs. 2,00,000/- to 'A'. 'A' fails to repay the loan and 'B' files a suit for recovery thereof. During the pendency of suit, 'A' is married. 'B' does not take any steps within the prescribed time, to substitute the maiden name of 'A' with the married name of 'A' in the suit. The suit is decided in favour of 'B' and against 'A' in her maiden name:",
+  "options": {
+   "a": "The suit abates and decree is a nullity.",
+   "b": "The suit does not abate but the decree against 'A' in her maiden name cannot be executed.",
+   "c": "The decree can be executed against the husband of 'A' also.",
+   "d": "The decree may be executed against 'A' in her married name."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 20
+ },
+ {
+  "qno": 169,
+  "stem": "A person who does not have sufficient means to pay court fees on a suit for recovery of money for which cause of action has accrued to him.",
+  "options": {
+   "a": "cannot file the suit.",
+   "b": "can file the suit by furnishing Bank Guarantee.",
+   "c": "can file the suit by furnishing affidavit to pay court fees out of the decretal amount.",
+   "d": "can file the suit by establishing before the Court that he is not possessed of sufficient means to pay the court fees."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 20
+ },
+ {
+  "qno": 170,
+  "stem": "The Civil Court can grant an injunction without issuing notice to the defendant,",
+  "options": {
+   "a": "In all cases.",
+   "b": "Only if the object of granting injunction would be defeated by delay and after recording reasons therefor.",
+   "c": "If the plaintiff offers some security for loss occasioned to the defendant by such ex parte order.",
+   "d": "In no circumstances."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 20
+ },
+ {
+  "qno": 171,
+  "stem": "Upon grant of an ex parte injunction, the plaintiff has to comply with the proviso to Order XXXIX Rule 3 of the CPC, by filing an affidavit:",
+  "options": {
+   "a": "Within seven days from the date on which injunction is granted.",
+   "b": "Within three days from the date on which such injunction is granted.",
+   "c": "On the day on which injunction is granted or on the day immediately following that day.",
+   "d": "Within fifteen days from the date on which injunction is granted."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 20
+ },
+ {
+  "qno": 172,
+  "stem": "If after service of summons, the defendant appears, but does not file the written statement within the prescribed time and right to file written statement is closed,",
+  "options": {
+   "a": "Court has to proceed against the defendant ex parte.",
+   "b": "Court may pronounce judgment against the defendant without requiring evidence from the plaintiff.",
+   "c": "Court has to necessarily require the plaintiff to prove its case by leading evidence, with the defendant having no opportunity to cross- examine the witnesses of the plaintiff.",
+   "d": "Court has to necessarily require the plaintiff to prove its case by leading evidence and provide an opportunity to the defendant, to cross- examine the plaintiff and its witnesses, on his defence."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 20
+ },
+ {
+  "qno": 173,
+  "stem": "On service of summons under Rule 2 of Order XXXVII of the CPC, the defendant has to:",
+  "options": {
+   "a": "Within ten days of such service enter an appearance and file in Court an address for service of notices on him",
+   "b": "Within seven days of such service enter an appearance and file in Court an address for service of notices on him.",
+   "c": "File written statement within 30 days of such service.",
+   "d": "File leave to defend within ten days of such service."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 20
+ },
+ {
+  "qno": 174,
+  "stem": "In a suit for partition instituted on 5th July, 2000, recording of evidence has commenced. An application dated 9th July, 2018 of the plaintiff to amend the plaint.",
+  "options": {
+   "a": "Lies and shall be allowed if the amendment is necessary for the purpose of determining the real question in controversy between the parties and on such terms as may be just.",
+   "b": "Lies and shall be allowed if the amendments are necessary for purposes of determining the real question in controversy between the parties but shall not be allowed unless the court comes to the conclusion that inspite of due diligence the plaintiff could not have raised the matter before commencement of trial.",
+   "c": "Lies and shall be allowed.",
+   "d": "Does not lie."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 22
+ },
+ {
+  "qno": 175,
+  "stem": "In execution of a decree for maintenance, salary of the judgment debtor who is a manager in a bank can be attached to the extent of:",
+  "options": {
+   "a": "1/4th",
+   "b": "1/3rd",
+   "c": "2/3rd",
+   "d": "11/2"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 22
+ },
+ {
+  "qno": 176,
+  "stem": "If due to default of appearance of the plaintiff a suit has been dismissed then:",
+  "options": {
+   "a": "The plaintiff cannot file a new suit for the same claim.",
+   "b": "The plaintiff can file a new suit for the same claim.",
+   "c": "The plaintiff can file a new suit for the same claim but only after satisfying the court that there was sufficient cause for non- appearance when the earlier suit was dismissed.",
+   "d": "The plaintiff can file a new suit for the same claim but only after depositing costs of the earlier suit as may be determined in the subsequent suit."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 22
+ },
+ {
+  "qno": 177,
+  "stem": "Where local limits of jurisdiction of courts are uncertain, the place of institution of the suit shall be according to:",
+  "options": {
+   "a": "Section 17 of the CPC.",
+   "b": "Section 18 of the CPC.",
+   "c": "Section 19 of the CPC.",
+   "d": "Section 20 of the CPC."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 22
+ },
+ {
+  "qno": 178,
+  "stem": "The Rule of constructive res judicata is:",
+  "options": {
+   "a": "A product of judicial interpretation.",
+   "b": "A Rule of equity.",
+   "c": "Contained expressly in the CPC.",
+   "d": "A part of the Supreme Court Rules."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 22
+ },
+ {
+  "qno": 179,
+  "stem": "On default of appearance of the plaintiff on the date fixed for framing of issues in a suit for recovery of Rs. 2,90,000/- wherein the defendant has in the written statement, admitted liability in the sum of Rs. 1,25,000/-, the court shall:",
+  "options": {
+   "a": "Decree the suit against the defendant in the sum of Rs. 1,25,000/-and dismiss the suit for recovery of remaining amount.",
+   "b": "Dismiss the suit.",
+   "c": "Frame issues in the suit and post the suit for evidence.",
+   "d": "Dismiss the suit insofar as for recovery of Rs. 1,25,000/- and frame issues in the suit for recovery of balance amount."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 22
+ },
+ {
+  "qno": 180,
+  "stem": "In a suit, the plaintiff himself wishes to appear as a witness. Without any permission of Court, he may so appear:",
+  "options": {
+   "a": "at any time before evidence of the plaintiff is oven",
+   "b": "only before any other witness on behalf of the plaintiff has been examined.",
+   "c": "at any time before evidence of the defendant is over.",
+   "d": "at any time before arguments are heard."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 22
+ },
+ {
+  "qno": 181,
+  "stem": "The amount which a Civil Judge can order to be paid as compensatory cost in respect of a false or vexatious claim or defence shall not exceed the amount of:",
+  "options": {
+   "a": "Rs. 3,000/- or the limit of pecuniary jurisdiction of the Civil Judge, whichever is more.",
+   "b": "Rs. 3,000/- or the limit of pecuniary jurisdiction of the Civil Judge, whichever is less.",
+   "c": "Rs. 5,000/- or the limit of pecuniary jurisdiction of the Civil Judge, whichever is less.",
+   "d": "Rs. 5,000/- or the limit of pecuniary jurisdiction of the Civil Judge, whichever is more."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 22
+ },
+ {
+  "qno": 182,
+  "stem": "Under Section 143 of the CPC, the Court has power to enlarge time:",
+  "options": {
+   "a": "Not exceeding 30 days in total.",
+   "b": "Not exceeding 60 days in total.",
+   "c": "Not exceeding 90 days in total.",
+   "d": "As may be appropriate in the facts and circumstances of the suit."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 22
+ },
+ {
+  "qno": 183,
+  "stem": "Caveat under Section 148A of the CPC remains in force for a period of:",
+  "options": {
+   "a": "90 days",
+   "b": "60 days",
+   "c": "30 days",
+   "d": "15 days"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 22
+ },
+ {
+  "qno": 184,
+  "stem": "An agreement entered into or a compromise by a next friend or guardian for the suit on behalf of a minor, with reference to the suit in which he acts as next friend or guardian, without the leave of the court is:",
+  "options": {
+   "a": "Voidable against all the parties other than the minor.",
+   "b": "Voidable only against the minor.",
+   "c": "Void per se and non-actionable.",
+   "d": "Valid"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 23
+ },
+ {
+  "qno": 185,
+  "stem": "A fresh suit on same cause of action is not barred when:",
+  "options": {
+   "a": "The plaint in the earlier suit has been rejected under Order VII Rule 11 of the CPC.",
+   "b": "The earlier suit has been dismissed owing to failure to take steps for service of the defendant.",
+   "c": "The earlier suit has been dismissed owing to neither party appearing when the suit is called for hearing.",
+   "d": "All of the above"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 23
+ },
+ {
+  "qno": 186,
+  "stem": "Order XXXVII of the CPC applies to a suit:",
+  "options": {
+   "a": "Upon bills of exchange, hundies and promissory notes and suits in which the plaintiff seeks only to recover a debt or liquidated demand in money payable by the defendant arising on a written contract or on an enactment or on a guarantee",
+   "b": "Upon bills of exchange, hundies and promissory notes and suits in which the plaintiff seeks only to recover a debt or liquidated demand in money payable by the defendant arising on a written contact or on an enactment or on a guarantee or for recovery of receivables instituted by any assignee of a receivable.",
+   "c": "On payment of double the court fees.",
+   "d": "For compensation for defamation."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 23
+ },
+ {
+  "qno": 187,
+  "stem": "Where the appeal prepared against a decree passed ex parte has been withdrawn, an application under Order IX Rule 13 of the CPC shall:",
+  "options": {
+   "a": "Lie",
+   "b": "Not Lie",
+   "c": "Lie only with the permission of the Appellate Court.",
+   "d": "Be referred for opinion of the Appellate Court."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 23
+ },
+ {
+  "qno": 188,
+  "stem": "Where a suit is withdrawn by the plaintiff under Order XXIII Rule 1 of the CPC.",
+  "options": {
+   "a": "Neither of the defendants therein can apply to be transposed as plaintiff.",
+   "b": "Any of the defendants thereto can apply to be transposed as a plaintiff as a matter of right.",
+   "c": "Any of the defendants thereto can apply to be transposed as plaintiff only if satisfies the court, that the conditions under Order 1 Rule 10 CPC and further that the said defendant has a substantial question to be decided against any of the other defendants.",
+   "d": "Any of the defendant thereto can apply to be transposed to plaintiff under Order 1 Rule 10 of the CPC."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 23
+ },
+ {
+  "qno": 189,
+  "stem": "The plaintiff in a suit, onus of all the issues framed wherein is on the plaintiff, during the cross- examination of the defendant and his witnesses produces documents not filed earlier and not executed by the defendant or his witnesses and puts to the defendant and his witnesses the said documents. The said documents are not admitted or acknowledged by the defendant and/or his witnesses and are not admitted into evidence though remain on record.",
+  "options": {
+   "a": "The plaintiff after closure of evidence of defendant is entitled to lead evidence to prove the documents so shown for the first time in cross-examination.",
+   "b": "The plaintiff is not entitled to lead evidence in proof of the said documents which the plaintiff had failed to produce within the prescribed time.",
+   "c": "The said documents will be read in evidence at the time of final arguments.",
+   "d": "The plaintiff can lead rebuttal evidence qua the said documents."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 23
+ },
+ {
+  "qno": 190,
+  "stem": "Who can appoint the arbitrator pursuant to an Arbitration Agreement of reference of disputes to a sole arbitrator?",
+  "options": {
+   "a": "The parties to the Arbitration Agreement or the person/body if any mentioned in the Arbitration Agreement.",
+   "b": "Court or any person or institution designated by such Court.",
+   "c": "Chief Justice of the High Court or the Supreme Court as the case may be.",
+   "d": "Both (a) and (b)."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 23
+ },
+ {
+  "qno": 191,
+  "stem": "An Arbitral Award pursuant to an Arbitration Agreement dated 1st November, 2015 can be set aside under:",
+  "options": {
+   "a": "Section 13 of the Arbitration & Conciliation Act.",
+   "b": "Section 20 of the Arbitration Act.",
+   "c": "Section 34 of the Arbitration & Conciliation Act.",
+   "d": "Sections 15 & 30 of the Arbitration Act."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 23
+ },
+ {
+  "qno": 192,
+  "stem": "The Court is",
+  "options": {
+   "a": "empowered to grant interim measures after the making of an Arbitral Award but before it is enforced, under Section 9 of the Arbitration & Conciliation Act.",
+   "b": "empowered to grant interim measures after the making of an Arbitral Award but before it is enforced, under Section 17 of the Arbitration & Conciliation Act.",
+   "c": "empowered to grant interim measures after the making of an Arbitral Award but before it is enforced, under Section 18 of the Arbitration & Conciliation Act.",
+   "d": "not empowered to grant interim measures after the making of the Arbitral Award."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 24
+ },
+ {
+  "qno": 193,
+  "stem": "A Hindu wife files a petition against her husband for dissolution of marriage by a decree of divorce. Immediately after service of summons of the petition and before the filing of written statement the defendant files an application under Section 8 of the Arbitration & Conciliation Act for reference to arbitration in accordance with the arbitration clause in a Settlement Agreement signed by the parties when on an earlier occasion police complaints were made against each other. The wife admits the Arbitration Agreement which encompasses all disputes and differences of any kind between the parties. The Court shall:",
+  "options": {
+   "a": "Allow the application under Section 8 and refer the parties to arbitration",
+   "b": "Dismiss the application and proceed with the petition.",
+   "c": "Adjourn sine die further proceedings in the divorce petition.",
+   "d": "Dismiss the divorce petition and direct the husband to invoke the arbitration clause before the appropriate forum."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 24
+ },
+ {
+  "qno": 194,
+  "stem": "In a suit for specific performance of an Agreement of Sale of immovable property the defendant along with his written statement files an application under Section 8 of the Arbitration & Conciliation Act for referring the parties to arbitration in accordance with arbitration clause contained in the Agreement to Sell. The plaintiff admits the existence of the arbitration clause as well as that the subject matter of suit is subject matter of such arbitration clause. The Court shall:",
+  "options": {
+   "a": "Dismiss the application on the ground of having not been filed before filing the written statement or taking any other steps in the proceedings.",
+   "b": "Allow the application and refer the parties to arbitration.",
+   "c": "Allow the application and stay further proceedings in the suit with right to the plaintiff to revive the suit if the defendant does not proceed with the arbitration with due diligence.",
+   "d": "Dismiss the application on the ground that claims for specific performance of Agreement to Sell are not arbitrable."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 24
+ },
+ {
+  "qno": 195,
+  "stem": "A Financial Institution institutes a suit for repossession of a vehicle subject matter of Hire Purchase Agreement with the defendant and for recovery of hire charges. The Hire Purchase Agreement produced by the plaintiff along with the plaint contains an arbitration clause for reference of such claims to arbitration of a reputed named advocate. The court shall:",
+  "options": {
+   "a": "Not admit the suit owing to subject matter thereof being the subject matter of Arbitration Agreement.",
+   "b": "Not admit the suit owing to subject matter thereof being the subject matter of Arbitration Agreement and refer the dispute to arbitration.",
+   "c": "Issue summons of the suit.",
+   "d": "Dismiss the suit."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 24
+ },
+ {
+  "qno": 196,
+  "stem": "On allowing of an application under Section 8 of the Arbitration & Conciliation Act, the suit:",
+  "options": {
+   "a": "Stands disposed of.",
+   "b": "Remains pending.",
+   "c": "Is adjourned sine die.",
+   "d": "Is proceeded with further."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 24
+ },
+ {
+  "qno": 197,
+  "stem": "An Arbitration Agreement dated 1st December, 2018 provides for reference of disputes to four arbitrators with two to be appointed by each of the parties. The Arbitration Agreement:",
+  "options": {
+   "a": "Is void and non-actionable.",
+   "b": "Is to be construed as being of reference of disputes to a sole arbitrator.",
+   "c": "Is to be construed as being of reference of disputes to three arbitrators.",
+   "d": "Is to be construed as being of reference of disputes to five arbitrators with the fifth arbitrator being nominated by the two arbitrators of each party."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 24
+ },
+ {
+  "qno": 198,
+  "stem": "The delay of 105 days beyond the prescribed time in applying for setting aside of the Arbitral Award pursuant to an Arbitration Agreement dated 1st November, 2017:",
+  "options": {
+   "a": "Is condonable under Section 5 of the Limitation Act, 1963.",
+   "b": "Is not condonable.",
+   "c": "Is condonable under the Arbitration & Conciliation Act.",
+   "d": "Is condonable under Section 5 of the Limitation Act read with the Arbitration & Conciliation Act."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 24
+ },
+ {
+  "qno": 199,
+  "stem": "A suit, to challenge appointment of a person as arbitrator by the defendant on the ground of circumstances giving rise to justifiable doubt as to his independence or impartiality, by seeking a decree of declaration of such appointment as null and void, and of permanent injunction restraining arbitration proceedings, is:",
+  "options": {
+   "a": "Maintainable",
+   "b": "Not maintainable",
+   "c": "Maintainable only in the High Court.",
+   "d": "Maintainable only in the Supreme Court."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 25
+ },
+ {
+  "qno": 200,
+  "stem": "An appeal against an order allowing an application under Section 8 of the Arbitration & Conciliation Act:",
+  "options": {
+   "a": "Lies to the Court authorized by law to hear appeals from the original decrees of the Court allowing the application.",
+   "b": "Does not lie.",
+   "c": "Lies only to the High Court.",
+   "d": "Lies only to the Supreme Court"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 25
+ }
+]

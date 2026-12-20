@@ -1,0 +1,1302 @@
+[
+ {
+  "qno": 1,
+  "stem": "Which one of the following is not a Directive Principle of State Policy?",
+  "options": {
+   "a": "Organization of Village Panchayats",
+   "b": "Uniform Civil Code for citizens and non-citizens",
+   "c": "Right to work, to education and to public assistance in certain cases",
+   "d": "Separation of Judiciary from executive"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 2,
+  "stem": "When a writ is issued to an inferior court or tribunal on the grounds of exceeding its jurisdiction or acting contrary to the rules of natural justice. It is called a writ of-",
+  "options": {
+   "a": "Certiorari",
+   "b": "Prohibition",
+   "c": "Mandamus",
+   "d": "Quo Warranto"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 3,
+  "stem": "Which article of the Constitution of India confers power to grant pardons on the Governor of a State?",
+  "options": {
+   "a": "Article 151",
+   "b": "Article 161",
+   "c": "Article 163",
+   "d": "Article 171"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 4,
+  "stem": "In preamble of the Constitution, the people of India have resolved to constitute India into",
+  "options": {
+   "a": "Sovereign Democratic Republic",
+   "b": "Sovereign Socialist Democratic Republic",
+   "c": "Sovereign Socialist Secular Democratic Republic",
+   "d": "Sovereign Secular Democratic Republic"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 5,
+  "stem": "Article 24 of the Constitution prohibits employment of children in any factory or mine or in any hazardous employment below the age of",
+  "options": {
+   "a": "Eighteen years",
+   "b": "Twelve years",
+   "c": "Fourteen years",
+   "d": "Sixteen years"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 6,
+  "stem": "The power to grant pardons, reprieves, respites or remissions of punishment etc. Under Article 72 of Constitution is exercised by the President of India.",
+  "options": {
+   "a": "On the advice of the Prime Minister",
+   "b": "On his own as Head of the Union",
+   "c": "On the advice of the Council of Ministers",
+   "d": "On the advice of the Law Minister"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 7,
+  "stem": "Under T.P. Act, a mortgage by deposit of title deeds is called",
+  "options": {
+   "a": "Anomalous mortgage",
+   "b": "English mortgage",
+   "c": "Equitable mortgage",
+   "d": "Usufructuary mortgage"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 8,
+  "stem": "According to section 122 of the Transfer of Property Act, 1882, property includes",
+  "options": {
+   "a": "Only movable property",
+   "b": "Only immovable property",
+   "c": "Both movable and immovable property",
+   "d": "Agricultural Land only"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 9,
+  "stem": "Under T.P. Act, which of the following property has not been recognized by any Statute but by Courts as immovable property?",
+  "options": {
+   "a": "Right of way",
+   "b": "Right to collect rent of immovable property",
+   "c": "A right of worship in turn",
+   "d": "Right to fishery"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 10,
+  "stem": "Under Section 3 of the T.P. Act, 1882, 'Attested' in relation to an instrument means attested by at least witness.",
+  "options": {
+   "a": "One witness",
+   "b": "Two witnesses",
+   "c": "Three witnesses",
+   "d": "Two or more witnesses"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 11,
+  "stem": "Under T.P. Act, which of the following mortgage with value of Rs. 100/- or above is not compulsory registrable",
+  "options": {
+   "a": "Simple mortgage",
+   "b": "Mortgage by Conditional Sale",
+   "c": "English Mortgage",
+   "d": "Mortgage by Deposit of Title-deeds"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 12,
+  "stem": "Civil Procedure Code At the first hearing of the suit, the Court must -",
+  "options": {
+   "a": "Frame and record issues",
+   "b": "Record the evidence of plaintiff",
+   "c": "Ascertain whether the allegations in the pleadings are admitted or denied",
+   "d": "All of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 13,
+  "stem": "Application under Order 9 Rule 7 of C.P.C. to set aside the order of ex-parte proceeding may be filed",
+  "options": {
+   "a": "Within 30 days",
+   "b": "Within 60 days",
+   "c": "Within 90 days",
+   "d": "At or before the date fixed for further hearing"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 14,
+  "stem": "Under C.P.C., money deposited in execution of Money decree if less than decretal amount",
+  "options": {
+   "a": "To be appropriated first against interest and costs",
+   "b": "To be appropriated first against the principal amount",
+   "c": "To be appropriated 50% against the principal amount and 50% against interest and costs",
+   "d": "To be appropriated 75% against the principal amount and 25% against interest and costs"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 15,
+  "stem": "The Court may compel the attendance of any person to whom a summons has been issued under section 30 of CPC and for that purpose may.",
+  "options": {
+   "a": "Issue a warrant for his arrest",
+   "b": "Attach and sell his property or impose a fine upon him",
+   "c": "Order to him furnish security for his appearance and in default commit him to the civil prison",
+   "d": "Do all of the above"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 16,
+  "stem": "Under Order 7 Rule 11 of the CPC, 1908. The plaint shall not be rejected",
+  "options": {
+   "a": "Where it discloses cause of action",
+   "b": "Where the suit appears from the statement in the plaint to be barred by any law",
+   "c": "Where the plaintiff fails to comply with the provisions of Rule 9",
+   "d": "Where it is not filed in duplicate"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 17,
+  "stem": "Civil Procedure Code:- Pleading does not includes",
+  "options": {
+   "a": "Plaint",
+   "b": "Written Statement",
+   "c": "Evidence",
+   "d": "Material Facts"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 18,
+  "stem": "Civil Procedure Code:- On death of either parties to the suit after conclusion of hearing and before pronouncement of Judgment, the suit",
+  "options": {
+   "a": "Shall abate",
+   "b": "Shall not abate",
+   "c": "May abate with the permission of Court",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 19,
+  "stem": "Civil Procedure Code:- Who shall furnish the affidavit Which is filed in support of the plaint",
+  "options": {
+   "a": "By Plaintiff",
+   "b": "Where there is more than One Plaintiff by one of them",
+   "c": "By the person who verifies the pleading of plaint",
+   "d": "By the Pleader of Plaintiff"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 20,
+  "stem": "A makes a contract with B to buy his house for Rs. 50,000 if he is able to secure a bank loan for that amount. The contract is",
+  "options": {
+   "a": "Contract of Guarantee",
+   "b": "Wagering contract",
+   "c": "Contingent contract",
+   "d": "Voidable contract"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 21,
+  "stem": "Under Indian Contract Act, where both parties are under mistake as to matter of fact, the agreement is",
+  "options": {
+   "a": "Void",
+   "b": "Valid",
+   "c": "Voidable",
+   "d": "Illegal"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 22,
+  "stem": "Which one of the following statements is correct in regard to a contract for sale of immovable property?",
+  "options": {
+   "a": "Time is always the essence of the contract",
+   "b": "Time is never the essence of the contract",
+   "c": "Time would not be regarded as the essence of the contract unless it is shown that the parties intended so",
+   "d": "Since it is a sale of immovable property, even parties cannot intend to make time, the essence of the contract"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 23,
+  "stem": "Indian Contract Act:- 'A' agreed to pay 'B' rupees 500 for giving false evidence in his favor and afterwards refused to pay",
+  "options": {
+   "a": "'B' can compel 'A' to pay the agreed sum as the contract was valid",
+   "b": "'B' cannot claim money as the contract was void because it was intended to defeat the legal process",
+   "c": "'B' cannot claim the money because the contract was voidable at the option of 'A'",
+   "d": "'B' can claim the money as the contract was neither void nor voidable"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 24,
+  "stem": "Under Specific Relief Act, whether Plaintiff in possession of property as watchman can file a Suit for permanent injunction against his dispossession by real owner of suit property",
+  "options": {
+   "a": "No, because, plaintiff does not acquire interest in property irrespective of his long possession, therefore not entitled to injunction against real owner of suit property",
+   "b": "Yes, because of long possession, plaintiff is entitled to injunction against real owner of suit property",
+   "c": "Yes, because watchman, employed to look after property may acquire interest in property therefore is entitled to injunction against real owner of suit property",
+   "d": "Yes, because his possession has become adverse"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 25,
+  "stem": "Specific Relief Act:- Plaintiff, without having any title, filed a Suit, for permanent injunction against dispossession, based on long possession.",
+  "options": {
+   "a": "Because there is no title - Plaintiff may be dispossessed",
+   "b": "Law respects possession. Plaintiff cannot be dispossessed except in accordance with law",
+   "c": "Suit is not maintainable",
+   "d": "Suit is not maintainable only for the relief of permanent injunction"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 26,
+  "stem": "Which section of the Specific Relief Act, 1963, provides about specific performance of a Contract which cannot be specifically enforced",
+  "options": {
+   "a": "U/S 14",
+   "b": "U/S 15",
+   "c": "U/S 16",
+   "d": "U/S 41"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 27,
+  "stem": "In which condition an injunction can be granted under Specific Relief Act, 1963",
+  "options": {
+   "a": "To restrain any person from instituting or prosecuting in a criminal matter",
+   "b": "To restrain any person from applying to any legislative body",
+   "c": "When the plaintiff has a personal interest in the matter",
+   "d": "To prevent the breach of a contract the performance of which would not be specifically enforced"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 28,
+  "stem": "In order to attract the applicability of Section 14 of the Limitation Act, which \"Condition\" is not required to be satisfied",
+  "options": {
+   "a": "Both, the prior and subsequent proceedings are civil proceedings prosecuted by the same party in a Court",
+   "b": "The prior proceeding had been prosecuted with due diligence and good faith",
+   "c": "The earlier proceeding and the later proceeding may be based on different matter in issue",
+   "d": "The failure of the prior proceeding was due to defect of jurisdiction or other cause of like nature"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 29,
+  "stem": "Limitation Act:- Suit filed by plaintiff based on agreement to sell, which was executed on\n03.09.2001 with a stipulation that sale deed will be executed within six months. Stay order passed in another appeal by which owner was restrained from alienating the property w.e.f. 03.03.2003 to\n28.09.2006 for the purpose of the calculation of the period of limitation",
+  "options": {
+   "a": "Period of three years would start from 03.03.2002 i.e. After lapse of six months because there was no stay against the plaintiff for filing a suit claiming specific performance",
+   "b": "Period of stay w.e.f. 03.03.2003 to 28.09.2006 could be excluded with the help of section 15 of Limitation Act",
+   "c": "Period of three years will start after 28.09.2006",
+   "d": "Period of three years will start from 03.09.2001. Suit cannot be filed after 03.09.2004"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 30,
+  "stem": "Limitation Act:- Land was granted by State Govt. By way of allotment with a limitation on enjoyment for 15 years - Transfer did not involve absolute ownership of land - Period of limitation to claim adverse possession in such cases would be",
+  "options": {
+   "a": "30 years",
+   "b": "12 years",
+   "c": "60 years",
+   "d": "20 years"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 31,
+  "stem": "Limitation Act:- Appeal against a decree can be filed in High Court within",
+  "options": {
+   "a": "90 Days",
+   "b": "30 Days",
+   "c": "120 Days",
+   "d": "45 Days"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 32,
+  "stem": "Who is not a landlord for the purpose of Section 23J of M.P. Accommodation Control Act?",
+  "options": {
+   "a": "A retired Servant of Government",
+   "b": "A Government Servant",
+   "c": "A divorced wife",
+   "d": "A handicapped person"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 33,
+  "stem": "Defendant was a watchman, authorized to remain in possession of the premises by plaintiff. Whether eviction suit under section 12 of Accommodation Control Act, 1961 is maintainable against him?",
+  "options": {
+   "a": "Maintainable before Civil Court",
+   "b": "Maintainable before Rent Controlling Authority",
+   "c": "Suit is not maintainable",
+   "d": "Maintainable before the Collector"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 34,
+  "stem": "As per Section 13 of M.P. Accommodation Control Act the rent maybe deposited in the court. Whether Section 13 is applicable to execution proceedings of decree for eviction?",
+  "options": {
+   "a": "Section 13 is applicable in execution proceedings",
+   "b": "Depend upon the discretion of the court",
+   "c": "Section 13 is not applicable to execution proceedings of decree for eviction",
+   "d": "Applicable if the execution is filed within 6 months"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 35,
+  "stem": "Defendant was in arrears of rent for the period from April-May, 1980 Notice was served on defendant on\n14.08.1980. Suit was filed for eviction on\n04.03.1985. Summons were served on the defendant on 03.04.1985, defendant not deposited the arrears of rent within two months from the date of receipt of summons and also not complied with provisions of Section 13(1) of M.P. Accommodation Control Act. Whether he is entitled to the benefit of Section 12(3) of the Act",
+  "options": {
+   "a": "He is not entitled to the benefit of Section 12(3) of the Act",
+   "b": "He is entitled to the benefit of Section 12(3) of the Act",
+   "c": "He will be entitled if he deposits the arrears of rent within 6 months",
+   "d": "He will be entitled if he deposits the arrears of rent within 12 months"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 36,
+  "stem": "Which one is not correct - U/s. 2(a) of the M.P. Accommodation Control Act, \"accommodation\" means any building or part of a building and. Includes",
+  "options": {
+   "a": "Any land which is being used for agricultural purpose",
+   "b": "Garden, grounds, garages and out houses",
+   "c": "Any fitting affixed to such building",
+   "d": "Any furniture supplied by the landlord for use in such building"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 37,
+  "stem": "Which one of the following propositions is correct about Section 14 of the M.P. Accommodation Control Act, 1961?",
+  "options": {
+   "a": "Tenant may sub-let the whole or any part of the accommodation held by him as tenant without consent of the Landlord",
+   "b": "Tenant may not sub-let the accommodation held by him without the previous oral consent of the Landlord",
+   "c": "Tenant may not sub-let the accommodation held by him without the previous consent in writing of the Landlord",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 38,
+  "stem": "M.P. Accommodation Control Act does not apply to",
+  "options": {
+   "a": "Government Property",
+   "b": "Non-agricultural Land",
+   "c": "Property of Local Authority used for residential purpose",
+   "d": "All of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 39,
+  "stem": "Under which one of the following sections of M.P. Accommodation Control Act, powers of Civil Court have been provided to the Rent Controlling Authority.",
+  "options": {
+   "a": "Section 28",
+   "b": "Section 29",
+   "c": "Section 30",
+   "d": "Section 31"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 40,
+  "stem": "Tahsildar passed the order under M.P.L.R.C. granting easement of right of way or right to take water, through the land of an owner. Whether the jurisdiction of the civil court to entertain a suit for declaration or injunction is barred",
+  "options": {
+   "a": "S. 257 of M.P.L.R.C. Bars the Jurisdiction of Civil Court in such 1matters",
+   "b": "Only Collector have the Jurisdiction",
+   "c": "Jurisdiction of Civil Court not barred by Section 257 of the Code",
+   "d": "Only Revenue Board have the Jurisdiction"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 41,
+  "stem": "Under Section 113 of M.P. Land Revenue Code, clerical errors which have been made in the record of rights may at any time be corrected by the",
+  "options": {
+   "a": "Sub-divisional Officer",
+   "b": "Collector",
+   "c": "Revenue-Inspector",
+   "d": "Tahsildar"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 42,
+  "stem": "Under Section 248 of M.P. Land Revenue Code, the powers to fine a person for unauthorized taking possession of land has been given to.",
+  "options": {
+   "a": "Tahsildar",
+   "b": "Sub-divisional Officer",
+   "c": "Collector",
+   "d": "Revenue Inspector"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 43,
+  "stem": "Which of the following is incorrect regarding Service Land under M.P.L.R.C.",
+  "options": {
+   "a": "Right in service land extinguishes if the land is used for non-agricultural purpose",
+   "b": "Lease of service land can be granted for a period less than one year",
+   "c": "Service land cannot be attached in execution of a decree",
+   "d": "None of the above"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 44,
+  "stem": "The revisional authority mentioned in Section 50 of the M.P. Land Revenue Code may exercise suo motu power of revision",
+  "options": {
+   "a": "At any point of time",
+   "b": "Within a period of one year from the date of such order",
+   "c": "Within a period of Sixty days from the date of such order",
+   "d": "Within a reasonable period of time which will depend upon the facts and circumstances of each case"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 45,
+  "stem": "Under M.P. Land Revenue Code, who has power to alter, create or abolish Divisions, District, Sub- divisions and Tahsils",
+  "options": {
+   "a": "Chief Secretary of the State",
+   "b": "Board of Revenue",
+   "c": "Chief Minister of the State",
+   "d": "State Government"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 46,
+  "stem": "A record of right prepared and maintained under Section 108 of the M.P. Land Revenue Code, contains following particulars",
+  "options": {
+   "a": "The name of all Bhumiswami",
+   "b": "Survey numbers or plot numbers of land",
+   "c": "Their irrigated or unirrigated area",
+   "d": "All of the above"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 47,
+  "stem": "Which Section of the M.P. L.R.C. provides for appointment of Kotwars and their duties?",
+  "options": {
+   "a": "Section 224",
+   "b": "Section 230",
+   "c": "Section 234",
+   "d": "Section 243"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 48,
+  "stem": "Under M.P. Land Revenue Code, \"Agriculture Year\" means the year commencing on the First Day of?",
+  "options": {
+   "a": "January",
+   "b": "April",
+   "c": "July",
+   "d": "October"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 49,
+  "stem": "Under Indian Evidence Act, 1872, for proving execution of a registered will.",
+  "options": {
+   "a": "Be necessary to call at least two attesting witnesses",
+   "b": "Be necessary to call, at least one attesting witness",
+   "c": "Be necessary to call the executants",
+   "d": "Be necessary to call the registrar"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 50,
+  "stem": "Under Indian Evidence Act, 1872, what number of witnesses will be required for the proof of any fact",
+  "options": {
+   "a": "No particular number",
+   "b": "At least one eye witness",
+   "c": "Two witnesses",
+   "d": "Party and one Eyewitness"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 51,
+  "stem": "Under Indian Evidence Act, 1872, reports published in Newspaper are-",
+  "options": {
+   "a": "Primary evidence and its contents are admissible in evidence without any proof",
+   "b": "Secondary evidence and its contents are not admissible in evidence without proper proof of the contents under the Evidence Act",
+   "c": "Neither primary nor secondary evidence",
+   "d": "No evidence at all"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 52,
+  "stem": "Under Evidence Act, 1872, for raising presumption in respect of an electronic record that electronic signature on the record which purports to be that of any particular person who so affixed by him, the record shall be",
+  "options": {
+   "a": "3 Years Old",
+   "b": "6 Years Old",
+   "c": "5 Years Old",
+   "d": "10 Years Old"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 53,
+  "stem": "Test identification parade conducted during investigation of a case admissible in evidence under which of the Section of the Evidence Act?",
+  "options": {
+   "a": "Section 6",
+   "b": "Section 7",
+   "c": "Section 8",
+   "d": "Section 9"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 54,
+  "stem": "Under Indian Evidence Act, 1872, the statement of hostile witness-",
+  "options": {
+   "a": "Is irrelevant",
+   "b": "Can be acted upon",
+   "c": "Cannot be acted upon",
+   "d": "Has no evidentiary value"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 55,
+  "stem": "The opinion of examiner of electronic evidence is a relevant fact under which provision of the Indian Evidence Act",
+  "options": {
+   "a": "45A",
+   "b": "47A",
+   "c": "65A",
+   "d": "65B"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 56,
+  "stem": "Whoever kidnaps or abducts any child with intention or taking dishonestly any movable property from the person of such child, shall be punished under Section 369 of IPC if the child is under?",
+  "options": {
+   "a": "Ten Years",
+   "b": "Twelve Years",
+   "c": "Fourteen Years",
+   "d": "Sixteen Years"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 57,
+  "stem": "To constitute an offence of criminal conspiracy under IPC, what is the necessary condition to be proved?",
+  "options": {
+   "a": "There must be a prior meeting of two or more persons",
+   "b": "There must be an agreement of two or more persons to do an illegal act or do a legal act by illegal means",
+   "c": "A person does an illegal act with the help of two or more persons",
+   "d": "Two or more persons commit a crime on a sudden provocation with guilty mind"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 58,
+  "stem": "Removal of ornaments dishonestly from the body of deceased person-",
+  "options": {
+   "a": "Robbery U/s. 392 of IPC",
+   "b": "Theft U/s. 379 of IPC",
+   "c": "Cheating U/s. 417 of IPC",
+   "d": "An offence under section 404 of IPC"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 59,
+  "stem": "'A' declares that she wants to commit suicide and runs towards a well but is caught and stopped by 'B' from jumping into the well. 'A' is guilty of which offence under Indian Penal Code.",
+  "options": {
+   "a": "Attempt to commit suicide",
+   "b": "Attempt to commit culpable homicide",
+   "c": "Preparation to commit suicide",
+   "d": "No offence"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 60,
+  "stem": "Indian Penal Code:- 'A' with the intention of causing the death of a child of tender age, exposes it in deserted place, but death of the child does not ensue. 'A' has committed an offence of.",
+  "options": {
+   "a": "Attempt to Murder",
+   "b": "Attempt to cause grievous injury",
+   "c": "No offence has been committed",
+   "d": "Attempt to cause simple hurt"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 61,
+  "stem": "Indian Penal Code:- Even after clear indication of disinterest shown by a woman to man, if such man follows her, then under which circumstances it would not constitute offence of stalking",
+  "options": {
+   "a": "It was pursued under a law",
+   "b": "One-sided love affair",
+   "c": "Due to a commercial transaction",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 62,
+  "stem": "Which of the following Section of Indian Penal Code is related to the offence of \"Voyeurism\"",
+  "options": {
+   "a": "354A",
+   "b": "354B",
+   "c": "354C",
+   "d": "354B"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 63,
+  "stem": "After the amendment by Criminal Law (Amendment) Act, 2013 to the Indian Penal Code the offence of Gang-rape is punishable under Sec.",
+  "options": {
+   "a": "376(2)(g)",
+   "b": "3768",
+   "c": "376C",
+   "d": "376D"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 64,
+  "stem": "When the person who would otherwise be competent to compound an offence under Section 320 of CrPC is dead, then-",
+  "options": {
+   "a": "Legal representative of such person as defined in the Code of Criminal Procedure, 1973 can compound the offence with the permission of the Court",
+   "b": "Offence can be compounded by any alive eye witness",
+   "c": "Offence cannot be compounded after the death of person",
+   "d": "Legal representative of such person as defined in the Code of Civil Procedure, 1908, can compound the offence with the consent of the Court"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 65,
+  "stem": "Under CrPC, after committal of the case, Sessions Court found that another person against whom a prima facie case is made out from the materials contained in the case papers has not been included then -",
+  "options": {
+   "a": "Sessions Court would have no alternative, but to wait till the stage under Section 319 CrPC",
+   "b": "Sessions Court can issue summons under Section 193 on the basis of the records transmitted to him",
+   "c": "Case should be remanded to the committal Magistrate for appropriate action",
+   "d": "Direction should be given to Police to file separate charge sheet against additional accused"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 66,
+  "stem": "In relation to F.I.R., lodged under Section 154 of the CrPC, which of the following statement is not correct",
+  "options": {
+   "a": "It is not a substantive evidence",
+   "b": "It merely marks the beginning of the investigation",
+   "c": "It cannot be used as a previous statement for any purpose",
+   "d": "The informant need not be an eye witness"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 67,
+  "stem": "Under Section 125 of CrPC-",
+  "options": {
+   "a": "A daughter can be asked to maintain her father",
+   "b": "A father can be asked to maintain his minor child",
+   "c": "A son can be asked to maintain his father",
+   "d": "All of the above"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 68,
+  "stem": "Under Section 2(L) of CrPC, the \"Non-cognizable Case/Offence means a case in which",
+  "options": {
+   "a": "A Police Officer has authority to arrest without warrant",
+   "b": "A Police Officer has no authority to arrest without warrant",
+   "c": "A Police Officer above the rank of Dy. S.P. has power to arrest without warrant",
+   "d": "None of above is correct"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 69,
+  "stem": "Under CrPC, Police officer may arrest any person without an order from a Magistrate and without a warrant",
+  "options": {
+   "a": "Who commits, a cognizable offence in the presence of a Police officer",
+   "b": "W176 has been proclaimed as an offender either under this Code or by order of the State Government",
+   "c": "Who obstructs a Police Officer while in the execution of his lawful duty",
+   "d": "In above all circumstances"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 70,
+  "stem": "Under Section 357A(2) of Criminal Procedure Code, which of the Authority is authorized to decide quantum of compensation",
+  "options": {
+   "a": "Sessions Judge",
+   "b": "Legal Service Authority",
+   "c": "Chief Judicial Magistrate",
+   "d": "District Magistrate"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 71,
+  "stem": "Under Section 143 of the Negotiable Instruments Act, trial shall be concluded within months from the date of filing of the complaint.",
+  "options": {
+   "a": "2 Months",
+   "b": "4 Months",
+   "c": "6 Months",
+   "d": "8 Months"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 72,
+  "stem": "The cognizance of offence under Section 138 of NJ. Act can be taken by the JMFC having territorial jurisdiction at the",
+  "options": {
+   "a": "Place of the issuance of the cheque",
+   "b": "Place of the delivery of the statutory notice",
+   "c": "Place where the Complainant chooses to present the cheque for encashment by his Bank",
+   "d": "Place where the cheque is dishonored by the bank on which it is drawn"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 73,
+  "stem": "'A' signs instruments in the following terms, which instrument are promissory note u/s. 4 of the NJ Act, 1881",
+  "options": {
+   "a": "I promise to pay 'B' or order Rs. 500/- to be paid on demand",
+   "b": "I promise to pay 'B' Rs. 5000/- and all other some which shall be due to him",
+   "c": "I promise to pay 'B' Rs. 5000/- first deducting there out any money which he may Own me",
+   "d": "I promise to pay 'B' Rs. 5000/- ten days after my marriage with 'C'"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 74,
+  "stem": "Which section provides that the offences under the Negotiable Instruments Act are compoundable?",
+  "options": {
+   "a": "Section 137",
+   "b": "Section 141",
+   "c": "Section 147",
+   "d": "Section 149"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 75,
+  "stem": "Offences under the Negotiable Instruments Act are triable by-",
+  "options": {
+   "a": "Sessions Judge",
+   "b": "Judicial Magistrate First Class",
+   "c": "Executive Magistrate",
+   "d": "Judicial Magistrate Second Class"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 76,
+  "stem": "According to W.H.O. was first discovered in 1976 that spread among the human population via direct contract with blood or bodily fluids from infected person.",
+  "options": {
+   "a": "Ebola virus",
+   "b": "HIV virus",
+   "c": "Dengue virus",
+   "d": "Swine Flue"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 77,
+  "stem": "Which two Rivers are originated from Amarkantak?",
+  "options": {
+   "a": "Narmada & Tapti",
+   "b": "Betwa & Narmada",
+   "c": "Son & Narmada",
+   "d": "Kshipra & Son"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 78,
+  "stem": "India's Mars Orbiter Spacecraft (Mangalyaan) successfully entered into orbit around planet Mars on-",
+  "options": {
+   "a": "5 September 2014",
+   "b": "24 September 2014",
+   "c": "11 September 2014",
+   "d": "14 September 2014"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 79,
+  "stem": "The largest number of Tiger reserves are located in-",
+  "options": {
+   "a": "Karnataka",
+   "b": "Andhra Pradesh",
+   "c": "Madhya Pradesh",
+   "d": "West Bengal"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 80,
+  "stem": "In the recently concluded Asian games, what was the position of India in final medal tally",
+  "options": {
+   "a": "9th",
+   "b": "10th",
+   "c": "8th",
+   "d": "7th"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 81,
+  "stem": "'Madhubani' a style of folk painting is popular in which of the following states in India.",
+  "options": {
+   "a": "Uttar Pradesh",
+   "b": "Rajasthan",
+   "c": "Madhya Pradesh",
+   "d": "Bihar"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 82,
+  "stem": "Who is the Governor of the Reserve Bank of India?",
+  "options": {
+   "a": "Raghuram Rajan",
+   "b": "D. Subbarao",
+   "c": "Y.V. Reddy",
+   "d": "Bimaljalan"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 83,
+  "stem": "\"Forget your Future\" written by-",
+  "options": {
+   "a": "A.P.J. Abdul Kalam",
+   "b": "Shakuntala Devi",
+   "c": "Sachin Tendulkar",
+   "d": "Shiv Kheda"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 84,
+  "stem": "Recently which Indian citizen received \"Nobel Prize for peace\" of 2014.",
+  "options": {
+   "a": "Kailash Satyarthi",
+   "b": "Mother Teresa",
+   "c": "Dalai Lama",
+   "d": "Ravindranath Tagore"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 85,
+  "stem": "United Nations announces \"International Day of Yoga\" on-",
+  "options": {
+   "a": "19 June",
+   "b": "21 June",
+   "c": "23 June",
+   "d": "27 June"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 86,
+  "stem": "How many countries are members of South Asian Association for Regional Co-operation",
+  "options": {
+   "a": "6",
+   "b": "7",
+   "c": "8",
+   "d": "10"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 87,
+  "stem": "Who propounded the theory that \"the earth moves around the sun\"",
+  "options": {
+   "a": "Einstein",
+   "b": "Copernicus",
+   "c": "Graham Bell",
+   "d": "Galileo"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 88,
+  "stem": "How many languages are there in the Eighth Schedule of the Constitution of India",
+  "options": {
+   "a": "16",
+   "b": "18",
+   "c": "20",
+   "d": "22"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 89,
+  "stem": "First Indian President of International Court of Justice was-",
+  "options": {
+   "a": "Justice Nagendra Singh",
+   "b": "Justice A.K. Mathur",
+   "c": "Justice P.N. Bhagwati",
+   "d": "Justice S.M. Sikri"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 90,
+  "stem": "On whose 139th Birth anniversary \"Run for Unity\" was organized",
+  "options": {
+   "a": "Smt. Indira Gandhi",
+   "b": "Sardar Vallabh Bhai Patel",
+   "c": "Pt. Jawaharlal Nehru",
+   "d": "Swami Vivekanand"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 91,
+  "stem": "Which is not the application software?",
+  "options": {
+   "a": "Thumb drive",
+   "b": "Web browsers",
+   "c": "Word processing programs",
+   "d": "Spreadsheet"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 92,
+  "stem": "As per classification which cannot be called \"Computer\"-",
+  "options": {
+   "a": "Workstations",
+   "b": "Mainframe",
+   "c": "Minicomputer",
+   "d": "Ubuntu"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 93,
+  "stem": "The acronym HTML stands for - A",
+  "options": {
+   "a": "High Transfer Machine Language",
+   "b": "High Transmission Markup Language",
+   "c": "Hypertext Markup Language",
+   "d": "Hypermedia Markup Language"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 94,
+  "stem": "Who invented Computer?",
+  "options": {
+   "a": "Charles Babbage",
+   "b": "Galileo Galilee",
+   "c": "Peter Henlein",
+   "d": "None of these"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 95,
+  "stem": "Which of the following can be used to select documents?",
+  "options": {
+   "a": "CTRL+A",
+   "b": "CTRL+S",
+   "c": "SHIFT+A",
+   "d": "ALT+F5"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 96,
+  "stem": "Which work is nearest in the meaning to the \"Esoteric\"-",
+  "options": {
+   "a": "Fair",
+   "b": "Popular",
+   "c": "Alluring",
+   "d": "Private"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 97,
+  "stem": "One who does not believe in God is called",
+  "options": {
+   "a": "Theist",
+   "b": "Atheist",
+   "c": "Optimist",
+   "d": "Heretic"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 98,
+  "stem": "If you smuggle goods into the country, those may be by the custom authority.",
+  "options": {
+   "a": "Punished",
+   "b": "Fined",
+   "c": "Possessed",
+   "d": "Confiscated"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 99,
+  "stem": "He preferred Cricket any other sport.",
+  "options": {
+   "a": "Against",
+   "b": "To",
+   "c": "Over",
+   "d": "Than"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 100,
+  "stem": "For the given capitalized word, pick the option that is closest in meaning COERCE-",
+  "options": {
+   "a": "Enhance",
+   "b": "Compel",
+   "c": "Instigate",
+   "d": "Lure"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 10
+ }
+]

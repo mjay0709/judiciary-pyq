@@ -1,0 +1,8 @@
+# downloaded source PDFs (re-downloadable from pipeline/data/downloads.tsv)
+pipeline/sources/
+# cached listing pages and build intermediates
+pipeline/pages/
+pipeline/app/*.json
+pipeline/pdf/
+__pycache__/
+*.pyc

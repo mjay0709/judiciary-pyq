@@ -1,0 +1,1303 @@
+[
+ {
+  "qno": 1,
+  "stem": "Decree shall be deemed to include the rejection of a plaint and the determination of any question within Section 144 of C.P.C.",
+  "options": {
+   "a": "Wrong",
+   "b": "Right",
+   "c": "It includes rejection of plaint, but does not include the determination of any question within Sec. 144 of C.P.C.",
+   "d": "It includes determination of any question within Sec. 144 but shall not include the rejection of a plaint."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 2,
+  "stem": "Whether an issue heard finally decided by a competent Court of limited jurisdiction, shall operate as res judicata in a subsequent suit that the aforesaid Court was not competent to try",
+  "options": {
+   "a": "No",
+   "b": "Yes",
+   "c": "Answer would depend upon the nature of the issue",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 3,
+  "stem": "Under Sec. 34 of C.P.C. Court can award interest from the date of decree to the date of payment or such earlier date as the Court thinks fit. Rate of such interest shall not exceed…… per annum.",
+  "options": {
+   "a": "Nine percent",
+   "b": "Ten percent",
+   "c": "Six percent",
+   "d": "Twelve percent"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 4,
+  "stem": "Caveat shall not remain in force after expiry of-",
+  "options": {
+   "a": "Ninety days",
+   "b": "Sixty days",
+   "c": "Thirty days",
+   "d": "Fifteen days"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 5,
+  "stem": "Where the plaint has been rejected, the plaintiff on the same cause of action-",
+  "options": {
+   "a": "May file new suit",
+   "b": "Can't file new suit",
+   "c": "May present with the leave of High Court",
+   "d": "None of these"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 6,
+  "stem": "Where decree is for the partition of an undivided estate assessed to the payment of revenue to the government, the partition of the estate, in accordance with the law for the time being in force, shall be made by-",
+  "options": {
+   "a": "The Naib-Tahsildar",
+   "b": "The Nazir",
+   "c": "The Collector",
+   "d": "The Commissioner appointed by the Court."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 7,
+  "stem": "During the proceeding of execution of a decree, a question arises as to whether any person is or not the representative of a party, such question shall be determined by-",
+  "options": {
+   "a": "The Court which passed the decree",
+   "b": "The Court executing the decree",
+   "c": "The appellate Court",
+   "d": "A Separate Suit"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 8,
+  "stem": "In a suit, which relates to a railway, the authority to be named as plaintiff or defendant shall be-",
+  "options": {
+   "a": "The General Manager of the Railway",
+   "b": "A Secretary to the Central Government",
+   "c": "The Collector of the District",
+   "d": "The Station Master of the Railway"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 9,
+  "stem": "During service of summons defendant was found absent from his residence and within reasonable time no chance to get back at his residence, service of the summons may be made on-",
+  "options": {
+   "a": "Servant",
+   "b": "Minor daughter",
+   "c": "Adult son",
+   "d": "Munim"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 10,
+  "stem": "In which condition the officer in-charge of the prison may refuse to produce the prisoner for evidence, despite Court's order?",
+  "options": {
+   "a": "Where the prisoner is related to ruling party",
+   "b": "Where the prisoner is Ex -Minister",
+   "c": "Where the prisoner is Government Servant",
+   "d": "Where the medical officer has certified the prisoner is unfit to be removed."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 11,
+  "stem": "A Suit may be dismissed where, after a summons has been issued to the defendant and returned unserved, plaintiff fails to apply for fresh summons for the period of-",
+  "options": {
+   "a": "Thirty days",
+   "b": "Sixty days",
+   "c": "One month",
+   "d": "Two months when the plaintiff fails to apply for fresh summons from the Court"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 12,
+  "stem": "Where any party dies after conclusion and before pronouncing Judgment-",
+  "options": {
+   "a": "The suit shall abate",
+   "b": "The suit shall not abate",
+   "c": "The suit shall not abate, if cause of action survives",
+   "d": "It depends on the discretion of the Court whether it shall abate or not."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 13,
+  "stem": "After the passing of a decree for payment of money, on the application of the judgment debtor Court, shall not order that payment of amount of decree shall be made by installments-",
+  "options": {
+   "a": "Without recording evidence of both parties",
+   "b": "Without obtaining affidavits from both parties",
+   "c": "Without obtaining documents regarding the financial position of the debtor",
+   "d": "Without the consent of decree holder"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 14,
+  "stem": "Where an indigent person succeeds, the Court fee shall be recovered-",
+  "options": {
+   "a": "From the defendant",
+   "b": "From the State Govt.",
+   "c": "Not recoverable",
+   "d": "From the Plaintiff"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 15,
+  "stem": "Appointment of receivers of any property can be made when-",
+  "options": {
+   "a": "Before decree",
+   "b": "After decree",
+   "c": "Only appellate Court can make the order",
+   "d": "When it appears to the Court to be just and convenient whether before or after decree"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 16,
+  "stem": "Right of private defense of the body extends to voluntarily causing death if the offence which occasions the exercise of right-",
+  "options": {
+   "a": "Reasonably causes apprehension that death will be caused.",
+   "b": "Reasonably causes an apprehension of simple hurt.",
+   "c": "Recovery to be made from thief who escaped.",
+   "d": "When the person is escaping after causing hurt."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 17,
+  "stem": "Which of the following punishments cannot be awarded under the Indian Penal Code?",
+  "options": {
+   "a": "Forfeiture of property",
+   "b": "Rigorous imprisonment",
+   "c": "Transportation for life",
+   "d": "Death"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 18,
+  "stem": "Nothing is an offence which is done by a child under-",
+  "options": {
+   "a": "Eight years",
+   "b": "Ten years",
+   "c": "Seven years",
+   "d": "Twelve year"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 19,
+  "stem": "What is not correct about \"Rape\"?",
+  "options": {
+   "a": "Consent is immaterial if she is under 16 years",
+   "b": "Penetration is sufficient",
+   "c": "Intercourse by a man with his own wife, and the wife is not being under 15 years, is not rape.",
+   "d": "Death penalty may be awarded"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 20,
+  "stem": "\"A\" instigates \"B\" to instigate \"C\" to murder \"Z\". \"B\" accordingly instigate \"C\" to murder \"Z\" and \"C\" commits that offence in consequence of B's instigation. \"A\" is-",
+  "options": {
+   "a": "Not guilty of any offence",
+   "b": "Not guilty of abetting murder",
+   "c": "Guilty of abetment by conspiracy",
+   "d": "Guilty of abetting murder."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 21,
+  "stem": "What is the offence, where preparation of offence is also punishable",
+  "options": {
+   "a": "Theft",
+   "b": "Dacoity",
+   "c": "Murder",
+   "d": "Rape"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 22,
+  "stem": "\"Z\" strikes \"B\". \"B\" is by this provocation excited to violent rage. \"A\", a bystander, intending to take advantage of \"B\"'s rage and to cause him to kill \"Z\" puts a knife in to \"B\"'s hand for that purpose. \"B\" kills \"Z\" with knife. What offence \"A\" is guilty of",
+  "options": {
+   "a": "Culpable homicide not amounting to murder",
+   "b": "Abetting culpable homicide",
+   "c": "Attempt to murder",
+   "d": "Murder"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 23,
+  "stem": "What punishment may be awarded to the person whose act is covered under general exceptions?",
+  "options": {
+   "a": "No punishment",
+   "b": "Half of the punishment prescribed for that offence",
+   "c": "One fourth of the punishment prescribed for that offence",
+   "d": "Depends upon discretion of the Court"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 24,
+  "stem": "\"A\" finds the key to 'Y's house door, which \"Y\" had lost and commits home trespass by entering 'Y's house having opened the door with that key. What offence has \"A\" committed?",
+  "options": {
+   "a": "Lurking house trespass",
+   "b": "Criminal misappropriation",
+   "c": "Attempt to commit theft",
+   "d": "House breaking"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 25,
+  "stem": "\"A\" in good faith says of a book published by \"Z\" that Z's book is indecent, \"Z\" must be a man of impure mind. Is this defamation punishable u/s 500 of IPC?",
+  "options": {
+   "a": "Yes, because the opinion respects \"Z\" 's character.",
+   "b": "No, because it falls within one of the exceptions of section 499 of IPC",
+   "c": "No, because it is slander",
+   "d": "No, because it has not been repeated"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 26,
+  "stem": "Which is not the stolen property?",
+  "options": {
+   "a": "Possession whereof was obtained by cheating.",
+   "b": "Possession whereof was obtained by robbery",
+   "c": "Possession whereof was obtained by dacoity",
+   "d": "Possession whereof was obtained by criminal breach of trust"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 27,
+  "stem": "Any hurt is 'grievous' if it causes the sufferer to be in severe bodily pain or unable to follow his ordinary pursuits during the space of-",
+  "options": {
+   "a": "Fifteen days",
+   "b": "Twenty days",
+   "c": "Twenty five days",
+   "d": "Thirty days"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 28,
+  "stem": "Under Section 498-A cruelty means mental and physical torture-",
+  "options": {
+   "a": "Right",
+   "b": "Wrong",
+   "c": "Only demand of dowry includes",
+   "d": "Only physical torture includes"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 29,
+  "stem": "Whoever kidnaps or abducts any child with intention of taking dishonestly any movable property from the person of such child, shall be punished under Sec. 369 of IPC if the age of child is under-",
+  "options": {
+   "a": "Ten",
+   "b": "Twelve",
+   "c": "Fourteen",
+   "d": "Fifteen years"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 30,
+  "stem": "\"A\" makes an attempt to pick the pocket of \"B\" by thrusting his hand into \"B\"'s pocket. \"A\" fails in attempt in consequence of 'B's having nothing in his pocket. \"A\" is guilty of-",
+  "options": {
+   "a": "No offence",
+   "b": "Theft",
+   "c": "Attempt of theft",
+   "d": "Using criminal force."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 31,
+  "stem": "Warrant case means a case-",
+  "options": {
+   "a": "In which a Police officer cannot arrest without warrant",
+   "b": "In which the Court in first instance, shall issue a warrant of arrest against the accused",
+   "c": "Relating to an offence punishable with imprisonment for a term not exceeding 2 yrs.",
+   "d": "Relating to an offence punishable with death, for life or for a term exceeding two yrs."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 32,
+  "stem": "In a first information, an offence is cognizable and other is non-cognizable, the whole case shall be deemed to be-",
+  "options": {
+   "a": "Cognizable",
+   "b": "Non-cognizable",
+   "c": "It is to be seen whether it is a warrant case",
+   "d": "It is to be seen whether it is a summons case"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 33,
+  "stem": "The Court of Magistrate 1st class may pass a sentence of imprisonment for a term not exceeding-",
+  "options": {
+   "a": "Three years",
+   "b": "Five years",
+   "c": "Seven years",
+   "d": "Four years"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 34,
+  "stem": "The maximum term of imprisonment awardable in a summary trial is-",
+  "options": {
+   "a": "Three months",
+   "b": "6months",
+   "c": "One year",
+   "d": "Two years"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 35,
+  "stem": "Whenever a Magistrate is of opinion, after hearing the evidence for prosecution and the accused, that the accused is guilty and that he ought to receive a severe punishment, than such Magistrate is empowered to inflict, the Magistrate may forward the case to-",
+  "options": {
+   "a": "Session Judge",
+   "b": "Chief Judicial Magistrate",
+   "c": "District Magistrate",
+   "d": "Concerned Police Station"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 36,
+  "stem": "Inherent powers, under Sec 482 CrPC can be exercised by-",
+  "options": {
+   "a": "Any Criminal Court",
+   "b": "The Supreme Court only",
+   "c": "The Court of Session & High Court",
+   "d": "The High Court"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 37,
+  "stem": "When the person who would otherwise be competent to compound an offence under section 320 of CrPC is dead, then-",
+  "options": {
+   "a": "Offence cannot be compounded",
+   "b": "Offence can be compounded by any eye witness",
+   "c": "Offence can be compounded by the legal representative of such person without the consent of the Court",
+   "d": "Legal representative of such person can compound the offence with the consent of the Court."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 38,
+  "stem": "When will proceeding be vitiated if the Magistrate is not empowered to do so?",
+  "options": {
+   "a": "To issue a search warrant U/S 94 of CrPC",
+   "b": "To hold an inquiry U/S 176 of CrPC",
+   "c": "Tries an offender summarily",
+   "d": "To tender a pardon under sec 306 of CrPC"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 39,
+  "stem": "No wife shall be entitled to receive maintenance from her husband U/S 125 of CrPC if-",
+  "options": {
+   "a": "She has obtained a divorce from her husband and has not remarried",
+   "b": "She is unable to maintain herself",
+   "c": "She refused to live with her husband on the ground that keeps a mistress",
+   "d": "She is living in adultery"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 40,
+  "stem": "If a person in lawful custody escapes, the person from whose custody, he escaped may, immediately pursue and arrest him-",
+  "options": {
+   "a": "Within Local limits of the Police station concerned",
+   "b": "Within Local limits of the district",
+   "c": "Within Local limits of the state",
+   "d": "In any place in INDIA"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 41,
+  "stem": "What is true about Court of Sessions?",
+  "options": {
+   "a": "It can take cognizance without commitment",
+   "b": "It can't take cognizance without commitment",
+   "c": "It can take cognizance on DM's recommendation",
+   "d": "It can take cognizance if challan is put up by SP."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 42,
+  "stem": "In relation to F.I.R., which of the following\nstatements is not correct?",
+  "options": {
+   "a": "It is not a substantive evidence",
+   "b": "It merely marks the beginning of the investigation",
+   "c": "It cannot be used as a previous statement for any purpose",
+   "d": "The informant need not be an eye witness."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 43,
+  "stem": "If in a criminal appeal an accused dies and his near relatives wish to continue, within how much time they must apply?",
+  "options": {
+   "a": "Four months",
+   "b": "Three months",
+   "c": "Sixty days",
+   "d": "Thirty days"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 44,
+  "stem": "Three year period of limitation is prescribed for taking cognizance of the offence punishable with imprisonment for a term not exceeding-",
+  "options": {
+   "a": "One year",
+   "b": "Three years",
+   "c": "Five years",
+   "d": "Seven years."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 45,
+  "stem": "In relation to expressions defined in S. 53 of the Indian Evidence Act, which of the following\nstatement is not correct?",
+  "options": {
+   "a": "Facts include not only physical facts but also psychological facts.",
+   "b": "Court includes Arbitrators",
+   "c": "An inscription on a stone is a document",
+   "d": "A fact is said to be not proved when it is neither proved nor disapproved"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 46,
+  "stem": "A voluntarily confession is admissible in evidence-",
+  "options": {
+   "a": "When made to a Police officer",
+   "b": "To Magistrate having competent jurisdiction",
+   "c": "To a village Sarpanch with request to save him from police",
+   "d": "Where it leads to no discovery of facts and made to the Police officer"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 47,
+  "stem": "For proving execution of a registered Will-",
+  "options": {
+   "a": "Be necessary to call at least two attesting witness",
+   "b": "Be necessary to call at least one attesting witness",
+   "c": "Not necessary to call any attesting witness",
+   "d": "Be necessary to call the Registrar"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 48,
+  "stem": "Unless non-access is proved, the presumption as to legitimacy of any child born during the continuance of a valid marriage between his mother and any man is-",
+  "options": {
+   "a": "Rebuttable presumption of Law",
+   "b": "Presumption of fact",
+   "c": "Mixed presumption of law & fact",
+   "d": "Irrebuttable presumption of law"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 49,
+  "stem": "Admissions are-",
+  "options": {
+   "a": "Conclusive proof",
+   "b": "May operate as estoppels",
+   "c": "Always irrelevant",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 50,
+  "stem": "\"A\" is charged with travelling on a railway without ticket, the burden of proving that \"A\" had a ticket is on-",
+  "options": {
+   "a": "Ticket Checker",
+   "b": "Railway",
+   "c": "\"A\"",
+   "d": "Prosecution"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 51,
+  "stem": "A document is said to be in the handwriting of \"A\". That document is produced from proper custody. If the document is purporting or proved to be_________________ years old, court may presume that is in A's handwriting.",
+  "options": {
+   "a": "Thirty",
+   "b": "Fifteen",
+   "c": "Twenty",
+   "d": "Twelve"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 52,
+  "stem": "What number of witnesses will be required for the proof of any fact?",
+  "options": {
+   "a": "No particular number",
+   "b": "At least one eye witness",
+   "c": "Two witnesses with regard to documents",
+   "d": "One party and one witness"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 53,
+  "stem": "Leading question-",
+  "options": {
+   "a": "May be asked in examination in chief",
+   "b": "May be asked in cross examination",
+   "c": "May be asked in re-examination",
+   "d": "Cannot be asked in any circumstances"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 54,
+  "stem": "Which of the following statement is correct?",
+  "options": {
+   "a": "Estoppels is not a rule of Evidence",
+   "b": "Estoppels from record constitutes bar of res- judicata.",
+   "c": "There can be estoppels on a point of law",
+   "d": "There can be no estoppels when the truth of the matter is known to both, parties."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 55,
+  "stem": "The question is, 'whether \"A\" committed a crime at Kolkata on a certain day. The fact that, on that day \"A\" was at Chennai is relevant-",
+  "options": {
+   "a": "As a motive for fact in issue",
+   "b": "As introductory to fact in issue",
+   "c": "As preparation of relevant fact",
+   "d": "As it makes the existence of fact in issue highly improbable."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 56,
+  "stem": "A person summoned to produce a document when produces the document then-",
+  "options": {
+   "a": "He becomes a witness",
+   "b": "He is cross-examined by both the parties",
+   "c": "He is cross-examined with the permission of the Court",
+   "d": "He does not become witness and cannot be cross- examined unless and until he is called as a witness"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 57,
+  "stem": "The examination, after the cross-examination of a witness by the party who has called him, is called-",
+  "options": {
+   "a": "Main examination",
+   "b": "Additional cross-examination",
+   "c": "Re-examination",
+   "d": "Re-cross examination"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 58,
+  "stem": "Which of the following is not an \"accommodation\" as defined in Sec. 52 (a) of the C.G.A.C. Act?",
+  "options": {
+   "a": "House",
+   "b": "Agriculture land",
+   "c": "Shop",
+   "d": "Gumti"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 59,
+  "stem": "Who is not a landlord for the purpose, of Sec. 23 (J) of C.G.A.C. Act.?",
+  "options": {
+   "a": "A retired servant of any Government",
+   "b": "A servant of any Government",
+   "c": "A divorced wife",
+   "d": "A handicapped person"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 60,
+  "stem": "Where an order for the eviction of a tenant is made on the ground that the residence for himself, the landlord shall not be entitled to obtain possession thereof before the expiration of period of-",
+  "options": {
+   "a": "Two months",
+   "b": "Three months",
+   "c": "Six months",
+   "d": "One year from the date of order"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 61,
+  "stem": "No Court shall take cognizance of an offence punishable under Accommodation Control Act. Unless the complaint in respect of the offence has been made within-",
+  "options": {
+   "a": "Six months",
+   "b": "One year",
+   "c": "Three years",
+   "d": "Three months from the date of commission of the offence."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 62,
+  "stem": "After the service of notice of demand, no suit for eviction of a tenant on the ground of default in payment of arrears of rent shall be instituted until the expiration of-",
+  "options": {
+   "a": "One month",
+   "b": "Two months",
+   "c": "Three months",
+   "d": "Fifteen days"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 63,
+  "stem": "The Rent Controlling Authority should not be below the rank of-",
+  "options": {
+   "a": "Tahsildar",
+   "b": "Asstt. Supdt. Land ecords",
+   "c": "Deputy Collector",
+   "d": "Civil Judge"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 64,
+  "stem": "A landlord making false and frivolous application u/s. 23 of A.C. Act may be saddled with compensatory costs not exceeding",
+  "options": {
+   "a": "Six months",
+   "b": "Nine months",
+   "c": "Eleven months",
+   "d": "One year"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 65,
+  "stem": "Essential supply enjoyed by a tenant in respect of the accommodation let to him is cut off by the landlord. Who will make an order to restore such supply?",
+  "options": {
+   "a": "Collector",
+   "b": "Civil Court",
+   "c": "Rent Controlling Authority",
+   "d": "Municipal Corporation or Municipality, as the case may be."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 66,
+  "stem": "On the complaint of tenant if he is satisfied that the landlord without any reasonable cause refused to accept rent he may levy on the landlord a fine who is he?",
+  "options": {
+   "a": "Judicial Magistrate first class",
+   "b": "Rent Controlling Authority",
+   "c": "District Magistrate",
+   "d": "District Judge"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 67,
+  "stem": "No Court shall take cognizance of an offence punishable under the Accommodation Control Act, unless the complaint in respect of the offence has been made within-",
+  "options": {
+   "a": "Six months",
+   "b": "One year",
+   "c": "Three years",
+   "d": "Three months from the date of commission of the offence"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 68,
+  "stem": "Which is not the immoveable property?",
+  "options": {
+   "a": "A lease of land",
+   "b": "Growing crops",
+   "c": "A right of way",
+   "d": "A life interest in the income of immoveable property"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 69,
+  "stem": "In which of the following cases, a transfer of immovable property can be made without writing-",
+  "options": {
+   "a": "Sale of property of a value more than Rs. 100",
+   "b": "Lease for a term of 11 months",
+   "c": "Exchange",
+   "d": "Actionable claim"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 70,
+  "stem": "The doctrine of Lis pendens applies where-",
+  "options": {
+   "a": "The suit is collusive",
+   "b": "The transfer is made after the decree of the trial Court, but before the filing of an appeal",
+   "c": "Right to movable property is in question",
+   "d": "Property is situated outside the territorial jurisdiction of the Court"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 71,
+  "stem": "What kind of property is transferable?",
+  "options": {
+   "a": "Right to re-entry",
+   "b": "Public Office",
+   "c": "Any kind of property if not prohibited by law",
+   "d": "Pension"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 72,
+  "stem": "\"Attested\" in relation to an instrument means and shall be deemed always to have meant attested by at least-",
+  "options": {
+   "a": "One witness",
+   "b": "Two witnesses",
+   "c": "Three witnesses",
+   "d": "F our witnesses"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 73,
+  "stem": "Whether a transfer can be made in favor of an unborn person",
+  "options": {
+   "a": "Yes, by machinery of trust",
+   "b": "Yes",
+   "c": "Guardian has got to be appointed first",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 74,
+  "stem": "A mortgage by deposit of title deeds is called-",
+  "options": {
+   "a": "Anomalous mortgage",
+   "b": "English mortgage",
+   "c": "Equitable mortgage",
+   "d": "Usufructuary mortgage"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 75,
+  "stem": "A lease of immoveable property from year to year is terminable, on the part of either lessor or lessee, by-",
+  "options": {
+   "a": "One month",
+   "b": "Six months",
+   "c": "Three months",
+   "d": "Sixty days notice expiring with the end of a year of the tenancy."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 76,
+  "stem": "Which of the following transfer is valid?",
+  "options": {
+   "a": "An unregistered usufructuary mortgage for Rs.",
+   "b": "An unregistered gift of immovable property of the value of Rs. 99",
+   "c": "An oral lease of immovable property from year to year",
+   "d": "An oral assignment of debts."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 77,
+  "stem": "In which of the following cases, a lease of immoveable property doesn't determine",
+  "options": {
+   "a": "By efflux of time limited there",
+   "b": "By express surrender",
+   "c": "On the service of a notice to quit",
+   "d": "By forfeiture"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 78,
+  "stem": "What is not required in Gift?",
+  "options": {
+   "a": "Donor and Donee",
+   "b": "Consideration",
+   "c": "Moveable or immoveable property",
+   "d": "Transfer and acceptance."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 79,
+  "stem": "What will be effect of mistake as to law in force in India on the agreement?",
+  "options": {
+   "a": "Not voidable",
+   "b": "Voidable",
+   "c": "Void",
+   "d": "Not Void"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 80,
+  "stem": "\"A\" promises, for no consideration to give to \"B\" Rs. 1000 (one thousand rupees) agreement is",
+  "options": {
+   "a": "Voidable",
+   "b": "Void",
+   "c": "Enforceable",
+   "d": "Not enforceable, not being in writing"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 81,
+  "stem": "Which of the following is not a quasi-contract?",
+  "options": {
+   "a": "Obligation of person enjoying benefit of non- gratuitous act",
+   "b": "Responsibility of finder of goods",
+   "c": "Quantum one suit",
+   "d": "Novation"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 82,
+  "stem": "Where no application is made and no time is specified for performance of promise, there the agreement to be performed within-",
+  "options": {
+   "a": "Three years",
+   "b": "Two years",
+   "c": "One year",
+   "d": "Reasonable time"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 83,
+  "stem": "A proposal when accepted-",
+  "options": {
+   "a": "Becomes a promise",
+   "b": "Becomes an agreement",
+   "c": "Becomes a contract",
+   "d": "Becomes a consideration"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 84,
+  "stem": "Every agreement in restraint of the marriage of any person other than a minor-",
+  "options": {
+   "a": "Is voidable",
+   "b": "Is illegal",
+   "c": "Is void",
+   "d": "Is valid"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 85,
+  "stem": "\"X\" hires a carriage of \"Y\". The carriage is unsafe, though \"Y\" is not aware of it and \"X\" is injured. For the injury to \"X\", \"Y\" is-",
+  "options": {
+   "a": "Liable",
+   "b": "Not liable",
+   "c": "Liable to the extent of 50%",
+   "d": "None of these"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 86,
+  "stem": "X entrusts Y with negotiable instruments endorsed in blank. Y sells them to Z in violation of private orders from X. The sale is-",
+  "options": {
+   "a": "Void",
+   "b": "Valid",
+   "c": "Voidable at the option of Y",
+   "d": "Voidable at the option of Z"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 87,
+  "stem": "\"A\" supplies \"B\" a lunatic, with necessaries suitable to his condition in his life. Whether \"A\" is entitled for reimbursement from the property of \"B'.",
+  "options": {
+   "a": "No",
+   "b": "Yes, if the value of property is more than one lakh",
+   "c": "Yes",
+   "d": "None of these"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 88,
+  "stem": "Which of the following statements is correct in relation to sub-agent?",
+  "options": {
+   "a": "He is employed by the principal in the business of the agency",
+   "b": "He is employed by the original agent in the business of the agency",
+   "c": "He acts under the control of the principal",
+   "d": "The agent is not responsible to the principal for acts of the sub agent"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 89,
+  "stem": "\"A\" gives authority to \"B\" to sell his land and to pay himself out of the proceeds., the debts due to him from A. In the absence of an express contract-",
+  "options": {
+   "a": "\"A\" can revoke this authority",
+   "b": "Authority can be terminated by the insanity of \"A\"",
+   "c": "Authority can be terminated by the death of \"A\"",
+   "d": "\"A\" cannot revoke this authority nor can it be terminated by his death or insanity."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 90,
+  "stem": "The jurisdiction to decide any dispute to which the State Govt. is not a party, relating to any right which is recorded in the record of rights is conferred on-",
+  "options": {
+   "a": "Civil Court",
+   "b": "Tahsildar",
+   "c": "Sub-division officer",
+   "d": "Collector"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 91,
+  "stem": "Agriculture does not include-",
+  "options": {
+   "a": "Horticulture",
+   "b": "The planting and upkeep of orchards",
+   "c": "The reserving of land for fodder, grazing or thatching grass",
+   "d": "Forest of big bushes"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 92,
+  "stem": "Who is not a Revenue Officer?",
+  "options": {
+   "a": "Settlement officer",
+   "b": "Revenue Inspector",
+   "c": "Assistant Superintendent Land record",
+   "d": "Naib-Tahsildar"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 93,
+  "stem": "Land revenue for different lands will be assessed by-",
+  "options": {
+   "a": "Collector",
+   "b": "Settlement Officer",
+   "c": "Settlement Commissioner",
+   "d": "Commissioner of Division."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 94,
+  "stem": "Which one of the following shall not be taken into account in estimating the cost of cultivation",
+  "options": {
+   "a": "Market value of the land",
+   "b": "The depreciation of stock and buildings",
+   "c": "The money equivalent of the cultivator's labor and Supervision",
+   "d": "The money equivalent of the cultivator's family's labor and supervision."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 95,
+  "stem": "No usufructuary mortgage of any land by a Bhumiswami shall be valid if it is for a period exceeding-",
+  "options": {
+   "a": "5 years",
+   "b": "6 years",
+   "c": "Seven years",
+   "d": "Ten years"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 96,
+  "stem": "Where Bhumiswami desire to take his land back possession whereof was taken by Tahsildar u/s. 176 of the Land Revenue Code he should apply within-",
+  "options": {
+   "a": "Three years from the commencement of next agriculture year",
+   "b": "Two years from the commencement of next agriculture year",
+   "c": "One year from the commencement of next agriculture year",
+   "d": "Six months from the commencement of next agriculture year"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 97,
+  "stem": "In respect of which of the following matters, jurisdiction of Civil Court is not excluded-",
+  "options": {
+   "a": "Ejectment of a government lessee",
+   "b": "Restoration of possession to an occupancy tenant",
+   "c": "Any claim to modify any entry in the Nistar Patrak",
+   "d": "Partition holding"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 98,
+  "stem": "For recovery of arrears of land revenue the following shall not be attached and sold-",
+  "options": {
+   "a": "Cooking vessels of the defaulter",
+   "b": "Less than six hectares of land held by the defaulter in any scheduled area",
+   "c": "If the defaulter is an agriculturist- implements of husbandry driven by mechanical power",
+   "d": "Tools of artisans"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 99,
+  "stem": "The Term of Settlement shall not be less than-",
+  "options": {
+   "a": "100 years",
+   "b": "50 years",
+   "c": "30 years",
+   "d": "20 years"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 100,
+  "stem": "Where a Bhumiswami effects a mortgage, the total amount of interest u/s. 165 (3) of land revenue, cost shall not exceed-",
+  "options": {
+   "a": "Equal to principal amount",
+   "b": "One fourth of the principal amount",
+   "c": "Half of the principal amount",
+   "d": "One third of the principal amount"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 10,
+  "tail": "S"
+ }
+]

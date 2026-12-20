@@ -1,0 +1,1303 @@
+[
+ {
+  "qno": 1,
+  "stem": "Whether the pendency of a suit in a foreign Court will preclude the Courts in India from trying a suit founded on the same cause of action?",
+  "options": {
+   "a": "Yes",
+   "b": "No",
+   "c": "It will depend on the nature of the suit",
+   "d": "Finding will be based on valuation of the suit."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 2,
+  "stem": "The provisions of Res judicata also apply to the execution proceedings of a decree",
+  "options": {
+   "a": "True",
+   "b": "False",
+   "c": "Res-judicata only applies to the suit",
+   "d": "Not to apply if objection raised by JDR"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 3,
+  "stem": "In the case of a public nuisance, a suit for declaration and injunction may be instituted by:",
+  "options": {
+   "a": "Two persons, with the leave of the Court",
+   "b": "Two persons, having obtained oral consent of the Advocate General",
+   "c": "Two persons, having obtained the written consent of the Advocate General",
+   "d": "Two persons, having no special loss by such public nuisance."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 4,
+  "stem": "In which of the following cases can C set off the claim",
+  "options": {
+   "a": "A sues C on a Bill of Exchange. C alleges that A has wrongfully neglected to insure C's goods and is liable to pay in compensation. A",
+   "b": "A sues B and C for Rs. 1,000. The debt is due to C alone by A.",
+   "c": "A and B sue C for Rs. 1,000. The debt is due to C by A alone.",
+   "d": "A sues C on a Bill of Exchange of Rs. 500. C holds a judgment against A for recovery of debt of Rs. 1,000."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 5,
+  "stem": "Where the defendant is confined in a prison, the summons shall be served",
+  "options": {
+   "a": "By affixing outside the. prison",
+   "b": "By sending process server in the prison",
+   "c": "By delivery of the summons to the Officer in charge of the prison for service on the defendant'",
+   "d": "By production warrant through the Court."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 6,
+  "stem": "Whether the appeal or revisional Court can return the plaint u/s. 7R 10 CPC after setting aside the decree",
+  "options": {
+   "a": "No",
+   "b": "On technical ground",
+   "c": "With the consent of parties",
+   "d": "Yes"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 7,
+  "stem": "The plaint shall be rejected in the following grounds also- a",
+  "options": {
+   "a": "Where it is not filed in 2 copies",
+   "b": "Where it is not supported with affidavit",
+   "c": "Where plaintiff has not affixed his photo",
+   "d": "Where plaintiff does not put his signature."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 8,
+  "stem": "Where the defendant appears and the plaintiff does not appear when the suit is called for hearing and where a part of the claim is admitted the Court shall",
+  "options": {
+   "a": "Dismiss the whole suit",
+   "b": "Dismiss the suit so far as it relates to the remainder",
+   "c": "Pass the decree of the whole claim",
+   "d": "Proceed exparte (proceedings) against defendant."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 9,
+  "stem": "Where the appellant has withdrawn the appeal preferred against a decree passed exparte, the application under Order 9 Rule 13, shall be",
+  "options": {
+   "a": "Rejected",
+   "b": "Returned",
+   "c": "Maintainable",
+   "d": "Referred for opinion to the Appellate Court"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 10,
+  "stem": "If sufficient cause is shown by the parties for adjourning the hearing of the case, the Court shall not adjourn the case more than",
+  "options": {
+   "a": "Once",
+   "b": "Twine",
+   "c": "Thrice",
+   "d": "Four times"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 11,
+  "stem": "In every case the examination-in-chief shall be",
+  "options": {
+   "a": "On affidavit",
+   "b": "Orally",
+   "c": "By typing in the Court",
+   "d": "As the Court thinks fit"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 12,
+  "stem": "Where a suit abates or dismissed u/s 22 of C.P.C. on the same cause of action :",
+  "options": {
+   "a": "New suit may be instituted with the consent of parties",
+   "b": "With prior permission of the Court, fresh suit may filed",
+   "c": "No fresh suit shall be brought",
+   "d": "If sufficient cause shown, then new suit may filed."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 13,
+  "stem": "Whether a minor on attaining majority may, if a sole plaintiff, apply that a suit instituted in his name by next friend be dismissed on the ground that it was unreasonable or improper",
+  "options": {
+   "a": "No",
+   "b": "With the consent of next friend",
+   "c": "Yes",
+   "d": "Joint applications will lie with next friend."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 14,
+  "stem": "Where any injunction is passed without giving notice to opposite party, the Court will try to decide the application within",
+  "options": {
+   "a": "7 days",
+   "b": "15 days",
+   "c": "21 days",
+   "d": "30 days, from the date of such ex parte injunction order."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 15,
+  "stem": "\"Immovable property\" does not include timber",
+  "options": {
+   "a": "True",
+   "b": "False",
+   "c": "nu it is rooted in the earth,",
+   "d": "Only the branches of timber does not include in immoveable' property."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 16,
+  "stem": "Under Section 5 of T.P. Act \"Living person\" does include Company also:",
+  "options": {
+   "a": "True",
+   "b": "False",
+   "c": "Company is not living person",
+   "d": "Company cannot transfer its assets."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 17,
+  "stem": "Where writing is not expressly required by law a transfer of property may be made orally",
+  "options": {
+   "a": "False",
+   "b": "Transfer can only be made by writing",
+   "c": "With the consent of parties oral transfer can be done",
+   "d": "True."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 18,
+  "stem": "A lets a farm to B on condition that he shall walk hundred miles in an hour:",
+  "options": {
+   "a": "The lease is void",
+   "b": "Lease can be executed if B walks 100 miles in an hour",
+   "c": "Lease can be executed",
+   "d": "Conditional Transfer can. be made"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 19,
+  "stem": "Transferee of the part performance has right to protect his possession:",
+  "options": {
+   "a": "Wrong",
+   "b": "Right can accrue only after payment of full consideration",
+   "c": "Right",
+   "d": "Delivery of possession is not necessary."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 20,
+  "stem": "Which of the following is \"usufructuary\" mortgage",
+  "options": {
+   "a": "Where without delivery of the possession of the mortgage property, binds himself to pay the mortgage money",
+   "b": "Where the mortgagor delivers possession to the mortgagee but retains the profit of the property",
+   "c": "Where mortgagor binds himself to repay the mortgage money on a certain date",
+   "d": "None of the above."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 21,
+  "stem": "Termination of lease of immovable property shall be in the following manner",
+  "options": {
+   "a": "By oral intimation",
+   "b": "By written notice",
+   "c": "By sending agent",
+   "d": "By telephonic intimation"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 22,
+  "stem": "A lease of immovable property from year to year or exceeding one year can be made",
+  "options": {
+   "a": "Only before Notary",
+   "b": "Valid if executed before Magistrate",
+   "c": "Agreement made by parties will be effective",
+   "d": "Only by a registered instrument."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 23,
+  "stem": "Gift comprising of future property is valid",
+  "options": {
+   "a": "Right",
+   "b": "Wrong",
+   "c": "Gift property may be provided in future to validate it",
+   "d": "Future gift will be valid if donee accepted it."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 24,
+  "stem": "Universal donee is?",
+  "options": {
+   "a": "Not liable for any debt or liabilities",
+   "b": "Donee is personally liable for all debts to liabilities existing at the time of gift",
+   "c": "Donee is only liable for half of the liabilities",
+   "d": "Donee is only liable for the one-third of liabilities"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 25,
+  "stem": "Transfer of actionable claim has exception-u/s 130 of T.P. Act",
+  "options": {
+   "a": "It does not apply to transfer of life insurance policy",
+   "b": "It does not apply to the transfer of marine or fire policy",
+   "c": "It does not apply to vehicle insurance policy",
+   "d": "None of the above policy applies"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 26,
+  "stem": "Whether \"furniture\" provided by landlord is defined as accommodation u/s. 2 of (a)(c) Act",
+  "options": {
+   "a": "No",
+   "b": "Furniture can never be accommodation",
+   "c": "Yes",
+   "d": "Furniture which is attached with land can be accommodation only."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 27,
+  "stem": "Accommodation which is the property of the Government Accommodation Control Act shall not apply:",
+  "options": {
+   "a": "True",
+   "b": "Government may apply through notification",
+   "c": "False",
+   "d": "With the consent of Government and tenant it can apply."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 28,
+  "stem": "\"Pagree\" means (as defined in Sec. 6 of (a)(c) Act)",
+  "options": {
+   "a": "Deposits which is refundable",
+   "b": "Premium or cash received or claimed in addition to rent",
+   "c": "Amount which is received by landlord as agreement",
+   "d": "Special amount for special place or \"accommodation."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 29,
+  "stem": "Member of the family",
+  "options": {
+   "a": "Married sister",
+   "b": "A friend in service living together",
+   "c": "Unmarried sister",
+   "d": "Married daughter."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 30,
+  "stem": "If any eviction decree is obtained on the basis of compromise then on execution:",
+  "options": {
+   "a": "The executing Court has no right to enquire about the validity of the decree",
+   "b": "Executing Court will see whether ground was available or not",
+   "c": "Tenant has right to challenge the decree as no ground was available u/s 12 of the Act",
+   "d": "Landlord has right to impose new condition for execution."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 31,
+  "stem": "If no specific place is agreed regarding payment of rent between landlord and tenant, then the tenant will pay the rent",
+  "options": {
+   "a": "In the business place of the landlord",
+   "b": "In the residential house of the landlord",
+   "c": "The landlord will come to the tenant and receive",
+   "d": "Rent will be deposited in Bank account of landlord."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 32,
+  "stem": "Plaintiff lives in another city but casually when he comes lives in the suit house with his family",
+  "options": {
+   "a": "It doesn't include in bonafide need of plaintiff.",
+   "b": "When plaintiff lives in other city how it would be bonafide need",
+   "c": "It also includes bonafide need of plaintiff",
+   "d": "Only when the plaintiff comes to enjoy vacation it includes bonafide need."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 33,
+  "stem": "Tenant cannot sue against sub-tenant, why",
+  "options": {
+   "a": "Because the contract is voidable",
+   "b": "As there was no contract",
+   "c": "As no permission taken from Landlord",
+   "d": "Because the contract is void."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 34,
+  "stem": "If stairs of the house is dismantled as unsafe whether tenant can get any relief u/s. 38 of the Accommodation Control Act",
+  "options": {
+   "a": "Yes",
+   "b": "NO",
+   "c": "It can be directed to re-erect the stairs",
+   "d": "It depends on the discretion of the RA."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 35,
+  "stem": "Who can take cognizance of the offences mentioned u/s. 44 of the Accommodation Control Act.",
+  "options": {
+   "a": "Third Class Magistrate",
+   "b": "Second Class Magistrate",
+   "c": "First Class Magistrate",
+   "d": "Second Class Executive Magistrate"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 36,
+  "stem": "\"Agriculture\" includes betel leaves and water nuts produce",
+  "options": {
+   "a": "No",
+   "b": "Only paddy, wheat and pulses included",
+   "c": "Right",
+   "d": "Till today not included"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 37,
+  "stem": "'Rent' means as defined in Sec 2(l) in C.G. Land Revenue Code",
+  "options": {
+   "a": "Money or kind payable on account of use of land",
+   "b": "Consideration paid during sale of the land",
+   "c": "Income-tax imposed by the Income-tax Deptt.",
+   "d": "Service money given to Kotwar."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 38,
+  "stem": "Within how many periods a person who lawfully acquired the right in land shall report to the revenue deptt.",
+  "options": {
+   "a": "30 days",
+   "b": "3 months",
+   "c": "6 months",
+   "d": "12 months"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 39,
+  "stem": "At the end of which month the village Patel shall direct the holder of the land to rectify the defective survey mark",
+  "options": {
+   "a": "July",
+   "b": "June",
+   "c": "October",
+   "d": "November."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 40,
+  "stem": "Who can correct the errors in record of rights which the parties admit?",
+  "options": {
+   "a": "Tahsildar",
+   "b": "Revenue Inspector",
+   "c": "S.D.O.",
+   "d": "Collector"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 41,
+  "stem": "When a transfer of land is done by a tribe then who can file application u/s. 17 A of Land Revenue Code",
+  "options": {
+   "a": "By son of the seller",
+   "b": "By the seller only",
+   "c": "By Revenue Officer",
+   "d": "Any person who have knowledge about transfer"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 42,
+  "stem": "In a partition proceeding pending before Tahsildar u/s 178, Land Revenue Code if question of title is raised before Tahsildar for how many period Tahsildar shall stay the proceedings to file civil suit and get stay",
+  "options": {
+   "a": "6 months",
+   "b": "3 months",
+   "c": "1 month",
+   "d": "15 days"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 43,
+  "stem": "Whether transfer of trees standing on the land is valid",
+  "options": {
+   "a": "It can be transferred with the land",
+   "b": "Only trees can be transferred",
+   "c": "Standing trees cannot be transferred",
+   "d": "It can be transferred with the permission"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 44,
+  "stem": "The following land includes in N star Patrak",
+  "options": {
+   "a": "All agricultural land",
+   "b": "All unoccupied land",
+   "c": "All tanks",
+   "d": "All roads"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 45,
+  "stem": "Whether Civil Court can decide regarding installment of a Bhumi-Swami improperly dispossessed u/s 250 of Land Revenue Code",
+  "options": {
+   "a": "Yes",
+   "b": "With the consent of parties",
+   "c": "No",
+   "d": "Both Revenue and Civil Court can decide."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 46,
+  "stem": "Every promise and every set of promises, forming the consideration for each other-",
+  "options": {
+   "a": "Is a promise",
+   "b": "Is an agreement",
+   "c": "Is called consideration",
+   "d": "Is called contract"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 47,
+  "stem": "When, during partition in a family or it is agreed as family arrangement to maintain the mother, then this contract is",
+  "options": {
+   "a": "Void and not enforceable",
+   "b": "Voidable but enforceable",
+   "c": "Valid and enforceable",
+   "d": "Null and Void."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 48,
+  "stem": "As per Indian law a person attains majority",
+  "options": {
+   "a": "When he has completed 21 years",
+   "b": "When he has completed 18 years",
+   "c": "When he has completed 19 years",
+   "d": "When he has completed 25 years"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 49,
+  "stem": "A patient in a lunatic asylum, who is at intervals of sound mind",
+  "options": {
+   "a": "May not contract",
+   "b": "May contract during intervals",
+   "c": "May contract on medical certificate",
+   "d": "May contract after complete sound mind."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 50,
+  "stem": "A sells, by auction, to B a horse which A knows to be unsound. A says nothing to B about the horse's unsoundness",
+  "options": {
+   "a": "This is not fraud in",
+   "b": "A plays fraud with B",
+   "c": "A did not tell the truth to B",
+   "d": "A did not follow the ethics"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 51,
+  "stem": "A agrees to let her daughter to hire to B, for concubinage. The agreement is",
+  "options": {
+   "a": "Valid",
+   "b": "Morally",
+   "c": "Void, because it is immoral",
+   "d": "If daughter is major, then agreement is valid"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 52,
+  "stem": "A agrees with B to discover treasure by magic",
+  "options": {
+   "a": "Agreement is valid",
+   "b": "Agreement is immoral",
+   "c": "Agreement is void",
+   "d": "Agreement cannot be done for fictitious treasure."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 53,
+  "stem": "A gives a recognizance binding him in a penalty of Rs. 500 to appear in Court on a certain day. He forfeits his recognizance. He is liable",
+  "options": {
+   "a": "To pay the whole penalty",
+   "b": "To pay half penalty",
+   "c": "It depends on the discretion of the judge",
+   "d": "for no penalty"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 54,
+  "stem": "A sells and delivers goods to B, C afterwards, without consideration, agrees to pay for them in default of B.",
+  "options": {
+   "a": "The agreement is valid",
+   "b": "Agreement is void",
+   "c": "Agreement is Voidable",
+   "d": "C has no right to agree"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 55,
+  "stem": "'A' hires a carriage of 'B'. The carriage is unsafe though 'B' is not aware of it, and A is injured.",
+  "options": {
+   "a": "'B' is not responsible to 'A' for the injury",
+   "b": "'B' is responsible to 'A' for the injury",
+   "c": "Both are contributory negligent",
+   "d": "No one is responsible for A's injury."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 56,
+  "stem": "In how many years a sentence of imprisonment for life can be commuted by the Govt.",
+  "options": {
+   "a": "20 Years",
+   "b": "18 years",
+   "c": "14 years",
+   "d": "12 years"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 57,
+  "stem": "The term for which the Court directs the offender to be imprisoned in default of payment of a fine shall not exceed-",
+  "options": {
+   "a": "One-third",
+   "b": "Half",
+   "c": "One-fourth",
+   "d": "Two-third"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 58,
+  "stem": "A is beating Z, Y interferes, and A intentionally strikes Y, here, as the blow given to Y is not a part of the act whereby A voluntarily causes hurt to Z, A is liable to one punishment for voluntarily causing hurt to Z and to another for the blow given to Y.",
+  "options": {
+   "a": "Wrong",
+   "b": "A will be punished once as the act is done during the same transaction",
+   "c": "If Y would have not interfered, A would have not beaten him, so A has not caused blow to Y intentionally so A will not be punished to cause hurt to Y",
+   "d": "Right"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 59,
+  "stem": "A, a blacksmith, is seized by a gang of dacoits and forced, by threat of instant death, to take his tools and to force the door of B's house. The dacoits, ten in number, loot B's money and jewels and kill B's son, A:",
+  "options": {
+   "a": "is guilty of dacoity with murder",
+   "b": "is guilty of house-breaking and abetment of dacoity",
+   "c": "is not guilty of any offence",
+   "d": "is guilty of making preparation to commit dacoity"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 60,
+  "stem": "A is at work with a hatchet; the head flies off and kills a man who is standing by. No want of proper caution on the part of A. His act is",
+  "options": {
+   "a": "murder",
+   "b": "culpable homicide not amounting to murder",
+   "c": "his act is excusable, not an offence",
+   "d": "causing death by negligence"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 61,
+  "stem": "Right of private defense of the body extends to voluntarily causing death if the offence, which occasions the exercise of right",
+  "options": {
+   "a": "reasonably causes apprehension that death will be caused",
+   "b": "reasonably causes an apprehension that simple injury will be caused",
+   "c": "is of escaping with stolen property immediately after the theft",
+   "d": "is of arresting a person who is running away after having committed an 4 offence of voluntarily causing hurt."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 62,
+  "stem": "In Rex Vs. Govinda the points of distinction between the provisions of the following Sections of the IPC were explained",
+  "options": {
+   "a": "34 and 149",
+   "b": "302 and 304",
+   "c": "299 and 300",
+   "d": "403 and 405"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 63,
+  "stem": "A instigates B to murder C. B refuses to do so.",
+  "options": {
+   "a": "A has not committed any offence",
+   "b": "A is guilty of abetting B to commit murder",
+   "c": "A has committed an offence of attempt to murder",
+   "d": "A has committed offence of criminal conspiracy."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 64,
+  "stem": "A, by putting Z in fear of grievous hurt, dishonestly induces Z to sign or affix his seal to a blank paper and deliver it to A. Z signs and deliver the paper to\nA. A is guilty",
+  "options": {
+   "a": "Of forgery",
+   "b": "Of robbery",
+   "c": "Of extortion",
+   "d": "Of cheating"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 65,
+  "stem": "A Chief Judicial Magistrate may pass a sentence of",
+  "options": {
+   "a": "imprisonment for a term not exceeding three years or of fine not exceeding five thousand rupees or of both",
+   "b": "imprisonment for a term not exceeding five years or of fine not exceeding ten thousand rupees or of both",
+   "c": "imprisonment for a term not exceeding seven years or of fine whichmay extend to any amount or both",
+   "d": "imprisonment for a term not exceeding seven years or of fine not exceeding 1 lakh rupees or of both"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 66,
+  "stem": "A has sexual intercourse with his own wife aged about 14 years with her consent. A committed",
+  "options": {
+   "a": "No offence",
+   "b": "Rape",
+   "c": "Intercourse with own wife is not rape",
+   "d": "As there was consent, hence A cannot be held guilty for rape"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 67,
+  "stem": "'A' finds a ring lying on the high road. By taking it A commits",
+  "options": {
+   "a": "No offence",
+   "b": "Theft",
+   "c": "Criminal mis-appropriation of property",
+   "d": "Loot."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 68,
+  "stem": "The appeal against an order of acquittal passed by the Court of Judicial Magistrate First Class shall lie to",
+  "options": {
+   "a": "the Court of Chief Judicial Magistrate",
+   "b": "the Court of Session",
+   "c": "the High Court",
+   "d": "the Supreme Court."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 69,
+  "stem": "A voluntarily made confession is admissible in evidence",
+  "options": {
+   "a": "when made to a police officer",
+   "b": "to a Magistrate having competent jurisdiction",
+   "c": "to a village Sarpanch with a request to save him from police",
+   "d": "where it leads to no discovery of facts and made to the Police officer"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 70,
+  "stem": "'A' is not a servant in Income-tax department but showing himself as Income-tax officer putting raid in 'B' business centre and gets valuable articles thus A commits",
+  "options": {
+   "a": "Cheating",
+   "b": "Cheating by personation",
+   "c": "Robbery",
+   "d": "Fraud"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 71,
+  "stem": "A is Magistrate is making report to superior officer about 'B's character. Imputation made in good faith and for public good. A commits:",
+  "options": {
+   "a": "offence u/s 500 IPC",
+   "b": "offence u/s 501 IPC",
+   "c": "No offence as it is within exception u/s 499",
+   "d": "u/s 504 IPC"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 72,
+  "stem": "Non-cognizable offence means",
+  "options": {
+   "a": "A police officer has authority to arrest without warrant",
+   "b": "Police officer cannot arrest without warrant",
+   "c": "It depends on the discretion of the Police officer",
+   "d": "On request of complainant arrest can be made"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 73,
+  "stem": "Which statement is true",
+  "options": {
+   "a": "Summons case means a case which is not warrant case",
+   "b": "Summons case means in which security is not required",
+   "c": "Summons case means through which offence of theft is tried",
+   "d": "Summons case means in which only summons can be served during trial"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 74,
+  "stem": "On an application made by a person apprehending arrest on an accusation of having committed a non-bailable offence, the High Court or the Court of Sessions may, under Section 438 CrPC, give the direction that",
+  "options": {
+   "a": "he shall not be arrested till further orders",
+   "b": "he shall be released on bail without taking him into custody",
+   "c": "in the event of such arrest he shall be released on bail",
+   "d": "in the event of such arrest he shall be released on bail three days after the arrest"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 75,
+  "stem": "Who can make rules or give special orders from time to time consistent with CrPC as to the distribution of business among the Subordinate Judicial Magistrate",
+  "options": {
+   "a": "Executive Magistrate",
+   "b": "District Magistrate",
+   "c": "Additional District & Session Judge",
+   "d": "Chief Judicial Magistrate"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 76,
+  "stem": "For appointment of a Special Public Prosecutor how many years experience is required as a practicing advocate",
+  "options": {
+   "a": "7 years",
+   "b": "10 years",
+   "c": "15 years",
+   "d": "5 years"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 77,
+  "stem": "'A' is a Magistrate in his presence one murder took place during his morning walk, whether he can arrest the culprit himself",
+  "options": {
+   "a": "No",
+   "b": "Yes",
+   "c": "Only Police can arrest",
+   "d": "As the Magistrate has to try the case, he cannot arrest"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 78,
+  "stem": "Where Court has no knowledge about the document or thing to be in the possession of any person- Whether the Court can issue search Warrant in such condition",
+  "options": {
+   "a": "No",
+   "b": "Only in such condition when it is known about the specific article",
+   "c": "Yes",
+   "d": "When specific place or person is specified"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 79,
+  "stem": "Whether any criminal Court can impound any document produced before it",
+  "options": {
+   "a": "Yes",
+   "b": "No",
+   "c": "Only Civil Court can impound",
+   "d": "With the consent of Senior officer it can be impounded"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 80,
+  "stem": "Only one statement is true amongst the following",
+  "options": {
+   "a": "If any person having sufficient means neglects or refuses to maintain his mother. She can apply u/s 125 CrPC",
+   "b": "Only wife can get relief u/s 125 CrPC",
+   "c": "Only the children will get order u/s 125 CrPC",
+   "d": "No order of maintenance can be passed u/s 125 CrPC"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 81,
+  "stem": "The maximum term of imprisonment awardable in a summary trial is",
+  "options": {
+   "a": "Three months",
+   "b": "Six months",
+   "c": "One year",
+   "d": "Two years."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 82,
+  "stem": "On receipt of first information report for commission of an offence, the officer in-charge of the police station will send the copy to the concerned Magistrate under which provision",
+  "options": {
+   "a": "Under Sec. 154 CrPC",
+   "b": "Under Sec. 156 Cr, P.C.",
+   "c": "Under Sec, 159 CrPC",
+   "d": "Under Sec. 157 CrPC"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 83,
+  "stem": "Whether a person can send fine amount through Postal Deptt. Without appearing in the Court in some petty offences, if yes, under what provision",
+  "options": {
+   "a": "Yes- u/s_207 CrPC",
+   "b": "Yes- u/s 206 CrPC",
+   "c": "Yes- u/s 210 CrPC",
+   "d": "Yes-\"u/s 194 CrPC"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 84,
+  "stem": "A is prosecuted for robbery and doing so voluntarily causes hurt to B. Whether he may be charged u/s 323, 392 and 394 of IPC",
+  "options": {
+   "a": "Yes",
+   "b": "No",
+   "c": "Alternative charge can be framed",
+   "d": "It depends on the wishes of the Magistrate which charge be framed."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 85,
+  "stem": "In every criminal trial when the Magistrate finds the accused guilty,he shall pass the sentence after hearing the accused",
+  "options": {
+   "a": "Wrong, it is not required in summons cases",
+   "b": "Right, without hearing the accused no sentences can be passed",
+   "c": "It is required only before sending the conviction warrant",
+   "d": "Not required at all in any case."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 86,
+  "stem": "'A', 'B' and 'C' are charged for robbery and after trial convicted by1st class Magistrate, there after whether for the same fact they can be charged and tried for dacoity",
+  "options": {
+   "a": "Yes",
+   "b": "No",
+   "c": "Barred u/s 300 CrPC.",
+   "d": "There will be illegality"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 87,
+  "stem": "The composition of an offence u/s 320 CrPC shall have the effect of:",
+  "options": {
+   "a": "Conviction",
+   "b": "Discharge",
+   "c": "Acquittal",
+   "d": "Finish the case"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 88,
+  "stem": "Whether any condition imposed by a Magistrate when releasing any person on bail can be set aside or modified? If yes, by whom under which provision",
+  "options": {
+   "a": "By High Court u/s 482 CrPC",
+   "b": "By High Court or Court of Sessions u/s 439 CrPC",
+   "c": "By Sessions Court u/s 465 CrPC",
+   "d": "No Court can be set aside or modify such condition."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 89,
+  "stem": "Offences against other laws (except IPC) if punishable with imprisonment for 3 years and upwards but not more than 7 years then:",
+  "options": {
+   "a": "It will be cognizable and Non-bailable",
+   "b": "Non-cognizable and Bailable",
+   "c": "Cognizable and Bailable",
+   "d": "Non-Cognizable and Non-bailable"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 90,
+  "stem": "An inscription on a metal plate or stone is a document",
+  "options": {
+   "a": "Wrong",
+   "b": "Right",
+   "c": "Document always on paper only",
+   "d": "They are only archaeological things"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 91,
+  "stem": "A is tried for the murder of B by poison. The fact that before the death of B, A procured poison similar to that which was administered to B is:",
+  "options": {
+   "a": "Not relevant",
+   "b": "Relevant",
+   "c": "Partly relevant",
+   "d": "Neither relevant nor irrelevant"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 92,
+  "stem": "In which section of Indian Evidence Act special provision is mentioned regarding evidence relating to electronic record.",
+  "options": {
+   "a": "u/s 59",
+   "b": "u/s 63",
+   "c": "u/s 65 (a)",
+   "d": "u/s 67-A"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 93,
+  "stem": "A sells B a horse and verbally warrants him sound. A gives B a paper in these words \"Bought of A a horse for Rs. 500.\" Whether B can prove the verbal warranty",
+  "options": {
+   "a": "Yes",
+   "b": "Barred u/s 92 of Evidence Act",
+   "c": "No 0",
+   "d": "u/s 91 Indian Evidence Act only written document can be proved."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 94,
+  "stem": "A prosecutes B for theft and wishes the Court to believe that B admitted the theft to C. Who must prove the admission",
+  "options": {
+   "a": "A",
+   "b": "B",
+   "c": "C",
+   "d": "Prosecution"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 95,
+  "stem": "Under which provision of Indian Evidence Act Court shall presume regarding dowry death\n(a) u/s 113",
+  "options": {
+   "a": "",
+   "b": "u/s 114 (a)",
+   "c": "u/s 113 (b)",
+   "d": "u/s 114 (b)"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 96,
+  "stem": "Dumb witness may give his evidence by writing or signs in open Court such evidence shall be deemed to be",
+  "options": {
+   "a": "Written Evidence",
+   "b": "Oral Evidence",
+   "c": "Not admissible in evidence",
+   "d": "It depends on the discretion of the Court to accept it or not."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 97,
+  "stem": "In a trial of Murder, Rape and Dacoity No. of witnesses required 10, 8 and 6 respectively",
+  "options": {
+   "a": "Right",
+   "b": "Wrong it requires 12, 10 and 8 witnesses respectively",
+   "c": "Judge directs how many witnesses to be adduced",
+   "d": "No particular number of witnesses is required."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 98,
+  "stem": "If any advocate asks questions without reasonable ground what procedure should Court adopt",
+  "options": {
+   "a": "Court will not dictate them",
+   "b": "Will hear quietly",
+   "c": "Report to State Bar Council",
+   "d": "Will permit to ask"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 99,
+  "stem": "Under which provision a witness can refresh his memory",
+  "options": {
+   "a": "u/s 145 of Indian Evidence Act",
+   "b": "u/s 159 of Indian Evidence Act",
+   "c": "u/s 165 of Indian Evidence Act",
+   "d": "u/s 157 of Indian Evidence Act"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 100,
+  "stem": "A, a sculptor, agrees to sell to B \"all my models.\" A has both models and tools. Whether evidence can be adduced to show his intention",
+  "options": {
+   "a": "Yes",
+   "b": "No",
+   "c": "Interference should be drawn to see the agreement",
+   "d": "Oral evidence is not admissible."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 10,
+  "tail": "S"
+ }
+]

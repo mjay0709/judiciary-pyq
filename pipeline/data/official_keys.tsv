@@ -1,0 +1,5 @@
+# Official answer keys applied over compiled ones.
+# question-id prefix	key hash (data/keys/<hash>.txt)	format(uppsc|rhc|bpsc)	series (A-D, or auto = best match with compiled copy)	label
+UP-2022-P-	a890c2b090888915	uppsc	A	UPPSC key
+RJ-2024-P-	c431eaedebb644e4	rhc	C	Rajasthan HC key
+BR-2020-P-	4f2ebf2dbfa623c6	bpsc	auto	BPSC final key

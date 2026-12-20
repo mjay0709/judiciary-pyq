@@ -1,0 +1,2597 @@
+[
+ {
+  "qno": 1,
+  "stem": "Who has been appointed as the Chairman designate of Tata Sons Ltd.?",
+  "options": {
+   "a": "Ratan Tata",
+   "b": "Cyrus Broacha",
+   "c": "Sunil Mittal",
+   "d": "Cyrus P. Mistry"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 2,
+  "stem": "Which of the following is not an eligibility criterion for election as President of India?",
+  "options": {
+   "a": "should be citizen of India.",
+   "b": "should be at least 35 years of age.",
+   "c": "should be qualified for election to the House of the People.",
+   "d": "he should be elected as a member of the House of the People."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 3,
+  "stem": "Who is the current Speaker of the Lok Sabha?",
+  "options": {
+   "a": "Meira Kumar",
+   "b": "Somnath Chatterjee",
+   "c": "Nejma Heptullah",
+   "d": "P.A. Sangma"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 4,
+  "stem": "Who is the ex-officio Chairman of the Rajya Sabha?",
+  "options": {
+   "a": "Vice President of India",
+   "b": "President of India",
+   "c": "Chief Minister of India",
+   "d": "Prime Minister of India"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 5,
+  "stem": "Which one of the following thinkers called jurisprudence as the \"Philosophy of Positive Law\"?",
+  "options": {
+   "a": "Salmond",
+   "b": "H.L.A. Hart",
+   "c": "Roscoe Pound",
+   "d": "John Austin"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 6,
+  "stem": "Fundamental Rights are contained in which Part of the Constitution of India?",
+  "options": {
+   "a": "Part II",
+   "b": "Part III",
+   "c": "Part IV",
+   "d": "Part V"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 7,
+  "stem": "The term of office of the President of India is",
+  "options": {
+   "a": "5 years form date of his election",
+   "b": "5 years from date of his entering upon his office",
+   "c": "7 years from date of his election",
+   "d": "7 years from date of his entering upon his office"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 8,
+  "stem": "Which of the following is not a Presidency Court?",
+  "options": {
+   "a": "Bombay High Court",
+   "b": "Calcutta High Court",
+   "c": "Madras High Court",
+   "d": "Jabalpur High Court"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 9,
+  "stem": "Who is the current Solicitor General of India?",
+  "options": {
+   "a": "R.F. Nariman",
+   "b": "F.N. Nariman",
+   "c": "G. Vahanvati",
+   "d": "G. Subramanium"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 10,
+  "stem": "\"Communist Manifesto\" was authored by",
+  "options": {
+   "a": "Jeremy Behtham and Karl Marx",
+   "b": "L Kant and Friedrich Engles",
+   "c": "Joseph Stalin and Valdimir Lenin",
+   "d": "Karl Marx and Friedrich Engels"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 11,
+  "stem": "In which year was the Council of State first constituted?",
+  "options": {
+   "a": "1951",
+   "b": "1952",
+   "c": "1956",
+   "d": "1947"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 12,
+  "stem": "The SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2009 rescinded",
+  "options": {
+   "a": "SEBI (Substantial Acquisition of Shares and Takeovers) Regulations, 1997",
+   "b": "SEBI (Disclosure and Investor Protection) Guidelines, 2000",
+   "c": "SEBI (Prohibition of Insider Trading Regulations, 1992",
+   "d": "SEBI (Delisting of Securities) Guidelines 2003"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 13,
+  "stem": "How many elected members are there in the Council of States?",
+  "options": {
+   "a": "250",
+   "b": "240",
+   "c": "238",
+   "d": "235"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 14,
+  "stem": "The Cabinet recommended that FDI limits i multi brand retail be raised to November, 2011.",
+  "options": {
+   "a": "100%",
+   "b": "26%",
+   "c": "74%",
+   "d": "51%"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 15,
+  "stem": "What is the minimum qualifying age for being a member of the Parliament?",
+  "options": {
+   "a": "21 years",
+   "b": "18 years",
+   "c": "35 years",
+   "d": "25 years"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 16,
+  "stem": "The identity cards issued by the Unique Identification Authority of India are called",
+  "options": {
+   "a": "Aadarsh",
+   "b": "Aakash",
+   "c": "Aadhaar",
+   "d": "Pehchaan"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 17,
+  "stem": "Which President of Egypt was ousted on February 11, 2011? TGN",
+  "options": {
+   "a": "Hosni Mubarak",
+   "b": "Anwar Sadat",
+   "c": "Hafez Al-Assad",
+   "d": "Yasser Arafat"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 18,
+  "stem": "Where would the Commonwealth Games 2014 be held?",
+  "options": {
+   "a": "Glasgow",
+   "b": "Seoul",
+   "c": "Perth",
+   "d": "Gold Coast"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 19,
+  "stem": "Which of the following is not a writ mentioned in the Constitution?",
+  "options": {
+   "a": "Quo Warranto",
+   "b": "Certiorari",
+   "c": "Prohibition",
+   "d": "Interrogatory"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 20,
+  "stem": "Who is the second Indian Cricketer to break the 13,000 runs barrier in Test Cricket?",
+  "options": {
+   "a": "Sachin Tendulkar",
+   "b": "Virender Sehwag",
+   "c": "Saurav Ganguly",
+   "d": "Rahul Dravid"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 21,
+  "stem": "Osama Bin Laden was killed by US Forces in which city?",
+  "options": {
+   "a": "Jafarabad",
+   "b": "Ahmedabad",
+   "c": "Abbottabad",
+   "d": "Faisalabad"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 22,
+  "stem": "Where are the headquarters of International Labour Organisation situated?",
+  "options": {
+   "a": "Geneva",
+   "b": "Prague",
+   "c": "London",
+   "d": "Hague"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 23,
+  "stem": "Who was the CEO of Apple Inc. who expired in October, 2011?",
+  "options": {
+   "a": "Steven Segal",
+   "b": "Stevie Wonders",
+   "c": "Steve Waugh",
+   "d": "Steve Jobs"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 24,
+  "stem": "Who is the current foreign Minister of Pakistan?",
+  "options": {
+   "a": "Farooq Lehari",
+   "b": "Sherry Rehman",
+   "c": "Shah Mehmood Quereshi",
+   "d": "Hina Rabbani Khar"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 25,
+  "stem": "Who is the current Secretary of State of the United States of America?",
+  "options": {
+   "a": "Hillary Clinton",
+   "b": "Condoleezza Rice",
+   "c": "Colin Powell",
+   "d": "Madeleine Albright"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 26,
+  "stem": "Who is the founder of the Non-Profit Organisation Wikileaks?",
+  "options": {
+   "a": "Julian Barnes",
+   "b": "Julian Assange",
+   "c": "Jules Verme",
+   "d": "Julianne Moore"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 27,
+  "stem": "The National Animal of India is",
+  "options": {
+   "a": "Lion",
+   "b": "Peacock",
+   "c": "Tiger",
+   "d": "Elephant"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 28,
+  "stem": "How many spokes does the Ashok Chakra have?",
+  "options": {
+   "a": "12",
+   "b": "18",
+   "c": "24",
+   "d": "30"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 29,
+  "stem": "Which one of the following is an incorrect\nstatement?",
+  "options": {
+   "a": "Fundamental rights are in the Part III of the Constitution",
+   "b": "Directive Principles of States Policy are in the Part IV of the Constitution",
+   "c": "Fundamental Duties are in Part IV of the Constitution",
+   "d": "Union Territories are in Part VIII of the Constitution"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 30,
+  "stem": "The retirement age for a High Court Judge",
+  "options": {
+   "a": "Is the same as the retirement age for a District Judge",
+   "b": "Is the same as the retirement age for a Supreme Court Judge",
+   "c": "Is lower than the retirement age for a District Judge",
+   "d": "Is lower than the retirement age for a Supreme Court Judge"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 31,
+  "stem": "Habeas Corpus literally means",
+  "options": {
+   "a": "Produce the body",
+   "b": "Produce the record",
+   "c": "Produce the evidence",
+   "d": "Produce the testimony"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 32,
+  "stem": "The correct form of address for the President of India is",
+  "options": {
+   "a": "His Lordship",
+   "b": "His Honour",
+   "c": "His Highness",
+   "d": "His Excellency"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 33,
+  "stem": "The full form of UNESCO is",
+  "options": {
+   "a": "United Nations Education, Science and Culture Organisation",
+   "b": "United Nations Educational, Scientific and Cultural Organisation",
+   "c": "United Nations Educational, Social and Cultural Organisation",
+   "d": "United Nations Economic, Social and Cultural Organisation"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 34,
+  "stem": "The term '2G' stands for",
+  "options": {
+   "a": "Two Giga Htz",
+   "b": "Secondary Gigabytes",
+   "c": "Second Generation",
+   "d": "Twin Spectrum Relays"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 35,
+  "stem": "The President of the UN General Assembly is from which country?",
+  "options": {
+   "a": "Switzerland",
+   "b": "Nicaragua",
+   "c": "Libya",
+   "d": "Qatar"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 36,
+  "stem": "Who of the following was not awarded the Padma Vibhushan award in 2010?",
+  "options": {
+   "a": "Zohra Sehgal",
+   "b": "Yaga Venugopal Reddy",
+   "c": "Aamir Khan",
+   "d": "Pratap Chandra Reddy"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 37,
+  "stem": "Which of the following is not true?",
+  "options": {
+   "a": "The Gauhati High Court exercise jurisdiction over seven states",
+   "b": "The Bombay High Court has original jurisdiction",
+   "c": "Fillings in the Supreme Court can only be done by an Advocate on Record",
+   "d": "Supreme Court is the only court of record"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 38,
+  "stem": "How many gold medals did India win in the Commonwealth Games 2010?",
+  "options": {
+   "a": "38",
+   "b": "36",
+   "c": "33",
+   "d": "41"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 39,
+  "stem": "The famous Charminar monument is situated at",
+  "options": {
+   "a": "Agra",
+   "b": "Hyderabad",
+   "c": "Ahmedabad",
+   "d": "Bangalore"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 40,
+  "stem": "Which of the following rivers does not flow west to east?",
+  "options": {
+   "a": "Ganga",
+   "b": "Yamuna",
+   "c": "Sutlej",
+   "d": "Narmada"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 41,
+  "stem": "Who is the highest ranked Indian player in world ATP tennis rankings?",
+  "options": {
+   "a": "Leander Peas",
+   "b": "Mahesh Bhupati",
+   "c": "Rabi Bopanna",
+   "d": "Somdev Devvarman"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 42,
+  "stem": "Which of the following is not a Nobel Prize Winner?",
+  "options": {
+   "a": "C.V. Raman",
+   "b": "Amartya Sen",
+   "c": "Mahatma Gandhi",
+   "d": "Rabindranath Tagore"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 43,
+  "stem": "Who won the Nobel Peace Prize in 2009?",
+  "options": {
+   "a": "Barack H. Obama",
+   "b": "Nicolas Sarkozy",
+   "c": "Tony Blair",
+   "d": "Silvio Berlusconi"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 44,
+  "stem": "Who was the first woman judge of the Supreme Court of India",
+  "options": {
+   "a": "Justice Sujata Manohar",
+   "b": "Justice Leila Seth",
+   "c": "Justice Fatima Biwi",
+   "d": "Justice Ruma Pal"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 45,
+  "stem": "Blood cancer is commonly known as",
+  "options": {
+   "a": "Anaemia",
+   "b": "Leukaemia",
+   "c": "Leucoderma",
+   "d": "Bulemia"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 46,
+  "stem": "International Court of Justice is located at",
+  "options": {
+   "a": "Geneva",
+   "b": "Prague",
+   "c": "Washington D.C.",
+   "d": "The Hague"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 47,
+  "stem": "What does the term \"de jure\" mean?",
+  "options": {
+   "a": "As per law",
+   "b": "As per a jury",
+   "c": "Without reference to law",
+   "d": "Factually"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 48,
+  "stem": "What does the term \"a priori\" mean?",
+  "options": {
+   "a": "Deductive",
+   "b": "Presumed",
+   "c": "Inductive",
+   "d": "Without reasoning"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 49,
+  "stem": "Which country has recently voted to overturn a decades old ban on uranium sale to India, despite being a nation outside the nuclear non- proliferation treaty?",
+  "options": {
+   "a": "Austria",
+   "b": "USA",
+   "c": "France",
+   "d": "Australia"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 50,
+  "stem": "The Pure Theory of Law which say Law as a Norm of Action was advocated by",
+  "options": {
+   "a": "A.V. Dicey",
+   "b": "Leon Duguit",
+   "c": "Francois Geny",
+   "d": "Hans Kelser"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 51,
+  "stem": "The Preamble to the Constitution of India:",
+  "options": {
+   "a": "Contains the Resolution to constitute India into inter alia a Socialist Republic, since the framing of the Constitution",
+   "b": "The word 'Socialist' was incorporated in the Preamble by the 42nd Amendment with effect from 3rd January, 1977",
+   "c": "Never contained the word 'Socialist'",
+   "d": "The word 'Socialist' was dropped by the 42nd Amendment (supra)."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 52,
+  "stem": "The basic structure doctrine with respect to the Constitution of India:",
+  "options": {
+   "a": "Was propounded first in the judgment of the Supreme Court in Kesavananda Bharati v. State of Kerala",
+   "b": "Is contained in the Constitution itself",
+   "c": "Was propounded first in the judgment of the Supreme Court in A.K. Gopalan v. Government of India (I.C. Golaknath and Ors. v. State of Punjab)",
+   "d": "Was propounded first in the Privy Purse case"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 53,
+  "stem": "Equality of opportunity in matters of public employment:",
+  "options": {
+   "a": "Is guaranteed to all citizens of India",
+   "b": "Is guaranteed to all residents of India",
+   "c": "Is available to persons of Indian origin irrespective of citizenship",
+   "d": "Is not provided for in the Constitution"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 54,
+  "stem": "The prohibition against prosecution and punishment for the same offence more than once:",
+  "options": {
+   "a": "Is a principle of natural justice",
+   "b": "Is contained in the Indian Penal Code",
+   "c": "Is contained in the Constitution of India",
+   "d": "Is a principle evolved by the Courts"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 55,
+  "stem": "The Constitution has vested the executive power of the Union Government in:",
+  "options": {
+   "a": "The President",
+   "b": "The Prime Minister",
+   "c": "The Council of Ministers",
+   "d": "All of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 56,
+  "stem": "Which right is a constitution right but not a fundamental right?",
+  "options": {
+   "a": "Right to life and liberty",
+   "b": "Right to move freely throughout the territory of India",
+   "c": "Right to form an association",
+   "d": "Right to hold property"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 57,
+  "stem": "Match List I with List II and select the correct answer using the codes given the list:\nList I List II\n1. Habeas (a) Violation of natural justice corpus\n2. Mandamus (b) Unlawful arrest and detention\n3. Quo (c) Exercise of power without warranto jurisdiction\n4. Certiorari (d) Non-performance of public duty\nCodes:",
+  "options": {
+   "a": "I-B, II-D, II-C, IV-A",
+   "b": "I-A, II-C, III-D, IV-B",
+   "c": "I-B, II-С, III-D, IV-A",
+   "d": "I-A, II-D, III-C, IV-B"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 58,
+  "stem": "Members of Legislative Bodies enjoys the privilege of examination from arrest or detention in prison:",
+  "options": {
+   "a": "Only under civil process and during the continuance of a Joint Sitting/Metting/ Conference or Joint Committees of Houses of Parliament or Houses of State Legislature as the case may be and during 40 days before and after such Sitting/Meeting/Conference",
+   "b": "Under civil as well as criminal process and at all times save with the permission of the Speaker or the Chairperson as the case may be.",
+   "c": "Under civil as well as criminal process but only when the House is in Session",
+   "d": "Do not enjoy and such exemption"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 59,
+  "stem": "The Comptroller and Auditor General of India:",
+  "options": {
+   "a": "Exercises powers in relation to the accounts of Union and States only",
+   "b": "Besides (1) supra can also exercise powers in relation to the accounts of any other authority or Body as may be prescribed by or under any law made by Parliament",
+   "c": "Besides (1) & (2) above, can also exercise powers in relation to accounts of Companies (Private Sector) to which Nationalized Banks and Financial Institutions have advanced monies",
+   "d": "Besides (1) & (2) above can exercise powers in relation to accounts of only those Companies (Private Sector) in which the investment of Nationalized Banks & Financial Institution is by way of equity."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 60,
+  "stem": "Article 14 does not encompass:",
+  "options": {
+   "a": "Equality before law",
+   "b": "Equal protection of laws",
+   "c": "Protection against arbitrary action",
+   "d": "Protection of life and liberty"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 61,
+  "stem": "Right under Article 19 are:",
+  "options": {
+   "a": "Available to all person in India",
+   "b": "Available only to citizens of India",
+   "c": "Are available to persons of foreign origin",
+   "d": "Both (b) and (c) above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 62,
+  "stem": "A decision or finding given by a Court or a Tribunal without jurisdiction:",
+  "options": {
+   "a": "Can operate as res judicata under all circumstances",
+   "b": "Cannot operate as res judicata",
+   "c": "Cannot operate as res judicata under certain circumstances only",
+   "d": "May operate as res judicata or may not operate as res judicata"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 63,
+  "stem": "The maximum pecuniary jurisdiction of the Court of Civil Judge in Delhi is Rupees Three Lakhs. 'A' files a plaint in the Court of the Civil Judge for recovery of Rupees Three Lakhs together with interest @ 18% per annum from the date of institution of the suit till realization:",
+  "options": {
+   "a": "The Civil Judge is required to immediately return the plaint for filing in the Court of appropriate pecuniary jurisdiction",
+   "b": "The Civil Judge is required to try the suit and return the plaint only if after trial and hearing finds A entitled to any amount in excess of Rupees Three Lakhs",
+   "c": "The Civil Judge is empowered to try and decide the suit",
+   "d": "The Civil Judge is required to decide the suit and if finds 'A' entitled to the decree, pass a decree for recovery of Rupees Three Lakhs and give liberty to 'A' to approach the Court of appropriate jurisdiction by a separate proceeding for recovery of the balance amount to which he has been found entitled."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 64,
+  "stem": "Suit for partition of properties situated in different cities:",
+  "options": {
+   "a": "Cannot be instituted and separate suits have to be filed in each of the cities where the properties are situated",
+   "b": "Can be instituted in a city where the properties are situated any of",
+   "c": "Can be instituted in a city where majority of the properties or properties/ property of maximum value is situated.",
+   "d": "Can be instituted where the defendants or any of them reside(s)"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 65,
+  "stem": "Which of the following statements is incorrect:",
+  "options": {
+   "a": "Temporary injunction may be granted only at the time of institution of a suit",
+   "b": "Temporary injunction may be granted at any stage of a suit",
+   "c": "Temporary injunctions are regulated by the Code of Civil Procedure, 1908",
+   "d": "Temporary injunctions are a form of preventive relief"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 66,
+  "stem": "As per the Civil Procedure Code as applicable to Delhi, a suit for specific performance of a contract of sale of immovable property can be field:",
+  "options": {
+   "a": "Only in the Court within whose jurisdiction the property is situated",
+   "b": "Either in the Court where the immovable property is situated or also in the Court where the defendant resides",
+   "c": "Besides the Courts mentioned in (2) above, also in the Court within those jurisdictions the contract was entered into",
+   "d": "Only in the High Court of Delhi"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 67,
+  "stem": "An ex parte decree can be set aside:",
+  "options": {
+   "a": "Under Order 9, Rule 5 of CFC",
+   "b": "Under Order 9, Rule 10 of CPC",
+   "c": "Under Order 9, Rule 13 of CPC",
+   "d": "Under Order 9, Rule 11 of the CPC"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 68,
+  "stem": "A garnishee order is an order:",
+  "options": {
+   "a": "Prohibiting the judgment debtor's debtor from making any payment to the judgment debtor",
+   "b": "Directing the decree holder to take the payment from the judgment debtor's debtor",
+   "c": "Both (a) & (b) above",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 69,
+  "stem": "A suit may be defeated due to:",
+  "options": {
+   "a": "Non joinder of a proper party",
+   "b": "Misjoinder of a necessary party",
+   "c": "Non joinder of a necessary party",
+   "d": "Misjoinder of a proper party"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 70,
+  "stem": "An arbitration agreement providing for arbitration of four arbitrators is, under the Arbitration & Conciliation Act, 1996, to be construed as an agreement for arbitration by:",
+  "options": {
+   "a": "Sole arbitrator",
+   "b": "Five arbitrators",
+   "c": "Three arbitrators",
+   "d": "Four arbitrators only"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 71,
+  "stem": "The arbitration awards rendered in arbitration proceedings commended before the coming into force of the Arbitration & Conciliation Act, 1996:",
+  "options": {
+   "a": "Are to be challenged as per the provisions of the Arbitration Act, 1940 Act only",
+   "b": "Are to be challenged as per the provisions of the 1996 Act",
+   "c": "Are to be challenged as per the provisions of the Arbitration Act, 1940 only unless otherwise agreed by the parties",
+   "d": "Cannot be challenged since the 1940 Act stands repealed on coming into force of the 1996 Act."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 72,
+  "stem": "An arbitration award under the Arbitration and Conciliation Act, 1996:",
+  "options": {
+   "a": "Has the status of a decree immediately on publication/pronouncement thereof",
+   "b": "Does not have the status of a decree",
+   "c": "Has the status of a decree only after the time of three months for making an application to set aside the same has expired or such application having been made has been refused.",
+   "d": "Has the status of a decree only after time of three months and a further period of 30 days for making an application to set aside the same has expired or such application having been made has been refused"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 73,
+  "stem": "An application under Section 11 of the Arbitration & Conciliation Act, 1996 can be filed:",
+  "options": {
+   "a": "Only in the High Court",
+   "b": "In the court of appropriate pecuniary jurisdiction dependent upon the subject matter of the dispute i.e. either before the Civil Judge or the District Judge or High Court",
+   "c": "In the court of appropriate pecuniary jurisdiction dependent upon the subject- matter of the dispute i.e. either before the Civil Judge or the District Judge or the High Court only if the Chief Justice has delegated his powers under Section 11 to the Civil Judges and the District Judges",
+   "d": "Either in the Supreme Court or in the High Court"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 74,
+  "stem": "A Civil Court before which an action is brought in a matter which is subject matter of arbitration, while referring the parties to arbitration on application of the party, is under the Arbitration & Conciliation Act, 1996 required to:",
+  "options": {
+   "a": "Dispose of the suit in terms of said reference",
+   "b": "Dismiss the suit",
+   "c": "Decree the suit",
+   "d": "Stay further proceedings in the suit and adjourn the suit sine die"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 75,
+  "stem": "In an arbitration between two parties before an arbitrator appointed by the Chief Justice of the High Court (in exercise of powers under Section 11 of the Arbitration & Conciliation Act, 1996), the rival parties have filed claims against each other. When the arbitration was at an advanced stage, the parties are of the opinion that the arbitrator is, likely to reject the claims/counter claims of both the parties. The parties jointly inform the arbitrator that they are not willing for arbitration before him and stop appearing before him. The parties thereafter:",
+  "options": {
+   "a": "Are entitled to appoint another arbitrator and to start arbitration proceeding de novo",
+   "b": "Are not entitled to a second round, the same being in contravention of public policy prohibiting forum shopping",
+   "c": "Are entitled to appoint another arbitrator but the discretion whether to commence the arbitration proceedings de novo or from the state where left by the earlier arbitrator is of the Arbitrator and not of the parties",
+   "d": "Cannot themselves appoint the second arbitrator and are required to again approach the Chief Justice for appointment of another arbitrator."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 76,
+  "stem": "'A' has lent money to 'B' under a written agreement containing an arbitration clause. The Agreement does not specify the time of repayment. Rather the money was repayable on demand 'A'. 'A' after five years of the date when the loan was made demanded money which was not repaid by 'B'. The parties could not arrive at a consensus of the appointment of arbitrator also. 'A' filed an application under Section 11 of the Arbitration & Conciliation Act, 1996 before the Chief Justice of the High Court for appointment of an arbitrator. 'B' in response to the said application contends that the claim of 'A' is stale and barred by time and thus arbitrator be not appointed. The Chief Justice:",
+  "options": {
+   "a": "Is bound to appoint the arbitrator leaving the plea of limitation open for decision in arbitration award",
+   "b": "Is bound is dismiss the application for appointment of arbitrator since the claim adjudication whereof is sought by arbitration is barred by time",
+   "c": "Is required to make 'B' deposit the money in Court and then appoint the arbitrator and refer the parties to arbitration",
+   "d": "Is required to require 'A' to furnish security for actual costs of arbitration to be incurred by 'B' and then appoint the arbitrator and refer the parties to arbitration"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 77,
+  "stem": "A Private Limited Company having registered office at Delhi advances monies to another Private Limited Company also at Delhi. Disputes and differences arise relating to the said transaction and the parties agree to the arbitration at-Mumbai by a retired Judge of the Bombay High Court who both trusts. The arbitrator delivers an award at Mumbai. The Private Limited Company which had advanced monies during the pendency of the arbitration proceedings also shifts its registered office at Mumbai. The award dismisses the claims of the said Private Limited Company. The challenge to the said award can be made:",
+  "options": {
+   "a": "Only in the Courts at Mumbai where the arbitration award was pronounced",
+   "b": "Only in the Courts at Delhi",
+   "c": "Either in the Court at Mumbai or in the Court at Delhi",
+   "d": "Though challenge can be made in the Court at Mumbai also the Court at Mumbai will return the objection for filling in the Court at Delhi, the challenge being to an award of the retired judge of the Bombay High Court."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 78,
+  "stem": "'A' files a petition for eviction under the Delhi Rent Control Act, 1958 against 'B' before the Court of the Additional Rent Controller. 'C' thereafter files a suit in the Court of the Civil Judge for declaration that it is infact he i.e. 'C' who is tenant in the premises under and alleging that 'A' has intentionally instituted the petition against 'B' who is collusion with 'A', to obtain an eviction order and to in execution thereof in fact evict 'C' from the premises. \"C\" along with the said also files an application for interim injunction to restrain 'A' from proceeding further with the eviction petition in the Court of the Additional Rent Controller:",
+  "options": {
+   "a": "'C' is entitled to such interim injunction",
+   "b": "'C' is not entitled to such interim injunction",
+   "c": "The two proceedings are to be clubbed for trial together",
+   "d": "The suit filed by 'C' is misconceived and itself liable to be rejected"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 79,
+  "stem": "'A', a renowned architect agrees to design a palatial residence for 'B'. 'B' in order to secure undivided attention of 'A' also incorporates a term in the contract that 'A' shall during the period of three years which was the time stipulated for completion of the works shall not take up any other assignment and shall thereafter also not design a similar residence for any other client. 'A' inspite of receiving full payment in advance refuses to even give any designs to 'B' and for the reason whereof the work could not commence. 'B' sues 'A' for specific performance and in alternative recovery of advance and damages and also for injunction restraining 'A' from taking up any other assignments for period of three years:",
+  "options": {
+   "a": "'B' is entitled to a decree of specific performance as well as injunction",
+   "b": "'B' is not entitled to a decree for specific performance and is entitled only to injunction",
+   "c": "'B' is not entitled to any relief",
+   "d": "'B' is entitled to refund of advance and damage for breach of contract and also to the relief of permanent injunction"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 80,
+  "stem": "A citizen institutes a suit for injunction restraining several Radio Channels from playing music without permission of any paying royalty etc. to the persons holding Intellectual Property Rights in the said music, alleging such action of the Radio companies to be in violation of laws. It is specified in the plaint itself that the plaintiff himself does not hold any copyright and is not personally interested in the matter but has filed the suit merely for enforcing the laws which the authorities had failed to enforce:",
+  "options": {
+   "a": "The plaint in such a suit is liable to be rejected at the threshold as barred by law",
+   "b": "The suit is entitled to proceed to trail and to be decided only thereafter",
+   "c": "The suit is entitled to be decreed forthwith since the radio companies have been unable to show any authorization of holders of rights in the said music.",
+   "d": "The Civil Judge is required to convert the suit into a Public Interest Litigation."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 81,
+  "stem": "Specific performance of any contracts may Trobe ordered where:",
+  "options": {
+   "a": "There exists no standard for ascertaining actual damage by non-performance of the act to be done",
+   "b": "Compensation is adequate relief",
+   "c": "The performance of the contract involves performance of a continuous duty which the court cannot supervise",
+   "d": "The contract is by its nature determinable"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 82,
+  "stem": "A time barred debt can be claimed:",
+  "options": {
+   "a": "As a set off",
+   "b": "As a counter claim",
+   "c": "As a fresh suit",
+   "d": "None of the above"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 83,
+  "stem": "Acknowledgement after the period of limitation:",
+  "options": {
+   "a": "Is of no effect",
+   "b": "Gives rise to an independent & enforceable contract",
+   "c": "Is of great value",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 84,
+  "stem": "What does the legal maxim 'sui generis' mean?",
+  "options": {
+   "a": "On its own strength",
+   "b": "The only one of its kind",
+   "c": "On the threshold",
+   "d": "Among other things"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 85,
+  "stem": "A suit for damages for breach of contract can be filed at a place:",
+  "options": {
+   "a": "Where the contract was executed",
+   "b": "Where the contract was to be performed",
+   "c": "Where the plaintiff resides",
+   "d": "Both (1) and (2)"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 86,
+  "stem": "In a suit for maintenance arrears can be claimed for the last:",
+  "options": {
+   "a": "Seven years",
+   "b": "Twelve years",
+   "c": "One year",
+   "d": "Three years"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 87,
+  "stem": "Upon the coming into force of the Limited Liability Partnership Act, 2008:",
+  "options": {
+   "a": "The Indian Partnership Act, 1932 stands repealed",
+   "b": "The provisions of the Indian. Partnership Act, 1932 ipso facto apply to Limited Liability Partnership (LLPs) also",
+   "c": "Both the Acts co-exist but the provisions of the Indian Partnership Act, 1932 are not applicable to LLPs save as otherwise provided",
+   "d": "The Limited Liability Partnership Act, 2008 is applicable to only metropolitan cities as defined therein and the Indian Partnership Act, 1932 continues to apply to the rest of the country."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 88,
+  "stem": "A, B and C are partners in a firm. C retires and X admitted as a new partner. The firm did not give a public notice on the change but continued its business in its old firm name. Z, a customer of the firm, deals with the firm after the change and the firm becomes indebted to him:",
+  "options": {
+   "a": "Z can sue A, B, C and X",
+   "b": "Z can sue A, B and C",
+   "c": "Z can sue either A, B and C, or A, B and X",
+   "d": "Z can sue A and B only"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 89,
+  "stem": "A partnership firm is:",
+  "options": {
+   "a": "A distinct legal entity from its partners",
+   "b": "An independent juristic person",
+   "c": "An agent of its partners",
+   "d": "None of the above"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 90,
+  "stem": "Communication of acceptance is complete as against the proposer:",
+  "options": {
+   "a": "When it comes to the knowledge of the proposer",
+   "b": "When it is put in the course of transmission to him so as to be out of the power of the acceptor",
+   "c": "When the acceptance is communicated to the proposer",
+   "d": "All of the above"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 91,
+  "stem": "If only a part of the consideration or object is unlawful, the contract under Section 24 of the Indian Contract Act, 1872 shall be:",
+  "options": {
+   "a": "Valid to the extent the same are lawful",
+   "b": "Void to the extent the same are unlawful",
+   "c": "Void as a whole",
+   "d": "Valid as a whole"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 92,
+  "stem": "Two parties entered into a contract. They later realized that there was a mistake in their understanding of the law as applicable in India. This makes their contract:",
+  "options": {
+   "a": "Non est",
+   "b": "Void",
+   "c": "Voidable",
+   "d": "None of these"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 93,
+  "stem": "A contract caused by mistake of law not in force in India:",
+  "options": {
+   "a": "Is void",
+   "b": "Is voidable",
+   "c": "Has the same effect as though it was caused by a mistake of fact",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 94,
+  "stem": "An agreement in restraint of trade is:",
+  "options": {
+   "a": "Valid",
+   "b": "Void",
+   "c": "Void to the extent of such restrain",
+   "d": "Voidable"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 95,
+  "stem": "Which of the following is an offer?",
+  "options": {
+   "a": "A bid at an auction sale",
+   "b": "Banker's catalogue of charges",
+   "c": "Menu card at a restaurant",
+   "d": "All of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 96,
+  "stem": "If a future event on which a contract is contingent is the way in which a person will act at an unspecified time, the event shall be considered to become impossible:",
+  "options": {
+   "a": "When such person does anything renders it impossible that he should so act within any definite time",
+   "b": "Otherwise, than under further contingencies",
+   "c": "Both (1) & (2) above",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 97,
+  "stem": "In which of the following cases, a contingent becomes void:",
+  "options": {
+   "a": "If the contract contemplates the happening of the event within a certain time, and event does not happen or its happening becomes impossible",
+   "b": "If the performance is made to depend upon an event which is already impossible",
+   "c": "If the event contemplated does not happen",
+   "d": "Both (1) & (2) above"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 10,
+  "tail": "Note: (Questions 98-100) These questions have only two answers options marked as (1) and (2). Choose the most appropriate option."
+ },
+ {
+  "qno": 98,
+  "stem": "An unregistered partnership firm has claims arising from a contract against several persons. After obtaining registration of the firm with the Registrar of Firms on the last date of limitation for filing the suit, the suit is filed on the same date. The defendants take a plea that the plaintiff Firm was not registered neither at the time of the agreement nor at the time when alleged cause of action accrued and the registration on the last date of limitation is of no avail and he suit is hence bad. Whether the said defence has any merit?\n(a) Yes\n(b) No",
+  "options": {},
+  "ans": "b",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 99,
+  "stem": "'A' inducts 'B' as a tenant in the property 'B' pays rent to 'A' for three months when 'A' suddenly dies. Owing to inter se disputes between the legal heirs of 'A', neither any rent Delhi Judicial Service Examination, 2011 is paid by 'B' for over twelve years nor does any legal heir of 'A' otherwise deals with 'B' with respect of the said property. After nearly fifteen years when the disputes between the legal heirs of 'A' are resolved, the legal heir who is so held entitled to the property demands arrears of rent from 'B' as well as determines the tenancy of 'B' and demands possession from 'B'. 'B' refuses contending that he has become owner of the property by adverse possession since he was not treated as a tenant for nearly 15 years. Is there any merit in the said defence of 'B'?\n(a) Yes\n(b) No",
+  "options": {},
+  "ans": "b",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 100,
+  "stem": "Under the law in India a joint promise as distinct from a joint and several promises is liable alone to discharge the joint promise.\n(a) True\n(b) False",
+  "options": {},
+  "ans": "a",
+  "section": "",
+  "page": 12,
+  "tail": "Directions (Questions 101-110): Read the following passage carefully and choose the best answer to each question given below it. Reasoning is an argument in which certain things being laid down, something other than these necessarily comes about through them. It is a 'demonstration\", when the premises from which the reasoning starts are true and primary, or are such that our knowledge of them has "
+ },
+ {
+  "qno": 101,
+  "stem": "According to the author, mis-reasoning is:",
+  "options": {
+   "a": "A form of reasoning",
+   "b": "Contentious reasoning",
+   "c": "Dialectical reasoning",
+   "d": "Demonstrative reasoning"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 102,
+  "stem": "A' First Principle' is:",
+  "options": {
+   "a": "Anything that is generally accepted as",
+   "b": "A belief that is true and primary",
+   "c": "Things that are generally accepted but not really are such",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 103,
+  "stem": "Which form of reasoning draws from neither true and primary, nor yet generally accepted?",
+  "options": {
+   "a": "Dialectic",
+   "b": "Contentious",
+   "c": "Demonstration",
+   "d": "Mis-reasoning"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 104,
+  "stem": "Reasoning based on subjective opinions will best be called",
+  "options": {
+   "a": "Demonstration",
+   "b": "Contentious",
+   "c": "Mis-reasoning",
+   "d": "Dialectic"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 105,
+  "stem": "How many forms of contentious reasoning are mentioned by the author?",
+  "options": {
+   "a": "1",
+   "b": "2",
+   "c": "3",
+   "d": "4"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 106,
+  "stem": "Arguments that are derived from premises that are believed to be true on their own strength are",
+  "options": {
+   "a": "Dialectical",
+   "b": "Contentious",
+   "c": "Demonstrative",
+   "d": "Mis-reasoning"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 107,
+  "stem": "Which one of the following is not a synonym of 'fallacy'?",
+  "options": {
+   "a": "Erroneous belief",
+   "b": "Myth",
+   "c": "Canard",
+   "d": "Platitude"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 108,
+  "stem": "Which one of the following is not an antonym of 'illustrious'?",
+  "options": {
+   "a": "Unknown",
+   "b": "Nameless",
+   "c": "Anonymous",
+   "d": "Distinguished"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 109,
+  "stem": "Which of the following statements is correct?",
+  "options": {
+   "a": "Opinions that are generally accepted may not be true and primary",
+   "b": "Opinions that are true and primary can never be the premises for reasoning",
+   "c": "Arguments that start from false. statements or figures do not lead to the correct conclusions",
+   "d": "Mis-reasoning can only be used to prove geometrical theorems."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 110,
+  "stem": "Contentious means",
+  "options": {
+   "a": "Given",
+   "b": "Debatable",
+   "c": "Obvious",
+   "d": "Without doubt"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 13,
+  "tail": "Directions (Questions 111-117): Read the following passage carefully and choose the best answer to each question given below it. One major obstacle in the struggle to lower carbon dioxide emissions, which are believed to play a role in climate change, is the destruction of tropical rain forests. Trees naturally store more carbon dioxide as they age, and the trees of the tropical rain forests in th"
+ },
+ {
+  "qno": 111,
+  "stem": "Which one of the following most accurately expresses the main point of the passage?",
+  "options": {
+   "a": "Although scientists continue to search for a solution, there is, as yet, no good solution for the problem of rain forest deforestation",
+   "b": "One major obstacle to lessening the contribution of atmospheric carbon dioxide caused by deforestation may be removed through satellite radar monitoring",
+   "c": "Recent increases in the rate of deforestation of tropical rain forests have caused serious concern and spurred efforts to curb such deforestation",
+   "d": "Although an excellent first step, the solutions set forth by the Kyoto treaty will not significantly curb the rate of deforestation unless companies begin to lessen their carbon dioxide emissions"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 112,
+  "stem": "It can be inferred from the passage that photographic satellite images",
+  "options": {
+   "a": "are impervious to bad weather",
+   "b": "cannot be used efficiently at night",
+   "c": "are less expensive than radar monitoring",
+   "d": "were extensively used in the 1990s to measure tropical forest deforestation"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 113,
+  "stem": "Which one of the following most accurately describes the author's attitude toward radar monitoring as expressed in the passage?",
+  "options": {
+   "a": "Wary skepticism",
+   "b": "Cautious ambivalence",
+   "c": "Grudging respect",
+   "d": "Reasoned optimism"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 13
+ },
+ {
+  "qno": 114,
+  "stem": "The information presented in the passage implies which one of the following about the Mapping Project?",
+  "options": {
+   "a": "The project was unsuccessful because it used only satellite radar monitoring",
+   "b": "If the satellite had been able to send more data, the project may have been successful",
+   "c": "It was established by the Kyoto treaty in response to widespread concern over deforestation",
+   "d": "The project was designed to monitor only forests in Brazil's Amazon basin and the forests on the island of New Guinea."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 115,
+  "stem": "According to the passage, each of the following is true about tropical rainforests EXCEPT",
+  "options": {
+   "a": "harvested trees release carbon dioxide",
+   "b": "they are sometimes subject to heavy cloud cover",
+   "c": "they are protected from deforestation by the Kyoto treaty",
+   "d": "they are not always easily reachable by modern transportation."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 14,
+  "tail": "noted, an alternative solution is suggested and a potential obstacle to the solution is discussed"
+ },
+ {
+  "qno": 116,
+  "stem": "Which one of the following, if true, most weakens the author's argument against the critics of government incentives?",
+  "options": {
+   "a": "Radar images sent by satellites in the mid1990s would have needed to have stored 100 times more data in order to have been useful for radar monitoring",
+   "b": "New technology promises other forms of monitoring that may be even more effective than radar monitoring",
+   "c": "The cost of radar monitoring may render it more expensive than some countries can afford",
+   "d": "No form of monitoring can ever offer complete assurance of a governments compliance with deforestation incentives"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 117,
+  "stem": "Which one of the following best describes the organization of the passage?",
+  "options": {
+   "a": "A problem is described and a possible solution to the problem is suggested; the methodology for implementing such a solution is described, difficulties with the implementation are noted and the solution is dismissed",
+   "b": "A problem is described and a possible solution to the problem is suggested; the solution's shortcomings are noted, an alternative solution is suggested, then qualified in light of new evidence",
+   "c": "A solution to a problem is described, multiple solutions to the problem are discussed, the possible outcomes of each solution are evaluated and one solution is recommended over the others",
+   "d": "A problem is described and a possible solution to the problem is suggested; possible shortcomings of the solution are"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 14,
+  "tail": "Directions (Questions 118-121): Find the synonym for the (bracketed) word"
+ },
+ {
+  "qno": 118,
+  "stem": "He is showing (immutable) courage under these circumstances",
+  "options": {
+   "a": "unchanging",
+   "b": "upbeat",
+   "c": "weak",
+   "d": "wavering"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 119,
+  "stem": "I enjoy Delhi because of the (balmy) winters",
+  "options": {
+   "a": "rainy",
+   "b": "warm",
+   "c": "humid",
+   "d": "sultry"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 120,
+  "stem": "She found the smell of the bottle (repugnant) and asked for another bottle",
+  "options": {
+   "a": "delightful",
+   "b": "disgusting",
+   "c": "stale",
+   "d": "attractive"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 121,
+  "stem": "Looking at the hot samosa made her drool (incessantly)",
+  "options": {
+   "a": "instantly",
+   "b": "continuously",
+   "c": "greedily",
+   "d": "momentarily"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 14,
+  "tail": "Directions (Questions 122-126): Select the appropriate response to complete these sentences. Below:"
+ },
+ {
+  "qno": 122,
+  "stem": "___________ most important event in India's history was the revolution of 1857",
+  "options": {
+   "a": "The",
+   "b": "It was the",
+   "c": "That the",
+   "d": "There was a"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 123,
+  "stem": "Vegetables are an excellent source__________ vitamins",
+  "options": {
+   "a": "of",
+   "b": "has",
+   "c": "where",
+   "d": "that"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 124,
+  "stem": "Microscopes make small things appear larger than ___________",
+  "options": {
+   "a": "really are",
+   "b": "are really",
+   "c": "are they really",
+   "d": "they really are"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 125,
+  "stem": "The city of Gurgaon____________ over 70 square miles",
+  "options": {
+   "a": "covers",
+   "b": "that covers",
+   "c": "covering",
+   "d": "is covered"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 14
+ },
+ {
+  "qno": 126,
+  "stem": "Her struggle to make a place for herself in corporate law is the kind of life story ___________ a fascinating novel might be written",
+  "options": {
+   "a": "of",
+   "b": "by",
+   "c": "for whom",
+   "d": "about which"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 15,
+  "tail": "Directions (Questions 127-136): Select the nearest and most accurate meaning"
+ },
+ {
+  "qno": 127,
+  "stem": "Stolid",
+  "options": {
+   "a": "stubbornly rebellious",
+   "b": "one who leads a simple life of self-denial",
+   "c": "solemn moral talk; sermon",
+   "d": "showing little emotion"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 128,
+  "stem": "Encroach",
+  "options": {
+   "a": "Severity",
+   "b": "acting as a dictator",
+   "c": "having an affable manner carefree",
+   "d": "to trespass or intrude"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 129,
+  "stem": "Potent",
+  "options": {
+   "a": "brag; glory over",
+   "b": "a gentle wind; breeze",
+   "c": "having great power or physical strength",
+   "d": "moral corruption; badness"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 130,
+  "stem": "Impolitic",
+  "options": {
+   "a": "separate, split",
+   "b": "improper; unfortunate",
+   "c": "unwise, imprudent",
+   "d": "To disagree; differ in opinion"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 131,
+  "stem": "Frenetic",
+  "options": {
+   "a": "unrest; agitation",
+   "b": "thrift; economical use or expenditure",
+   "c": "frenzied",
+   "d": "to grow together"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 132,
+  "stem": "Neologism",
+  "options": {
+   "a": "To soak or stain; permeate",
+   "b": "not clear; uncertain",
+   "c": "giving a new meaning to an old word",
+   "d": "to agree without protest"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 133,
+  "stem": "Tepid",
+  "options": {
+   "a": "having the composition of wood",
+   "b": "unnecessary; extra",
+   "c": "of a strange nature; weird",
+   "d": "lacking warmth, interest, enthusiasm; lukewarm"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 134,
+  "stem": "Hamper",
+  "options": {
+   "a": "interfere with; hinder",
+   "b": "plausible, but deceptive; apparently, but not actually, true",
+   "c": "having to do with shepherds or the country",
+   "d": "to make new; renovate"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 135,
+  "stem": "Callow",
+  "options": {
+   "a": "sweet-smelling; having the odor of a particular thing",
+   "b": "unclear or vague",
+   "c": "solitary",
+   "d": "being young or immature"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 136,
+  "stem": "Discerning",
+  "options": {
+   "a": "to show sympathy for",
+   "b": "having great power or physical strength",
+   "c": "to characterize or make as disgraceful",
+   "d": "distinguishing one thing from another; having good judgment"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 15,
+  "tail": "Directions (Questions 137-141): The sentences given in each question make up a paragraph. However, these sentences are not in the proper order. Find the logical sequence for these sentences."
+ },
+ {
+  "qno": 137,
+  "stem": "1 After doing so, the heart of your flow will be strong and healthy. 2 Cash is your business's lifeblood. 3 If managed poorly, then your company could go into cardiac arrest. 4 To prevent your business from suffering heart attacks, you should learn to manage cash flow in a well-thought-out manner. 5 Several ways to do this are by generating a project rate of returns as well as determining possible problems with liquidity.",
+  "options": {
+   "a": "1, 2, 5, 3, 4",
+   "b": "3, 2, 1, 4, 5",
+   "c": "2, 3, 4, 5, 1",
+   "d": "1, 2, 4, 5, 3"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 138,
+  "stem": "1 This factor is exclusion-access to these technologies remains excluded by class, race and gender. 2 In comparing these two things, we must realize that there is one important factor for the limitation the former 3 The rise of digital technologies has the potential to open new directions in ethnography 4 Despite the ubiquity of these technologies, their infiltration into popular methods is still limited compared to the number of online scholarly research portals",
+  "options": {
+   "a": "3, 4, 2, 1",
+   "b": "2, 1, 3, 4",
+   "c": "3, 4, 1, 2",
+   "d": "2, 3, 4, 1"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 15
+ },
+ {
+  "qno": 139,
+  "stem": "1 Adam Smith is often described as the \"founding father of economics\". 2 One prominent book he wrote was \"Theory of Moral Sentiments\". 3 A great deal of what is now considered standard theory about markets was developed by Adam Smith 4 It is a very important text in the history of moral and political thought because he talks about individual freedom 5 According to Smith, this freedom is rooted in self-reliance and the ability of an individual to pursue his self-interest",
+  "options": {
+   "a": "5, 4, 1, 3, 2",
+   "b": "1, 3, 2 ,5, 4",
+   "c": "5, 2, 1, 4, 3",
+   "d": "1, 3, 2, 4, 5"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 17
+ },
+ {
+  "qno": 140,
+  "stem": "1 Today, the study of the fruit fly has expanded to research for human diseases. 2 This is because the fruit fly's robust genetic system makes it an invaluable tool for scientists studying current inheritance diseases. 3 These diseases include Alzheimer's. Parkinson's and Huntington's disease. 4 In past decades, scientists have used the fruit fly as a model organism for examining biological systems",
+  "options": {
+   "a": "4, 1, 2, 3",
+   "b": "4, 1, 3, 2",
+   "c": "2, 1, 3, 4",
+   "d": "3, 2, 1, 4"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 17
+ },
+ {
+  "qno": 141,
+  "stem": "1. It is one of a group of disorders known as parasomnias: unusual activities that occur during sleep.\n2. Sleepwalking occurs in the deep stage of sleep when slow brain waves begin to appear.\n3. These range from teeth grinding and restless leg syndrome to eating while asleep.\n4. Our body function according to a 24-hour cycle called a circadian rhythm.\n5. Some researchers believe that sight differences in this cycle could be linked to sleepwalking.",
+  "options": {
+   "a": "2, 1, 3, 5, 4",
+   "b": "3, 4, 2, 1, 5",
+   "c": "5, 2, 1, 3, 4",
+   "d": "2, 1, 3, 4, 5"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 17,
+  "tail": "Directions (Questions 142-146): Complete the following sentences."
+ },
+ {
+  "qno": 142,
+  "stem": "You can have __________ the chicken dish _____________. the fish dish tonight.",
+  "options": {
+   "a": "both, or",
+   "b": "Whether, or",
+   "c": "Either, or",
+   "d": "Either, and"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 17
+ },
+ {
+  "qno": 143,
+  "stem": "_____________ my aunt _____________ my uncle lives in India.",
+  "options": {
+   "a": "Either, nor",
+   "b": "Neither, and",
+   "c": "Both, and",
+   "d": "Both, or"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 17
+ },
+ {
+  "qno": 144,
+  "stem": "She led the team ___________ in statistics _________ by virtue of her enthusiasm.",
+  "options": {
+   "a": "not only, but also",
+   "b": "both, and",
+   "c": "neither, nor",
+   "d": "not only, but"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 17
+ },
+ {
+  "qno": 145,
+  "stem": "My sister decided to go to two countries this year. She is going to Ireland _____________ Scotland.",
+  "options": {
+   "a": "either",
+   "b": "and",
+   "c": "nor",
+   "d": "or"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 17
+ },
+ {
+  "qno": 146,
+  "stem": "The twelfth grade ______________ marks the end of high school _____________ the beginning of adulthood.",
+  "options": {
+   "a": "not only, but also",
+   "b": "neither, nor",
+   "c": "either, or",
+   "d": "not only, and also"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 17,
+  "tail": "Directions (Questions 147-150): Select the most appropriate meaning of these idioms."
+ },
+ {
+  "qno": 147,
+  "stem": "Pack like sardines",
+  "options": {
+   "a": "no squeeze in as many people or things as possible",
+   "b": "in a box",
+   "c": "packed in aluminum foil",
+   "d": "canned in a tin"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 17
+ },
+ {
+  "qno": 148,
+  "stem": "To hold a heavy heart means",
+  "options": {
+   "a": "about to die",
+   "b": "to be weighed down with sorrow",
+   "c": "helping a sad person out",
+   "d": "to be fed up with life"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 17
+ },
+ {
+  "qno": 149,
+  "stem": "My hear, goes out to you",
+  "options": {
+   "a": "I love you",
+   "b": "I feel sympathy for you",
+   "c": "I feel angry with you",
+   "d": "I want to marry you"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 17
+ },
+ {
+  "qno": 150,
+  "stem": "Worth its weight in gold",
+  "options": {
+   "a": "to be as shiny as gold",
+   "b": "to be very heavy",
+   "c": "extremely useful or valuable",
+   "d": "to be priceless"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 17
+ },
+ {
+  "qno": 151,
+  "stem": "Whoever being legally bound by oath to state the truth or being bound by law to make a declaration upon any subject matter is said to give false evidence when:",
+  "options": {
+   "a": "He makes a statement which is false",
+   "b": "He makes a statement which he believes to be false",
+   "c": "He makes a statement which he does not believe to be true",
+   "d": "All of the above"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 17
+ },
+ {
+  "qno": 152,
+  "stem": "Which Section of the Indian Penal Code codifies, in the field of criminal law, the maxim: 'de minimis non curat lex':",
+  "options": {
+   "a": "Section 85 IPC",
+   "b": "Section 88 IPC",
+   "c": "Section 95 IPC",
+   "d": "Section 96 IPC"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 18
+ },
+ {
+  "qno": 153,
+  "stem": "Right of private defence is available:",
+  "options": {
+   "a": "Against all members of an unlawful assembly",
+   "b": "In a free fight",
+   "c": "To retrieve one's property from the wrongdoer",
+   "d": "Both (a) & (b) above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 18
+ },
+ {
+  "qno": 154,
+  "stem": "When an act is abetted and a different act is done by the person instigated, the abettor is liable for the act done in the same manner and to the same extent as if he had directly abetted it, provided:",
+  "options": {
+   "a": "The act done was a probable of the abetment irrespective of being committed under the influence of instigation.",
+   "b": "The act was done with the aid or in pursuance of the conspiracy which constituted the abetment",
+   "c": "The abettor had reasonable ground to believe that a different act may be committed",
+   "d": "All of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 18
+ },
+ {
+  "qno": 155,
+  "stem": "Circumstantial evidence is considered weaker evidence as compared to direct evidence",
+  "options": {
+   "a": "Because it has 2 errors of fallibility (i) of the fact from which inference is drawn being proved and (ii) of the inference to be drawn from the fact proved.",
+   "b": "Because the inference in circumstantial evidence is based upon a presumption",
+   "c": "Because circumstances sometimes may tell a lie",
+   "d": "Because circumstances evidence is based upon the process of deductive logic"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 18
+ },
+ {
+  "qno": 156,
+  "stem": "Whoever causes bodily pain, disease or infirmity to any person, is said to cause hurt. Therefore:",
+  "options": {
+   "a": "Using force is essential to the offence of hurt",
+   "b": "Direct physical contact between the accused and the victim is essential to the offence of hurt",
+   "c": "It is irrelevant that no force was used",
+   "d": "All of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 18
+ },
+ {
+  "qno": 157,
+  "stem": "Whether a weapon is a deadly weapon is a question of:",
+  "options": {
+   "a": "Law",
+   "b": "Fact",
+   "c": "Opinion of the expert witness",
+   "d": "Opinion of the judge"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 18
+ },
+ {
+  "qno": 158,
+  "stem": "In the Law of Evidence 'Fact' means and includes:",
+  "options": {
+   "a": "Anything perceived by the senses",
+   "b": "State of things capable of being perceived by the senses",
+   "c": "Mental condition of which a person conscious",
+   "d": "All of the above"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 18
+ },
+ {
+  "qno": 159,
+  "stem": "Only such facts are made relevant by the Evidence Act as are encompassed by:",
+  "options": {
+   "a": "Section 5 to Section 55 of the Evidence Act",
+   "b": "Section 5 to Section 32 of the Evidence Act",
+   "c": "All the Sections of the Evidence Act",
+   "d": "Only such facts which can be proved as per Section 59 and Section 60 of the Evidence Act"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 18
+ },
+ {
+  "qno": 160,
+  "stem": "Ram aged 25 years, tell Shyam who is aged 17 years and on account of the death of his father is sad, that if Shyam dies by jumping in a burning pyre of a woman, he i.e., Shyam would meet his father in heaven and would find bliss. Shyam, aged 17 years, know that by doing so he would be committing suicide, but on account of instigation by Ram suffers death by jumping in the burning pyre of a woman. Ram is guilty of:",
+  "options": {
+   "a": "Abetment for the suicide committed by Shyam",
+   "b": "Murder of Shyam",
+   "c": "No offence",
+   "d": "Both (a) & (b) above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 18
+ },
+ {
+  "qno": 161,
+  "stem": "The accused driver of a truck while driving on the left side i.e., his side of the road, sees a cyclist coming from the opposite direction, but on the wrong side of the road i.e. in the lane on which the truck was being driven; the road being narrow and the truck driver sensing that the cyclist was peddling negligently, maneuvers his truck on the opposite lane and simultaneously the cyclist suddenly moves to his lane and as a result the truck over-runs the cyclist, causing the death of cyclist. The truck driver is not guilty of the offence of causing death by rash and negligent act because:",
+  "options": {
+   "a": "He did not have the necessary mens rea",
+   "b": "He acted bona fide",
+   "c": "The truck driver upon seeing the risk tried to avoid the risk",
+   "d": "Was justified in driving the truck on to the opposite lane"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 18
+ },
+ {
+  "qno": 162,
+  "stem": "A dying declaration is relevant evidence under Section 32 of the Evidence Act notwithstanding it being hearsay evidence because:",
+  "options": {
+   "a": "A statement by a person as to the cause of his death is treated in law as a solemn statement",
+   "b": "If a person is dead and anything said by the person as to the cause of the death is relevant, since the dead person cannot be brought before the court to testify, necessity makes it inevitable to admit said statement",
+   "c": "Because it is believed that a person would not meet his maker with lies in the mouth",
+   "d": "Because society owes a duty to dead persons to give them justice"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 18
+ },
+ {
+  "qno": 163,
+  "stem": "In a writing containing an acknowledge by 'A' that he will sell his house in Kolkata to 'B' for a sum of Rs. 50,00,000/- or Rs. 60,00,000/- and having blank space with respect to the particulars of the house\ni.e., the house number, the street number and the colony not being written, and it not being in dispute that 'A' has a house on a plot of land admeasuring 300 sq. yards and another house on a plot of land admeasuring 1000 sq. yard at Kolkata, in a suit filed by 'B' against 'A', 'B' can lead evidence:",
+  "options": {
+   "a": "To prove that market rate for land in Kolkata Rs. 18,000/- per sq. yard in the colony where 'A's house was situated; `to make good the deficiency in the writing by linking the price of Rs. 18,000/- per sq. yard as only applicable to the `plot admeasuring 300 sq. yards and the rest being the value of the building.",
+   "b": "To prove that unintentionally the house number got omitted to be written and that the writing pertained to the 300 sq. yards land and unintentionally the sum of Rs. 50,00,000/- written on the writing got emitted to be scored of.",
+   "c": "To prove that the property number was left blank because 'A' told him that he would be exchanging his house on the 300 sq. yard plot of land with another house in a similar colony with his brother and later on the house number would be filled up.",
+   "d": "None of the above."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 19
+ },
+ {
+  "qno": 164,
+  "stem": "A boy aged about 14 years is suspected in the commission of the offence of murder. He can be made to join investigation:",
+  "options": {
+   "a": "At the Police Station",
+   "b": "At his residence",
+   "c": "At any place",
+   "d": "All of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 19
+ },
+ {
+  "qno": 165,
+  "stem": "'A' is suspected of commission of an offence of murder, trail whereof can only be conducted before a court of Sessions. 'A' appears before the Metropolitan Magistrate and moves an application for recording his statement under Section 164 CrPC and grant of pardon. Who has the power to grant pardon?",
+  "options": {
+   "a": "The court of Sessions",
+   "b": "The Metropolitan Magistrate",
+   "c": "Both (a) & (b) above",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 19
+ },
+ {
+  "qno": 166,
+  "stem": "Accused 'A' makes a confession in front of his friend 'B' when 'B' goes to meet 'A' as 'A' is to be produced for remand in the court. The concession is that he\ni.e. 'A' has murdered 'C'. The confession is:",
+  "options": {
+   "a": "Inadmissible in evidence since it is made in police custody.",
+   "b": "Admissible in evidence as made in the court room",
+   "c": "Admissible in evidence as made before a friend",
+   "d": "Inadmissible in evidence as made out of fear"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 19
+ },
+ {
+  "qno": 167,
+  "stem": "Right of an accused for plea bargaining in India relates to:",
+  "options": {
+   "a": "Fact bargaining",
+   "b": "Charge bargaining",
+   "c": "Sentence bargaining",
+   "d": "All of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 19
+ },
+ {
+  "qno": 168,
+  "stem": "'X' is accused of an offence of rape. He can be subjected to the following tests for investigation:",
+  "options": {
+   "a": "Polygraph test",
+   "b": "Narco analysis test",
+   "c": "Brain Electrical Activation Profile (BEAP) Test",
+   "d": "None"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 19
+ },
+ {
+  "qno": 169,
+  "stem": "When examined under Section 313 Cr.P.C., a circumstance incriminating the accused Is not put to the accused for the explanation. The said circumstances cannot be used against the accused because:",
+  "options": {
+   "a": "It is inadmissible in evidence",
+   "b": "It becomes irrelevant for purposes of evidence",
+   "c": "Law mandates that it cannot be taken into consideration",
+   "d": "All of the above"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 19
+ },
+ {
+  "qno": 170,
+  "stem": "After investigation pertaining to an offence of murder, the Police files a cancellation report. The report can be accepted only by:",
+  "options": {
+   "a": "The Magistrate",
+   "b": "The Court of Sessions",
+   "c": "The High Court",
+   "d": "None"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 19
+ },
+ {
+  "qno": 171,
+  "stem": "The employer has told the employee in the morning that when the employee leaves the office in the evening to go to his house, he should pick up Rs. 50,000/- lying in the drawer of the employer and deliver the same of 'X', to whom the employer owes Rs. 50,000/-. At 12.00 noon, in the absence of the employer the employee picks up the money and Sen absconds. The employee is liable to be charged for:",
+  "options": {
+   "a": "Criminal breach of trust",
+   "b": "Cheating",
+   "c": "Theft",
+   "d": "Criminal misappropriation"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 19
+ },
+ {
+  "qno": 172,
+  "stem": "'B' assaults 'A' using a sharp-edged weapon, resulting in an injury which is 6 cm long and 1⁄2 cm deep in the right forearm of 'A'. 'B' is liable to be charged for an offence punishable under:",
+  "options": {
+   "a": "Section 323 IPC",
+   "b": "Section 324 IPC",
+   "c": "Section 325 IPC",
+   "d": "Section 326 IPC"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 19
+ },
+ {
+  "qno": 173,
+  "stem": "The Magistrate has convicted 'A' for the offence of having cheated a number of investors in the sum of Rs. 10 crores. The Magistrate is of the opinion that the gravity of the offence a sentence to undergo Imprisonment in excess of 3 years to be Imposed. The sentence is excess of 3 years can be imposed by:",
+  "options": {
+   "a": "The Magistrate after putting the accused to notice",
+   "b": "By the Court of Sessions to whom the Magistrate must refer the matter to",
+   "c": "The court of the ACMM/CMM to whom the matter is to be referred to",
+   "d": "By the Court of Sessions after notice to the accused"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 20
+ },
+ {
+  "qno": 174,
+  "stem": "'X' sends an e-mail to 'Y' from Delhi threatening 'Y' that certain photographs showing 'Y' in a compromising position with a woman shall be posted on the net, if 'Y' does not pay Rs. 1,00,000/- to 'X'. \"Y\" accesses the e- mail at his office in Kolkata. The offence can be inquired into or tried by a court at:",
+  "options": {
+   "a": "Delhi",
+   "b": "Kolkata",
+   "c": "Anywhere in India because the e-mail can be accessed anywhere in India",
+   "d": "Both (a) & (b) above"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 20
+ },
+ {
+  "qno": 175,
+  "stem": "Nothing is an offence if it done by a person who is a:",
+  "options": {
+   "a": "Boy of 6 years having sufficient maturity to understand the nature and consequence of his conduct",
+   "b": "Girl below 12 years having sufficient maturity to understand the nature and consequence of her conduct",
+   "c": "A man aged 100 years",
+   "d": "All of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 20
+ },
+ {
+  "qno": 176,
+  "stem": "When the person competent to compound an offence under Section 320 Cr.P.C. is dead, then:",
+  "options": {
+   "a": "The offence cannot be compounded",
+   "b": "The offence can be compounded by the prosecutor",
+   "c": "Legal representative of such person can compound the offence with the consent of the court",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 20
+ },
+ {
+  "qno": 177,
+  "stem": "Under Section 209 Cr.P.C., which of the following cases can be committed to the Court of Sessions by a Magistrate, if it appears to the Magistrate that the offence is triable exclusively by the Court of Sessions?",
+  "options": {
+   "a": "A case instituted on a police report",
+   "b": "A case instituted otherwise than on a police report",
+   "c": "Both (a) & (b)",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 20
+ },
+ {
+  "qno": 178,
+  "stem": "'A', 'B' and 'C' plan to enter into a jewellery shop and commit theft at the shop. They collect the implements of housebreaking and go to the jewellery shop to execute their plan. On reaching there, they find a police patrol van stationed outside the shop and hence return. Their act amounts to:",
+  "options": {
+   "a": "Attempt to commit housebreaking and theft",
+   "b": "Criminal conspiracy",
+   "c": "Both (a) & (b)",
+   "d": "None of the above."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 20
+ },
+ {
+  "qno": 179,
+  "stem": "'A', a police officer, is directed by the court to arrest 'B'. He arrests 'C' after reasonable inquiry believing 'C' to be 'B':",
+  "options": {
+   "a": "'A' has committed the offence of wrongful confinement as he has arrested 'C' instead of 'B'.",
+   "b": "'A' has committed the offence of wrongful confinement as he was negligent in arresting 'C'.",
+   "c": "'A' has committed no offence because he arrested 'C' in good faith believing himself to be bound by law to do so.",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 20
+ },
+ {
+  "qno": 180,
+  "stem": "If a series of acts are so connected together as to form the same transaction, and more than one offence is committed by the same person:",
+  "options": {
+   "a": "He shall be charged and tried separately for every such offence",
+   "b": "He shall be charged with every such offence and tried at one trial for all the offences.",
+   "c": "Some of the offences may be clubbed and tried at one trial.",
+   "d": "All of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 20
+ },
+ {
+  "qno": 181,
+  "stem": "'A' going to pilgrimage, entrusts ten gold coins to 'B' for keeping in safe custody till his return. 'B' sells those gold coins to a goldsmith.",
+  "options": {
+   "a": "'B' is guilty of theft of gold coins",
+   "b": "'B' is guilty of criminal breach of trust",
+   "c": "Both (a) & (b)",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 20
+ },
+ {
+  "qno": 182,
+  "stem": "'A' committed an offence on October 1, 2010. On the said date the prescribed punishment for the offence was 3 year imprisonment. By an amendment on October 1, 2011 the punishment for the offence was enhanced to 7 years imprisonment. The trail was concluded on October 10, 2011 and 'A' was found guilty.",
+  "options": {
+   "a": "'A' will be sentenced with 3 years imprisonment",
+   "b": "'A' will be sentenced with 7 years imprisonment",
+   "c": "'A' will be sentenced for between 3 and 7 years imprisonment",
+   "d": "Any of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 22
+ },
+ {
+  "qno": 183,
+  "stem": "Error or omission in framing of charge:",
+  "options": {
+   "a": "Is maternal in all circumstances and shall vitiate the trial.",
+   "b": "Is maternal only if it has occasioned prejudice to the accused",
+   "c": "Is immaterial in all cases",
+   "d": "Entitles the accused to an acquittal"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 22
+ },
+ {
+  "qno": 184,
+  "stem": "Which of the following charges cannot be compounded without permission of the court before which the prosecution is pending?",
+  "options": {
+   "a": "Section 298 of the IPC",
+   "b": "Section 426 of the IPC",
+   "c": "Section 491 of the IPC",
+   "d": "Section 388 of the IPC"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 22
+ },
+ {
+  "qno": 185,
+  "stem": "In cases in which a judgment is given that a person is guilty of one of the several offences specified in the judgment, but that it is doubtful of which of the offence he is guilty of, the offender shall be:",
+  "options": {
+   "a": "Acquitted of all the charges",
+   "b": "Re-tired for all the charges",
+   "c": "Punished for offence carrying the lowest punishment",
+   "d": "Punished for the offence carrying the highest punishment"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 22
+ },
+ {
+  "qno": 186,
+  "stem": "'A' indulges in voluntary sexual intercourse with 'B', a married woman without the consent of her husband. He is guilty of adultery. The married woman 'B' is liable to be tried with 'A' as an:",
+  "options": {
+   "a": "Abettor",
+   "b": "Adulteress",
+   "c": "Jointly as co-accused",
+   "d": "None of the above"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 22
+ },
+ {
+  "qno": 187,
+  "stem": "A person accused of an offence before a criminal court can be called upon to give evidence on oath:",
+  "options": {
+   "a": "Upon a request in writing from the public prosecutor.",
+   "b": "By an application made by the complainant.",
+   "c": "By a director of the court.",
+   "d": "By the accused, on his own request in writing."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 22
+ },
+ {
+  "qno": 188,
+  "stem": "Dacoity is",
+  "options": {
+   "a": "Robbery committed by two or more persons.",
+   "b": "Theft committed by five or more persons.",
+   "c": "Robbery committed by five or more persons.",
+   "d": "Both (b) & (c) above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 22
+ },
+ {
+  "qno": 189,
+  "stem": "Police Remand of an Accused cannot exceed:",
+  "options": {
+   "a": "7 days",
+   "b": "9 days",
+   "c": "12 days",
+   "d": "15 days"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 22
+ },
+ {
+  "qno": 190,
+  "stem": "Which of the following statement is correct?",
+  "options": {
+   "a": "Section 34 IPC creates a substantive offence. Section 34 IPC introduces the principle of vicarious liability for an offence committed by the co-accused",
+   "b": "Section 34-IPC recognizes that the co- participant in a crime must be mace liable for his act in the commission of the crime by the co- accused.",
+   "c": "Both (b) & (c) above",
+   "d": "Both (a) & (b) above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 22
+ },
+ {
+  "qno": 191,
+  "stem": "Leading questions cannot be asked in:",
+  "options": {
+   "a": "Examination-in-chief",
+   "b": "Cross-examination",
+   "c": "Re-examination",
+   "d": "Both (a) & (c) above"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 22
+ },
+ {
+  "qno": 192,
+  "stem": "Test identification Parade pertains to the field of:",
+  "options": {
+   "a": "Investigation",
+   "b": "Trial",
+   "c": "Satisfaction of the Investigation Officer that he is proceeding in the right direction.",
+   "d": "Both (a) & (b) above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 22
+ },
+ {
+  "qno": 193,
+  "stem": "Pardon may be tendered to an accomplice under Section 306 Cr.P.C. when:",
+  "options": {
+   "a": "He is not in a position to stand trial due to infirm health.",
+   "b": "When he is declared insane.",
+   "c": "He undertakes to make full and true disclosure of the facts relating to the offence.",
+   "d": "All of the above."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 22
+ },
+ {
+  "qno": 194,
+  "stem": "Criminal Justice system in India is based on:",
+  "options": {
+   "a": "It is the duty of the State to prosecute whosoever commits a wrong.",
+   "b": "Adversarial trial.",
+   "c": "A wrong doer must be punished.",
+   "d": "Both (a) & (b) above"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 23
+ },
+ {
+  "qno": 195,
+  "stem": "Statement of a witness recorded during investigation under Section 161 Cr.P.C. cannot be used at a criminal trial except:",
+  "options": {
+   "a": "To contradict the witness",
+   "b": "When the witness dies after recording examination-in-chief and before cross- examination commences",
+   "c": "Where the Court feels that it would be safe to rely upon the said statement.",
+   "d": "Both (a) & (b) above."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 23
+ },
+ {
+  "qno": 196,
+  "stem": "'A' rings up the police station and informs the Duty Officer that he has murdered his wife because she was not preparing food for him. The information is duty recorded by the Duty Officer. At the trial for having committed the offence of murder, the\nstatement made by 'A' would be:",
+  "options": {
+   "a": "Admissible in evidence because when the statement was made 'A' was not in custody of the police",
+   "b": "Admissible only of the extent that 'A' was the informant",
+   "c": "Admissible to the extent that 'A' was the informant and was present in his house and had knowledge of his wife having been murdered.",
+   "d": "Inadmissible in evidence."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 23
+ },
+ {
+  "qno": 197,
+  "stem": "Under Section 200 Cr.P.C. recording of pre summoning evidence may be dispensed with If",
+  "options": {
+   "a": "The complaint is supported by an affidavit of the complainant",
+   "b": "The complaint is made in writing by a public servant",
+   "c": "The Magistrate feels that ends of justice require pre-summoning evidence to be dispensed with.",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 23
+ },
+ {
+  "qno": 198,
+  "stem": "Which of the following statement is/are correct?",
+  "options": {
+   "a": "Preparation to commit dacoity is not an offence.",
+   "b": "Preparation to commit murder is not an offence.",
+   "c": "Attempt to commit murder is not an offence",
+   "d": "Both (a) & (b) above."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 23
+ },
+ {
+  "qno": 199,
+  "stem": "Which of the following statements is/are correct?",
+  "options": {
+   "a": "Mens rea is not an essential ingredient of the offence punishable under Section 107 IPC.",
+   "b": "Mens rea is not an essential ingredient of the offence punishable under Section 34-A IPC",
+   "c": "Mens rea is not an essential ingredient of the offence punishable under Section 364-A IPC",
+   "d": "Both (a) & (b) above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 23
+ },
+ {
+  "qno": 200,
+  "stem": "Perjury resulting in the conviction of a person for an offence punishable with death attracts the maximum penalty of:",
+  "options": {
+   "a": "Death",
+   "b": "Imprisonment for life",
+   "c": "RI for 10 years",
+   "d": "RI for 10 years and fine"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 23
+ }
+]

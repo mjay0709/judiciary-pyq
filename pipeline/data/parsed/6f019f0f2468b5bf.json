@@ -1,0 +1,1302 @@
+[
+ {
+  "qno": 1,
+  "stem": "When did Indian Penal Code 1860 come into force?",
+  "options": {
+   "a": "1860",
+   "b": "1861",
+   "c": "1862",
+   "d": "1863"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 2,
+  "stem": "Which section of the IPC provides for punishment for subjecting women to cruelty?",
+  "options": {
+   "a": "Section 498",
+   "b": "Section 498A",
+   "c": "Section 498B",
+   "d": "Section 375"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 3,
+  "stem": "Section 124A of IPC prescribes punishment for:",
+  "options": {
+   "a": "Sedition",
+   "b": "Waging war against the Government of India",
+   "c": "Abetting mutiny",
+   "d": "Aiding escape of a prisoner"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 4,
+  "stem": "Voyeurism has been criminalized in India by virtue of which amendment to IPC?",
+  "options": {
+   "a": "2015",
+   "b": "1983",
+   "c": "1870",
+   "d": "2013"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 5,
+  "stem": "What is not an offence under IPC?",
+  "options": {
+   "a": "Marital rape",
+   "b": "Bigamy",
+   "c": "Affray",
+   "d": "Mischief"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 6,
+  "stem": "In order to constitute theft, what is not an ingredient in IPC?",
+  "options": {
+   "a": "Dishonest intention",
+   "b": "Moving of the property",
+   "c": "Common intention",
+   "d": "Movable property"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 7,
+  "stem": "Which of the following statement is not a correct one?",
+  "options": {
+   "a": "An assembly which was not unlawful when it assembled may subsequently become an unlawful assembly",
+   "b": "Kidnapping shall be punished with imprisonment which may extend to seven years",
+   "c": "It is not defamation to make an imputation on the character of another person provided that the imputation be made in good faith",
+   "d": "A riot involves minimum of three persons"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 8,
+  "stem": "Whoever does anything with the intention of causing wrongful gain to one person or wrongful loss to another person is said to do that thing:",
+  "options": {
+   "a": "Fraudulently",
+   "b": "Dishonestly",
+   "c": "Wrongfully",
+   "d": "Mischievously"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 9,
+  "stem": "Under Section 51 of CPC, which one is not a method to enforce execution of the decree?",
+  "options": {
+   "a": "By appointing a receiver",
+   "b": "By sale without attachment",
+   "c": "By arrest and detention",
+   "d": "By appointing a commission"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 10,
+  "stem": "Which of the following statement is correct?\n(1) An appeal may lie from an original decree passed ex parte\n(2) No appeal shall lie from a decree passed by the Court with the consent of parties\n(3) No appeal shall lie on a question of law",
+  "options": {
+   "a": "Only (1)",
+   "b": "Only (2)",
+   "c": "Only (3)",
+   "d": "Both (1) and (2)"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 11,
+  "stem": "Under Section 115 of CPC, the High Court has the power of:",
+  "options": {
+   "a": "Revision",
+   "b": "Review",
+   "c": "Reference",
+   "d": "Vary or reverse any order whatsoever"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 12,
+  "stem": "Which of the following statement is incorrect?",
+  "options": {
+   "a": "Where there are more defendants than one, service of the summons shall be made on each defendant.",
+   "b": "Service of the summons shall be made by tendering a copy thereof signed by the lawyer.",
+   "c": "Summons for the defendant cannot be served on his servant.",
+   "d": "Defendant may empower agent to receive summons."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 13,
+  "stem": "Order XV of CPC talks about:",
+  "options": {
+   "a": "Disposal of the suit at the first hearing",
+   "b": "Settlement of issues",
+   "c": "Attendance of witness",
+   "d": "Notices"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 14,
+  "stem": "An adjournment shall not be granted on the ground:",
+  "options": {
+   "a": "Where the circumstances are beyond the control of that party",
+   "b": "Pleader is ill and the party could not engage another pleader in time",
+   "c": "The pleader of a party is engaged in another court",
+   "d": "Both where the circumstances are beyond the control of that party and pleader is ill and the party could not engage another pleader in time a"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 15,
+  "stem": "Which is not a decree?",
+  "options": {
+   "a": "Rejection of a plaint",
+   "b": "Order of dismissal for default",
+   "c": "Determination of any question within section 144 of CPC",
+   "d": "Conclusive adjudication that determines the rights of the parties with regard to all or any of the matters in controversy in the suit"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 16,
+  "stem": "Section 21 of the CPC deals with__________________",
+  "options": {
+   "a": "Pecuniary and territorial jurisdiction",
+   "b": "Subject matter and personal jurisdiction",
+   "c": "Personal and admiralty jurisdiction",
+   "d": "Probate and summary jurisdiction"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 17,
+  "stem": "A consideration is unlawful:-",
+  "options": {
+   "a": "If it is opposed to public policy",
+   "b": "If it is immoral",
+   "c": "If it is unethical",
+   "d": "Both if it is opposed to public policy and if it is immoral"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 18,
+  "stem": "A person who finds goods belonging to another, and takes them into his custody, is subject to the same responsibility as a:",
+  "options": {
+   "a": "Bailee",
+   "b": "Bailor",
+   "c": "Agent",
+   "d": "Pledgee"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 19,
+  "stem": "A continuing guarantee may at any time be revoked by the surety by notice to the creditor:",
+  "options": {
+   "a": "As to future transactions",
+   "b": "As to past transactions",
+   "c": "As to the past as well as future transactions",
+   "d": "A continuing guarantee cannot be revoked at all"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 20,
+  "stem": "Which of the following statement is incorrect?",
+  "options": {
+   "a": "The authority of an agent may be implied",
+   "b": "Consideration is necessary to create an agency",
+   "c": "Only a person of majority can become an agent",
+   "d": "In emergency, an agent has authority to do all acts for the purpose of protecting his principal."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 21,
+  "stem": "Where persons reciprocally promise, firstly to do certain things which are legal, and, secondly under specified circumstances, to do certain other things which are illegal, then",
+  "options": {
+   "a": "Both sets of promise are contract",
+   "b": "Both sets of promise are void",
+   "c": "The first set of promise is a contract and the second is a void agreement",
+   "d": "Both sets of promise are voidable"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 22,
+  "stem": "Contingent agreements to do or not to do anything, if an impossible event happens..................",
+  "options": {
+   "a": "Are void if the impossibility of the event is known to the parties at the time when it is made",
+   "b": "Are void if the impossibility of the event is not known to the parties to agreement at the time when it is made",
+   "c": "Are void, whether the impossibility of the event is known or not to the parties to the agreement at the time when it is made",
+   "d": "Are voidable at the option of the parties:"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 23,
+  "stem": "A proposal cannot be revoked:",
+  "options": {
+   "a": "By failure of the acceptor to fulfill a condition precedent to acceptance",
+   "b": "By lapse of the time prescribed in the proposal for its acceptance",
+   "c": "By insanity of the proposer, if the fact of insanity comes to the knowledge of the acceptor before acceptance",
+   "d": "After the communication of its acceptance is complete"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 24,
+  "stem": "Section 170 of Indian Contract Act deals with:",
+  "options": {
+   "a": "General lien",
+   "b": "Particular lien",
+   "c": "What finger lien",
+   "d": "Broker's lien"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 25,
+  "stem": "Which is not a public document?",
+  "options": {
+   "a": "Documents forming the records of the Acts of foreign country",
+   "b": "Documents forming the records of Tribunal",
+   "c": "Documents forming the records of the Commonwealth",
+   "d": "Documents forming the records of will written by Governor of a State"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 26,
+  "stem": "Section 90 of the Indian Evidence Act creates presumption as to documents that are...........years old.",
+  "options": {
+   "a": "5",
+   "b": "30",
+   "c": "7",
+   "d": "12"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 27,
+  "stem": "How many minimum numbers of witnesses are required to proof any fact?",
+  "options": {
+   "a": "No particular number of witnesses is required for the proof of any fact",
+   "b": "3",
+   "c": "2",
+   "d": "4"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 28,
+  "stem": "From the following which is an exception to section 23 of the Evidence Act?",
+  "options": {
+   "a": "Section 126 of the Evidence Act",
+   "b": "Section 162 of the Evidence Act",
+   "c": "Section 125 of the Evidence Act",
+   "d": "Section 152 of the Evidence Act"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 29,
+  "stem": "Evidence given by a dumb witness in an open court is____________________",
+  "options": {
+   "a": "A documentary evidence",
+   "b": "An oral evidence",
+   "c": "Inadmissible",
+   "d": "Deemed to be no evidence"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 30,
+  "stem": "Presumption as to absence of consent in certain prosecutions of rape cases is raised by_________________",
+  "options": {
+   "a": "Section 114 of the Evidence Act",
+   "b": "Section 114B of the Evidence Act",
+   "c": "Section 376 of the IPC",
+   "d": "Section 114A of the Evidence Act"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 31,
+  "stem": "Which statement is incorrect?",
+  "options": {
+   "a": "In cross examination a witness may be asked questions which tend to discover what is his position in life",
+   "b": "In cross examination a witness may be asked questions which tend to test his veracity.",
+   "c": "Witnesses to character shall not be re- examined.",
+   "d": "In cross examination a witness may be asked questions which tend to discover who he is."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 32,
+  "stem": "Which of the following statement is correct with respect to an accomplice?",
+  "options": {
+   "a": "An accomplice shall not be a competent witness against an accused person",
+   "b": "An accomplice shall be a competent witness against an accused person",
+   "c": "No conviction shall be made based on the uncorroborated testimony of an accomplice",
+   "d": "An accomplice's testimony shall always be corroborated."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 33,
+  "stem": "Tenth schedule of the Constitution provides for:",
+  "options": {
+   "a": "Disqualification on grounds of defection",
+   "b": "Union list",
+   "c": "Administration of tribal areas",
+   "d": "Allocation of seats in council of states"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 34,
+  "stem": "Which article makes Hindi in Devnagari Script as the official language of the Union?",
+  "options": {
+   "a": "Article 342",
+   "b": "Article 343(1)",
+   "c": "Article 343(2)",
+   "d": "Article 343(3)"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 35,
+  "stem": "Article 243ZE of the Constitution of India provides for________________________",
+  "options": {
+   "a": "Municipalities",
+   "b": "District Planning Committee",
+   "c": "Metropolitan Planning Committee",
+   "d": "Finance Commission"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 36,
+  "stem": "The minimum number of judges required for the purpose of hearing any reference by President of India is",
+  "options": {
+   "a": "8",
+   "b": "5",
+   "c": "2",
+   "d": "15"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 37,
+  "stem": "The quorum to constitute a meeting of either House of Parliament is?",
+  "options": {
+   "a": "One-fifth of the total number of members of the House",
+   "b": "One-fourth of the total number of members of the House",
+   "c": "One-third of the total number of members of the House",
+   "d": "One-tenth of the total number of members of the House"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 38,
+  "stem": "Which statement is correct as to the President of India?",
+  "options": {
+   "a": "He can resign by writing under his hand addressed to the Vice President",
+   "b": "He can continue to hold office even after expiration of his term until his successor enters upon his office",
+   "c": "He can resign by writing under his hand addressed to the Vice President and can continue to hold office even after expiration of his term until his successor enters upon his office",
+   "d": "He shall not be impeached"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 39,
+  "stem": "Which Amendment Act to the Constitution inserted fundamental duties to the Constitution?",
+  "options": {
+   "a": "42nd",
+   "b": "48th",
+   "c": "72nd",
+   "d": "24th"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 40,
+  "stem": "The Constitution of India deals with provisions for maternity relief under:",
+  "options": {
+   "a": "Article 40",
+   "b": "Article 43",
+   "c": "Article 42",
+   "d": "Article 41"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 41,
+  "stem": "Section 85 of CrCP does not cover with respect to attached property:",
+  "options": {
+   "a": "Release",
+   "b": "Sale",
+   "c": "Restoration",
+   "d": "Resale"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 42,
+  "stem": "Under Section 142 of CrPC a Magistrate is empowered to issue:",
+  "options": {
+   "a": "Injunction pending inquiry",
+   "b": "Show cause notice",
+   "c": "Notice of forfeiture of property",
+   "d": "Order for local inspection"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 43,
+  "stem": "When the Magistrate may, in his discretion, discharge the accused?",
+  "options": {
+   "a": "At any time before the charge has been framed and the complainant is absent on any day fixed for the hearing of the case",
+   "b": "Offence is lawfully compounded or is not a cognizable offence",
+   "c": "Both at any time before the charge has been framed and the - complainant is absent on any day fixed for the hearing of the case and offence is lawfully compounded or is not a cognizable offence",
+   "d": "At any time after the charge has been framed with respect to cognizable and compoundable offence."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 44,
+  "stem": "Which of the following may not be a particular in record in summary trials as per section 263?",
+  "options": {
+   "a": "Parentage of the accused",
+   "b": "Parentage of the complainant",
+   "c": "The finding",
+   "d": "The date on which proceedings terminated:"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 45,
+  "stem": "Which section of CrPC provides protection against double jeopardy or autrefois convict?",
+  "options": {
+   "a": "Section 400",
+   "b": "Section 403",
+   "c": "Section 300",
+   "d": "Section 301"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 46,
+  "stem": "A Court, when it has signed its judgment or final order disposing of a case, may................",
+  "options": {
+   "a": "Correct a clerical or arithmetical error",
+   "b": "Alter findings of law",
+   "c": "Review findings of fact",
+   "d": "Alter or review ratio"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 47,
+  "stem": "Which of the following conviction is appealable?",
+  "options": {
+   "a": "Conviction by a High Court in a case wherein accused pleaded guilty",
+   "b": "Conviction in petty cases by High Court with a sentence of 4 months imprisonment",
+   "c": "Conviction in petty cases by court of Session with a sentence of 4 months imprisonment",
+   "d": "Conviction in petty cases passed by a Magistrate of the first class only with a fine of one hundred rupees"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 48,
+  "stem": "Judges in Court of Session are appointed by:",
+  "options": {
+   "a": "District Judge",
+   "b": "Law Minister",
+   "c": "Supreme Court",
+   "d": "High Court"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 49,
+  "stem": "Police may not arrest without warrant any person:",
+  "options": {
+   "a": "Who has in his possession with lawful excuse any implement of house-breaking",
+   "b": "Who has been proclaimed as an offender by order of the State Government",
+   "c": "Who obstructs a police officer while in the execution of his duty",
+   "d": "Who is reasonably suspected of being a deserter from any of the Armed Forces of the Union"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 50,
+  "stem": "A warrant-case means:",
+  "options": {
+   "a": "A case relating to an offence punishable with death, imprisonment for life or imprisonment for a term exceeding six months",
+   "b": "A case relating to an offence punishable with death, imprisonment for life or imprisonment for a term exceeding three years",
+   "c": "A case relating to an offence punishable with death, imprisonment for life or imprisonment for a term exceeding five years",
+   "d": "A case relating to an offence punishable with death, imprisonment for life or imprisonment for a term exceeding two years"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 51,
+  "stem": "According to section 7 of the Court Fees Act, in suits for maintenance and annuities or other sums payable periodically according to the value of the subject-matter of the suit; such value shall be deemed to be____________ the amount claimed to be payable for one year.",
+  "options": {
+   "a": "Ten times",
+   "b": "Four times",
+   "c": "Five times",
+   "d": "Three times"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 52,
+  "stem": "Section 17 of the Court Fees Act deals with:",
+  "options": {
+   "a": "Suit for easements",
+   "b": "Multifarious suits",
+   "c": "Declaratory decree suits",
+   "d": "Suit for annuities"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 53,
+  "stem": "Which is not an exempted document under section 19 of the Court Fees Act?",
+  "options": {
+   "a": "Probate of a will",
+   "b": "Power-of-attorney to institute or defend a suit when executed by a member of any of the Armed Forces of the Union",
+   "c": "Written statements called for by the Court after the first hearing of a suit",
+   "d": "Memorandum of appeal"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 54,
+  "stem": "The Court Fees Act, 1870 was enforced on:",
+  "options": {
+   "a": "April 11, 1870",
+   "b": "March 11, 1870",
+   "c": "April 1, 1870",
+   "d": "March 1, 1870"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 55,
+  "stem": "Which section requires showing/exposing the process fees chargeable for service and execution in English and Vernacular languages in a conspicuous part of each Court?",
+  "options": {
+   "a": "Section 20 of the Court Fees Act 1870",
+   "b": "Section 22 of the Court Fees Act 1870",
+   "c": "Section 21A of the Court Fees Act 1870",
+   "d": "Section 21 of the Court Fees Act 1870"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 56,
+  "stem": "Where an application for a review of judgment is admitted and on the rehearing, the Court reverses its former decision on the ground of mistake in law the applicant shall be entitled to get certificate from the Court authorizing him to receive back from the_______________ so much of the fee paid on the application as exceeds the fee payable on any other application to such Court under the second Schedule to Court Fees Act, No. 1, clauses (b) or (d).",
+  "options": {
+   "a": "Collector",
+   "b": "Treasury",
+   "c": "Court clerk",
+   "d": "Registrar"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 57,
+  "stem": "In determining the amount of any compensation awarded under section 21 of the Specific Relief Act, the court shall be guided by the principles specified in section______________ of the Indian Contract Act, 1872",
+  "options": {
+   "a": "70",
+   "b": "73",
+   "c": "72",
+   "d": "71"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 58,
+  "stem": "Section 12 of the Specific Relief Act deals with:",
+  "options": {
+   "a": "Rectification of instrument",
+   "b": "Personal bars to relief",
+   "c": "Specific performance of part of contract",
+   "d": "Cancellation of instruments"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 59,
+  "stem": "Rescission may not be adjudged by the court where:",
+  "options": {
+   "a": "The contract is voidable or terminable by the plaintiff",
+   "b": "The contract is unlawful for causes not apparent on its face and the defendant is more to blame than the plaintiff",
+   "c": "Any person interested in a contract may sue to have it rescinded",
+   "d": "Where the plaintiff has expressly or impliedly ratified the contract"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 60,
+  "stem": "Specific relief is granted for enforcing:",
+  "options": {
+   "a": "Individual civil rights",
+   "b": "Penal laws",
+   "c": "Both individual civil rights and penal laws",
+   "d": "Personal criminal liability"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 61,
+  "stem": "Under section 7 of the Specific Relief Act, a person entitled to the possession of specific movable property may recover it in the manner, provided by which legislation:",
+  "options": {
+   "a": "The Limitation Act",
+   "b": "The Evidence Act",
+   "c": "The Code of Civil Procedure",
+   "d": "The Transfer of Property Act"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 62,
+  "stem": "Which of the following is a contract that cannot be specifically enforceable?",
+  "options": {
+   "a": "A contract which is in its nature determinable",
+   "b": "A contract which is so dependent on the personal qualifications",
+   "c": "Botha contract which is in its nature determinable and also dependent on the personal qualifications.",
+   "d": "Where the suit is for the purchase of a share of a partner in a firm"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 63,
+  "stem": "Which of the following statement is correct?",
+  "options": {
+   "a": "An easement can be transferred apart from the dominant heritage",
+   "b": "A mere right to sue cannot be transferred",
+   "c": "A right to future maintenance can be transferred",
+   "d": "The salary of a public officer after it has become payable can be transferred"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 64,
+  "stem": "Under section 9 of the Transfer of Property Act, transfer of property with a condition restraining alienation is:",
+  "options": {
+   "a": "Void",
+   "b": "Voidable",
+   "c": "Illegal",
+   "d": "Partially legal"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 65,
+  "stem": "Which section creates exception to the restrictions in sections 14, 16 and 17 of the Transfer of Property Act?",
+  "options": {
+   "a": "15",
+   "b": "19",
+   "c": "I7A",
+   "d": "18"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 66,
+  "stem": "Section 54 of the Transfer of Property Act deals with:",
+  "options": {
+   "a": "Sale",
+   "b": "Discharge of encumbrances",
+   "c": "Marshalling by subsequent purchaser",
+   "d": "Mortgage"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 67,
+  "stem": "A Mortgages a certain plot of building land to B and afterwards erects a house on the plot. For the purposes of his security, B is entitled to:",
+  "options": {
+   "a": "The house as well as the plot",
+   "b": "Only the house",
+   "c": "Only the plot",
+   "d": "Neither the plot nor the house"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 68,
+  "stem": "From the following who cannot sue for redemption of the mortgaged property:",
+  "options": {
+   "a": "The mortgager",
+   "b": "The mortgagee",
+   "c": "Surety for the payment of the mortgage-debt",
+   "d": "Creditor of the mortgagor who has in a suit for the administration of his estate obtained a decree for sale of the mortgaged property"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 69,
+  "stem": "A, the lessor, gives B, the lessee, notice to quit the property leased. The notice expires, and B remains in possession. A gives to B as lessee a second notice to quit. Then.",
+  "options": {
+   "a": "Both the notices will be effective",
+   "b": "The second notice is ineffective",
+   "c": "Only the first notice will be effective",
+   "d": "The first notice is waived"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 70,
+  "stem": "Which section in the Transfer of Property Act deals with Universal donee?",
+  "options": {
+   "a": "Section 127",
+   "b": "Section 128",
+   "c": "Section 129",
+   "d": "Section 130"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 71,
+  "stem": "As per section 2(c) of the Limitation Act a bill of exchange includes _______________",
+  "options": {
+   "a": "Promissory note and bond",
+   "b": "Promissory note",
+   "c": "A hundi and a cheque",
+   "d": "Bond"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 72,
+  "stem": "Under section 6 of the Limitation Act, a minor includes a child:",
+  "options": {
+   "a": "Below the age of 15",
+   "b": "Below the age of 18",
+   "c": "Below the age of 14",
+   "d": "In the womb"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 73,
+  "stem": "In computing the period of limitation for any suit, the day from which such period is to be reckoned, shall be:",
+  "options": {
+   "a": "Excluded",
+   "b": "Included",
+   "c": "Either be included or excluded as per the discretion of the court",
+   "d": "Either be included or excluded as per the option of the party"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 74,
+  "stem": "For the price of work done by the plaintiff for the defendant at his request, where no time has been fixed for payment, the period of limitation is:",
+  "options": {
+   "a": "One year",
+   "b": "Two years",
+   "c": "Three years",
+   "d": "Five years"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 75,
+  "stem": "By a landlord to recover possession from a tenant, the period of limitation is:",
+  "options": {
+   "a": "One year",
+   "b": "Two years",
+   "c": "Three years",
+   "d": "Twelve years"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 76,
+  "stem": "The limitation period to restrain waste begins from:",
+  "options": {
+   "a": "When the waste begins",
+   "b": "When the knowledge of waste comes to the knowledge of the petitioner",
+   "c": "No limitation is provided in the Act",
+   "d": "From the beginning of the calendar year"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 77,
+  "stem": "Which of the following is exempted from the purview of Registration Act?\n(1) Document issued by any officer engaged in making a settlement of land-revenue, and which form part of the records of settlement\n(2) Documents which, under any law for the time being in force, are filed periodically in any revenue-office by patwaris\n(3) Leases of immovable property from year to year",
+  "options": {
+   "a": "Only (1)",
+   "b": "Only (2)",
+   "c": "Only (3)",
+   "d": "Both (1) and (2)"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 78,
+  "stem": "For which of the following registration is compulsory under the Registration, Act?",
+  "options": {
+   "a": "Non-testamentary instruments which acknowledge the receipt or payment of any consideration on account of the creation, declaration, assignment, limitation or extinction of any such right, title or interest",
+   "b": "Grant of immovable property by government",
+   "c": "Order granting a loan or instrument of collateral security granted under the Land Improvement Act, 1871",
+   "d": "Certificate of sale granted to the purchaser of any property sold by public auction by a civil or revenue-officer"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 79,
+  "stem": "For which of the following document registration is optional?\n(1) Instruments acknowledging the receipt or payment of any consideration on account of the creation, declaration, assignment, limitation or extinction of any such right, title or interest\n(2) Leases of immovable property for any term not exceeding or year\n(3) Sanads, inam, title-deeds and other documents purporting to be or to evidence grants or assignments by government of land or of any interest in land:",
+  "options": {
+   "a": "Only (1)",
+   "b": "Only (2)",
+   "c": "Both (1) and (2)",
+   "d": "Only (3)"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 80,
+  "stem": "As per section 23 of the Registration Act, wherever exemption is not applicable documents must be presented for registration to the proper officer within______________ From the date of its execution.",
+  "options": {
+   "a": "One year",
+   "b": "Three months",
+   "c": "Forty five days",
+   "d": "Four months"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 81,
+  "stem": "Under section 11 of the Negotiable Instruments Act, a promissory note, bill of exchange or cheque drawn or made in India, and made payable in, or drawn upon any person resident in India is_______________",
+  "options": {
+   "a": "Inland instrument",
+   "b": "Foreign instrument",
+   "c": "Negotiable instrument",
+   "d": "Endorsement"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 82,
+  "stem": "If the Endorser signs his name and adds a direction to pay the amount mentioned in the instrument to a specified person, the endorsement is said to be:",
+  "options": {
+   "a": "Endorsement in blank",
+   "b": "Endorsement in full",
+   "c": "Endorsement in part",
+   "d": "Endorsement in specific"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 83,
+  "stem": "Every promissory note or bill of exchange which is not expressed to be payable on demand, at sight or on presentment is at maturity on the _______________ day after the day on which it is expressed to be payable.",
+  "options": {
+   "a": "5th",
+   "b": "15th",
+   "c": "30th",
+   "d": "3rd"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 84,
+  "stem": "As per the provisions of section 26 of the Negotiable Instruments Act:",
+  "options": {
+   "a": "A minor may draw instrument so as to bind all parties including himself",
+   "b": "A minor shall not draw instrument so as to bind any party",
+   "c": "A minor may draw instrument so as to bind all parties except himself",
+   "d": "A minor shall not indorse instruments"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 85,
+  "stem": "In the case of a promissory note which is not negotiable:",
+  "options": {
+   "a": "Notice of dishonor is compulsory",
+   "b": "No notice of dishonor is necessary",
+   "c": "Negotiable Instrument Act is silent on this aspect",
+   "d": "Endorsement is necessary"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 86,
+  "stem": "Section 100 of Negotiable Instruments Act deals with:",
+  "options": {
+   "a": "Protest",
+   "b": "Noting",
+   "c": "Notice",
+   "d": "Charge"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 87,
+  "stem": "What is the retirement age (in years) of a High Court Judge?",
+  "options": {
+   "a": "60",
+   "b": "62",
+   "c": "58",
+   "d": "65"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 88,
+  "stem": "'Evidence' under Indian Evidence Act means:",
+  "options": {
+   "a": "Ocular evidence based on documents only",
+   "b": "Documentary evidence",
+   "c": "Ocular evidence",
+   "d": "Both Ocular and documentary evidence"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 89,
+  "stem": "________________ offences of same kind within 12 months can be charged together as per the provisions of CrPC",
+  "options": {
+   "a": "Three",
+   "b": "Two",
+   "c": "Five",
+   "d": "Four"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 90,
+  "stem": "Who is the present Comptroller and Auditor General of India?",
+  "options": {
+   "a": "Vinod Rai",
+   "b": "Raghuram Rajan",
+   "c": "Shashi Kant Sharma",
+   "d": "Nasim Zaidi"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 91,
+  "stem": "Under Section 9(2) of the Chhattisgarh Rent Control Act, 2011, all proceedings before the Rent Controller shall ordinarily conclude within _________________ from the date of first appearance of the respondent in response to the summons issued for his appearance in the case.",
+  "options": {
+   "a": "Five months",
+   "b": "Four months",
+   "c": "Eleven months",
+   "d": "Six months"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 92,
+  "stem": "Schedule 4 of the Chhattisgarh Rent Control Act, 2011 provides for:",
+  "options": {
+   "a": "Tenant's Rights",
+   "b": "Tenant's obligations",
+   "c": "Landlord's obligations",
+   "d": "Landlord's Rights"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 93,
+  "stem": "Under Section 10 of the Chhattisgarh Rent Control Act, 2011 the Rent Control Tribunal has no power to:",
+  "options": {
+   "a": "Grant adjournment without written application",
+   "b": "Review its decision",
+   "c": "Bring legal representatives on record",
+   "d": "Examine any person on oath"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 94,
+  "stem": "An Appeal from the order of Rent Controller under the Chhattisgarh Rent Control Act, 2011 lies with:",
+  "options": {
+   "a": "District Court",
+   "b": "Rent Control Tribunal",
+   "c": "High Court",
+   "d": "Supreme Court"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 95,
+  "stem": "As per section 6 of the Chhattisgarh Excise Act, 1915, nothing in the Chhattisgarh Excise Act, 1915 shall affect the provisions of certain Acts. Which Act is not included under the said provision of section 6?",
+  "options": {
+   "a": "The Narcotic Drugs and Psychotropic Substances Act, 1985",
+   "b": "The Sea Customs Act, 1878",
+   "c": "The Indian Traffic Act, 1894",
+   "d": "Cantonment Act, 1910"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 96,
+  "stem": "Under Section 7A of the Chhattisgarh Excise Act, 1915, the State Government is empowered to establish which authority for investigating into any case of alleged or suspected evasion of excise revenue?",
+  "options": {
+   "a": "Excise Commissioner",
+   "b": "Chief revenue authority",
+   "c": "Flying squads",
+   "d": "Excise collector"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 97,
+  "stem": "Whoever assaults or obstructs any excise officer exercising powers under the Chhattisgarh Excise Act, 1915 is liable to be punished with imprisonment which may extend to _______________ or with fine which may extend to two thousand rupees.",
+  "options": {
+   "a": "Three years",
+   "b": "Five years",
+   "c": "Seven years",
+   "d": "Two years"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 98,
+  "stem": "Which of the following power is not vested with the appellate authority under section 49(3) of Chhattisgarh Land Revenue Code?",
+  "options": {
+   "a": "Power to vary the order appealed against",
+   "b": "Power to remand the case for disposal by Revenue Officer subordinate to it",
+   "c": "Power to reverse the order appealed against",
+   "d": "Power to take additional evidence"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 99,
+  "stem": "Who is not a revenue officer under Chhattisgarh Land Revenue Code?",
+  "options": {
+   "a": "Settlement Officer",
+   "b": "Superintendents of Land Records",
+   "c": "Naib Tahsildars",
+   "d": "Panchayat Secretary"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 100,
+  "stem": "No appeal shall lie, under the provisions of Chhattisgarh Land Revenue Code, to the Board, after the expiration of _______________ days from the date of the order to which objection are made.",
+  "options": {
+   "a": "60",
+   "b": "30",
+   "c": "45",
+   "d": "90"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 10
+ }
+]

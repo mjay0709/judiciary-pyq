@@ -1,0 +1,652 @@
+[
+ {
+  "qno": 1,
+  "stem": "Which of the following is not a suit of civil nature?",
+  "options": {
+   "a": "Suit in which the right to property is contested.",
+   "b": "Suit in which the right office is contested.",
+   "c": "Suit relating to taking out of a religious procession.",
+   "d": "Suit against expulsion from Caste."
+  },
+  "ans": null,
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 2,
+  "stem": "Choose the correct alternative from the Assertions (A) and Reasons (R).\nAssertion (A): A suit may be barred from the cognizance of the Civil Court on the grounds of Public Policy.\nReason (R): A court should not countenance matters injurious to and against the public weal.",
+  "options": {
+   "a": "Both A and R are true, and R is the correct explanation of A.",
+   "b": "Both A and R are true, but R does not explain A correctly.",
+   "c": "A is true, but R is false.",
+   "d": "If both A and R are false."
+  },
+  "ans": null,
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 3,
+  "stem": "Which of the following situations is covered under the principle of constructive resjudicata?",
+  "options": {
+   "a": "Section 11 Explanation II",
+   "b": "Section 11 Explanation III",
+   "c": "Section 11 Explanation IV",
+   "d": "Section 11 Explanation V"
+  },
+  "ans": null,
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 4,
+  "stem": "Choose the correct alternative for the Assertions (A) and Reasons (R).\nAssertion (A): Civil Court's jurisdiction should be readily inferred unless expressly provided under any statute.\nReason (R): There is no presumption in favour of the court's jurisdiction.",
+  "options": {
+   "a": "Both A and R are true, and R is the correct explanation of A.",
+   "b": "Both A and R are true, but R does not explain A correctly.",
+   "c": "A is true, but R is false.",
+   "d": "If both A and R are false."
+  },
+  "ans": null,
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 5,
+  "stem": "Plaintiff 'P' presents his plaint in the court of original jurisdiction against Defendant 'D'. The defendant resists the plaint claiming that 'the matter in issue is also directly and substantially in issue in a previously instituted suit between the same parties' in the United Kingdom. After hearing the parties on 'res-sub judice', the court exercised the power contained in Section 151 and stays the proceedings. Choose the correct response with respect to Section 10 of the Code of Civil Procedure, 1908.",
+  "options": {
+   "a": "The order is illegal as it violates the power contained under Section 10.",
+   "b": "The order is illegal as Section 10 prohibits the institution of suits and the trial.",
+   "c": "Suit pending in foreign jurisdiction can't be considered in India.",
+   "d": "The order is legal, as the court can stay a suit in the interest of justice"
+  },
+  "ans": null,
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 6,
+  "stem": "In which of the following cases a foreign judgment will not be conclusive?",
+  "options": {
+   "a": "where it has not been given on the merits of the case.",
+   "b": "where the proceedings in which the judgment was obtained are opposed to natural justice.",
+   "c": "where it has been obtained by fraud.",
+   "d": "All the above."
+  },
+  "ans": null,
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 7,
+  "stem": "Choose the correct response: No objections as to the competence of a Court with reference to the pecuniary limits of its jurisdiction shall be allowed by any Appellate or Revisional Court unless-\nI. Such objection was taken in the Court of the first instance, and at the earliest possible opportunity.\nII. Such an objection was taken at or before the settlement of issues.\nIII. There has been a consequent failure of justice.",
+  "options": {
+   "a": "Only I & III are required.",
+   "b": "Only II & III are required.",
+   "c": "Only I & II are required.",
+   "d": "All three conditions must co-exist."
+  },
+  "ans": null,
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 8,
+  "stem": "Where the former suit was dismissed because of ______________, the principle of res judicata will apply.",
+  "options": {
+   "a": "Want of jurisdiction",
+   "b": "Non joinder of parties",
+   "c": "Misjoinder of parties",
+   "d": "Relief claimed but not granted."
+  },
+  "ans": null,
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 9,
+  "stem": "Where the appellant has withdrawn the appeal filed against a decree passed ex parte, his application under Order 9 Rule 13 shall be-",
+  "options": {
+   "a": "Rejected",
+   "b": "Returned",
+   "c": "Maintainable",
+   "d": "None of the above"
+  },
+  "ans": null,
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 10,
+  "stem": "Which of the following provisions of the Code of Civil Procedure, 1908 deals with 'Interpleader Suit'?",
+  "options": {
+   "a": "Order XXVI",
+   "b": "Order XXVII",
+   "c": "Order XXXIII",
+   "d": "Order XXXV"
+  },
+  "ans": null,
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 11,
+  "stem": "A document shall be deemed to be admitted where-",
+  "options": {
+   "a": "a party is called upon to admit, fails to deny specifically or by necessary implication.",
+   "b": "a party is called upon to admit, fails to deny in the pleading.",
+   "c": "fails to deny in reply to the notice to admit documents.",
+   "d": "All the above"
+  },
+  "ans": null,
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 12,
+  "stem": "With respect to abatement of suits under the Code of Civil Procedure, 1908, which of the following is incorrect?",
+  "options": {
+   "a": "No abatement by party's death if the right to sue survives.",
+   "b": "In case of more than one plaintiff or defendant is there, the death of one plaintiff or defendant will not result in abatement of the suit if the right to sue survives.",
+   "c": "In case of death of the sole defendant, where the right to sue survives, the court shall allow a legal representative of said defendant to become party to the suit.",
+   "d": "The legal representation of the deceased defendant will not be allowed to file an additional written statement or statement of objections even though such statement/objections could have been raised by the deceased defendant."
+  },
+  "ans": null,
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 13,
+  "stem": "Which of the following are not entitled to exemption from personal appearance under the Code of Civil Procedure, 1908?",
+  "options": {
+   "a": "President of India",
+   "b": "Public Officer",
+   "c": "Women who, according to the customs and manners of the country, ought not to be compelled to appear in public.",
+   "d": "Member of Parliament"
+  },
+  "ans": null,
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 14,
+  "stem": "Which of the following is not correctly matched?",
+  "options": {
+   "a": "Order III: Recognised Agents and Pleaders",
+   "b": "Order X: Examination of parties by Court",
+   "c": "Order XIII: Admissions",
+   "d": "Order XV: Disposal of Suits at the First Hearing"
+  },
+  "ans": null,
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 15,
+  "stem": "Which of the following provisions of the Code of Civil Procedure, 1908, deals with the appointment of a receiver?",
+  "options": {
+   "a": "Order XX",
+   "b": "Order XL",
+   "c": "Order XV",
+   "d": "Order XVI"
+  },
+  "ans": null,
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 16,
+  "stem": "Choose the correct alternative for the Assertions (A) and Reasons (R).\nAssertion (A): Where a plaintiff omits to sue in respect of, or intentionally relinquishes, any portion of his claim, he shall not afterwards sue for the portion so omitted or relinquished.\nReason (R): Every litigation must reach its finality.",
+  "options": {
+   "a": "Both A and R are true, and R is the correct explanation of A.",
+   "b": "Both A and R are true, but R does not explain A correctly.",
+   "c": "A is true, but R is false.",
+   "d": "If both A and R are false."
+  },
+  "ans": null,
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 17,
+  "stem": "Which of the following provisions of the Code of Civil Procedure, 1908 deals with revision?",
+  "options": {
+   "a": "Section 112",
+   "b": "Section 113",
+   "c": "Section 114",
+   "d": "Section 115"
+  },
+  "ans": null,
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 18,
+  "stem": "Which of the following provisions deals with the inherent power of the Civil Court?",
+  "options": {
+   "a": "Section 141",
+   "b": "Section 151",
+   "c": "Section 153",
+   "d": "Section 114"
+  },
+  "ans": null,
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 19,
+  "stem": "Under Section 64 of the Code of Civil Procedure, 1908, a private alienation of property after attachment is-",
+  "options": {
+   "a": "Permissible",
+   "b": "Prohibited",
+   "c": "Void",
+   "d": "Voidable"
+  },
+  "ans": null,
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 20,
+  "stem": "Which of the following sections of the Code of Civil Procedure, 1908, makes it mandatory to serve notice in writing only?",
+  "options": {
+   "a": "Section 141",
+   "b": "Section 142",
+   "c": "Section 143",
+   "d": "Section 145"
+  },
+  "ans": null,
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 21,
+  "stem": "Order 32 of the Code of Civil Procedure deals with-",
+  "options": {
+   "a": "Suit by or against minor",
+   "b": "Suit by or against persons of unsound mind",
+   "c": "Both A & B",
+   "d": "A suit against the trustee and executors"
+  },
+  "ans": null,
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 22,
+  "stem": "In a suit for specific performance of a contract, the plaintiff has not claimed any compensation for its breach in addition to such specific performance. If, in any such suit, the court is of the opinion that specific performance ought to be granted, and to do justice, some compensation for breach of the contract should also be awarded to the plaintiff. Choose the most appropriate response from the below-",
+  "options": {
+   "a": "No compensation can be granted since no such claim is there from the plaintiff.",
+   "b": "Notwithstanding the claim, a court can grant compensation using inherent power.",
+   "c": "Plaintiff should be allowed to amend the plaint at the earliest and claim compensation.",
+   "d": "Plaintiff should be allowed to amend the plaint at any stage of proceedings and claim compensation."
+  },
+  "ans": null,
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 23,
+  "stem": "Under Section 20 of the Specific Relief Act, 1963, no substituted performance of the contract shall be undertaken unless the party who suffers due to the breach of contract has given a notice in writing, of not less than_______, to the party in breach calling upon him to perform the contract within such time as specified in the notice, and on his refusal or failure to do so, he may get the same performed by a third party or by his own agency.",
+  "options": {
+   "a": "15 days",
+   "b": "30 days",
+   "c": "45 days",
+   "d": "60 days"
+  },
+  "ans": null,
+  "section": "",
+  "page": 6
+ },
+ {
+  "qno": 24,
+  "stem": "In the case of substituted performance of the contract by a third party in accordance with the provisions of the Specific Relief Act, 1963, which of the following is incorrect?",
+  "options": {
+   "a": "After the substituted performance, a claim of specific performance is maintainable.",
+   "b": "After the substituted performance, a claim form compensation is not maintainable.",
+   "c": "A party who suffers the breach would not be entitled to recover the expenses and costs unless has got the contract performed through a third party or by his own agency.",
+   "d": "All the above are correct."
+  },
+  "ans": null,
+  "section": "",
+  "page": 6
+ },
+ {
+  "qno": 25,
+  "stem": "Under Section 6 of the Specific Relief Act, 1963, if any person is dispossessed without his consent of immovable property by the government in the exercise of law in force, he or any person through whom he has been in possession or any person claiming through him may, by suit, recover possession thereof. Such suit must be filed within-",
+  "options": {
+   "a": "One month from the date of dispossession",
+   "b": "Two months from the date of dispossession",
+   "c": "Six months from the date of dispossession",
+   "d": "No suit can lie under Section 6 against the government."
+  },
+  "ans": null,
+  "section": "",
+  "page": 6
+ },
+ {
+  "qno": 26,
+  "stem": "Which of the following is incorrect with respect to Section 34 of the Specific Relief Act, 1963?",
+  "options": {
+   "a": "Any person entitled to any legal character or to any right as to any property may institute a suit against any person denying his title to such character or right.",
+   "b": "The court may, in its discretion, make therein a declaration that he is so entitled.",
+   "c": "The plaintiff need not, in such a suit, ask for any further relief.",
+   "d": "The court shall make such declaration where the plaintiff, being able to seek further relief than a mere declaration of title, omits to do so."
+  },
+  "ans": null,
+  "section": "",
+  "page": 6
+ },
+ {
+  "qno": 27,
+  "stem": "Which of the following provisions of the Specific Relief Act, 1963, deals with perpetual injunction?",
+  "options": {
+   "a": "Section 36",
+   "b": "Section 38",
+   "c": "Section 40",
+   "d": "Section 41"
+  },
+  "ans": null,
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 28,
+  "stem": "In case where to Mr X applies for an injunction to prevent the breach of a contract, the performance of which would not be specifically enforced, the court-",
+  "options": {
+   "a": "may grant a temporary injunction.",
+   "b": "May grant a mandatory injunction.",
+   "c": "Shall have the discretion to grant an injunction in such matter.",
+   "d": "Shall refuse to grant an injunction in such matter. With respect to estoppel, which of the following is incorrect?"
+  },
+  "ans": null,
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 29,
+  "stem": "",
+  "options": {
+   "a": "Estoppel aims to prevent fraud and secure justice between the parties by promoting honesty and good faith.",
+   "b": "Estoppel is a rule of evidence.",
+   "c": "Estoppel is applicable against the statute.",
+   "d": "All are correct."
+  },
+  "ans": null,
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 30,
+  "stem": "With respect to Section 165 of the Evidence Act 1872, which of the following is incorrect?",
+  "options": {
+   "a": "The Judge may, to discover or to obtain proper proof of relevant facts, ask any question he pleases.",
+   "b": "Such questions may be asked to any witness or the parties about any fact.",
+   "c": "The questions asked must be relevant questions only.",
+   "d": "Neither the parties nor their agents shall be entitled to make any objection to any such question."
+  },
+  "ans": null,
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 31,
+  "stem": "Which of the following is incorrect with respect to Circumstantial Evidence Rule?",
+  "options": {
+   "a": "The circumstances from which an inference is sought to be drawn must be cogently and firmly established.",
+   "b": "Those circumstances should be of a definite tendency.",
+   "c": "The Circumstances must be unerringly pointing towards the guilt/innocence of the accused.",
+   "d": "The circumstances, taken cumulatively, should form a chain so complete that there is no escape from the conclusion that, within all human probability, the crime was committed by the accused and no one else"
+  },
+  "ans": null,
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 32,
+  "stem": "The defence counsel intends to cross-examine and contradict the person who lodged the First Information Report (FIR) before the police and who is called as a witness. The defence can do so-",
+  "options": {
+   "a": "Only after showing the contents of the FIR.",
+   "b": "Without showing the contents of the FIR.",
+   "c": "It's the judge's sole discretion to disclose the contents of the FIR.",
+   "d": "Oral narration of the contents are sufficient."
+  },
+  "ans": null,
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 33,
+  "stem": "Which of the following is not subject to the rule of relevancy?",
+  "options": {
+   "a": "Examination in-chief",
+   "b": "Cross-examination",
+   "c": "Re-examination",
+   "d": "Expert opinion"
+  },
+  "ans": null,
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 34,
+  "stem": "Which of the following is a leading case law on privileged communication between husband and wife?",
+  "options": {
+   "a": "Ram Bharose v. State of UP (1954)",
+   "b": "R K Jain v Union of India (1993)",
+   "c": "State of Maharashtra v CK Jain (1990)",
+   "d": "Bhuboni Sahu v Emperor (1949)"
+  },
+  "ans": null,
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 35,
+  "stem": "Which of the following is not relevant under Section 14 of the Indian Evidence Act, 1872?",
+  "options": {
+   "a": "Knowledge",
+   "b": "Ill-will",
+   "c": "Good-will",
+   "d": "Character"
+  },
+  "ans": null,
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 36,
+  "stem": "Which of the following is not covered as a relevant fact under Section 8 of the Evidence Act of 1872?",
+  "options": {
+   "a": "Motive",
+   "b": "Previous & Subsequent conduct",
+   "c": "Preparation",
+   "d": "Cause and effect"
+  },
+  "ans": null,
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 37,
+  "stem": "Which of the following provision of the Indian Evidence Act, 1872 would cover the Test identification Parade conducted by police?",
+  "options": {
+   "a": "Section 8",
+   "b": "Section 9",
+   "c": "Section 10",
+   "d": "Section 11"
+  },
+  "ans": null,
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 38,
+  "stem": "In which of the following case does the Supreme Court permit the recording of evidence through video conferencing?",
+  "options": {
+   "a": "State of Maharashtra v. Praful B",
+   "b": "State of UP v. RP Mittal (1992) Desai (2003)",
+   "c": "Umedbhai v. State of Gujarat",
+   "d": "Laxman Naik v State of Orissa (1978) (1995)"
+  },
+  "ans": null,
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 39,
+  "stem": "Accused X, after committing murder, comes to his wife and discloses to her about the said murder. This communication is-",
+  "options": {
+   "a": "Relevant and admissible",
+   "b": "Relevant but inadmissible",
+   "c": "Not relevant",
+   "d": "Hearsay"
+  },
+  "ans": null,
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 40,
+  "stem": "Husband and wife are competent witnesses against each other in-",
+  "options": {
+   "a": "Civil cases only",
+   "b": "Criminal cases only",
+   "c": "Civil and criminal both",
+   "d": "None of the above"
+  },
+  "ans": null,
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 41,
+  "stem": "Which of the following sections of the Evidence Act, 1872 propounds that 'admissions are not conclusive proof of the matters admitted'?",
+  "options": {
+   "a": "Section 30",
+   "b": "Section 31",
+   "c": "Section 33",
+   "d": "Section 34"
+  },
+  "ans": null,
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 42,
+  "stem": "Choose the correct alternative for the Assertions (A) and Reasons (R).\nAssertion (A): A lunatic is not incompetent to testify.\nReason (R): All persons are competent to testify unless prevented from understanding the questions or cannot give rational answers to questions due to tender years, extreme old age, disease etc.",
+  "options": {
+   "a": "Both A and R are true, and R is the correct explanation of A.",
+   "b": "Both A and R are true, but R does not explain A correctly.",
+   "c": "A is true, but R is false.",
+   "d": "If both A and R are false."
+  },
+  "ans": null,
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 43,
+  "stem": "A is on trial for the murder of C. There is evidence to show that C was murdered by A and B, and during the trial, B said--\"A and I murdered C\". This statement is-",
+  "options": {
+   "a": "Relevant and admissible against A only.",
+   "b": "Relevant and admissible against A&B both.",
+   "c": "Not relevant at all",
+   "d": "Inadmissible against both."
+  },
+  "ans": null,
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 44,
+  "stem": "When one fact is declared conclusive proof of another, which of the following is untrue?",
+  "options": {
+   "a": "It is a mandatory presumption.",
+   "b": "It is an irrebuttable presumption.",
+   "c": "The court may, at its discretion, allow evidence to refute the presumption.",
+   "d": "The court shall not allow evidence to be given to disprove the presumption."
+  },
+  "ans": null,
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 45,
+  "stem": "A document is transcribed from a copy of another document. After the transcribed copy is prepared, the same is compared with the copy of the original document. Under the Indian Evidence Act 1872 the transcription so prepared is-",
+  "options": {
+   "a": "Primary evidence",
+   "b": "Secondary evidence",
+   "c": "Neither primary nor secondary evidence",
+   "d": "Secondary Document"
+  },
+  "ans": null,
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 46,
+  "stem": "Which of the following provisions of the Evidence Act, 1872 incorporates the rule of res gestae?",
+  "options": {
+   "a": "Section 5",
+   "b": "Section 6",
+   "c": "Section 16",
+   "d": "Section 22"
+  },
+  "ans": null,
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 47,
+  "stem": "With respect to the burden of proof under Section 104 of the Indian Evidence Act, 1872, choose the correct response between the two statements given below- A: The prosecution wishes to prove a dying declaration by 'Y' B: The prosecution must prove Y's death.",
+  "options": {
+   "a": "A & B, both are correct",
+   "b": "A is correct, and B is incorrect.",
+   "c": "A is incorrect, and B is Correct",
+   "d": "A&B, both are incorrect"
+  },
+  "ans": null,
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 48,
+  "stem": "Save as otherwise provided by any other law for the time being in force, under the Himachal Pradesh Courts Act, 1976, the Court of the District Judge shall have jurisdiction in all original civil suits, the value of which does not exceed-",
+  "options": {
+   "a": "twenty lakhs rupees.",
+   "b": "thirty lakhs rupees.",
+   "c": "fifty lakhs rupees.",
+   "d": "one crore rupee"
+  },
+  "ans": null,
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 49,
+  "stem": "Under the Himachal Pradesh Courts Act, 1976 which of the following is being given power to confer the jurisdiction of Small Causes Court to the court of Civil Judge, for the trial of suits, cognizable by Small Causes Court, up to such value not exceeding two thousand rupees?",
+  "options": {
+   "a": "High Court of Himachal Pradesh",
+   "b": "District Court of relevant jurisdiction",
+   "c": "State Government",
+   "d": "Governor"
+  },
+  "ans": null,
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 50,
+  "stem": "With respect to the Indian Stamp (H.P. Amendment) Act, 1952, where, in the case of any sale, several instruments are employed for completing the transaction, choose the incorrect response given below-",
+  "options": {
+   "a": "The principal instrument only shall be chargeable with the duty prescribed in Schedule.",
+   "b": "The other instruments shall be chargeable with a duty of one rupee instead of the duty (if any) prescribed for it in that Schedule.",
+   "c": "The parties may determine for themselves which of the instruments shall be treated as the principal instrument.",
+   "d": "The duty chargeable on the principal instrument so determined shall be the highest duty which would be chargeable in respect of any of the said instruments employed."
+  },
+  "ans": null,
+  "section": "",
+  "page": 10
+ }
+]

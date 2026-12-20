@@ -1,0 +1,1004 @@
+[
+ {
+  "qno": 1,
+  "stem": "Non-Cognizable offence means an offence where:",
+  "options": {
+   "a": "Police officer can arrest without warrant",
+   "b": "Police officer cannot arrest without warrant",
+   "c": "Police officer can grant bail",
+   "d": "Only court can grant bail"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 2,
+  "stem": "Police officer can be appointed as Asst. Public Prosecutor, provided:",
+  "options": {
+   "a": "He is below the rank of Inspector",
+   "b": "He has taken part in investigation",
+   "c": "He is in the rank of Superintendent of Police",
+   "d": "He is not below the rank of Inspector and has not been part of investigation"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 3,
+  "stem": "The Bond under section 109 CrPC as security for good behavior from suspected person can be executed for a period not exceeding:",
+  "options": {
+   "a": "Six months",
+   "b": "Two years",
+   "c": "One year",
+   "d": "Three months"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 4,
+  "stem": "In which of the following cases have the Supreme Court recently directed to upload online copy of FIR within 24 hours of lodging?",
+  "options": {
+   "a": "D.K. Basu v. State of West Bengal",
+   "b": "Youth Bar Association of India v. Union of India",
+   "c": "Thakur Ram v. State of Bihar",
+   "d": "Gyan Singh v. State of Punjab"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 5,
+  "stem": "Provision for legal aid to accused are provided under which of the following sections of CrPC?",
+  "options": {
+   "a": "Section 304",
+   "b": "Section 420",
+   "c": "Section 306",
+   "d": "Section 300"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 6,
+  "stem": "Benefits of Plea Bargaining cannot be given to an accused, if he has committed offence where:",
+  "options": {
+   "a": "Punishment is below 7 years",
+   "b": "Offence relates to minor offences",
+   "c": "Offence relates to children below 14 years of age",
+   "d": "Offence relates to children above 14 years of age"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 7,
+  "stem": "In summary trial, maximum punishment up to...............can only be imposed.",
+  "options": {
+   "a": "One month",
+   "b": "One year",
+   "c": "Six months",
+   "d": "Three months"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 8,
+  "stem": "The Bar of taking cognizance after lapse of period of limitation as stated in Section 468(2) of CrPC does not apply if the offence is punishable with imprisonment for a term exceeding...............years.",
+  "options": {
+   "a": "2",
+   "b": "4",
+   "c": "3",
+   "d": "5"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 9,
+  "stem": "The Indian Penal Code was drafted by:",
+  "options": {
+   "a": "Second Law Commission of India",
+   "b": "First Law Commission of India",
+   "c": "Third Law Commission of India",
+   "d": "Lord Macaulay"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 10,
+  "stem": "Doctrine of mens rea is NOT attracted to which of the following categories of offences?",
+  "options": {
+   "a": "Relating to fraud",
+   "b": "Relating to bodily injury",
+   "c": "Relating to offence against state",
+   "d": "Strict liability"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 11,
+  "stem": "To which of the following is Indian Penal Code not applicable?",
+  "options": {
+   "a": "State of J&K",
+   "b": "A foreigner committing offence in India",
+   "c": "Offence committed on Indian Aircraft flying over territory of Japan",
+   "d": "A foreigner committing offence in territorial water of India"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 12,
+  "stem": "Nothing is an offence which is done by a child under __________________ years of age.",
+  "options": {
+   "a": "7",
+   "b": "8",
+   "c": "12",
+   "d": "10"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 13,
+  "stem": "'A' instigates 'B' to instigate 'C' to murder 'Z'. Accordingly 'B' instigated 'C' and 'C' committed murder of 'Z'. Who will be liable for Punishment?",
+  "options": {
+   "a": "Only 'C'",
+   "b": "Only 'B'",
+   "c": "Only 'C' and 'B'",
+   "d": "'A', 'B' and 'C'"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 14,
+  "stem": "A man is said to commit rape if he has sexual intercourse with a woman with or without her consent, if her age is below ____________ years of age.",
+  "options": {
+   "a": "16",
+   "b": "14",
+   "c": "15",
+   "d": "18"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 15,
+  "stem": "The Criminal Law (Amendment) Act, 2013 has added a new Section 376-D. What does it relate to?",
+  "options": {
+   "a": "Custodial Rape",
+   "b": "Gang Rape",
+   "c": "Rape by Public Servants",
+   "d": "Speedy Trial of Rape Offenders"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 16,
+  "stem": "In which of the following cases has the constitutional validity of Section 377 Indian Penal Code been upheld by Supreme Court?",
+  "options": {
+   "a": "Suresh Kumar Kaushal v. Naz Foundation",
+   "b": "Naz Foundation v. Govt. Of NCT Delhi",
+   "c": "Subramanium Swamy v. Union of India",
+   "d": "Shreya Singhal v. Union of India-"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 17,
+  "stem": "What does the recent Supreme Court judgment in Subramanium Swami v. Union of India relate to?",
+  "options": {
+   "a": "Right to die",
+   "b": "Upholding Section 499 and 500 (criminal defamation) IPC",
+   "c": "Upholding Section 388 IPC",
+   "d": "Contempt of Court"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 18,
+  "stem": "For committing offence of dacoity under Section 391 IPC, what is the minimum number of persons that are required?",
+  "options": {
+   "a": "3",
+   "b": "7",
+   "c": "5",
+   "d": "10"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 19,
+  "stem": "In which of the following are provisions relating to Injunction mentioned?",
+  "options": {
+   "a": "Section 95 read with Order XXXIX",
+   "b": "Section 30 read with Order XI",
+   "c": "Section 36 read with Order XXI",
+   "d": "Section 51 read with Order XXI"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 20,
+  "stem": "Which of the following properties are not liable to attachment in execution of decree?",
+  "options": {
+   "a": "Bank Notes and Cheques",
+   "b": "Promissory Notes",
+   "c": "Land",
+   "d": "Books of Accounts"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 21,
+  "stem": "'Garnishee' is a person who is:",
+  "options": {
+   "a": "Defaulter",
+   "b": "Decree holder",
+   "c": "Debtor of judgment debtor",
+   "d": "Foreigner"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 22,
+  "stem": "Interlocutory order are issued by civil court-",
+  "options": {
+   "a": "During pendency of civil proceedings",
+   "b": "To summon the person",
+   "c": "For execution of decree",
+   "d": "For attachment of property"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 23,
+  "stem": "What does Section 80 CPC deal with?",
+  "options": {
+   "a": "Foreign Judgment",
+   "b": "Injunction",
+   "c": "Requirement of notice for institution of suit against Government",
+   "d": "Award of cost"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 24,
+  "stem": "Under Civil Procedure Code (as amended in 1999), the number of adjournments are limited to:",
+  "options": {
+   "a": "2",
+   "b": "4",
+   "c": "5",
+   "d": "3"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 25,
+  "stem": "Which of the following is NOT a part of expression 'Decree' as defined under Section 2(2) of Civil Procedure Code?",
+  "options": {
+   "a": "Adjudication of civil court",
+   "b": "Conclusive determination of rights",
+   "c": "Any order of dismissal for defaults",
+   "d": "Formal expression of an adjudication"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 26,
+  "stem": "What do the provisions of Section 11 of Civil Procedure Code deal with?",
+  "options": {
+   "a": "Res judicata",
+   "b": "Res subjudice",
+   "c": "Garnishee Order",
+   "d": "Foreign Judgment"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 27,
+  "stem": "What does 'Pauper Suit' mean?",
+  "options": {
+   "a": "Suit by third party",
+   "b": "Suit by public servant",
+   "c": "Suit by indigent person",
+   "d": "Suit by legal representative"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 28,
+  "stem": "Provision for settlement of dispute outside court has been provided under Section __________________ of Civil Procedure Code.",
+  "options": {
+   "a": "91",
+   "b": "89",
+   "c": "51",
+   "d": "151"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 29,
+  "stem": "By whom can the transfer of suit or proceedings from one state to other state be ordered?",
+  "options": {
+   "a": "Central Government",
+   "b": "Supreme Court",
+   "c": "High Court",
+   "d": "Parliament"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 30,
+  "stem": "Second Appeal under section 100 of Civil Procedure Code lies before:",
+  "options": {
+   "a": "District Court",
+   "b": "High Court",
+   "c": "Supreme Court",
+   "d": "Special Court"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 31,
+  "stem": "The Goods and Service Tax has been introduced by ________________ Constitutional Amendment Act.",
+  "options": {
+   "a": "99th",
+   "b": "101st",
+   "c": "100th",
+   "d": "98th"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 32,
+  "stem": "Select the most appropriate: Article 14 of the Constitution of India provides all persons:",
+  "options": {
+   "a": "Equality before law",
+   "b": "Reservation",
+   "c": "Equality before law and equal protection of law",
+   "d": "Freedom of religion"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 33,
+  "stem": "The Right to education is provided in Article____________________ of the Constitution of India.",
+  "options": {
+   "a": "16",
+   "b": "21",
+   "c": "21A",
+   "d": "29"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 34,
+  "stem": "Which of the following statements is the most appropriate?",
+  "options": {
+   "a": "The President of India is bound by the advice of Council of Minister.",
+   "b": "The President of India is not bound by the advice of Council of Minister.",
+   "c": "The President of India may require Council of Ministers to reconsider advice.",
+   "d": "The President of India is bound to accept advice of Council of Minister, tendered after reconsideration."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 35,
+  "stem": "Ordinance promulgated by President under Article 123 of the Constitution of India shall cease to operate after............",
+  "options": {
+   "a": "3 months",
+   "b": "6 months",
+   "c": "6 weeks",
+   "d": "15 days"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 36,
+  "stem": "What is the Constitutional significance of Kesavananda Bharati's case for?",
+  "options": {
+   "a": "For propounding doctrine of Basic Structure",
+   "b": "For upholding reservation for OBC",
+   "c": "For propounding doctrine of Judicial Review",
+   "d": "For declaring National Judicial Appointment Commission as unconstitutional"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 37,
+  "stem": "The doctrine of 'Full Faith and Credit' is enshrined in Article ______________________ of the Constitution of India.",
+  "options": {
+   "a": "261",
+   "b": "368",
+   "c": "148",
+   "d": "256"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 38,
+  "stem": "The Chairman of Union Public Service Commission is appointed by:",
+  "options": {
+   "a": "Prime Minister",
+   "b": "President",
+   "c": "Speaker of Lok Sabha",
+   "d": "Committee of Prime Minister and Vice- President"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 39,
+  "stem": "The Chief Election Commissioner can be removed from his office:",
+  "options": {
+   "a": "By President of India.",
+   "b": "By Supreme Court of India.",
+   "c": "In manner and grounds as applicable for removal of judge of Supreme Court",
+   "d": "By Government order."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 40,
+  "stem": "Why is the writ of 'mandamus' issued?",
+  "options": {
+   "a": "To direct Public Authority to perform its public duty",
+   "b": "To Quash quasi-judicial proceedings",
+   "c": "To Quash illegal appointment in public office",
+   "d": "To prohibit a person from holding public office"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 41,
+  "stem": "The amendment in Constitution of India can be made under Article:",
+  "options": {
+   "a": "356.",
+   "b": "368",
+   "c": "309",
+   "d": "360"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 42,
+  "stem": "Which of the following jurisdictions is NOT exercised by high Courts?",
+  "options": {
+   "a": "Writ Jurisdiction",
+   "b": "Appellate Jurisdiction",
+   "c": "Original Jurisdiction",
+   "d": "Advisory Jurisdiction"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 43,
+  "stem": "Which Article of the Constitution of India states that: \"This constitution may be called the Constitution of India\"?",
+  "options": {
+   "a": "Article 1",
+   "b": "Article 12",
+   "c": "Article 393",
+   "d": "Article 4"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 44,
+  "stem": "Provision for Financial emergency are laid down in Article _______________ of the Constitution of India.",
+  "options": {
+   "a": "352",
+   "b": "356",
+   "c": "360",
+   "d": "368"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 45,
+  "stem": "Which of the following Article(s) cannot be suspended during proclamation of emergency under Article 352 of the Constitution of India?",
+  "options": {
+   "a": "Article 19",
+   "b": "Article 20 & 21",
+   "c": "Article 22",
+   "d": "Article 25"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 46,
+  "stem": "Provision for Administrative Tribunals was added in the Constitution of India by _______________ amendment.",
+  "options": {
+   "a": "42nd",
+   "b": "46th",
+   "c": "36th",
+   "d": "78th"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 47,
+  "stem": "Which of the following language is NOT a part of Eighth Schedule?",
+  "options": {
+   "a": "Nepali",
+   "b": "Sanskrit",
+   "c": "Maithili",
+   "d": "Rajasthani"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 48,
+  "stem": "According to Section 2(h) of the Indian Contract Act, a \"Contract\" is:",
+  "options": {
+   "a": "An agreement between two or more parties",
+   "b": "A promise to do something",
+   "c": "An acceptance of an order",
+   "d": "An agreement enforceable by law"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 49,
+  "stem": "In which of the following types of contract, consideration is not necessary?",
+  "options": {
+   "a": "Partnership",
+   "b": "Agency",
+   "c": "Pledge",
+   "d": "Bailment"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 50,
+  "stem": "'A', a businessman, leaves goods at 'B's house by mistake. 'B' treats the goods as his. Is 'B' liable to pay?",
+  "options": {
+   "a": "No, 'B' is not liable to pay.",
+   "b": "Yes, 'B' is liable to pay.",
+   "c": "'B' has an option to pay.",
+   "d": "'B' may partly pay."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 51,
+  "stem": "Contract of Insurance is contract of-",
+  "options": {
+   "a": "Guarantee",
+   "b": "Indemnity",
+   "c": "Bailment",
+   "d": "Quasi-contract"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 52,
+  "stem": "A person appointed by an agent under the authority of Principal is known as-",
+  "options": {
+   "a": "Sub Agent",
+   "b": "Substituted Agent",
+   "c": "Mercantile Agent",
+   "d": "Special Agent"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 53,
+  "stem": "Del credere agent is a kind of-",
+  "options": {
+   "a": "Substituted Agent",
+   "b": "Mercantile Agent",
+   "c": "Universal Agent",
+   "d": "Agent by necessity"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 54,
+  "stem": "A stipulation essential to main purpose of contract, the breach of which gives an aggrieved party right to repudiate the contract is known as-",
+  "options": {
+   "a": "Warranty",
+   "b": "Implied warranty",
+   "c": "Condition",
+   "d": "Contingent contract"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 55,
+  "stem": "A owes B Rs. 10,000. A pays to B, and B accepts Rs. 7000 in full Satisfaction of the claim. It amounts to-",
+  "options": {
+   "a": "Waiver",
+   "b": "Remission",
+   "c": "Alteration",
+   "d": "Novation"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 56,
+  "stem": "Amendment in Negotiable Instruments Act, 1881 made in 1988 has introduced an important provision relating to-",
+  "options": {
+   "a": "Easy negotiability",
+   "b": "Dishonor of cheque",
+   "c": "Bank draft",
+   "d": "Privileges of holder in due course"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 57,
+  "stem": "Which of the following is true about a 'Bank Draft'?",
+  "options": {
+   "a": "It is a promissory note.",
+   "b": "It is not a negotiable instrument.",
+   "c": "It is very much like a cheque.",
+   "d": "It is a bill of exchange."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 58,
+  "stem": "Which of the following is true about 'Inchoate Instrument'?",
+  "options": {
+   "a": "It is an ambiguous instrument",
+   "b": "It is an incomplete or blank negotiable instrument",
+   "c": "It is not a negotiable instrument",
+   "d": "It is a documentary bill"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 59,
+  "stem": "Before initiating criminal proceeding for dishonor of cheque, within how many days of receipt of information about dishonor should the payee of cheque issue a notice?",
+  "options": {
+   "a": "15 days",
+   "b": "30 days",
+   "c": "90 days",
+   "d": "No notice is required"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 60,
+  "stem": "Which of the following is NOT considered as evidence?",
+  "options": {
+   "a": "Affidavit",
+   "b": "State of witnesses",
+   "c": "Electronic record produced before court",
+   "d": "Document produced before court"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 61,
+  "stem": "Testimony of 'Hostile Witness' is to be:",
+  "options": {
+   "a": "Rejected outrightly",
+   "b": "Partially rejected",
+   "c": "Partially accepted",
+   "d": "Considered with caution and be corroborated"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 62,
+  "stem": "Which of the following is true about First Information Report (FIR)?",
+  "options": {
+   "a": "It is not a substantive evidence",
+   "b": "It is a primary evidence",
+   "c": "It is a documentary evidence",
+   "d": "It is an important secondary evidence"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 63,
+  "stem": "Admission is a-",
+  "options": {
+   "a": "Conclusive proof",
+   "b": "Estoppels",
+   "c": "Not a conclusive proof but may operate as estoppel",
+   "d": "A form of confession"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 64,
+  "stem": "In which of the following cases was video conferencing allowed?",
+  "options": {
+   "a": "Philip v. Chase",
+   "b": "Brown v. Board of Finance",
+   "c": "Rv. X Justice, Exparte",
+   "d": "Polanski v. Conde Nast Publication"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 65,
+  "stem": "In which of the following cases is the character of a person relevant?",
+  "options": {
+   "a": "Civil cases only",
+   "b": "Criminal cases only",
+   "c": "Writ petitions",
+   "d": "Civil and criminal cases"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 66,
+  "stem": "In which of the provisions of Evidence Act, special provision as to evidence relating to electronic record was added?",
+  "options": {
+   "a": "Section 65A & 65B",
+   "b": "Section 64",
+   "c": "Section 86",
+   "d": "Section 116"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 67,
+  "stem": "In election petition the burden of proof lies on:",
+  "options": {
+   "a": "The person who contested election",
+   "b": "The person who challenged election",
+   "c": "Election Commission",
+   "d": "Election agent"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 68,
+  "stem": "What does Section 113-B of Evidence Act deal with?",
+  "options": {
+   "a": "Oral evidence",
+   "b": "Abetment of suicide",
+   "c": "Dowry death",
+   "d": "Legitimacy of child"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 69,
+  "stem": "Select the most appropriate statement.",
+  "options": {
+   "a": "A child born during marriage is a conclusive proof of legitimacy.",
+   "b": "A child born during marriage may be presumed as legitimate child.",
+   "c": "A child born during marriage shall be considered as a conclusive proof of legitimacy unless rebutted.",
+   "d": "No presumption will be drawn about a child born during marriage."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 70,
+  "stem": "According to Transfer of Property Act, the term 'immovable property' does not include:",
+  "options": {
+   "a": "Land",
+   "b": "Mines",
+   "c": "Agricultural land",
+   "d": "Growing crops"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 71,
+  "stem": "Which of the following is NOT an actionable claim?",
+  "options": {
+   "a": "Lottery tickets",
+   "b": "Beneficial interest in movable property which is in possession of claimant",
+   "c": "Life insurance policy",
+   "d": "Claim for arrears of rent"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 72,
+  "stem": "Rule against perpetuity is applicable to:",
+  "options": {
+   "a": "Movable property only",
+   "b": "Immovable property only",
+   "c": "Both movable and immovable properties",
+   "d": "Transfer for benefit of public"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 73,
+  "stem": "What does Section 53A of the Transfer of Property Act deal with?",
+  "options": {
+   "a": "Lis pendens",
+   "b": "Part Performance",
+   "c": "Spes Succession",
+   "d": "Rights on unborn child"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 74,
+  "stem": "'A' in lieu-of debt from 'B' handovers the possession of his house to 'B' with a covenant to transfer of property in favor of 'B', but with provision for retransfer in cause of repayment of debt. This type of mortgage is known as:",
+  "options": {
+   "a": "Equitable mortgage",
+   "b": "English mortgage",
+   "c": "Usufructuary mortgage",
+   "d": "Mortgage by conditional sale"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 75,
+  "stem": "Which of the following mortgages can be made without writing?",
+  "options": {
+   "a": "Equitable mortgage",
+   "b": "English mortgage",
+   "c": "Simple mortgage",
+   "d": "Usufructuary mortgage"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 76,
+  "stem": "Transfer of right to enjoy an immovable property in consideration of price is known as:",
+  "options": {
+   "a": "Mortgage",
+   "b": "Actionable claim",
+   "c": "Lease",
+   "d": "License"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 77,
+  "stem": "Transfer of property is NOT applicable to:",
+  "options": {
+   "a": "Gifts of movable property",
+   "b": "Exchange",
+   "c": "Lease",
+   "d": "Sale of goods"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 8,
+  "tail": "78. A transfer of property by ostensible owner for consideration: (a) Shall be void (b) Shall be valid (c) Shall not be voidable provided the transferee acted in good faith (d) Shall be voidable Ans. c 79. 'Chance of an heir-apparent succeeding to an estate cannot be transferred'. Which provision of Transfer of Property Act states this? (a) Section 10   (b) Section 6 (c) Section 16   (d) Section 4"
+ }
+]

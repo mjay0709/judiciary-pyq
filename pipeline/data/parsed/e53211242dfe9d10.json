@@ -1,0 +1,1627 @@
+[
+ {
+  "qno": 1,
+  "stem": "Under Cr.P.C. the period of limitation for taking cognizance of an offence shall be three years",
+  "options": {
+   "a": "If the offence is punishable with imprisonment for a term exceeding one year but not exceeding three years",
+   "b": "If the offence is punishable with imprisonment for a term exceeding one year but not exceeding seven years",
+   "c": "If the offence is punishable with imprisonment for a term exceeding one year but not exceeding ten years",
+   "d": "If the offence is punishable with imprisonment for a term exceeding one year but not exceeding five years"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 2,
+  "stem": "The contents of documents:",
+  "options": {
+   "a": "may only be proved by primary evidence",
+   "b": "may only be proved by secondary evidence",
+   "c": "may be proved either by primary or by secondary evidence",
+   "d": "shall be proved either by primary or by secondary evidence"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 3,
+  "stem": "The following documents are public documents:",
+  "options": {
+   "a": "Documents forming the acts, or records of the acts of the sovereign authority, of official bodies and tribunals, and of public officers, legislative, judicial and executive, of any part of India or of the Commonwealth, or of a foreign country",
+   "b": "Public records kept (in any State) of private documents",
+   "c": "Both (a) and (b)",
+   "d": "Only documents maintained by legislative, judiciary and executive in India"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 4,
+  "stem": "When the question is whether a man is alive or dead, and it is shown that he was alive within thirty years, the burden of proving that he is dead",
+  "options": {
+   "a": "is on a person who affirms it",
+   "b": "is on a person who denies it",
+   "c": "is on spouse of the dead person",
+   "d": "is on first blood relative of the dead person"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 5,
+  "stem": "Which of the following is not included in the expression 'court under the Indian Evidence Act?",
+  "options": {
+   "a": "All judges",
+   "b": "All persons legally authorized to take evidence",
+   "c": "All magistrates",
+   "d": "Arbitrator"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 6,
+  "stem": "Restitution of conjugal rights can be claimed",
+  "options": {
+   "a": "When there is a withdrawal from the society by one spouse from the other spouse with or without any excuse",
+   "b": "Only when the withdrawal from society is with a valid excuse",
+   "c": "Only when the withdrawal from society is without a valid excuse",
+   "d": "Only when the withdrawal from society is with a wrong motive"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 7,
+  "stem": "On the ground of inability to produce a progeny a marriage can be",
+  "options": {
+   "a": "void",
+   "b": "voidable",
+   "c": "both (a) and (b)",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 8,
+  "stem": "If two persons are related to each other by blood or adoption not wholly through males, they are called",
+  "options": {
+   "a": "blood relations",
+   "b": "agnates",
+   "c": "cognates",
+   "d": "cousins"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 9,
+  "stem": "Under the Hindu Adoption and Maintenance Act, 1956, a Hindu male can adopt a child without the consent of his wife provided,",
+  "options": {
+   "a": "the wife is not interested in the adoption",
+   "b": "the wife is living in a foreign country",
+   "c": "he has more than one wife",
+   "d": "the wife has ceased to be a Hindu"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 10,
+  "stem": "Choose the wrong statement",
+  "options": {
+   "a": "A Hindu who has a Hindu son cannot adopt a son",
+   "b": "A Hindu who has a Hindu grandson cannot adopt a son",
+   "c": "A Hindu who has a Hindu great grandson cannot adopt a son",
+   "d": "A Hindu who has a Hindu daughter cannot adopt a son"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 11,
+  "stem": "Where by a contract of sale, the seller purports to effect a present sale of future goods, the contract operates as:",
+  "options": {
+   "a": "Sale",
+   "b": "An agreement to sell the goods",
+   "c": "A sale or an agreement to sell the goods, depending upon the facts and circumstances of the case",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 12,
+  "stem": "The unpaid seller's right of lien terminates:",
+  "options": {
+   "a": "When he delivers the goods to a carrier or other bailee for the purpose of transmission to the buyer without reserving the right of disposal of the goods",
+   "b": "When the buyer or his agent lawfully obtains possession of the goods.",
+   "c": "Both (a) and (b)",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 2
+ },
+ {
+  "qno": 13,
+  "stem": "There are exceptions to the rule that a seller of goods cannot give to the buyer a better title than he himself has over them. Which among the following is a wrong exception?",
+  "options": {
+   "a": "Sale by Mercantile Agent",
+   "b": "Sale by one of the joint owners",
+   "c": "Sale by seller in possession after sale",
+   "d": "Sale without the consent or authority of owner"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 14,
+  "stem": "Which provision of the Limitation Act provides that an appeal from an order can be filed in a High Court within 90 days and in another court within 30 days?",
+  "options": {
+   "a": "Article 102",
+   "b": "Article 133",
+   "c": "Article 116",
+   "d": "Article 109"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 15,
+  "stem": "Which of the following is not covered under Section 6 of the Limitation Act, 1963?",
+  "options": {
+   "a": "Insane",
+   "b": "Insolvent",
+   "c": "Idiot",
+   "d": "Minor"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 16,
+  "stem": "What is the amount of ex-gratia compensation recommended by the central government to be paid to the family members of persons who succumbed to Covid-19?",
+  "options": {
+   "a": "Rs. 50,000/-",
+   "b": "Rs. 1,50,000/-",
+   "c": "Rs. 1,00,000/-",
+   "d": "Rs. 2,00,000/-"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 17,
+  "stem": "Which among the following cases deal with the \"Pegasus\" surveillance scandal?",
+  "options": {
+   "a": "Prashant Bhushan v. Union of India",
+   "b": "Sadre Alam v. Union of India",
+   "c": "CPIL v. Union of India",
+   "d": "Manohar Lal Sharma v. Union of India"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 18,
+  "stem": "In which among the following cases the Supreme Court refused to vacate its order allowing women candidates to appear for the National Defence Academy examination this year?",
+  "options": {
+   "a": "Dr. Apurva Satish Gupta v. Union of (India",
+   "b": "Kush Kalra v. Union of India",
+   "c": "R Rajeshwaran v. Union of India",
+   "d": "K Jayakumar v. Union of India"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 19,
+  "stem": "Who among the following is the Chairman of the Bar Council of India?",
+  "options": {
+   "a": "Manan Kumar Mishra",
+   "b": "Apurba Kumar Sharma",
+   "c": "Prashant Kumar Singh",
+   "d": "Ashok Kumar Deb"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 20,
+  "stem": "Exposure to sunlight helps a person improve his health because",
+  "options": {
+   "a": "the Infrared light kills bacteria in the body",
+   "b": "resistance power increases",
+   "c": "the pigment cells in the skin get stimulated and produce tan",
+   "d": "the ultraviolet rays convert 7- dehydrocholesterol in the skin into vitamin D"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 21,
+  "stem": "Decree means",
+  "options": {
+   "a": "Extract of the judgment",
+   "b": "Reasons for which the suit is decreed or dismissed",
+   "c": "Formal expression of the court of an adjudication determining the rights of parties",
+   "d": "Bill of costs"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 22,
+  "stem": "On the ground of jurisdiction under Section 13 of Code of Civil Procedure, can be challenged",
+  "options": {
+   "a": "only a judgment in personam",
+   "b": "only a judgment in rem",
+   "c": "both A) and B)",
+   "d": "Neither of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 23,
+  "stem": "Which of the following propositions is incorrect:",
+  "options": {
+   "a": "A void contract is void ab initio",
+   "b": "A void agreement is void ab initio",
+   "c": "A voidable contract is a contract until rescinded",
+   "d": "An illegal agreement is void ab initio"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 24,
+  "stem": "Where the acceptance to an offer is sent by the offeree by an e-mail:",
+  "options": {
+   "a": "The postal rule will be applied for the purpose of determining the communication of acceptance, as also the place and time of contract",
+   "b": "The receipt (recipient) rule will be applied for the purpose of determining the communication of acceptance, as also the place and time of contract.",
+   "c": "The law in India is unclear on this subject",
+   "d": "Neither of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 25,
+  "stem": "Which of the following propositions is Incorrect about the doctrine of frustration of contract:",
+  "options": {
+   "a": "The event which causes frustration must have occurred without the fault of either party",
+   "b": "Frustration puts an end to a contract independently of the volition of the parties at the time of the frustrating event (automatic discharge).",
+   "c": "A contract is not frustrated by an event arising from an act or election of the promisor",
+   "d": "The doctrine of frustration is applicable when the rights and obligations of the parties arise under a transfer of property under a lease"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 3
+ },
+ {
+  "qno": 26,
+  "stem": "\"Persona non-grata' means:",
+  "options": {
+   "a": "By the fact Itself",
+   "b": "Person not wanted",
+   "c": "Granting legal personality",
+   "d": "No discrimination between persons"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 27,
+  "stem": "A police officer has received a sum of Rs. 5,000/- against fine from the persons violating traffic rules. Instead of depositing the fine money with State Treasury, he utilized the same for his personal use. What offence under Indian Penal Code, the police has committed?",
+  "options": {
+   "a": "Criminal breach of trust",
+   "b": "Mischief",
+   "c": "Cheating with Government",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 28,
+  "stem": "pursuant to the order of the court is exempt from criminal liability by virtue of",
+  "options": {
+   "a": "Section 77 of IPC",
+   "b": "Section 78 of IPC",
+   "c": "Section 79 of IPC",
+   "d": "Section 76 of IPC"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 29,
+  "stem": "'A' beat his wife. She fell down and became unconscious. Believing her to be dead and to save himself from being arrested for murder, A' hanged her from the tan with a rope. Postmortem report disclosed her death by hanging. A' is liable for",
+  "options": {
+   "a": "Murder",
+   "b": "Culpable homicide",
+   "c": "Hurt",
+   "d": "Grievous hurt"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 30,
+  "stem": "For abduction the abducted person should be",
+  "options": {
+   "a": "Below 16 years of age",
+   "b": "Below 18 years of age",
+   "c": "Insane person",
+   "d": "Of any age"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 31,
+  "stem": "Alienation by the Karta without legal necessity or the benefit of estate is",
+  "options": {
+   "a": "valid",
+   "b": "voidable at the instance of the coparcener",
+   "c": "voidable at the instance of alienee",
+   "d": "void ab initio"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 32,
+  "stem": "Proceedings to be in camera and may not be printed or published, is provided in Section of the Hindu Marriage Act, 1955",
+  "options": {
+   "a": "Section 24",
+   "b": "Section 22",
+   "c": "Section 21",
+   "d": "Section 23"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 33,
+  "stem": "Which section of the Hindu Marriage Act. 1955 deals with Custody of children?",
+  "options": {
+   "a": "Section 27",
+   "b": "Section 24",
+   "c": "Section 26",
+   "d": "Section 29"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 34,
+  "stem": "Desertion is",
+  "options": {
+   "a": "total repudiation of obligation of marriage",
+   "b": "partial repudiation of the obligation of marriage",
+   "c": "both (a) and (b)",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 35,
+  "stem": "Presumption that the younger survived the elder under Section 21 of the Hindu Succession Act is a",
+  "options": {
+   "a": "Presumption of fact",
+   "b": "Presumption of fact and law",
+   "c": "Rebuttable presumption of law",
+   "d": "Irrebuttable presumption of law"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 36,
+  "stem": "Which of the following provision of the Code of Civil Procedure prohibits further appeal against the decision of a single Judge in second appeal?",
+  "options": {
+   "a": "Section 100",
+   "b": "Section 100-A",
+   "c": "Section 101",
+   "d": "Section 102"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 37,
+  "stem": "An order allowing or disallowing an application for amendment is:",
+  "options": {
+   "a": "Appealable",
+   "b": "A decree",
+   "c": "An appealable order",
+   "d": "None of the above"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 38,
+  "stem": "Among the following properties, which shall not be liable for attachment under the Code of Civil Procedure:",
+  "options": {
+   "a": "Government securities",
+   "b": "Bank notes",
+   "c": "A mere right to sue for damages",
+   "d": "All of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 39,
+  "stem": "A plaint was rejected under Order VII Rule 11 Code of Civil Procedure, for non-payment of court fee. Remedy available to the aggrieved party is",
+  "options": {
+   "a": "To file an appeal",
+   "b": "To file a revision",
+   "c": "To file a restoration petition in the same court",
+   "d": "All of the above."
+  },
+  "ans": "a",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 40,
+  "stem": "A decree is preliminary",
+  "options": {
+   "a": "When it deals with some preliminary issue",
+   "b": "When it is used in the preliminary stages of the suit",
+   "c": "When further proceedings have to be taken before the suit to be completely disposed of",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 4
+ },
+ {
+  "qno": 41,
+  "stem": "Z is thrown from his horse and is Insensible. A, a surgeon, finds out that Z requires to be trepanned, A, not intending Z's death, but in good faith for Z's benefit, performs the trepan before Z recovers his power of judging for himself.",
+  "options": {
+   "a": "A has committed offence",
+   "b": "A has committed no offence",
+   "c": "A has committed culpable homicide",
+   "d": "Both (a) and (c)"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 42,
+  "stem": "Voyeurism is punishable under",
+  "options": {
+   "a": "Section 354 A of IPC",
+   "b": "Section 354 B of IPC",
+   "c": "Section 354 C of IPC",
+   "d": "Section 376 A of IPC"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 43,
+  "stem": "Under Section 82 and Section 83 of IPC an offence is punishable if it is done by a child",
+  "options": {
+   "a": "of below seven years of age",
+   "b": "of above seven years of age but below twelve years if he has not attained sufficient maturity and understanding",
+   "c": "of above seven years of age but below twelve years having attained sufficient maturity and understanding",
+   "d": "all the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 44,
+  "stem": "Making a false document or part of a document with any one of the intents specified in Section 463 IPC constitutes",
+  "options": {
+   "a": "Mischief",
+   "b": "Fabrication of false documents",
+   "c": "Forgery",
+   "d": "(a) and (c) only"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 45,
+  "stem": "The feature of 'Concurrent List' in our Constitution is borrowed from which country's Constitution?",
+  "options": {
+   "a": "Japan",
+   "b": "Ireland",
+   "c": "United States",
+   "d": "Australia"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 46,
+  "stem": "Justice N.V. Ramana is serving as the ………. Chief Justice of India",
+  "options": {
+   "a": "49th CJI",
+   "b": "48th CJI",
+   "c": "47th CJI",
+   "d": "46th CJI"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 47,
+  "stem": "The boundary line between India and China is",
+  "options": {
+   "a": "Redline",
+   "b": "Durand Line",
+   "c": "McMahon Line",
+   "d": "Radcliffe Line"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 48,
+  "stem": "Who is the Union Minister of Law and Justice, Government of India?",
+  "options": {
+   "a": "Pashupati Kumar",
+   "b": "Kiren Rijiju",
+   "c": "Ashwani Vaishnav",
+   "d": "Ravishankar Prasad"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 49,
+  "stem": "Under Section 7 of the Hindu Marriage Act, 1955 a marriage must be solemnised in accordance with the customary rites and ceremonies of",
+  "options": {
+   "a": "the bride",
+   "b": "the bridegroom",
+   "c": "both bride and bridegroom",
+   "d": "either bride or bridegroom"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 50,
+  "stem": "The consequence of non-registration of a marriage under Section 8 of the Hindu Marriage Act is",
+  "options": {
+   "a": "Marriage becomes voidable at the (option of either party thereto)",
+   "b": "Marriage is valid but calls for imposition of penalty",
+   "c": "Marriage is void and calls for imposition of penalty",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 51,
+  "stem": "The satisfaction of the President means the satisfaction of the Council of Ministers and not his personal satisfaction, was held in",
+  "options": {
+   "a": "Shamsher Singh v State of Punjab",
+   "b": "U.N. Rao v Indira Gandhi",
+   "c": "Ram Jawaya Kapoor v State of Punjab",
+   "d": "Sardar Lal v Union Government"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 52,
+  "stem": "Article 360 of the Constitution has been invoked",
+  "options": {
+   "a": "Only one time",
+   "b": "Two times",
+   "c": "Three times",
+   "d": "Never"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 53,
+  "stem": "The protection and improvement of environment including forests and wild life of the country is",
+  "options": {
+   "a": "Directive Principles of State Policy",
+   "b": "Fundamental National Policy",
+   "c": "Fundamental Duty of a Citizen",
+   "d": "Both Directive Principles of State Policy and Fundamental Duty of a Citizen"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 54,
+  "stem": "Secularism is part of the Basic Structure of the Indian Constitution as held in:",
+  "options": {
+   "a": "Excel Wear v. Union of India (SC, 1978)",
+   "b": "F.N. Balsara v State of Bombay (SC, 1951)",
+   "c": "Narasu Appa Maliv State of Bombay (SC, 1951)",
+   "d": "S.R. Bommai v. Union of India (SC, 1994)"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 55,
+  "stem": "The Constitution does not provide for the post of",
+  "options": {
+   "a": "Deputy Chairman of Rajya Sabha",
+   "b": "Deputy Speaker of Lok Sabha",
+   "c": "Deputy Prime Minister",
+   "d": "Deputy Speaker of State Legislative Assembly"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 5
+ },
+ {
+  "qno": 56,
+  "stem": "The definition of \"Victim\" has been Inserted in Cr.P.C. in",
+  "options": {
+   "a": "2008",
+   "b": "2009",
+   "c": "2010",
+   "d": "2011"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 57,
+  "stem": "Sec. 27 of the Cr.P.C. deals with",
+  "options": {
+   "a": "Trial of Persons of Unsound Mind",
+   "b": "Trial of Non-Citizens of India",
+   "c": "Trial of Juveniles",
+   "d": "Trial of Diplomats"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 58,
+  "stem": "Preventive action of Police has been discussed under",
+  "options": {
+   "a": "Chapter X of Cr.P.C.",
+   "b": "Chapter XI of Cr.P.C.",
+   "c": "Chapter XII of Cr.P.C.",
+   "d": "No specific Chapter has been prescribed"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 59,
+  "stem": "Sec. 166A Cr.P.C. deals with",
+  "options": {
+   "a": "Medical Examination of Rape Victim",
+   "b": "Requisition of additional Search Warrant",
+   "c": "Recording of Statement of Rape Victim",
+   "d": "Investigation outside India"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 60,
+  "stem": "Women detained below the ages of eighteen years shall be sent to",
+  "options": {
+   "a": "Remand Home",
+   "b": "Women Prison",
+   "c": "Women Police Station",
+   "d": "Shall not be detained"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 61,
+  "stem": "Which of the following documents needs compulsory registration as per the Registration Act, 1908?",
+  "options": {
+   "a": "Wills",
+   "b": "Instruments acknowledging the receipt of payment",
+   "c": "Lease of Immovable property not exceeding one year",
+   "d": "Lease of immovable property exceeding one year"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 62,
+  "stem": "No person shall convert a residential building into a non-residential building except with the permission in writing of",
+  "options": {
+   "a": "The Landlord",
+   "b": "The Tenant",
+   "c": "The Controller appointed by the State Government under the Haryana Urban (Control of Rent and Eviction) Act, 1973",
+   "d": "The Municipal Authority"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 63,
+  "stem": "When the fair rent of building rented has been made or fixed under Section 4 of the Haryana Urban (Control of Rent and Eviction) Act, 1978, no further increase or decrease in such fair rent shall be permissible for a period of",
+  "options": {
+   "a": "Two years",
+   "b": "Three years",
+   "c": "One year",
+   "d": "Five years"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 64,
+  "stem": "A custom must be immemorial. In India this implies that",
+  "options": {
+   "a": "The custom dates back to 1189 AD",
+   "b": "It should date back to 1773 for mofussil districts and 1775 for presidencies",
+   "c": "Long usage is sufficient",
+   "d": "It should date back to 1950"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 65,
+  "stem": "'Uberrima Fides' means",
+  "options": {
+   "a": "Reason for deciding the judgment",
+   "b": "In utmost good faith",
+   "c": "As much as deserved",
+   "d": "The principle that courts abide by"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 66,
+  "stem": "Which was the first case to introduce the concept of judicial review?",
+  "options": {
+   "a": "Donoghue v Stevenson (1932)",
+   "b": "Marbury v Madison (1803)",
+   "c": "Entick v Carrington (1765)",
+   "d": "Aylands v Fletcher (1868)"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 67,
+  "stem": "Who among the following was the first Chief Justice of Supreme Court during British India?",
+  "options": {
+   "a": "Sir Elijah Imphey",
+   "b": "Sir Robert Chambers",
+   "c": "Sir John Anstruther",
+   "d": "Justice H.L. Kania"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 68,
+  "stem": "Which among the following language is NOT there in the 89 Schedule of Constitution of India?",
+  "options": {
+   "a": "Dogri",
+   "b": "Rajasthani",
+   "c": "Sindhi",
+   "d": "Manipuri"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 69,
+  "stem": "In India sovereignty lies with",
+  "options": {
+   "a": "The Constitution",
+   "b": "The Supreme Court",
+   "c": "The Parliament",
+   "d": "The people"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 70,
+  "stem": "Under the Constitution, the State shall endeavour to secure for the citizens a Uniform Civil Code throughout the territory of India as per",
+  "options": {
+   "a": "Article 40",
+   "b": "Article 43",
+   "c": "Article 44",
+   "d": "Article 48"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 7
+ },
+ {
+  "qno": 71,
+  "stem": "Which of the following was included in the definition of 'evidence' under the Evidence Act by the Information Technology Act, 2000?",
+  "options": {
+   "a": "Social media",
+   "b": "E-mail",
+   "c": "Electronic record",
+   "d": "Compact Disk"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 72,
+  "stem": "An admission constitutes a:",
+  "options": {
+   "a": "Substantive piece of evidence",
+   "b": "Corroborative piece of evidence",
+   "c": "Conclusive proof",
+   "d": "None of the above"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 73,
+  "stem": "'Hearsay evidence is no evidence? Which one of the following Is an exception to the above rule under the Evidence Act?",
+  "options": {
+   "a": "Sec. 32",
+   "b": "Sec. 27",
+   "c": "Sec. 14",
+   "d": "Sec. 23"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 74,
+  "stem": "Judges power to put question or order the production of any document or thing is given in of Evidence Act",
+  "options": {
+   "a": "Sec. 165",
+   "b": "Sec. 167",
+   "c": "Sec. 141",
+   "d": "Sec. 159"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 75,
+  "stem": "Confidential communication with whom of the following is protected under Evidence Act?",
+  "options": {
+   "a": "To Magistrate",
+   "b": "To Police Officer",
+   "c": "To Legal Advisor",
+   "d": "To Revenue Officer"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 76,
+  "stem": "The case of Bachan Singh v State of Punjab is concerned with",
+  "options": {
+   "a": "Capital punishment in India",
+   "b": "Custody of under trial prisoners",
+   "c": "Prosecution for attempt to suicide",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 77,
+  "stem": "Grave and sudden provocation is a",
+  "options": {
+   "a": "question of fact",
+   "b": "question of law",
+   "c": "mixed question of law and fact",
+   "d": "presumption under law"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 78,
+  "stem": "'N voluntarily burns a valuable security belonging to 2' intending to cause wrongful loss to 2'. A has committed the offence of",
+  "options": {
+   "a": "Criminal force",
+   "b": "Mischief",
+   "c": "Assault",
+   "d": "Battery"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 79,
+  "stem": "Public servant disobeying a direction of the law with intent to cause injury is dealt under",
+  "options": {
+   "a": "Section 164 of IPC",
+   "b": "Section 165 of IPC",
+   "c": "Section 166 of IPC",
+   "d": "Section 167 of IPC"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 80,
+  "stem": "Criminal intimidation by anonymous communication or having taken precaution to conceal whence the threat comes, is dealt under",
+  "options": {
+   "a": "Section 506 of IPC",
+   "b": "Section 507 of IPC",
+   "c": "Section 508 of IPC",
+   "d": "Section 509 of IPC"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 81,
+  "stem": "Which of the following provisions of The Limitation Act, 1963 states that in case of debt, payment will provide fresh period of limitation from the lime of payment?",
+  "options": {
+   "a": "Sec. 13",
+   "b": "Sec. 16",
+   "c": "Sec. 19",
+   "d": "Sec. 22"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 82,
+  "stem": "Section 20 of The Specific Relief Act, 1963 provides for:",
+  "options": {
+   "a": "Discretion of the court as to decreeing specific performance.",
+   "b": "Substituted performance of contract",
+   "c": "Power of the court to engage experts",
+   "d": "Expeditious disposal of suits"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 83,
+  "stem": "Which of the following situation(s) has/ have been inserted by the Specific Relief (Amendment) Act, 2018 in Section 41 of The Specific Relief Act, 1963 (when an injunction cannot be granted):",
+  "options": {
+   "a": "To restrain any person from applying to any legislative body",
+   "b": "When equally efficacious relief can certainly be obtained by any other usual mode of proceedings except in case of breach of trust",
+   "c": "If it would impede or delay the progress or completion of any Infrastructure project or interfere with the continued provision of relevant facility related thereto or services being the subject matter of such project",
+   "d": "All of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 84,
+  "stem": "Which of the following provisions of the Code of Civil Procedure relates to the application of the doctrine of res-judicata in a representative suit?",
+  "options": {
+   "a": "Sec. 11, Explanation II",
+   "b": "Sec. 11, Explanation IV",
+   "c": "Sec. 11, Explanation VI",
+   "d": "Sec. 11, Explanation VIII"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 85,
+  "stem": "In which of the following proceedings Order II Rule 2 of the Code of Civil Procedure is applicable?\nI. Appeals\nII. Execution Proceedings\nIII. Petition under Article 226 of the Constitution of India",
+  "options": {
+   "a": "Only II",
+   "b": "II and III",
+   "c": "I, II and III",
+   "d": "None of the above."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 8
+ },
+ {
+  "qno": 86,
+  "stem": "Ecology deals with",
+  "options": {
+   "a": "Birds",
+   "b": "Cell formation",
+   "c": "Relation between the organisms and their environment",
+   "d": "Tissues"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 87,
+  "stem": "How many medals were won by India in the Tokyo Olympics 2020?",
+  "options": {
+   "a": "5",
+   "b": "6",
+   "c": "7",
+   "d": "8"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 88,
+  "stem": "'A dissent in a court of last resort is an appeal to the brooding spirit of the law, to the intelligence of a future day, when a later decision may possibly correct the error into which the dissenting judge believes the court to have been betrayed.' This\nstatement made by Chief Justices Charles Evans Huges and subsequently cited in a famous Indian dissent by",
+  "options": {
+   "a": "Justice M.G. Chagla",
+   "b": "Justice Sir Saiyid FazI All",
+   "c": "Justice A.N. Ray",
+   "d": "Justice H.R. Khanna"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 89,
+  "stem": "Which is the first country to make broadband a legal right for every citizen?",
+  "options": {
+   "a": "England",
+   "b": "Finland",
+   "c": "Denmark",
+   "d": "China"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 90,
+  "stem": "To inculcate reading habit among students, which mission has been initiated by the state Government of Haryana ?",
+  "options": {
+   "a": "Read More Lead More - Haryana",
+   "b": "Reading to leading - Haryana",
+   "c": "Reading Mission - Haryana",
+   "d": "Read to team - Haryana"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 91,
+  "stem": "Second appeal shall not lie from any decree, as provided under Section 102 of the Code of Civil Procedure when the subject matter of the original suit is for recovery of money not exceeding",
+  "options": {
+   "a": "Rs. 10,000/-",
+   "b": "Rs. 25,000/",
+   "c": "Rs. 20,000/-",
+   "d": "Rs. 15,000/"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 92,
+  "stem": "Which of the following statement is correct?",
+  "options": {
+   "a": "No decree is to be reversed or modified for error or irregularity not affecting merits or jurisdiction",
+   "b": "An appeal shall lie from a decree passed by the court with the consent of parties",
+   "c": "An appeal may lie from an original decree passed ex parte",
+   "d": "Both (a) and (c)"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 93,
+  "stem": "If a cloud is cast upon the title or legal character of the plaintiff, he is entitled to seek the aid of the court to dispel it by way of",
+  "options": {
+   "a": "Injunction",
+   "b": "Order",
+   "c": "Declaratory Decree",
+   "d": "Specific Performance"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 94,
+  "stem": "The Order of injunction may be discharged, or varied, or set aside by the Court at the instance of",
+  "options": {
+   "a": "Plaintiff",
+   "b": "Defendant",
+   "c": "Both (a) and (b)",
+   "d": "State Government"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 95,
+  "stem": "\"Section 10 of Code of Civil Procedure, bars not only the trial of subsequent suit, but also the institution of subsequent suit.\" This statement is:",
+  "options": {
+   "a": "Partly true",
+   "b": "Untrue",
+   "c": "True",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 96,
+  "stem": "Section 14 of the Hindu Succession Act applies to",
+  "options": {
+   "a": "Movable property",
+   "b": "Immovable property",
+   "c": "Both movable and immovable property",
+   "d": "None of the above"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 97,
+  "stem": "A Hindu dies leaving behind father and son's daughter's son. They are",
+  "options": {
+   "a": "Class I heirs",
+   "b": "Class 11 heirs",
+   "c": "Preferential heirs",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 98,
+  "stem": "The effect of death of Muslim husband or wife during the period of Iddat, following a revocable pronouncement of divorce on inheritance rights is",
+  "options": {
+   "a": "only husband can inherit",
+   "b": "only wife can inherit",
+   "c": "both can inherit",
+   "d": "both cannot inherit"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 99,
+  "stem": "The punishment for pronouncement of any irrevocable form of divorce by a Muslim husband upon his wife is",
+  "options": {
+   "a": "imprisonment for a term which may extend to three years",
+   "b": "imprisonment for a term which may extend to three years and fine",
+   "c": "imprisonment for a term which may extend to two years",
+   "d": "imprisonment for a term which may extend to two years and fine"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 100,
+  "stem": "Under Muslim law, Wakf means",
+  "options": {
+   "a": "permanent dedication of movable property",
+   "b": "permanent dedication of immovable property",
+   "c": "permanent dedication of movable or immovable property",
+   "d": "permanent or temporary dedication of movable or immovable property"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 9
+ },
+ {
+  "qno": 101,
+  "stem": "Case Diary has been discussed under",
+  "options": {
+   "a": "Sec. 169 of Cr.P.C.",
+   "b": "Sec. 170 of Cr.P.C.",
+   "c": "Sec. 171 of Cr.P.C.",
+   "d": "Sec. 172 of Cr.P.C."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 102,
+  "stem": "The Principle of Speedy Trial and the limitation period of completing the trial of certain cases has been provided under",
+  "options": {
+   "a": "Sec. 301 of Cr.P.C.",
+   "b": "Sec. 305 of Cr.P.C.",
+   "c": "Sec. 308 of Cr.P.C.",
+   "d": "Sec. 309 of Cr.P.C."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 103,
+  "stem": "At what stage of the trial, prosecution of any person can be withdrawn with the consent of the court?",
+  "options": {
+   "a": "Before framing of charges",
+   "b": "Alto; the examination of accused",
+   "c": "After the completion of examination of prosecution witnesses",
+   "d": "At any time before the pronouncement of judgment"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 104,
+  "stem": "Application for Plea bargaining may be filed by",
+  "options": {
+   "a": "The Prosecutor",
+   "b": "The De facto Complainant",
+   "c": "The Accused",
+   "d": "The Legal Services Authority"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 105,
+  "stem": "Section 394 Cr.P.C. provides the procedure relating to",
+  "options": {
+   "a": "Suspension of sentence",
+   "b": "Summary dismissal of appeal",
+   "c": "Abatement of appeal",
+   "d": "Finality of judgment on appeal"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 106,
+  "stem": "X owes Rs.10,000/- to Y under a contract It is agreed between X, Y & Z that Y shall henceforth accept Z as his debtor instead of X for the same amount. Old debt of X is discharged and a new debt from Z to Y is contracted. This is:",
+  "options": {
+   "a": "Alteration of contract.",
+   "b": "Rescission of contract",
+   "c": "Novation of contract",
+   "d": "Change in contract"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 107,
+  "stem": "Which of the following statement(s) is. correct?",
+  "options": {
+   "a": "An agreement enforceable by law is a contract",
+   "b": "Every promise and every set of promises, forming the consideration for each other, is an agreement.",
+   "c": "All agreements enforceable by law are contracts and valid. But all agreements are not enforceable by law.",
+   "d": "All of the above."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 108,
+  "stem": "Section 27 of the Indian Contract Act declares an agreement in restraint of trade",
+  "options": {
+   "a": "Voidable",
+   "b": "Unenforceable",
+   "c": "Void",
+   "d": "Valid"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 109,
+  "stem": "As per the Punjab Courts Act, 1918, the provision for second appeal is mentioned",
+  "options": {
+   "a": "Sec. 40",
+   "b": "Sec. 41",
+   "c": "Sec 39",
+   "d": "Sec. 43"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 110,
+  "stem": "Which country has become the first country to adopt bit coin as legal tender?",
+  "options": {
+   "a": "Ecuador",
+   "b": "Costa Rica",
+   "c": "El Salvador",
+   "d": "Cuba"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 111,
+  "stem": "Section 62 of the Evidence Act deals",
+  "options": {
+   "a": "Primary evidence",
+   "b": "Secondary evidence",
+   "c": "Proof of documents by primary evidence",
+   "d": "Cases in which secondary evidence relating to documents may be given"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 112,
+  "stem": "In the absence of substantive evidence:",
+  "options": {
+   "a": "corroborative evidence can be used",
+   "b": "corroborative evidence has no worth",
+   "c": "corroborative evidence may be or may not be used as per the discretion of the Court",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 113,
+  "stem": "Where a married woman, dying of burns was a person of unsound mind and the medical certificate vouchsafed her physical fitness for a\nstatement and not the state of mind at the crucial moment; in which of the following cases the court said that the statement could not be relied upon?",
+  "options": {
+   "a": "Aavi Chander v. State of Punjab",
+   "b": "Shripatrao v. State of Maharashtra",
+   "c": "Uka Ram v. State of Rajasthan",
+   "d": "Baldev Raj v State of H.P."
+  },
+  "ans": "c",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 114,
+  "stem": "Under Section 14 of the Evidence Act, the facts showing the existence of state of mind must be:",
+  "options": {
+   "a": "Specific state of mind",
+   "b": "General state of mind",
+   "c": "Both (a) and (b)",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 115,
+  "stem": "Statement recorded during investigation under Section 161 Cr.P.C. can be used during trial:",
+  "options": {
+   "a": "For corroborating the witness",
+   "b": "For contradicting the witness",
+   "c": "Both (a) and (b)",
+   "d": "Neither (a) nor (b)"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 10
+ },
+ {
+  "qno": 116,
+  "stem": "Where partners upon or in anticipation of the dissolution of the firm make an agreement that some or all of them will not carry on a business similar to that of the firm within a specified period or within specified local limits, such agreement is",
+  "options": {
+   "a": "Valid, if restrictions imposed are reasonable; notwithstanding anything contained in Section 27 of the Indian Contract Act",
+   "b": "Void, irrespective of the nature of restrictions imposed, on the ground of being an agreement in restraint of trade",
+   "c": "Voidable",
+   "d": "None of the above"
+  },
+  "ans": "a",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 117,
+  "stem": "In which of the following situations, a public notice is not required to be given under the Indian Partnership Act, 1932",
+  "options": {
+   "a": "When a partner retires from the firm",
+   "b": "When a partner is expelled from the firm",
+   "c": "When the firm is dissolved",
+   "d": "When an alteration is made in the name of the firm"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 118,
+  "stem": "An act of a firm means:",
+  "options": {
+   "a": "Any act of partner or agent of the firm which gives rise to a right enforceable by or against the firm",
+   "b": "Any act by all the partners",
+   "c": "Any omission by all the partners",
+   "d": "All of the above"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 119,
+  "stem": "The registering officer may in his discretion refuse to accept for registration any document in which any interlineations, blank, erasure or alteration appears, unless attest with their signatures or initials such interlineations, blank, erasure or alteration.",
+  "options": {
+   "a": "The Sub Registrar",
+   "b": "The Notary Public",
+   "c": "The persons executing the document",
+   "d": "Document Writer"
+  },
+  "ans": "c",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 120,
+  "stem": "Normally no document other than a Will shall be accepted for registration unless presented for that purpose to the proper officer within month(s) from the date of its execution.",
+  "options": {
+   "a": "One",
+   "b": "Two",
+   "c": "Three",
+   "d": "Four"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 121,
+  "stem": "Commutation of a death sentence on a pregnant woman is provided under",
+  "options": {
+   "a": "Sec. 413 of Cr.P.C.",
+   "b": "Sec. 414 of Cr.P.C.",
+   "c": "Sec. 415 of Cr.P.C.",
+   "d": "Sec. 416 of Cr.P.C."
+  },
+  "ans": "d",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 122,
+  "stem": "______________can proceed under Section 340 of the Code of Criminal Procedure, 1973 and hold a preliminary enquiry.\nI. Civil Court\nII. Revenue Court\nIII. Criminal Court",
+  "options": {
+   "a": "I and II",
+   "b": "II and III",
+   "c": "III and I",
+   "d": "I, II and III"
+  },
+  "ans": "d",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 123,
+  "stem": "___________of the Cr.P.C deals with the power of the Magistrate to arrest.",
+  "options": {
+   "a": "Sec. 40",
+   "b": "Sec. 44",
+   "c": "Sec. 48",
+   "d": "Sec. 52"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 124,
+  "stem": "It is mandatory to produce the person arrested before the Magistrate, within 24 hours of his arrest, under:",
+  "options": {
+   "a": "Sec. 56 Cr.P.C.",
+   "b": "Sec. 57 Cr.P.C.",
+   "c": "Sec. 58 Cr.P.C.",
+   "d": "Sec. 59 Cr.P.C."
+  },
+  "ans": "b",
+  "section": "",
+  "page": 12
+ },
+ {
+  "qno": 125,
+  "stem": "Under Cr.P.C. imprisonment in default of payment of fine can be awarded",
+  "options": {
+   "a": "To run concurrently with substantive sentence imposed",
+   "b": "In addition to the substantive sentence imposed",
+   "c": "Court can condone it",
+   "d": "None of the above"
+  },
+  "ans": "b",
+  "section": "",
+  "page": 12
+ }
+]

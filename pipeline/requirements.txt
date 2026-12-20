@@ -1,0 +1,10 @@
+pdfplumber
+pymupdf
+reportlab
+wordfreq
+requests
+beautifulsoup4
+lxml
+numpy
+pillow
+# system: poppler-utils (pdftotext, pdftoppm, pdfinfo), qpdf, tesseract-ocr with eng + hin
