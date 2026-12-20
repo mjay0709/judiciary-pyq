@@ -23,8 +23,8 @@ for l in open(os.path.join(ROOT, "data", "mains_files.tsv")):
     cache = os.path.join(ROOT, "data", "parsed", f"m_{h}.json")
     old = json.load(open(cache)) if os.path.exists(cache) else []
     ko, kn = [(r["qno"], r["part"]) for r in old], [(r["qno"], r["part"]) for r in new]
-    if old and ko != kn and "--force" not in sys.argv:
+    if old and ko != kn and not set(ko) <= set(kn) and "--force" not in sys.argv:
         print(f"{h} {st} {yr} {pl}: parts would change ({len(ko)} -> {len(kn)}); kept old (use --force)")
         continue
     open(cache, "w").write(out)
-    print(f"{h} {st} {yr} {pl}: {len(new)} parts")
+    print(f"{h} {st} {yr} {pl}: {len(new)} parts" + (f" (was {len(old)}; earlier parts kept)" if old and ko != kn else ""))

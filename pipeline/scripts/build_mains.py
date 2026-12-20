@@ -35,7 +35,8 @@ for h, st, yr, plabel, ocr, parser in M:
         part = r["part"]
         qid = f"{st}-{yr}-M-{re.sub(r'[^A-Za-z0-9]', '', paper)[:18]}-{r['qno']:02d}{part.replace('.', '')}"
         out.append({"id": qid, "ref": ref(st, yr), "state": STATE_NAME[st], "exam": EXAM[st], "year": yr, "stage": "Mains",
-                    "paper": paper, "qno": r["qno"], "part": part, "subject": subj, "stem": text.strip(), "options": {}, "src": h})
+                    "paper": paper, "qno": r["qno"], "part": part, "subject": subj, "stem": text.strip(), "options": {}, "src": h,
+                    **({"ocr": 1} if ocr else {})})
         n += 1
     print(f"{ref(st, yr):16s} {paper[:40]:40s} {n}")
 ids = {}

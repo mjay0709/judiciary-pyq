@@ -15,8 +15,9 @@ import sys, re, json, os
 NONLATIN = re.compile(r"[\u0900-\u097F\u0980-\u09FF\u0A00-\u0A7F\u0A80-\u0AFF\u0B00-\u0B7F\u0B80-\u0BFF\u0C00-\u0C7F\u0C80-\u0CFF\u0D00-\u0D7F]")
 QHEAD = re.compile(r"^\s*(?:Question\s*(?:No[.,]?)?|Q\s*\.?\s*(?:No[.,]?)?|Ques\.?)\s*[-–:]?\s*((?:\d|(?<=No\.)[!lI|]|(?<=No\. )[!lI|])\d?)\s*[.:)\-–—]?\s*(.*)$", re.I)
 QNUM = re.compile(r"^\s*(\d{1,2})\s*[.)]\s*(\S.*)?$")
+QNUM_OCR = re.compile(r"^\s*(\d{1,2}|[Il|]L?)\s*[.,]\s*(\(.*|[A-Z].*)?$")  # '1. (A) <Hindi>' headings; OCR reads 1 as l/I/lL
 QCOMBO = re.compile(r"^\s*(?:Q\.?\s*(?:No\.?)?\s*)?([0-9Il]{1,2})\s*[.]?\s*\(\s*([a-hA-H]|i{1,3}|iv|vi{0,3})\s*\)\s*(.*)$")
-PART = re.compile(r"^\s*(?:\(\s*([a-hA-H]|i{1,3}|iv|v|vi{0,3}|ix|x)\s*\)|([a-hA-H])\s*[.)]\s+|(i{1,3}|iv|vi{0,3}|ix|x)\s*[.)]\s+)\s*(.*)$")
+PART = re.compile(r"^\s*(?:[\(\{]\s*([a-hA-H]|i{1,3}|iv|v|vi{0,3}|ix|x)\s*\)|([a-hA-H])\s*[.)]\s+|(i{1,3}|iv|vi{0,3}|ix|x)\s*[.)]\s+)\s*(.*)$")
 LI = re.compile(r"^\s*<li:(\d+):([1aAiIu])>\s*(.*)$")
 MARKS = re.compile(r"\s*[\[(]\s*(\d{1,2}(?:\.\d)?)\s*(?:marks?|m)\s*[\])]\s*$|\s*[\[(]\s*marks?\s*[:\-]?\s*(\d{1,2})\s*[\])]\s*$|\s+(\d{1,2})\s*$", re.I)
 OR = re.compile(r"^\s*(OR|Or|अथवा)\s*$")
@@ -82,9 +83,15 @@ def parse(path, paper="", debug=False):
     start = next((i for i, l in enumerate(lines) if QHEAD.match(l) and qn(QHEAD.match(l).group(1)) == 1), None)
     qstyle = "head"
     combo = [i for i, l in enumerate(lines) if QCOMBO.match(l)]
-    if len(combo) >= 3 and (start is None or combo[0] < start):
+    if len(combo) >= 3 and (start is None or combo[0] < start) and any(QCOMBO.match(lines[i]).group(1) in ("1", "I", "l") for i in combo):
         # '1(a) text' style (MP mains): question number and part on one line
         start, qstyle = next(i for i in combo if QCOMBO.match(lines[i]).group(1) in ("1", "I", "l")), "combo"
+    if start is None and OCR_MODE:
+        # bilingual OCR: '1. (A) <Hindi>' then the English parts; take the first '1.' after the 'Note' instructions
+        note = next((i for i, l in enumerate(lines) if re.match(r"^\s*Note\s*[:.\-]", l)), 0)
+        cand = [i for i, l in enumerate(lines) if i > note and QNUM_OCR.match(l) and re.sub(r"[Il|]L?", "1", QNUM_OCR.match(l).group(1)) == "1"]
+        if cand:
+            start, qstyle = cand[0], "ocrnum"
     if start is None:
         start = next((i for i, l in enumerate(lines) if QNUM.match(l) and int(QNUM.match(l).group(1)) == 1 and is_english(l)), len(lines))
         qstyle = "num"
@@ -95,6 +102,8 @@ def parse(path, paper="", debug=False):
     def flush():
         nonlocal buf, marks
         t = re.sub(r"\s+", " ", " ".join(buf)).strip()
+        if OCR_MODE:  # section headings in capitals ('CIVIL PROCEDURE CODE, 1908') run into the text before them
+            t = re.sub(r"\s+(?:[A-Z][A-Z&().,'\-]+\s+){1,7}[A-Z][A-Z&().,'\-]+(?:,?\s*\d{4})?\.?\s*$", "", t)
         if OCR_MODE:  # stray instruction fragments merged into the text
             t = re.sub(r"(?:\S{1,6}\s+){0,3}(?:question\s+no\.?\s*\d+\s*(?:to\s*\d+)?\s*)?(?:each\s+)?carr(?:y|ies)\s+\d+\s*marks?\.?", "", t, flags=re.I)
             t = re.sub(r"\s*\[?\s*question\s+no\.?\s*\d+\s*\]", "", t, flags=re.I).strip()
@@ -115,6 +124,16 @@ def parse(path, paper="", debug=False):
             s = (f"({'abcdefgh'[n - 1]}) " if ty in "aA1" and n <= 8 else f"({['i','ii','iii','iv','v','vi','vii','viii'][n - 1]}) " if n <= 8 else "") + rest
         if qstyle == "combo":
             mc = QCOMBO.match(s)
+            mn = None if mc else re.match(r"^\s*([0-9Il]{1,2})\s*[.)]?\s+([A-Z\u201c\"'].*)$", s)
+            if mn and cur_q is not None and cur_q < int(mn.group(1).replace("I", "1").replace("l", "1")) <= cur_q + 2 and is_english(mn.group(2)):
+                # a question without parts ('6. What are ...') in a paper numbered '1(a)', '1(b)'
+                flush()
+                cur_q, cur_p, alt = int(mn.group(1).replace("I", "1").replace("l", "1")), "", False
+                skip_block, prev_bare = False, False
+                s = mn.group(2).strip()
+                last_en = True
+                buf.append(s)
+                continue
             if mc and not NONLATIN.search(s[:20]):
                 n = int(mc.group(1).replace("I", "1").replace("l", "1"))
                 if cur_q is None or cur_q <= n <= cur_q + 2:
@@ -123,6 +142,11 @@ def parse(path, paper="", debug=False):
                         alt = False
                     cur_q, cur_p = n, mc.group(2).lower() + ("-or" if alt else "")
                     s = mc.group(3).strip()
+                    bare = not s
+                    skip_block = bool(OCR_MODE and bare and prev_bare)
+                    prev_bare = bare
+                    if skip_block:
+                        continue
                     last_en = True
                     mk = MARKS.search(s)
                     if mk and (mk.group(1) or mk.group(2) or mk.group(3)):
@@ -132,7 +156,18 @@ def parse(path, paper="", debug=False):
                     if s:
                         buf.append(s)
                     continue
-        m = (QHEAD.match(s) if qstyle == "head" else QNUM.match(s)) if qstyle != "combo" else None
+        if qstyle == "ocrnum":
+            mo = QNUM_OCR.match(s)
+            if mo:
+                n = int(re.sub(r"[Il|]L?", "1", mo.group(1)))
+                if cur_q is None or cur_q < n <= cur_q + 2:
+                    flush()
+                    cur_q, cur_p, alt = n, "", False
+                    s = (mo.group(2) or "").strip()
+                    if not s or not is_english(s):
+                        last_en = False
+                        continue
+        m = (QHEAD.match(s) if qstyle == "head" else QNUM.match(s)) if qstyle not in ("combo", "ocrnum") else None
         if m and not NONLATIN.search(s[:20]):
             n = qn(m.group(1))
             rest0 = re.sub(r"^[\]).;:,|\s]+", "", (m.group(2) or "").strip())
@@ -221,6 +256,16 @@ def parse(path, paper="", debug=False):
             if len(st) < 3000:  # fact patterns shared by sub-questions are needed to answer them
                 rec["lead"] = st
         out.append(rec)
+    # OCR lost the number of a short-notes question that follows an unparted one: split it off as the next question
+    if OCR_MODE:
+        extra = []
+        nums = {r["qno"] for r in out}
+        for r in out:
+            m_ = re.search(r"(?<=[?.|])\s+(Write\s+short[- ]?notes?\s+on\b.*)$", r["text"], re.I)
+            if m_ and r["part"] == "" and r["qno"] + 1 not in nums:
+                r["text"] = r["text"][: m_.start()].strip()
+                extra.append({**r, "qno": r["qno"] + 1, "text": m_.group(1), "marks": None})
+        out = sorted(out + extra, key=lambda r: r["qno"])
     # judgment/order-writing questions: the 'parts' are drafting instructions around one fact pattern -> one question
     DRAFT = re.compile(r"(?i)\b(draft|write|prepare|deliver)\b.{0,25}\b(judg(e)?ment|order|charge|plaint|written statement)")
     merged = []

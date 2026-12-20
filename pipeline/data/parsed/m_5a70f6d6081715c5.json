@@ -65,22 +65,46 @@
  {
   "qno": 5,
   "part": "a",
-  "text": "What is the position of law regarding specific performance of part of Contract? Onerous Gifts.",
+  "text": "What is the position of law regarding specific performance of part of Contract?",
   "marks": 8,
   "paper": "Paper I - Constitution, Civil Law & Procedure"
  },
  {
   "qno": 5,
   "part": "b",
-  "text": "To whom and in which conditions court can grant declaratory decree? What is the effect of declaration? LIMITATION ACT, 1963 6. Time commences to run, the moment the right to sue accrues. State the exceptions, if any to the above rule. 7. Write Short-notes on:- Distinction between fraud and misrepresentation.",
-  "marks": 12,
+  "text": "To whom and in which conditions court can grant declaratory decree? What is the effect of declaration? LIMITATION ACT, 1963",
+  "marks": 8,
   "paper": "Paper I - Constitution, Civil Law & Procedure"
  },
  {
-  "qno": 5,
+  "qno": 6,
+  "part": "",
+  "text": "Time commences to run, the moment the right to sue accrues. State the exceptions, if any to the above rule. [8 Marks]",
+  "marks": null,
+  "paper": "Paper I - Constitution, Civil Law & Procedure"
+ },
+ {
+  "qno": 7,
+  "part": "a",
+  "text": "Onerous Gifts.",
+  "marks": null,
+  "paper": "Paper I - Constitution, Civil Law & Procedure",
+  "lead": "Write Short-notes on:- [12 Marks]"
+ },
+ {
+  "qno": 7,
+  "part": "b",
+  "text": "Distinction between fraud and misrepresentation.",
+  "marks": null,
+  "paper": "Paper I - Constitution, Civil Law & Procedure",
+  "lead": "Write Short-notes on:- [12 Marks]"
+ },
+ {
+  "qno": 7,
   "part": "c",
   "text": "Colourable legislation.",
   "marks": null,
-  "paper": "Paper I - Constitution, Civil Law & Procedure"
+  "paper": "Paper I - Constitution, Civil Law & Procedure",
+  "lead": "Write Short-notes on:- [12 Marks]"
  }
 ]

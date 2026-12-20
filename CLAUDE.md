@@ -50,7 +50,7 @@ Owner's goal: one large, accurate question bank of state judicial service (Civil
 - RJS: no RJS exam papers before 2011 found; RJS 2016, 2017 final keys are scans whose tables `ocr_keytable.py` could not read (2016 deskew fails, 2017 is a series map); RJS 2025 key only partly read (15 answers).
 - DJS 2012, 2013, 2016 prelims; DJS 2014 mains (LegalBites copy is paywalled).
 - BJS 2011–2015 and 2018 (30th) prelims law papers. LegalBites' "BJS 2018 prelims" is not usable: its law part repeats BJS 2013 Q32–80. BJS 2022 (31st was 2020, 32nd 2023).
-- MP mains 2013–2015 (OCR'd scans in `text/ocr/m_*.txt`, format `1(a)` mostly parsed but not added), UK mains 2014, 2015, 2019, 2022 (OCR'd, not yet parsed/added), CG mains 2014 (OCR'd).
+- Mains from OCR'd scans not yet added: MP 2013 Paper IV (judgment writing), UK Law Paper II 2014/2019/2022, Law Paper III 2015/2019/2022 and Law Paper I 2022 (question numbers lost in OCR: `parse_html_mains.py --ocr` finds only Q1), CG 2014 (two judgment-writing questions, no numbering). Their OCR text is in `text/ocr/m_<hash>.txt`. MP 2013 Papers I–II are only partly parsed (column-split numbering).
 - Mains OCR texts for PW scans are in `text/ocr/m_<hash>.txt` (labels: `/home/claude/qb/HANDOFF.md` lists each file's PW label; check the year printed on the paper).
 - States not covered yet: Karnataka, Kerala, Tamil Nadu, Telangana, Andhra Pradesh, Meghalaya, Tripura, Manipur, Sikkim, Mizoram, J&K. (Assam, Gujarat and Goa were added from LegalBites transcriptions; Gujarat 2019/2022/2023 official PDFs are on PW's Gujarat page.)
 - West Bengal, UJS 2014, DJS 2017, HPJS 2023, OJS 2018 (LegalBites copy) and AJS 2023/2025 partly have no answer key yet.

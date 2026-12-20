@@ -72,22 +72,46 @@
  {
   "qno": 5,
   "part": "a",
-  "text": "What is the procedure of recording evidence in absence of accused? Whether the evidence adduced in trial of co-accused can be used against the absconding accused of same case? Difference between riot and affray.",
+  "text": "What is the procedure of recording evidence in absence of accused? Whether the evidence adduced in trial of co-accused can be used against the absconding accused of same case?",
   "marks": 8,
   "paper": "Paper III - Local Laws, Criminal Laws & Procedure"
  },
  {
   "qno": 5,
   "part": "b",
-  "text": "Define Charge. Can a court alter charge? If so, under what circumstances and upto what stage? NEGOTIABLE INSTRUMENTS ACT, 1881 6. What are the new amended provision regarding interim compensation? How can an offence be compounded by trial court and by appellate court? 7. Write Short-notes on:- Rule of burden of proof.",
-  "marks": 12,
+  "text": "Define Charge. Can a court alter charge? If so, under what circumstances and upto what stage? NEGOTIABLE INSTRUMENTS ACT, 1881",
+  "marks": 8,
   "paper": "Paper III - Local Laws, Criminal Laws & Procedure"
  },
  {
-  "qno": 5,
+  "qno": 6,
+  "part": "",
+  "text": "What are the new amended provision regarding interim compensation? How can an offence be compounded by trial court and by appellate court? [8 Marks]",
+  "marks": null,
+  "paper": "Paper III - Local Laws, Criminal Laws & Procedure"
+ },
+ {
+  "qno": 7,
+  "part": "a",
+  "text": "Difference between riot and affray.",
+  "marks": null,
+  "paper": "Paper III - Local Laws, Criminal Laws & Procedure",
+  "lead": "Write Short-notes on:- [12 Marks]"
+ },
+ {
+  "qno": 7,
+  "part": "b",
+  "text": "Rule of burden of proof.",
+  "marks": null,
+  "paper": "Paper III - Local Laws, Criminal Laws & Procedure",
+  "lead": "Write Short-notes on:- [12 Marks]"
+ },
+ {
+  "qno": 7,
   "part": "c",
   "text": "Dying declaration.",
   "marks": null,
-  "paper": "Paper III - Local Laws, Criminal Laws & Procedure"
+  "paper": "Paper III - Local Laws, Criminal Laws & Procedure",
+  "lead": "Write Short-notes on:- [12 Marks]"
  }
 ]
