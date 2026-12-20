@@ -4,6 +4,9 @@
   python3 scripts/add_paper.py --url URL --state RJ --year 2013 --stage prelims
   python3 scripts/add_paper.py --url URL --state UP --year 2018 --stage mains --paper "Law Paper I - Substantive Law"
   python3 scripts/add_paper.py --file local.pdf --state DL --year 2023 --stage prelims --parser ocr
+  python3 scripts/add_paper.py --html https://legal60.com/<post>/ --state UP --year 2018 --stage prelims
+      (papers transcribed on web pages: text saved to text/html/<hash>.txt, parsed by parse_html_mcq.py /
+       parse_html_mains.py; only question text, options and answer letters are kept)
 
 State codes: UP RJ BR DL MP HR PB UK CG JH HP MH OD WB GJ KA (add more in catalog.py).
 Then run ./build.sh to rebuild the site, and check the printed counts before committing.
@@ -16,14 +19,50 @@ from catalog import EXAM
 
 ap = argparse.ArgumentParser()
 g = ap.add_mutually_exclusive_group(required=True)
-g.add_argument("--url"); g.add_argument("--file")
+g.add_argument("--url"); g.add_argument("--file"); g.add_argument("--html")
 ap.add_argument("--state", required=True, choices=sorted(EXAM))
 ap.add_argument("--year", required=True, type=int)
 ap.add_argument("--stage", required=True, choices=["prelims", "mains"])
 ap.add_argument("--paper", default="", help="paper name, e.g. 'Civil Law-I' (prelims booklets) or mains paper label")
 ap.add_argument("--variant", default="", help="e.g. I / II when a state held two exams in one year")
 ap.add_argument("--parser", default="auto", choices=["auto", "text", "ocr"])
+ap.add_argument("--from", dest="start", type=int, default=1, help="html prelims: first question number")
 a = ap.parse_args()
+
+if a.html:
+    import fetch_post, hashlib as _hl
+    title, content = fetch_post.fetch(a.html)
+    text = "TITLE: " + title + "\nSOURCE: " + a.html + "\n\n" + fetch_post.html_to_text(content)
+    h = _hl.sha1(text.encode()).hexdigest()[:16]
+    tp = os.path.join(ROOT, "text", "html", h + ".txt")
+    os.makedirs(os.path.dirname(tp), exist_ok=True)
+    open(tp, "w", encoding="utf-8").write(text)
+    dl = os.path.join(ROOT, "data", "downloads.tsv")
+    if h not in open(dl).read():
+        with open(dl, "a") as f:
+            f.write(f"HTML-{a.state}\t{a.html}\t{h}\tok\n")
+    print(f"{h}: web page '{title}'")
+    if a.stage == "prelims":
+        out = subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "parse_html_mcq.py"), tp, "--from", str(a.start)], capture_output=True, text=True).stdout
+        open(os.path.join(ROOT, "data", "parsed", h + ".json"), "w").write(out)
+        recs = json.loads(out or "[]")
+        ok = [x for x in recs if x["stem"] and len(x["options"]) >= 4]
+        print(f"parsed {len(recs)} questions, {len(ok)} complete, {sum(1 for x in recs if x.get('ans'))} with an answer printed")
+        reg = os.path.join(ROOT, "data", "prelims_files.tsv")
+        if h not in open(reg).read():
+            with open(reg, "a") as f:
+                f.write(f"{h}\t{a.state}\t{a.year}\t{a.variant}\t{a.paper}\thtml\t\n")
+    else:
+        args = [sys.executable, os.path.join(ROOT, "scripts", "parse_html_mains.py"), tp] + (["--paper", a.paper] if a.paper else [])
+        out = subprocess.run(args, capture_output=True, text=True).stdout
+        open(os.path.join(ROOT, "data", "parsed", f"m_{h}.json"), "w").write(out)
+        print(f"parsed {len(json.loads(out or '[]'))} mains questions/parts")
+        reg = os.path.join(ROOT, "data", "mains_files.tsv")
+        if h not in open(reg).read():
+            with open(reg, "a") as f:
+                f.write(f"{h}\t{a.state}\t{a.year}\t{a.paper}\t0\n")
+    print("registered. Run ./build.sh to rebuild the site.")
+    sys.exit(0)
 
 raw = os.path.join(ROOT, "sources", "raw"); os.makedirs(raw, exist_ok=True)
 if a.url:

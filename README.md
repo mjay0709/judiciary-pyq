@@ -6,7 +6,7 @@ Previous-year questions from Indian state judicial service (Civil Judge) exams, 
 
 ## What's in it
 
-- **10,223 questions** from 98 papers across 14 states, 2003–2024: 9,324 prelims MCQs and 899 mains (descriptive) questions.
+- **10,466 questions** from 100 papers across 14 states, 2003–2024: 9,470 prelims MCQs and 996 mains (descriptive) questions.
 - **23 law subjects.** GK, English/Hindi language and other states' local-law questions are left out. UP local laws are kept.
 - **Answer key kept apart from the questions** (`docs/answers.json`; at the back of each PDF). Each answer is labelled:
   - **official key**: the commission's or High Court's published key.
@@ -17,10 +17,10 @@ Previous-year questions from Indian state judicial service (Civil Judge) exams, 
 
 | Exam | Prelims | Mains |
 |---|---|---|
-| UP PCS-J | 2013, 2015, 2016, 2022 | 2012, 2013, 2015, 2016, 2022 |
-| RJS (Rajasthan) | 2015, 2016, 2017, 2018, 2021, 2024 | – |
+| UP PCS-J (Uttar Pradesh) | 2013, 2015, 2016, 2018, 2022 | 2012, 2013, 2015, 2016, 2018, 2022 |
+| RJS (Rajasthan) | 2015–2018, 2021, 2024 | – |
 | BJS (Bihar) | 2009, 2013, 2016, 2020, 2023 | 2023 |
-| DJS (Delhi) | 2010, 2011, 2014, 2015, 2017, 2018, 2019, 2022 | – |
+| DJS (Delhi) | 2010, 2011, 2014, 2015, 2017–2019, 2022 | – |
 | MPCJ (Madhya Pradesh) | 2011–2019, 2022 | – |
 | HCS-JB (Haryana) | 2013, 2017, 2018, 2021, 2024 | – |
 | PCS-JB (Punjab) | 2013, 2015, 2017, 2019, 2023 | – |

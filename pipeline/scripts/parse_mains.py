@@ -30,13 +30,21 @@ def english_score(line):
 def get_text(path, ocr=False):
     if not ocr:
         return subprocess.run(["pdftotext", "-layout", path, "-"], capture_output=True, text=True).stdout
+    # OCR text is cached in text/ocr/m_<hash>.txt (committed) so the parser can be re-run cheaply
+    root = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+    cache = os.path.join(root, "text", "ocr", "m_" + os.path.basename(path).rsplit(".", 1)[0] + ".txt")
+    if os.path.exists(cache) and os.path.getsize(cache) > 0:
+        return open(cache, encoding="utf-8").read()
     out = []
     with tempfile.TemporaryDirectory() as td:
         subprocess.run(["pdftoppm", "-r", "300", "-gray", path, os.path.join(td, "p")], check=True)
         for f in sorted(os.listdir(td)):
             r = subprocess.run(["tesseract", os.path.join(td, f), "-", "-l", "eng", "--psm", "4"], capture_output=True, text=True)
             out.append(r.stdout)
-    return "\n".join(out)
+    t = "\n".join(out)
+    os.makedirs(os.path.dirname(cache), exist_ok=True)
+    open(cache, "w", encoding="utf-8").write(t)
+    return t
 
 
 def parse(path, ocr=False, debug=False):

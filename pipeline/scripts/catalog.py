@@ -7,18 +7,27 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 EXAM = {
     "UP": "UP PCS-J", "RJ": "RJS", "BR": "BJS", "DL": "DJS", "MP": "MPCJ", "HR": "HCS-JB",
     "PB": "PCS-JB", "UK": "UJS", "CG": "CGCJ", "JH": "JJS", "HP": "HPJS", "MH": "MHCJ",
-    "OD": "OJS", "WB": "WBJS", "GJ": "GJCJ", "KA": "KACJ",
+    "OD": "OJS", "WB": "WBJS", "GJ": "GJCJ", "KA": "KACJ", "KL": "KLJS", "TN": "TNCJ", "TS": "TSCJ",
+    "AP": "APCJ", "AS": "AJS", "ML": "MLJS", "TR": "TRJS", "MN": "MNJS", "SK": "SKJS", "MZ": "MZJS",
+    "GA": "GOACJ", "JK": "JKCJ", "NL": "NLJS", "AR": "ARJS",
 }
 STATE_NAME = {
     "UP": "Uttar Pradesh", "RJ": "Rajasthan", "BR": "Bihar", "DL": "Delhi", "MP": "Madhya Pradesh",
     "HR": "Haryana", "PB": "Punjab", "UK": "Uttarakhand", "CG": "Chhattisgarh", "JH": "Jharkhand",
     "HP": "Himachal Pradesh", "MH": "Maharashtra", "OD": "Odisha", "WB": "West Bengal", "GJ": "Gujarat", "KA": "Karnataka",
+    "KL": "Kerala", "TN": "Tamil Nadu", "TS": "Telangana", "AP": "Andhra Pradesh", "AS": "Assam", "ML": "Meghalaya",
+    "TR": "Tripura", "MN": "Manipur", "SK": "Sikkim", "MZ": "Mizoram", "GA": "Goa", "JK": "Jammu & Kashmir",
+    "NL": "Nagaland", "AR": "Arunachal Pradesh",
 }
 PREFIX = [
     (r"^(uppcs-j|up-pcs-j|uttar-pradesh)", "UP"), (r"^(rajasthan|rjs)", "RJ"), (r"^(bihar|bpsc|32-bjs)", "BR"),
     (r"^(delhi|djs)", "DL"), (r"^madhya", "MP"), (r"^haryana", "HR"), (r"^punjab", "PB"),
     (r"^uttarakhand", "UK"), (r"^(chhattisgarh|cg-cj)", "CG"), (r"^jharkhand", "JH"),
     (r"^(himachal|hp-pyp)", "HP"), (r"^(maharashtra|mpsc|ma-cjp)", "MH"), (r"^odisha", "OD"), (r"^west-bengal", "WB"),
+    (r"^gujarat", "GJ"), (r"^karnataka", "KA"), (r"^kerala", "KL"), (r"^tamil", "TN"), (r"^telangana", "TS"),
+    (r"^andhra", "AP"), (r"^assam", "AS"), (r"^meghalaya", "ML"), (r"^tripura", "TR"), (r"^manipur", "MN"),
+    (r"^sikkim", "SK"), (r"^mizoram", "MZ"), (r"^goa", "GA"), (r"^(jammu|j-?k)", "JK"), (r"^nagaland", "NL"),
+    (r"^arunachal", "AR"),
 ]
 
 

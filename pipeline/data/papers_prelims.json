@@ -185,8 +185,8 @@
   "ref": "HPJS 2018",
   "file": "4f197acdcfd392b5",
   "parsed": 146,
-  "kept": 131,
-  "excluded": 15
+  "kept": 130,
+  "excluded": 16
  },
  {
   "ref": "HPJS 2019",
@@ -507,8 +507,8 @@
   "ref": "UJS 2014",
   "file": "683879d9ff69502c",
   "parsed": 200,
-  "kept": 192,
-  "excluded": 8
+  "kept": 191,
+  "excluded": 9
  },
  {
   "ref": "UJS 2018",
@@ -593,5 +593,12 @@
   "parsed": 200,
   "kept": 142,
   "excluded": 58
+ },
+ {
+  "ref": "UP PCS-J 2018",
+  "file": "b1b2bb608620974b",
+  "parsed": 150,
+  "kept": 149,
+  "excluded": 1
  }
 ]

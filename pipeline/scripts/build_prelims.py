@@ -51,6 +51,9 @@ for h in files:
         if r.get("ans") and r["ans"] in "abcde" and r["ans"] in r["options"]:
             ans_out[qid] = {"ans": r["ans"], "src": "published key (compiled)"}
     papers.append({"ref": r_, "file": h, "parsed": len(recs), "kept": kept, "excluded": len(recs) - kept})
+dupids = {q["id"] for q in qs_out if sum(1 for x in qs_out if x["id"] == q["id"]) > 1} if len(qs_out) != len({q["id"] for q in qs_out}) else set()
+if dupids:
+    sys.exit(f"duplicate question ids (two papers with the same state/year/variant/paper?): {sorted(dupids)[:10]}")
 json.dump(qs_out, open(os.path.join(ROOT, "data", "q_prelims.json"), "w"), ensure_ascii=False)
 json.dump(ans_out, open(os.path.join(ROOT, "data", "a_prelims.json"), "w"), ensure_ascii=False)
 json.dump(papers, open(os.path.join(ROOT, "data", "papers_prelims.json"), "w"), indent=1)

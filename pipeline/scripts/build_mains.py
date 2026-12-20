@@ -15,7 +15,11 @@ out = []
 for h, st, yr, plabel, ocr in M:
     cache = os.path.join(ROOT, "data", "parsed", f"m_{h}.json")
     if not os.path.exists(cache) or os.path.getsize(cache) < 5:
-        args = ["python3", os.path.join(ROOT, "scripts", "parse_mains.py"), os.path.join(ROOT, "sources", "raw", h + ".pdf")] + (["--ocr"] if ocr else [])
+        html_src = os.path.join(ROOT, "text", "html", h + ".txt")
+        if os.path.exists(html_src):
+            args = ["python3", os.path.join(ROOT, "scripts", "parse_html_mains.py"), html_src] + (["--paper", plabel] if plabel else [])
+        else:
+            args = ["python3", os.path.join(ROOT, "scripts", "parse_mains.py"), os.path.join(ROOT, "sources", "raw", h + ".pdf")] + (["--ocr"] if ocr else [])
         open(cache, "w").write(subprocess.run(args, capture_output=True, text=True).stdout or "[]")
     recs = json.load(open(cache))
     n = 0

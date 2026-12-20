@@ -38,7 +38,7 @@ NONLAW = [re.compile(p, re.I) for p in [
     r"synonym|antonym|one word substitut|idiom|phrase|spot the error|fill in the blank|choose the (correct|appropriate) (word|preposition|article)|plural|tense|passive voice|direct speech|indirect speech|meaning of the word|opposite of|spelling|grammatical",
     r"\briver\b|mountain|\bcapital of\b|national park|\bdance\b|\bfestival|olympic|cricket|football|hockey|\btemple\b|\bmonument|\bdynasty|mughal|maurya|gupta|battle of|freedom struggle|\bscientist\b|planet|vitamin|\bdisease\b|chemical|physics|\bcomputer\b|\bsoftware|hardware|\bCPU\b|\bRAM\b|internet|\bemail\b|keyboard|\bauthor of\b|\bwrote the book|nobel|award|\bpainter|\bsinger|\bpoet\b|census|\bGDP\b|inflation|budget|\bRBI\b|repo rate|\bfort\b|district of|largest|longest|highest|smallest",
 ]]
-LOCAL_OTHER = re.compile(r"(?<![a-z])(madhya pradesh|m\.\s?p\.|chhattisgarh|c\.\s?g\.|rajasthan|punjab|haryana|delhi|maharashtra|bombay|bihar|jharkhand|uttarakhand|himachal|west bengal|odisha|orissa|gujarat|karnataka|kerala|tamil nadu|east punjab)\b[^.?]{0,45}\b(act|code|rules?|regulations?|accommodation|land revenue|rent|court fees|stamp|excise|panchayat|municipal|tenancy|ceiling|control|police|abkari|cooperative|co-operative|village|survey|consolidation)\b", re.I)
+LOCAL_OTHER = re.compile(r"(?<![a-z])(madhya pradesh|m\.\s?p\.|chhattisgarh|c\.\s?g\.|rajasthan|punjab|haryana|delhi|maharashtra|bombay|bihar|jharkhand|uttarakhand|himachal|west bengal|odisha|orissa|gujarat|karnataka|kerala|tamil nadu|east punjab|andhra pradesh|a\.\s?p\.|telangana|assam|meghalaya|tripura|manipur|sikkim|mizoram|goa|jammu|kashmir|j\s?&\s?k|nagaland|arunachal|madras|mysore|travancore|cochin|saurashtra)\b[^.?]{0,45}\b(act|code|rules?|regulations?|accommodation|land revenue|rent|court fees|stamp|excise|panchayat|municipal|tenancy|ceiling|control|police|abkari|cooperative|co-operative|village|survey|consolidation)\b", re.I)
 LOCAL_GENERIC = re.compile(r"rent control|accommodation control|land revenue code|tenancy act|land reforms|ceiling on (agricultural )?land|panchayat raj act|municipal(ities)? act|municipal corporation act|excise act|police act", re.I)
 LEGALWORD = re.compile(r"\b(act|section|sec\.|court|law|legal|suit|accused|offen[cs]e|right|contract|property|decree|appeal|judge|plaintiff|defendant|statute|article|constitution|petition|bail|evidence|witness|tribunal|jurisdiction|liability|code|rule|order|punish|crime|criminal|civil|marriage|succession|tenant|landlord|lease|mortgage|will|heir|guardian|minor|agreement|damages|compensation|injunction|writ|judgment|magistrate|police|arrest|trial|sentence|fine|imprisonment)\b", re.I)
 
@@ -89,11 +89,16 @@ def classify_paper(qs, keep_all_law=False, state=None):
     n = len(qs)
     for i, q in enumerate(qs):
         subj, conf = first[i]
+        t0 = texts[i]
+        if keep_all_law and subj is None and (any(p.search(t0) for p in NONLAW) or not LEGALWORD.search(t0)):
+            # UP law paper: current-affairs / international questions are kept under their own heading
+            q["subject"] = "International Affairs & General (UP law paper)"
+            continue
         # neighbour smoothing for weak / missing labels
         if conf < 3:
             neigh = [first[j][0] for j in range(max(0, i - 3), min(n, i + 4)) if j != i and first[j][1] >= 4]
             if neigh:
-                top = max(set(neigh), key=neigh.count)
+                top = max(sorted(set(neigh)), key=neigh.count)
                 if neigh.count(top) >= 3 or (subj is None and neigh.count(top) >= 2):
                     subj = top
         excluded = ""
