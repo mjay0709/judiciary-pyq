@@ -79,6 +79,25 @@ def trim_tail(s):
 
 def parse(path, paper="", debug=False):
     lines = [l.rstrip() for l in open(path, encoding="utf-8")]
+    if any(l.startswith("=== PAPER:") for l in lines):
+        # a file holding several papers, split by '=== PAPER: <label>' lines ('=== PAPER: SKIP' drops a section)
+        import tempfile
+        out, label, chunk = [], None, []
+
+        def run():
+            if label and label != "SKIP" and chunk:
+                with tempfile.NamedTemporaryFile("w", suffix=".txt", delete=False, encoding="utf-8") as f:
+                    f.write("\n".join(chunk))
+                out.extend(parse(f.name, label, debug))
+                os.unlink(f.name)
+        for l in lines:
+            if l.startswith("=== PAPER:"):
+                run()
+                label, chunk = l.split(":", 1)[1].strip(), []
+            else:
+                chunk.append(l)
+        run()
+        return out
     # start at the first question heading
     start = next((i for i, l in enumerate(lines) if QHEAD.match(l) and qn(QHEAD.match(l).group(1)) == 1), None)
     qstyle = "head"

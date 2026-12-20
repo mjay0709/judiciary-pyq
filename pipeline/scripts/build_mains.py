@@ -16,8 +16,8 @@ for h, st, yr, plabel, ocr, parser in M:
     cache = os.path.join(ROOT, "data", "parsed", f"m_{h}.json")
     if not os.path.exists(cache) or os.path.getsize(cache) < 5:
         html_src = os.path.join(ROOT, "text", "html", h + ".txt")
-        if parser == "h" and not os.path.exists(html_src):  # OCR text read by the web-page parser
-            args = ["python3", os.path.join(ROOT, "scripts", "parse_html_mains.py"), os.path.join(ROOT, "text", "ocr", f"m_{h}.txt"), "--ocr"] + (["--paper", plabel] if plabel else [])
+        if parser in ("h", "t") and not os.path.exists(html_src):  # OCR text (h) or a PDF's text layer (t) read by the web-page parser
+            args = ["python3", os.path.join(ROOT, "scripts", "parse_html_mains.py"), os.path.join(ROOT, "text", "ocr", f"m_{h}.txt")] + (["--ocr"] if parser == "h" else []) + (["--paper", plabel] if plabel else [])
         elif os.path.exists(html_src):
             args = ["python3", os.path.join(ROOT, "scripts", "parse_html_mains.py"), html_src] + (["--paper", plabel] if plabel else [])
         else:

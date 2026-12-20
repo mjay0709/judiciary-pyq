@@ -1,4 +1,4 @@
-# hash	state	year	paper label (blank = read from the paper's headings)	ocr (1 = scanned, OCR it)	parser (blank = parse_mains.py, h = parse_html_mains.py)
+# hash	state	year	paper label (blank = read from the paper's headings)	ocr (1 = scanned, OCR it)	parser (blank = parse_mains.py; h = parse_html_mains.py --ocr on text/ocr/m_<hash>.txt; t = parse_html_mains.py on that file as plain text)
 3ad54b93e19feb39	UP	2012	Law Paper I - Substantive Law	0
 72e517759c103c7b	UP	2012	Law Paper II - Procedure & Evidence	0
 82e48ab6b320aba7	UP	2012	Law Paper III - Penal, Revenue & Local Laws	0
@@ -148,3 +148,6 @@ a98de528e274f080	MP	2015	Paper IV - Judgment Writing	1	h
 dc609e1bf15a2cc6	UK	2015	Law Paper I - Substantive Law	1	h
 71a7c337f8e0b421	UK	2015	Law Paper II - Evidence & Procedure	1	h
 dbb77820b3a6fb20	UK	2019	Law Paper I - Substantive Law	1	h
+89239b00610ce407	DL	2011		1	t
+95a2e3182e4045f9	DL	2015		1	t
+47c94443631d8451	DL	2022		1	t

@@ -14,8 +14,8 @@ for l in open(os.path.join(ROOT, "data", "mains_files.tsv")):
     html = os.path.join(ROOT, "text", "html", h + ".txt")
     if os.path.exists(html):
         args = [html]
-    elif parser == "h":
-        args = [os.path.join(ROOT, "text", "ocr", f"m_{h}.txt"), "--ocr"]
+    elif parser in ("h", "t"):
+        args = [os.path.join(ROOT, "text", "ocr", f"m_{h}.txt")] + (["--ocr"] if parser == "h" else [])
     else:
         continue
     out = subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "parse_html_mains.py")] + args + (["--paper", pl] if pl else []), capture_output=True, text=True).stdout
